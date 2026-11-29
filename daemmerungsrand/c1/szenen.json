@@ -1,0 +1,521 @@
+[
+  {
+    "id": "PB-001",
+    "reihenfolge": 1,
+    "spieldatum": "1932-12-31",
+    "datumsanzeige": "Silvester · 31. Dezember 1932",
+    "titel": "Die letzte Ausgabe des Jahres",
+    "ort": "Bahnhofsvorplatz",
+    "art": "Spielrahmen",
+    "datierung": "datiert",
+    "lichtkegel": {
+      "anker": "bahnhof",
+      "radius_m": 2.5,
+      "weltposition": null,
+      "aktion": "Ankunft; Zeitung auf der Bank untersuchen."
+    },
+    "sprechertext": "Auf dem Zeitungskopf steht noch 1932. Nimm das Blatt einmal in die Hand. Es ist der Lippspringer Anzeiger, gedruckt in Paderborn. Auf der ersten Seite geht es um den Kampf um die Butter. Das klingt nach Küche und Frühstückstisch, gemeint ist Wirtschaftspolitik. Was darf ein Lebensmittel kosten, und wer soll daran verdienen? Mit solchen Fragen geht dieses Jahr zu Ende. Behalte die Zeitung. In einem Monat werden wir ein Blatt aus demselben Verlag aufschlagen. Dann steht über den Spalten ein anderer Name.",
+    "woerter": 82,
+    "sprechzeit_s": 36.02,
+    "quellen": [
+      "Z1231"
+    ],
+    "quellengrenze": "Belegt ist die Ausgabe, frei gesetzt sind die Ankunft des Fotografen und der Fundort.",
+    "naechste": "PB-002",
+    "audio": "audio/PB-001.mp3"
+  },
+  {
+    "id": "PB-002",
+    "reihenfolge": 2,
+    "spieldatum": "1933-01-01",
+    "datumsanzeige": "Neujahr · 1. Januar 1933",
+    "titel": "Was man sich für das neue Jahr wünscht",
+    "ort": "Marienplatz",
+    "art": "Zeitung",
+    "datierung": "datiert",
+    "lichtkegel": {
+      "anker": "marienplatz",
+      "radius_m": 2.5,
+      "weltposition": null,
+      "aktion": "Erste Ausgaben nebeneinanderlegen; Datum und Jahreszahl vergrößern."
+    },
+    "sprechertext": "Sonntag, der erste Januar. Auf der neuen Ausgabe steht rechts neben dem Bild ein Rückblick zum Jahreswechsel. Der Verfasser denkt an Menschen, für die das vergangene Jahr schwer war. Er fragt seine Leser, ob sie sich um andere gekümmert haben, als es ihnen selbst besser ging. Auf derselben Seite steht in großen Ziffern das neue Jahr. Wenn du wissen willst, mit welchen Erwartungen Menschen in das Jahr 1933 gingen, fang hier an. Diese Redaktion kannte den Ausgang so wenig wie ihre Leser.",
+    "woerter": 82,
+    "sprechzeit_s": 32.57,
+    "quellen": [
+      "Z0101",
+      "Z1231"
+    ],
+    "quellengrenze": "Der Marienplatz ist Leseort. Das Foto der Neujahrsausgabe keinem Paderborner Turm zuordnen.",
+    "naechste": "PB-003",
+    "audio": "audio/PB-002.mp3"
+  },
+  {
+    "id": "PB-003",
+    "reihenfolge": 3,
+    "spieldatum": "1933-01-02",
+    "datumsanzeige": "Anfang Januar · Stadtrundgang",
+    "titel": "Die Synagoge am Bogen",
+    "ort": "Am Bogen",
+    "art": "Alltag",
+    "datierung": "frei gesetzter Spieltag; belegter Ortszustand",
+    "lichtkegel": {
+      "anker": "am_bogen",
+      "radius_m": 2.5,
+      "weltposition": null,
+      "aktion": "Historisches Foto öffnen; Synagoge rechts und Krankenhaus daneben suchen."
+    },
+    "sprechertext": "Auf dem alten Foto ist rechts die Synagoge zu sehen. Daneben steht das Sankt-Vincenz-Krankenhaus. Nimm dir einen Augenblick für diese Nachbarschaft. Wer hier entlangging, konnte auf dem Weg zu einem Krankenbesuch sein oder auf dem Weg in die Synagoge. Am Bogen hatte die jüdische Gemeinde mitten in der Stadt ihren Platz. Zum Ensemble gehörte auch ein Schulhaus. Das Foto ist älter als unser Spaziergang. Es bewahrt etwas, das ein Stadtplan kaum vermitteln kann: wie nah diese Gebäude tatsächlich beieinanderstanden.",
+    "woerter": 79,
+    "sprechzeit_s": 33.18,
+    "quellen": [
+      "FOTO",
+      "GEM"
+    ],
+    "quellengrenze": "Das Datum steuert den Rundgang. Kein Gottesdienst oder Ereignis an diesem Tag behauptet.",
+    "naechste": "PB-004",
+    "audio": "audio/PB-003.mp3"
+  },
+  {
+    "id": "PB-004",
+    "reihenfolge": 4,
+    "spieldatum": "1933-01-03",
+    "datumsanzeige": "Anfang Januar · Stadtrundgang",
+    "titel": "Eine Schule in der Leostraße",
+    "ort": "Leostraße 3, Ecke Husener Straße",
+    "art": "Alltag",
+    "datierung": "frei gesetzter Spieltag; belegter Ortszustand",
+    "lichtkegel": {
+      "anker": "leostrasse_3",
+      "radius_m": 2.5,
+      "weltposition": null,
+      "aktion": "Am Eingang die Quellenkarte der Waisenhausschule öffnen."
+    },
+    "sprechertext": "Eine zweite Adresse gehört auf unsere Karte: Leostraße drei. Im jüdischen Waisenhaus gab es eine eigene Schule. Drei Jahre vor unserem Besuch, 1930, wurden hier dreißig Kinder unterrichtet. Zwei Namen sind überliefert: David Köln und Liese Dreyer. Wenn du später in den Quellen wieder auf Köln stößt, ist das kein Zufall. Sein Beruf als Lehrer und seine Aufgaben in der jüdischen Gemeinde gehörten zu demselben Leben. Für diesen Ort brauchen wir keinen erfundenen Schüler. Schon das Schulverzeichnis erzählt von einem Stück Paderborner Alltag.",
+    "woerter": 83,
+    "sprechzeit_s": 37.64,
+    "quellen": [
+      "WAISEN",
+      "GEM",
+      "WAISENBILD"
+    ],
+    "quellengrenze": "Spieltag gesetzt. Keine nachgespielte Unterrichtsstunde, Kinderbiografien oder erfundene Klassengröße für 1933.",
+    "naechste": "PB-005",
+    "audio": "audio/PB-004.mp3"
+  },
+  {
+    "id": "PB-005",
+    "reihenfolge": 5,
+    "spieldatum": "1933-01-04",
+    "datumsanzeige": "Anfang Januar · Stadtrundgang",
+    "titel": "Ein Kaufhaus am Rathausplatz",
+    "ort": "Rathausplatz 7, Portal Steinberg & Grünebaum",
+    "art": "Alltag",
+    "datierung": "frei gesetzter Spieltag; belegter Ortszustand",
+    "lichtkegel": {
+      "anker": "kaufhaus_portal",
+      "radius_m": 2.5,
+      "weltposition": null,
+      "aktion": "Vom Platz zum Portal gehen; Werbekarte mit der Spielfassade vergleichen."
+    },
+    "sprechertext": "Gleich neben dem Rathaus steht ein Haus, das selbst für seine Waren wirbt, wenn man nur die Fassade betrachtet. Die großen Fenster gehören zum Kaufhaus Steinberg und Grünebaum. Auf der alten Werbekarte kannst du die Straßenfronten um die Ecke verfolgen. Stell dich so, dass du Eingang und Rathausplatz zugleich siehst. Diese Lage ist wichtig für unsere Geschichte. Das Geschäft einer jüdischen Kaufmannsfamilie gehört hier ganz selbstverständlich zum Einkaufsweg durch die Innenstadt. Im März werden wir den Namen dieses Platzes mit einer anderen Frage verbinden: Wer darf hier noch unbehelligt einkaufen?",
+    "woerter": 90,
+    "sprechzeit_s": 37.15,
+    "quellen": [
+      "KAUF",
+      "HAUS"
+    ],
+    "quellengrenze": "Spieltag gesetzt. Ansichtskarte um 1910. Kein Verkaufsgespräch für Januar 1933 überliefert.",
+    "naechste": "PB-006",
+    "audio": "audio/PB-005.mp3"
+  },
+  {
+    "id": "PB-006",
+    "reihenfolge": 6,
+    "spieldatum": "1933-01-14",
+    "datumsanzeige": "14. Januar 1933",
+    "titel": "Ein Brief zum Jahreswechsel",
+    "ort": "Rathaus, Eingang",
+    "art": "Ortsereignis",
+    "datierung": "datiert",
+    "lichtkegel": {
+      "anker": "rathaus",
+      "radius_m": 2.5,
+      "weltposition": null,
+      "aktion": "Vom Rathaus Richtung Kamp blicken; Nachweis des Briefes aufschlagen."
+    },
+    "sprechertext": "Zwei Wochen nach Neujahr bedankt sich Erzbischof Caspar Klein bei den Mitgliedern des Magistrats und der Stadtverordnetenversammlung. Sie hatten seiner zum Jahreswechsel gedacht. In seiner Antwort spricht er über die Krise, über Gott und über die Hoffnung auf Führung. Lies die Datumszeile mit. Am vierzehnten Januar steht noch gar nicht fest, wer am Monatsende Reichskanzler sein wird. Der Brief zeigt zunächst etwas sehr Paderbornisches: Rathaus und Erzbischof stehen miteinander in Verbindung. Die Wünsche, die sie einander schicken, reichen über persönliche Höflichkeit hinaus.",
+    "woerter": 82,
+    "sprechzeit_s": 36.78,
+    "quellen": [
+      "BRIEF14",
+      "RATHAUSBILD"
+    ],
+    "quellengrenze": "Der Brief ist datiert, sein Wortlaut über die zeitgenössische Presse bei Stüken erschlossen.",
+    "naechste": "PB-007",
+    "audio": "audio/PB-006.mp3"
+  },
+  {
+    "id": "PB-007",
+    "reihenfolge": 7,
+    "spieldatum": "1933-01-29",
+    "datumsanzeige": "29. Januar 1933",
+    "titel": "Die Bitte um ein Gespräch",
+    "ort": "Kamp, beim erzbischöflichen Palais",
+    "art": "Ortsbezug",
+    "datierung": "datiert",
+    "lichtkegel": {
+      "anker": "kamp_palais",
+      "radius_m": 2.5,
+      "weltposition": null,
+      "aktion": "Am Briefsymbol Absender, Adressat und Datum aufdecken."
+    },
+    "sprechertext": "Am Tag vor Hitlers Ernennung schreibt Wolfgang Graf Wolff-Metternich an den Paderborner Erzbischof. Er bittet darum, empfangen zu werden. Der Graf hatte mit Hitler gesprochen und möchte Klein davon überzeugen, die Haltung der Kirche zur nationalsozialistischen Bewegung zu überdenken. Hier am Kamp sehen wir den Brief von der Seite seines Adressaten. Eine Bitte um ein Gespräch ist noch keine Zusage. Gerade das macht das Schreiben aufschlussreich. Noch bevor sich die Regierung in Berlin ändert, versucht jemand, in Paderborn Beziehungen für die Partei zu knüpfen.",
+    "woerter": 84,
+    "sprechzeit_s": 35.71,
+    "quellen": [
+      "BRIEF29"
+    ],
+    "quellengrenze": "Brief an Klein. Weder Zustellung noch persönliche Audienz am 29. Januar darstellen.",
+    "naechste": "PB-008",
+    "audio": "audio/PB-007.mp3"
+  },
+  {
+    "id": "PB-008",
+    "reihenfolge": 8,
+    "spieldatum": "1933-01-30",
+    "datumsanzeige": "30. Januar 1933",
+    "titel": "Eine Ernennung in Berlin",
+    "ort": "Bahnhofsvorplatz",
+    "art": "Reichsereignis",
+    "datierung": "datiert",
+    "lichtkegel": {
+      "anker": "bahnhof",
+      "radius_m": 2.5,
+      "weltposition": null,
+      "aktion": "Kalender umblättern; Nachricht aus Berlin öffnen, Zeitung erst am nächsten Spieltag zeigen."
+    },
+    "sprechertext": "Heute ernennt Reichspräsident Paul von Hindenburg Adolf Hitler zum Reichskanzler. Die Entscheidung fällt in Berlin. Niemand in Paderborn ist an diesem Morgen zur Wahl eines Kanzlers gegangen. Für die Menschen hier ändert sich zunächst ein Name an der Spitze der Regierung. Was diese Regierung mit der Macht anfangen wird, steht auf einem anderen Blatt. Morgen können wir nachlesen, wie die Nachricht in einer Zeitung aus Paderborn ankommt. Achte dann auch auf die anderen Namen auf der Seite. Hitler übernimmt das Amt an der Spitze eines Kabinetts.",
+    "woerter": 86,
+    "sprechzeit_s": 34.48,
+    "quellen": [
+      "DHM"
+    ],
+    "quellengrenze": "Ernennung in Berlin. Hier ist der Bahnhof Erzählstandort. Keine örtliche Kundgebung belegt.",
+    "naechste": "PB-009",
+    "audio": "audio/PB-008.mp3"
+  },
+  {
+    "id": "PB-009",
+    "reihenfolge": 9,
+    "spieldatum": "1933-01-31",
+    "datumsanzeige": "31. Januar 1933",
+    "titel": "Titelseite und Lebensmittelpreise",
+    "ort": "Marienplatz",
+    "art": "Zeitung",
+    "datierung": "datiert",
+    "lichtkegel": {
+      "anker": "marienplatz",
+      "radius_m": 2.5,
+      "weltposition": null,
+      "aktion": "Ausgabe aufschlagen und von der Schlagzeile zur Anzeige auf PDF-Seite 4 wechseln."
+    },
+    "sprechertext": "Hier ist die Nachricht vom Vortag. Oben auf der ersten Seite meldet die Zeitung Hitlers Ernennung. Blättere jetzt drei Seiten weiter. Eine Paderborner Firma, Thams und Garfs, wirbt bis Mittwoch mit besonders günstigen Lebensmitteln. Bei einigen Waren gelten Ausnahmen. Wer damals dieses Exemplar vor sich hatte, konnte die Zusammensetzung der Regierung studieren und gleich darauf nachsehen, ob sich der nächste Einkauf lohnte. Die beiden Ausschnitte lagen tatsächlich in derselben Ausgabe. Wir müssen diese Gleichzeitigkeit von Politik und Alltag nicht für das Spiel erfinden.",
+    "woerter": 83,
+    "sprechzeit_s": 38.03,
+    "quellen": [
+      "Z0131",
+      "ANZEIGE"
+    ],
+    "quellengrenze": "Beide Belege aus derselben Ausgabe. Der Lichtkegel bezeichnet keinen nachgewiesenen Firmenstandort.",
+    "naechste": "PB-010",
+    "audio": "audio/PB-009.mp3"
+  },
+  {
+    "id": "PB-010",
+    "reihenfolge": 10,
+    "spieldatum": "1933-02-20",
+    "datumsanzeige": "20. Februar 1933",
+    "titel": "Was die Bischöfe den Wählern sagen",
+    "ort": "Dom, Vorplatz",
+    "art": "Ortsereignis",
+    "datierung": "datiert",
+    "lichtkegel": {
+      "anker": "dom",
+      "radius_m": 2.5,
+      "weltposition": null,
+      "aktion": "Den Wahlaufruf als Quellenkarte lesen; Unterschrift und späteren Druck unterscheiden."
+    },
+    "sprechertext": "Woran soll sich ein katholischer Wähler orientieren? Am zwanzigsten Februar unterzeichnet Caspar Klein einen Aufruf der Bischöfe zu den bevorstehenden Wahlen. Darin ist von der Verantwortung der Wähler die Rede, vom Schutz der Schulen und von der Stellung der Kirche. Viele Formulierungen stammen aus früheren Wahlaufrufen. In der Stadt wird man sie bald gedruckt lesen können. Stell dir beim Lesen eine einfache Frage: Was erfährt jemand aus diesem Text über die Interessen seiner Kirche, und was erfährt er über die Gefahren dieses besonderen Wahlkampfs?",
+    "woerter": 84,
+    "sprechzeit_s": 32.86,
+    "quellen": [
+      "WAHLAUFRUF"
+    ],
+    "quellengrenze": "Klein unterzeichnete am 20. Februar. Veröffentlichung im Paderborner Anzeiger am 23. Februar nach Stüken.",
+    "naechste": "PB-011",
+    "audio": "audio/PB-010.mp3"
+  },
+  {
+    "id": "PB-011",
+    "reihenfolge": 11,
+    "spieldatum": "1933-02-28",
+    "datumsanzeige": "28. Februar 1933",
+    "titel": "Was eine Wohnung bisher schützte",
+    "ort": "Westernstraße, an einer Haustür",
+    "art": "Reichsereignis mit Ortsbezug",
+    "datierung": "datiert",
+    "lichtkegel": {
+      "anker": "westernstrasse",
+      "radius_m": 2.5,
+      "weltposition": null,
+      "aktion": "Im Gesetz § 1 öffnen; Wohnung, Briefe und Versammlungen markieren."
+    },
+    "sprechertext": "Bleib einen Moment vor dieser Haustür stehen. Wer darf sie gegen den Willen der Bewohner öffnen? Nach dem Reichstagsbrand setzt eine Verordnung des Reichspräsidenten wesentliche Grundrechte außer Kraft. Sie betrifft auch das Briefgeheimnis und den Schutz der Wohnung. So reicht eine Entscheidung aus Berlin bis an die Schwelle eines Hauses. Für Paderborn sind Verhaftungen und Durchsuchungen überliefert, die vor allem Kommunisten trafen. Von dieser bestimmten Tür wissen wir das nicht. Öffne den ersten Paragraphen. Dort kannst du sehen, welche Grenzen die Polizei nun überschreiten durfte.",
+    "woerter": 85,
+    "sprechzeit_s": 37.88,
+    "quellen": [
+      "BRAND",
+      "VERF"
+    ],
+    "quellengrenze": "Haustür ist ein Erzählort. Lokale Durchsuchungen belegt, keine adressgenaue Razzia am 28. Februar.",
+    "naechste": "PB-012",
+    "audio": "audio/PB-011.mp3"
+  },
+  {
+    "id": "PB-012",
+    "reihenfolge": 12,
+    "spieldatum": "1933-03-01",
+    "datumsanzeige": "1. März · Verbot für den 3.–5. März 1933",
+    "titel": "Eine Zeitung fehlt vor der Wahl",
+    "ort": "Marienplatz, Zeitungsstand als Spielort",
+    "art": "Ortsereignis",
+    "datierung": "datiert",
+    "lichtkegel": {
+      "anker": "marienplatz",
+      "radius_m": 2.5,
+      "weltposition": null,
+      "aktion": "Die drei gesperrten Erscheinungstage im Kalender ansehen."
+    },
+    "sprechertext": "Wer kurz vor der Wahl das Westfälische Volksblatt lesen will, wird es drei Tage lang vergebens suchen. Am ersten März verhängt der kommissarische Oberpräsident Ferdinand von Lüninck ein Verbot für den dritten, vierten und fünften März. Anlass ist ein Satz aus einer Rede, den die Zeitung abgedruckt hatte. Das katholische Blatt steht dem Zentrum nahe. Sein erzwungenes Schweigen fällt genau in das letzte Wochenende vor der Reichstagswahl. Für Leser in Paderborn hat politische Zensur damit eine ganz konkrete Form: Eine vertraute Zeitung fehlt.",
+    "woerter": 83,
+    "sprechzeit_s": 34.61,
+    "quellen": [
+      "VERBOT"
+    ],
+    "quellengrenze": "Anordnung und Geltung getrennt. Das betroffene Blatt ist das Westfälische Volksblatt.",
+    "naechste": "PB-013",
+    "audio": "audio/PB-012.mp3"
+  },
+  {
+    "id": "PB-013",
+    "reihenfolge": 13,
+    "spieldatum": "1933-03-05",
+    "datumsanzeige": "5. März 1933",
+    "titel": "Ein Ergebnis mit zwei Maßstäben",
+    "ort": "Rathausplatz",
+    "art": "Wahl",
+    "datierung": "datiert",
+    "lichtkegel": {
+      "anker": "rathausplatz",
+      "radius_m": 2.5,
+      "weltposition": null,
+      "aktion": "Die Ergebnisräume Reich und Landkreis getrennt aufdecken."
+    },
+    "sprechertext": "Heute wird der Reichstag gewählt. Inzwischen sind politische Gegner verfolgt worden, und hier in der Stadt fehlt das Westfälische Volksblatt. Unter diesen Bedingungen geben Menschen ihre Stimmen ab. Auf Reichsebene erreicht die NSDAP knapp vierundvierzig Prozent. Im Landkreis Paderborn kommt das katholische Zentrum auf rund dreiundsechzig Prozent. Schau auf die Beschriftung unter den Zahlen. Der Landkreis umfasst auch die Orte außerhalb der Stadt. Was sich über diesen Wahlraum sagen lässt, ist etwas anderes als das Ergebnis eines einzelnen Wahllokals hier am Platz.",
+    "woerter": 82,
+    "sprechzeit_s": 37.3,
+    "quellen": [
+      "WAHL",
+      "DHM",
+      "Z0307"
+    ],
+    "quellengrenze": "63 Prozent beziehen sich auf den Landkreis. Die Ausgabe vom 7. März erst nach dem Wahlgang im Journal zugänglich machen.",
+    "naechste": "PB-014",
+    "audio": "audio/PB-013.mp3"
+  },
+  {
+    "id": "PB-014",
+    "reihenfolge": 14,
+    "spieldatum": "1933-03-11",
+    "datumsanzeige": "11. März 1933",
+    "titel": "Ein Boykottaufruf auf dem Wochenmarkt",
+    "ort": "Wochenmarkt, Marktbereich am Dom",
+    "art": "Ortsereignis",
+    "datierung": "datiert",
+    "lichtkegel": {
+      "anker": "wochenmarkt",
+      "radius_m": 2.5,
+      "weltposition": null,
+      "aktion": "Zwischen den Ständen stehen bleiben; März-Datum im Journal festhalten."
+    },
+    "sprechertext": "Vor einer Woche wurde gewählt. Heute ist Samstag, und auf dem Paderborner Wochenmarkt ruft die NSDAP zum Boykott jüdischer Geschäfte auf. Der Ort ist Teil der Nachricht. Eine Partei tritt dort auf, wo die Menschen ohnehin zusammenkommen, um einzukaufen. Sie versucht, aus der Wahl eines Geschäfts eine Entscheidung darüber zu machen, wer noch zur Stadt gehören soll. Wir kennen weder den Stand, vor dem der Aufruf erfolgte, noch die Worte einer bestimmten Kundin. Festhalten können wir den Tag. Der reichsweite Boykott am ersten April liegt noch drei Wochen in der Zukunft.",
+    "woerter": 91,
+    "sprechzeit_s": 37.33,
+    "quellen": [
+      "MARKT",
+      "FOTOMAERZ"
+    ],
+    "quellengrenze": "Aufruf der örtlichen NSDAP belegt. Genauer Standplatz, Namen der Rufenden und Wortlaut offen.",
+    "naechste": "PB-015",
+    "audio": "audio/PB-014.mp3"
+  },
+  {
+    "id": "PB-015",
+    "reihenfolge": 15,
+    "spieldatum": "1933-03-12",
+    "datumsanzeige": "12. März 1933",
+    "titel": "Wählen in der Karlstraße",
+    "ort": "Karlstraße, damalige Knaben- und Mädchenschule",
+    "art": "Ortsereignis",
+    "datierung": "datiert",
+    "lichtkegel": {
+      "anker": "karlstrasse_schule",
+      "radius_m": 2.5,
+      "weltposition": null,
+      "aktion": "In der Ergebnistabelle die Karlstraße suchen; Spalten St und K vergleichen."
+    },
+    "sprechertext": "Eine Woche nach der Reichstagswahl wird wieder abgestimmt. Diesmal geht es um Stadt und Kreis. Geh in der Tabelle mit dem Finger die erste Spalte hinunter. In der Karlstraße sind Räume der Knabenschule und der Mädchenschule einzeln aufgeführt, sogar nach Stockwerk. Weiter rechts stehen die Stimmen für die verschiedenen Listen. Die Zeitung setzt Stadt und Kreis in schmale Spalten nebeneinander. Hier kann man die politische Geografie einer Straße lesen. Das Ergebnis gehört zur Kommunalwahl vom zwölften März. Gedruckt wird die Tabelle zwei Tage später.",
+    "woerter": 84,
+    "sprechzeit_s": 36.41,
+    "quellen": [
+      "TABELLE"
+    ],
+    "quellengrenze": "Kommunalwahl, gedruckte Tabelle vom 14. März. Wahlräume separat im Erd- und Obergeschoss aufgeführt.",
+    "naechste": "PB-016",
+    "audio": "audio/PB-015.mp3"
+  },
+  {
+    "id": "PB-016",
+    "reihenfolge": 16,
+    "spieldatum": "1933-03-21",
+    "datumsanzeige": "21. März 1933",
+    "titel": "Die Garnison tritt an",
+    "ort": "Innenstadt, Beobachtungspunkt am Rathausplatz",
+    "art": "Ortsereignis",
+    "datierung": "datiert",
+    "lichtkegel": {
+      "anker": "rathausplatz",
+      "radius_m": 2.5,
+      "weltposition": null,
+      "aktion": "Vom Reichsbericht zur Paderborner Stadtchronik wechseln."
+    },
+    "sprechertext": "In der Zeitung wird morgen Potsdam in großen Lettern über der ersten Seite stehen. Doch auch hier in Paderborn lässt sich der Tag verfolgen. Die Garnison hält eine Parade ab. Für Stadt und Umland sind Schulfeiern und Fackelzüge überliefert. Das Geschehen in der Ferne bekommt vor Ort eigene Teilnehmer, Zuschauer und Zeichen. Wenn du das Zeitungsblatt öffnest, achte auf den Unterschied: Die Titelgeschichte berichtet aus Potsdam. Für die Paderborner Parade haben wir einen anderen Beleg, die Stadtchronik. Erst zusammen erzählen beide Quellen von diesem Tag.",
+    "woerter": 85,
+    "sprechzeit_s": 36.7,
+    "quellen": [
+      "PARADE",
+      "Z0322"
+    ],
+    "quellengrenze": "Parade der Garnison in Paderborn belegt. Exakter Aufstellort und Marschweg offen.",
+    "naechste": "PB-017",
+    "audio": "audio/PB-016.mp3"
+  },
+  {
+    "id": "PB-017",
+    "reihenfolge": 17,
+    "spieldatum": "1933-03-23",
+    "datumsanzeige": "23.–24. März 1933",
+    "titel": "Wer kann künftig Gesetze machen?",
+    "ort": "Rathaus, vor dem Sitzungssaal",
+    "art": "Reichsereignis",
+    "datierung": "datiert",
+    "lichtkegel": {
+      "anker": "rathaus",
+      "radius_m": 2.5,
+      "weltposition": null,
+      "aktion": "Beschluss und Verkündung auf zwei Kalenderblättern vergleichen; Artikel 1 lesen."
+    },
+    "sprechertext": "Von diesem Rathaus aus wird die Stadt verwaltet. Wer die Gesetze für das Reich macht, entscheidet sich heute in Berlin. Am dreiundzwanzigsten März stimmt der Reichstag dem Ermächtigungsgesetz zu. Die anwesenden Sozialdemokraten stimmen dagegen. Die kommunistischen Abgeordneten sind von der Abstimmung ausgeschlossen. Im Reichsgesetzblatt trägt das Gesetz das Datum des folgenden Tages. Lies den ersten Artikel. Die Regierung erhält das Recht, selbst Reichsgesetze zu beschließen. Künftig kann eine Vorschrift bis in die Paderborner Amtsstuben hineinwirken, ohne dass der Reichstag darüber abgestimmt hat.",
+    "woerter": 82,
+    "sprechzeit_s": 39.99,
+    "quellen": [
+      "GESETZ",
+      "BTAG"
+    ],
+    "quellengrenze": "Abstimmung am 23., Ausfertigung und Verkündung am 24. März. Kein Beschluss des Paderborner Rathauses.",
+    "naechste": "PB-018",
+    "audio": "audio/PB-017.mp3"
+  },
+  {
+    "id": "PB-018",
+    "reihenfolge": 18,
+    "spieldatum": "1933-03-29",
+    "datumsanzeige": "Nacht zum 29. März 1933",
+    "titel": "Papier vor den Scheiben",
+    "ort": "Westernstraße, Blick auf die Ladenfronten",
+    "art": "Ortsereignis",
+    "datierung": "datiert",
+    "lichtkegel": {
+      "anker": "westernstrasse",
+      "radius_m": 2.5,
+      "weltposition": null,
+      "aktion": "Den Bericht des Landrats vom nächsten Tag öffnen; Material und Datum vergleichen."
+    },
+    "sprechertext": "Tapeten, Packpapier, Zeitungsseiten. Mit solchen Materialien sind in der Nacht Schaufenster in Paderborn zugeklebt worden. Von der Straße aus soll man die Auslage nicht mehr sehen. Auf den Zetteln werden jüdische Geschäftsleute und Menschen bedroht, die bei ihnen einkaufen. Woher wissen wir von dieser Nacht? Der Paderborner Landrat berichtet am nächsten Tag seinen Vorgesetzten davon. Sein Bericht ist besonders wichtig für unseren Kalender. Heute ist erst der neunundzwanzigste März. Die Einschüchterung in den Einkaufsstraßen hat längst begonnen, bevor am ersten April der reichsweite Boykotttag stattfindet.",
+    "woerter": 85,
+    "sprechzeit_s": 40.25,
+    "quellen": [
+      "LANDRAT",
+      "MARKT"
+    ],
+    "quellengrenze": "Bericht vom 30. März über die vorausgegangene Nacht. Einkaufsstraße als Erzählort gesetzt; keine konkrete Fassade zuweisen.",
+    "naechste": "PB-019",
+    "audio": "audio/PB-018.mp3"
+  },
+  {
+    "id": "PB-019",
+    "reihenfolge": 19,
+    "spieldatum": "1933-04-01",
+    "datumsanzeige": "1. April 1933",
+    "titel": "Wieder vor einem Schaufenster",
+    "ort": "Rathausplatz, Blick auf die Geschäftsfronten",
+    "art": "Ortsereignis",
+    "datierung": "datiert",
+    "lichtkegel": {
+      "anker": "kaufhaus_portal",
+      "radius_m": 2.5,
+      "weltposition": null,
+      "aktion": "Ansichtskarte des Kaufhauses erneut öffnen; die Einträge vom 11. März und 1. April vergleichen."
+    },
+    "sprechertext": "Am elften März haben wir auf dem Wochenmarkt von einem Boykottaufruf gehört. Heute hat der reichsweite Boykott Paderborn erreicht. SA- und Parteitrupps stellen sich vor Geschäfte jüdischer Inhaber. Schaufenster werden mit antisemitischen Parolen beklebt. Vor wenigen Wochen haben wir an so einem Fenster über Waren und Architektur gesprochen. Jetzt kann schon der Schritt durch eine Ladentür unter den Augen eines Postens geschehen. Für diese Stadt ist die Aktion bezeugt. Welcher Mann vor welcher Tür stand und wie einzelne Kundinnen entschieden, lassen unsere Quellen offen.",
+    "woerter": 84,
+    "sprechzeit_s": 35.89,
+    "quellen": [
+      "MARKT",
+      "APRIL",
+      "KAUF"
+    ],
+    "quellengrenze": "Posten und Beschriftungen für Paderborn belegt. Exakte Zuordnung eines Postens zu diesem Portal offen.",
+    "naechste": "PB-020",
+    "audio": "audio/PB-019.mp3"
+  },
+  {
+    "id": "PB-020",
+    "reihenfolge": 20,
+    "spieldatum": "1933-04-20",
+    "datumsanzeige": "20. April 1933",
+    "titel": "Zwei neue Ehrenbürger",
+    "ort": "Rathaus, Ratsstube",
+    "art": "Ortsereignis",
+    "datierung": "datiert",
+    "lichtkegel": {
+      "anker": "rathaus",
+      "radius_m": 2.5,
+      "weltposition": null,
+      "aktion": "Beschluss mit der Titelseite vom Folgetag vergleichen; am Rathausplatz enden."
+    },
+    "sprechertext": "Am Jahresanfang gingen von diesem Rathaus Grüße an den Erzbischof. Heute geht ein Telegramm an Adolf Hitler. Stadtverordnete und Magistrat haben beschlossen, Hitler und Reichspräsident Hindenburg zu Ehrenbürgern Paderborns zu machen. Vertreter des Zentrums stimmen dafür. Auf der ersten Seite der Zeitung vom folgenden Tag stehen die Namen der beiden Männer und der Name unserer Stadt zusammen. Leg das Blatt neben die Januarausgabe: Damals meldete die Zeitung, wer in Berlin ernannt worden war. Jetzt meldet sie, was Paderborn selbst beschlossen hat.",
+    "woerter": 81,
+    "sprechzeit_s": 35.68,
+    "quellen": [
+      "EHRE",
+      "Z0421",
+      "RAT",
+      "RATHAUSBILD"
+    ],
+    "quellengrenze": "Ratsentscheidung am 20. April, Zeitung am 21. April. Telegramm im lokalen Forschungsnachweis.",
+    "naechste": null,
+    "audio": "audio/PB-020.mp3"
+  }
+]
