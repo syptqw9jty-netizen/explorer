@@ -978,6 +978,7 @@ function geste(p,dt){var G=p.ge;G.t+=dt;var S,t=G.t;
   if(S)Fig.haltung(p,S.h,1)}
 /* Spielfigur: Ausholen und Stoßen, Absprung mit Anlauf in die Knie, Flughaltung, Landung federt ab, Rangeln */
 function heroKoerper(dt){if(hero&&ride&&GTA.ruck>0){GTA.ruck-=dt;var u=Math.sin(Math.min(1,(0.45-GTA.ruck)/0.45)*Math.PI)*GTA.rk;Fig.haltung(hero,{s1:[0.45*u],s2:[0.15*u],nk:[0.25*u],hd:[0.3*u]},1);return}if(!hero||ride||hero.seq)return;var H=null,t,S;
+  if(DA.st){var sk=DA.st.t<0.25?DA.st.t/0.25:DA.st.t<1.9?1:Math.max(0,(2.8-DA.st.t)/0.9);Fig.haltung(hero,{s1:[0.7],s2:[0.3],hd:[-0.35],lt:[-1.45],lc:[2.15],lo:[-0.6],rt:[-0.85],rc:[1.95],ro:[-0.3],lu:[-0.95,0,0.3],ru:[-0.95,0,-0.3],lf:[-0.35],rf:[-0.35]},sk);return}
   if(DA.kl){var w=Math.sin(DA.kl.t*7.5);Fig.haltung(hero,{s1:[0.1],lu:[-2.25+0.45*w,0,0.12],ru:[-2.25-0.45*w,0,-0.12],lf:[-0.7-0.35*w],rf:[-0.7+0.35*w],lt:[-0.55-0.4*w],lc:[0.75+0.4*w],rt:[-0.55+0.4*w],rc:[0.75-0.4*w]},1);return}
   if(GTA.sg>=0){GTA.sg+=dt;t=GTA.sg;S=spur([[0,'st',0,0],[0.11,'stossAus',0,0],[0.22,'stossVor',0,0],[0.4,'stossVor',0,0],[0.7,'st',0,0]],t);H=S.h;
     if(t>=0.15&&GTA.sgp){var q=GTA.sgp;GTA.sgp=null;var dx=q.x-me.x,dz=q.z-me.z;if(Math.hypot(dx,dz)<2.3&&!q.kn){stoss(q,dx,dz,2.2+Math.random()*0.8);ruf('schub',q);aufsehen(1.4);zuschauer(q.x,q.z,14,true);GTA.sk=0.25}}
@@ -987,7 +988,7 @@ function heroKoerper(dt){if(hero&&ride&&GTA.ruck>0){GTA.ruck-=dt;var u=Math.sin(
   else if(GTA.an>0){H=htMix({},HK.sprungAn,1-GTA.an/0.14)}
   else if(GTA.jh>0){H=GTA.lauf?HK.sprungLauf:GTA.jv<0?htMix(HK.sprungLuft,HK.sprungAn,0.35):HK.sprungLuft}
   else if(GTA.land>0){Fig.haltung(hero,HK.sprungAn,0.85*GTA.land/0.26);return}
-  if(!H&&DA.auf&&hsp>0.3)H=htMix({},HK.balance,0.4);if(H)Fig.haltung(hero,H,1)}
+  if(!H&&DA.auf&&hsp>0.3)H=htMix({},HK.balance,daSteg(me.x,me.z)?0.85:0.4);if(!H&&DA.hu>0&&hsp>0.2){DA.hph+=dt*hsp*2.4;var hk=Math.max(0,Math.sin(DA.hph))*Math.min(1,DA.hu/3);H={s1:[0.12*hk,0,0.2*hk],hd:[0,0,-0.1*hk],rt:[0.16*hk],rc:[-0.25*hk]}}if(H)Fig.haltung(hero,H,1)}
 /* Passanten in der Nähe: Wer etwas sieht, bleibt stehen oder flieht */
 function zuschauer(x,z,r,stark){for(var i=0;i<ppl.length;i++){var q=ppl[i];if(q.kn||!q.o.visible)continue;var d=Math.hypot(q.x-x,q.z-z);if(d>r)continue;
     if(stark&&Math.random()<0.45){q.flucht=5+Math.random()*4}else{q.halt=Math.max(q.halt||0,2+Math.random()*2);q.zuMir=true;if(!q.ge&&Math.random()<0.6)q.ge={n:q.sx==='f'?'schreckF':'zeig',t:0,d:1.6+Math.random()*1.2}}}}
@@ -2030,24 +2031,28 @@ function vbRaum(){var _q=vbL(me.x,me.z),lx=_q[0],d=_q[1],b=null,bd=1e9;if(VB.RM)
 /* ---------- Dächer der Rosenstraße: über versteckte Leitern in den Höfen (und einen Kistenstapel am niedrigen Anbau) hinauf, auf den Dachflächen laufen,
    von Dach zu Dach steigen oder springen, an der Kante nur mit Sprung hinunter. Dachhöhen aus v/m/rosenstrasse_dach.png (0,5 m, Dezimeter).
    Leitern und Kisten sind Spielzutat, nicht belegt. L: [Fußpunkt x, z, Richtung zur Wand dx, dz, Kisten?] ---------- */
-var DA={auf:0,kl:null,g:null,nah:null,L:[[400.75,-61.25,0,1],[356.25,-81.25,1,0],[346.25,-110.25,1,0],[368.25,-37.25,1,0],[380.75,15.75,1,0,1]]};
+var DA={auf:0,kl:null,g:null,nah:null,st:null,hu:0,hph:0,/* Stege quer über die Straße: [x1,z1,h1,x2,z2,h2,Art] – Bohlen bzw. eine gelegte Leiter mit Brettern */B:[[373.25,-107.9,10.18,362.83,-104.73,10.19,0],[379.66,-86.85,9.13,369.23,-83.68,9.24,1]],L:[[400.75,-61.25,0,1],[356.25,-81.25,1,0],[346.25,-110.25,1,0],[368.25,-37.25,1,0],[380.75,15.75,1,0,1]]};
 (function(){var im=new Image();im.onload=function(){var c=document.createElement('canvas');c.width=200;c.height=410;var g=c.getContext('2d');g.drawImage(im,0,0);var px=g.getImageData(0,0,200,410).data,d=new Uint8Array(82000),q;for(q=0;q<82000;q++)d[q]=px[q*4];DA.g=d};im.src='v/m/rosenstrasse_dach.png'})();
-function daH(x,z){if(!DA.g||x<325||x>=425||z<-170||z>=35)return 0;return DA.g[Math.floor((z+170)*2)*200+Math.floor((x-325)*2)]/10}
+function daSteg(x,z){for(var i=0;i<DA.B.length;i++){var b=DA.B[i],ex=b[3]-b[0],ez=b[4]-b[1],L2=ex*ex+ez*ez,t=((x-b[0])*ex+(z-b[1])*ez)/L2;if(t<-0.02||t>1.02)continue;t=Math.max(0,Math.min(1,t));if(Math.hypot(x-b[0]-ex*t,z-b[1]-ez*t)<0.5)return b[2]+(b[5]-b[2])*t}return 0}
+function daH(x,z){var sh=daSteg(x,z);if(sh)return sh;if(!DA.g||x<325||x>=425||z<-170||z>=35)return 0;return DA.g[Math.floor((z+170)*2)*200+Math.floor((x-325)*2)]/10}
 function daNah(x,z){return Math.abs(x-me.x)<1.7&&Math.abs(z-me.z)<1.7}
 function daFrei1(x,z){var h=daH(x,z),luft=GTA.jh>0.15;if(h>2.5)return luft?h<=GTA.yb+GTA.jh+0.35:Math.abs(h-GTA.yb)<=0.75;return luft}
 function daFrei(x,z){var m=0.25;return daFrei1(x,z)&&daFrei1(x+m,z)&&daFrei1(x-m,z)&&daFrei1(x,z+m)&&daFrei1(x,z-m)}
 function daTop(L){var x=L[0]+L[2]*1.6,z=L[1]+L[3]*1.6;return[x,z,daH(x,z)]}
 function daTick(){DA.nah=null;if(DA.kl||ride||!DA.g||!ROS.s||(hero&&hero.seq))return;for(var i=0;i<DA.L.length;i++){var L=DA.L[i],t=daTop(L);if(DA.auf?Math.hypot(me.x-t[0],me.z-t[1])<1.9&&Math.abs(GTA.yb-t[2])<1.2:Math.hypot(me.x-L[0],me.z-L[1])<1.7){DA.nah=L;return}}}
 function daKlettern(L){if(DA.kl)return;var t=daTop(L);DA.kl={L:L,t:0,up:!DA.auf,h:t[2],d:Math.max(1.6,t[2]/1.7),T:t,y0:hAt(L[0],L[1])};vel.x=vel.z=0;DA.auf=0;try{if(SND.ok)schritt(1)}catch(e){}}
-function daStep(dt){var K=DA.kl;if(!K)return;K.t+=dt;var k=Math.min(1,K.t/K.d),u=K.up?k:1-k,L=K.L,a=Math.min(1,u/0.86),b=Math.max(0,(u-0.86)/0.14),wx=L[0]+L[2]*0.5,wz=L[1]+L[3]*0.5;
+function daStep(dt){if(DA.st){DA.st.t+=dt;vel.x=vel.z=0;if(DA.st.t>2.8)DA.st=null}var K=DA.kl;if(!K)return;K.t+=dt;var k=Math.min(1,K.t/K.d),u=K.up?k:1-k,L=K.L,a=Math.min(1,u/0.86),b=Math.max(0,(u-0.86)/0.14),wx=L[0]+L[2]*0.5,wz=L[1]+L[3]*0.5;
   me.x=wx+(K.T[0]-wx)*b;me.z=wz+(K.T[1]-wz)*b;me.y=K.y0+(K.h+0.05-K.y0)*a;GTA.yb=me.y;GTA.jh=0;GTA.jv=0;vel.x=vel.z=0;hyaw=Math.atan2(L[2],L[3]);if(hero)hero.yaw=hyaw;
   if(Math.floor(K.t/0.42)!==Math.floor((K.t-dt)/0.42))try{if(SND.ok)schritt(0.7)}catch(e){}
   if(k>=1){DA.kl=null;if(K.up){DA.auf=1;me.x=K.T[0];me.z=K.T[1];GTA.yb=K.h;sub('Auf dem Dach','Mit Sprung an der Kante geht es hinunter. Dächer und Leitern sind Spielzutat.',6)}else{DA.auf=0;me.x=L[0];me.z=L[1];GTA.yb=K.y0}}}
-function daLand(v){if(DA.auf&&daH(me.x,me.z)<2.5)DA.auf=0;if(v>7.5){GTA.land=0.55;GTA.sk=Math.min(0.7,v*0.04);try{zuschauer(me.x,me.z,14,true);aufsehen(0.8)}catch(e){}try{if(SND.ok)schritt(2.2)}catch(e){}}}
+function daLand(v){if(DA.auf&&daH(me.x,me.z)<2.5)DA.auf=0;if(v>10){/* tiefer Sturz: in die Knie, Hände am Boden, danach humpeln */DA.st={t:0};DA.hu=v>13?60:25;vel.x=vel.z=0;try{staub(me.x,me.z)}catch(e){}sub(v>13?'Das war zu hoch. Das Bein trägt kaum.':'Hart gelandet. Das Bein schmerzt.','Eine Weile geht es nur humpelnd weiter.',6)}if(v>7.5){GTA.land=0.55;GTA.sk=Math.min(0.7,v*0.04);try{zuschauer(me.x,me.z,14,true);aufsehen(0.8)}catch(e){}try{if(SND.ok)schritt(2.2)}catch(e){}}}
 function daBau(){var hm=new THREE.MeshStandardMaterial({map:gtex('v/holz_d.jpg',true),roughness:0.9,color:0xb89a72});DA.L.forEach(function(L){var G=new THREE.Group(),y0=hAt(L[0],L[1]),t=daTop(L),e=daH(L[0]+L[2]*1.1,L[1]+L[3]*1.1)||t[2],H=e-y0;
     if(L[4]){/* Kistenstapel als Treppe */[[0,0.45,0.9],[0.75,0.9,0.9],[0.75,1.75,0.8],[1.4,1.3,0.9],[1.4,2.5,0.75]].forEach(function(c,i){var b=new THREE.Mesh(new THREE.BoxGeometry(c[2],c[2]*0.95,c[2]),hm);b.position.set((i%2?0.12:-0.1),c[1],c[0]-0.9);b.rotation.y=(i*0.37)%0.5-0.2;b.castShadow=b.receiveShadow=true;G.add(b)})}
     else{var len=Math.hypot(H+0.9,1.5),w=Math.atan2(1.5,H+0.9),S=new THREE.Group(),i;[-0.22,0.22].forEach(function(x){var r=new THREE.Mesh(new THREE.BoxGeometry(0.055,len,0.075),hm);r.position.set(x,len/2,0);r.castShadow=true;S.add(r)});for(i=1;i<len/0.3-0.5;i++){var q=new THREE.Mesh(new THREE.BoxGeometry(0.44,0.034,0.034),hm);q.position.set(0,i*0.3,0);S.add(q)}S.rotation.x=w;S.position.z=-0.75;G.add(S)}
-    G.position.set(L[0],y0,L[1]);G.rotation.y=Math.atan2(L[2],L[3]);scene.add(G)})}
+    G.position.set(L[0],y0,L[1]);G.rotation.y=Math.atan2(L[2],L[3]);scene.add(G)});
+  DA.B.forEach(function(b){var ex=b[3]-b[0],ez=b[4]-b[1],len=Math.hypot(ex,ez)+0.8,G=new THREE.Group(),i;if(b[6]){[-0.24,0.24].forEach(function(x){var r=new THREE.Mesh(new THREE.BoxGeometry(0.06,0.09,len),hm);r.position.set(x,-0.06,0);r.castShadow=true;G.add(r)});for(i=0;i<len/0.32-1;i++){var q=new THREE.Mesh(new THREE.BoxGeometry(0.5,0.035,0.035),hm);q.position.set(0,-0.06,-len/2+0.3+i*0.32);G.add(q)}var br=new THREE.Mesh(new THREE.BoxGeometry(0.4,0.03,len-0.3),hm);br.castShadow=true;G.add(br)}
+    else[-0.16,0.16].forEach(function(x,j){var r=new THREE.Mesh(new THREE.BoxGeometry(0.3,0.05,len-(j?0.5:0)),hm);r.position.set(x,j?0.005:0,j?0.2:0);r.castShadow=true;G.add(r)});
+    G.position.set((b[0]+b[3])/2,(b[2]+b[5])/2-0.03,(b[1]+b[4])/2);G.rotation.y=Math.atan2(ex,ez);G.rotation.x=-Math.atan2(b[5]-b[2],Math.hypot(ex,ez));scene.add(G)})}
 /* Belegschaft im Haus (erfundene Figuren an ihren Arbeitsplätzen, keine historischen Personen): [Rolle, lx, d, Etage, Geschlecht, Blick] */
 var VBI={an:0,p:[],L:[['Schreibkraft',-5.75,3.95,0,'f',1.6],['Drucker',3.35,11.65,0,'m',-1.2],['Zeitungsbote',5.55,3.95,0,'m',3.1],['Schreibkraft',-4.25,4.65,1,'f',2.4],['Schulvater',5.05,4.25,1,'m',-2.2],['Drucker',-4.65,10.05,0,'m',0.4],['Brieftraeger',0.95,2.05,0,'m',-1.57],['Reisender',-4.95,10.05,1,'m',1.2],['Buchhaendlerin',5.05,10.55,1,'f',-0.8],['Lehrkraft',-4.95,3.55,2,'m',2.0],['Helferin',-4.95,11.05,2,'f',0.6]]};
 function vbLeute(){if(VBI.an||!ROS.o||!Fig||!Fig.keys().length||Math.hypot(me.x-VB.fx,me.z-VB.fz)>60)return;VBI.an=1;VBI.L.slice(0,MOB?5:11).forEach(function(e){try{var q=besTraeger(e[4],'idle_neutral');var _w=vbW(e[1],e[2]);q.x=_w[0];q.z=_w[1];q.y=VB.y+e[3]*3.8;q.yaw=e[5]+VB.th;q.still=true;q.rolleBes='innen';q.sx=e[4];q.innen=1;ppl.push(q);VBI.p.push(q);besSetz(q,e[0])}catch(x){}})}
@@ -2124,13 +2129,13 @@ var last=performance.now(),fAcc=0,fN=0,bob=0,hsp=0,hyaw=0,uiT=0;
 function frame(now){requestAnimationFrame(frame);var dt=Math.min(0.1,(now-last)/1000);last=now;if(window.__dt)dt=window.__dt;if(MOB&&window.innerHeight>window.innerWidth&&window.innerWidth<900)return; /* hochkant: Spiel steht, Hinweis zum Drehen liegt darüber */
   var cp=Math.cos(me.pitch);fwd.set(-Math.sin(me.yaw)*cp,Math.sin(me.pitch),-Math.cos(me.yaw)*cp);
   if(!started)musikStep(dt);
-  if(started){var fx=(keys.d||keys.arrowright?1:0)-(keys.a||keys.arrowleft?1:0)+mv.x,fz=(keys.s||keys.arrowdown?1:0)-(keys.w||keys.arrowup?1:0)+mv.y,l,moved=0,i;if(OP.on||ANS.auf||SYN.in||VB.sitz||DA.kl||CH.open||KIN.sitz||hero&&hero.seq)fx=fz=0;l=Math.hypot(fx,fz);
+  if(started){var fx=(keys.d||keys.arrowright?1:0)-(keys.a||keys.arrowleft?1:0)+mv.x,fz=(keys.s||keys.arrowdown?1:0)-(keys.w||keys.arrowup?1:0)+mv.y,l,moved=0,i;if(OP.on||ANS.auf||SYN.in||VB.sitz||DA.kl||DA.st||CH.open||KIN.sitz||hero&&hero.seq)fx=fz=0;l=Math.hypot(fx,fz);
     for(i=0;i<TR.length;i++)tramStep(TR[i],dt,ride===TR[i]?-fz:0);vehStep(dt,fx);if(subT>0){subT-=dt;if(subT<=0)$('sub').style.opacity='0'}
     if(ride){me.x=ride.x;me.z=ride.z}
     else{if(l>1){fx/=l;fz/=l;l=1}
       /* Tempo nach Stickausschlag: Schlendern bis Gehen, ganz durchgedrückt (oder Umschalt) Laufen; weich anfahren und abbremsen */
       var u=Math.max(0,Math.min(1,(l-0.08)/0.74)),tv=l<0.08?0:(l>0.82||keys.shift?4.6:0.8+0.9*u*u*(3-2*u)),cs=Math.cos(me.yaw),sn=Math.sin(me.yaw),wx=0,wz=0,x0=me.x,z0=me.z;if(l>=0.08){wx=(fx*cs+fz*sn)/l;wz=(-fx*sn+fz*cs)/l}
-      var ac=Math.min(1,dt*(tv>0?14:18)*0.6);vel.x+=(wx*tv-vel.x)*ac;vel.z+=(wz*tv-vel.z)*ac;var dx=vel.x*dt,dz=vel.z*dt,n=Math.max(1,Math.ceil(Math.hypot(dx,dz)/0.25));dx/=n;dz/=n;
+      if(DA.hu>0){DA.hu-=dt;tv=Math.min(tv,1.45)}var ac=Math.min(1,dt*(tv>0?14:18)*0.6);vel.x+=(wx*tv-vel.x)*ac;vel.z+=(wz*tv-vel.z)*ac;var dx=vel.x*dt,dz=vel.z*dt,n=Math.max(1,Math.ceil(Math.hypot(dx,dz)/0.25));dx/=n;dz/=n;
       for(i=0;i<n;i++){if(ok(me.x+dx,me.z+dz)){me.x+=dx;me.z+=dz}else if(ok(me.x+dx,me.z)){me.x+=dx;vel.z*=0.5}else if(ok(me.x,me.z+dz)){me.z+=dz;vel.x*=0.5}else{vel.x*=0.3;vel.z*=0.3}}
       moved=Math.hypot(me.x-x0,me.z-z0);if(moved/Math.max(dt,0.001)>0.25)hyaw=Math.atan2(me.x-x0,me.z-z0);bob+=moved*1.9;
       /* Kamera schwenkt von selbst hinter die Figur, wenn man eine Weile nicht umgesehen hat */
