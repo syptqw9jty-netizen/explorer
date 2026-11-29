@@ -1847,7 +1847,7 @@ function stZiel(){if(!ST.D||!ST.s||ST.s.node==='01a'||ST.s.node==='ende'||!ST.ph
 /* Schritt je Bild */
 
 /* ---------- Kinoszene 07b „Dieselbe Tür“, 1. April 1933: Boykott vor Steinberg & Grünebaum ----------
-   Belegt (Q3, Q5): Einschüchterung der Kundschaft am Kaufhaus; überlieferte Drohung „Wer hier kauft wird photografiert“. Inszeniert: Kamera, Standorte, Haltungen.
+   Belegt (Q3, Q5): Einschüchterung der Kundschaft am Kaufhaus; SA- und Parteitrupps in der Stadt; ein bestimmter Posten am Portal ist nicht belegt; überlieferte Drohung „Wer hier kauft wird photografiert“. Inszeniert: Kamera, Standorte, Haltungen.
    Die Kamera bleibt bei Kundin, Laden und Beobachter; der Posten spricht nicht, keine Abzeichen, keine Parolen. Antippen überspringt. */
 var KS={on:0,t:0,D:0,el:null};
 function ksEl(){if(KS.el)return KS.el;var d=document.createElement('div');d.id='ks';d.innerHTML='<div class="kb o"></div><div class="kb u"><span id="kst"></span></div><div id="ksf"></div><button class="g" id="ksx">Überspringen</button>';document.body.appendChild(d);
@@ -1861,7 +1861,7 @@ function ksStep(dt){KS.t+=dt;var t=KS.t,P,L,k,e,sa=KS.sa,S=SG.obj,ku=KS.ku;me.x=
   var sm=function(x){x=Math.max(0,Math.min(1,x));return x*x*(3-2*x)},sP=new V3(sa.x,GB.y+1.45,sa.z),sg=S?new V3(S.position.x,S.position.y+1.05,S.position.z):ksV(1.6,-2.2,1.05);
   var auf=new V3(-GB.uz,0,GB.ux);/* vom Laden zum Platz */
   if(t<5.5){k=sm(t/5.5);P=ksV(-7+k*2,-32+k*9,7.5-k*2);L=ksV(0.4,0,4-k*1.2);ksText(t>1.2?'Paderborn, 1. April 1933. Boykott jüdischer Geschäfte.':'')}
-  else if(t<11){k=sm((t-5.5)/5.5);var lat=new V3(GB.ux,0,GB.uz);P=sP.clone().addScaledVector(auf,5.2-k*0.8).addScaledVector(lat,-2.4+k*1.6);P.y=GB.y+1.6;L=sP.clone().lerp(ksV(0,0.5,1.7),0.25);ksText('Vor dem Kaufhaus Steinberg & Grünebaum steht ein Posten.')}
+  else if(t<11){k=sm((t-5.5)/5.5);var lat=new V3(GB.ux,0,GB.uz);P=sP.clone().addScaledVector(auf,5.2-k*0.8).addScaledVector(lat,-2.4+k*1.6);P.y=GB.y+1.6;L=sP.clone().lerp(ksV(0,0.5,1.7),0.25);ksText('SA- und Parteitrupps beziehen in der Stadt Stellung. Der Posten hier ist inszeniert.')}
   else if(t<15.5){k=sm((t-11)/4.5);var vor=new V3(Math.sin(S?S.rotation.y:0),0,Math.cos(S?S.rotation.y:0));P=sg.clone().addScaledVector(vor,2.3-k*0.6);P.y+=0.25;L=sg.clone();ksText(t>12.4?'Für dieses Haus ist die Drohung überliefert.':'')}
   else if(t<20.5){k=sm((t-15.5)/5);var kp=ku?new V3(ku.x,GB.y+1.5,ku.z):ksV(-1.5,-3,1.5);var dr=kp.clone().sub(sP).setY(0).normalize(),pp=new V3(-dr.z,0,dr.x);P=sP.clone().addScaledVector(dr,-1.35+k*0.25).addScaledVector(pp,0.95);P.y=GB.y+1.78;L=kp.clone();L.y=GB.y+1.35;
     if(ku&&t>16.6&&!ku.ksg){ku.ksg=1;ku.ge={n:'wegdrehen',t:0,d:3.4}}ksText(t>16.2?'Die Kundschaft soll eingeschüchtert werden.':'')}
