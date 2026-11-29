@@ -1,0 +1,145 @@
+[
+  {
+    "id": "WV_0_0",
+    "raum": "Anzeigenannahme",
+    "etage": "EG",
+    "position_gltf": [
+      -2.2,
+      0.0,
+      -2.62
+    ],
+    "historischer_raumgrundriss": "Spielrekonstruktion"
+  },
+  {
+    "id": "WV_0_1",
+    "raum": "Versand",
+    "etage": "EG",
+    "position_gltf": [
+      2.2,
+      0.0,
+      -2.62
+    ],
+    "historischer_raumgrundriss": "Spielrekonstruktion"
+  },
+  {
+    "id": "WV_0_2",
+    "raum": "Setzerei",
+    "etage": "EG",
+    "position_gltf": [
+      -2.2,
+      0.0,
+      -12.84
+    ],
+    "historischer_raumgrundriss": "Spielrekonstruktion"
+  },
+  {
+    "id": "WV_0_3",
+    "raum": "Rotationsdruck",
+    "etage": "EG",
+    "position_gltf": [
+      2.2,
+      0.0,
+      -12.84
+    ],
+    "historischer_raumgrundriss": "Spielrekonstruktion"
+  },
+  {
+    "id": "WV_1_0",
+    "raum": "Lokalredaktion",
+    "etage": "OG1",
+    "position_gltf": [
+      -2.2,
+      3.8,
+      -2.62
+    ],
+    "historischer_raumgrundriss": "Spielrekonstruktion"
+  },
+  {
+    "id": "WV_1_1",
+    "raum": "Schriftleitung",
+    "etage": "OG1",
+    "position_gltf": [
+      2.2,
+      3.8,
+      -2.62
+    ],
+    "historischer_raumgrundriss": "Spielrekonstruktion"
+  },
+  {
+    "id": "WV_1_2",
+    "raum": "Politik und Nachrichtendienst",
+    "etage": "OG1",
+    "position_gltf": [
+      -2.2,
+      3.8,
+      -12.84
+    ],
+    "historischer_raumgrundriss": "Spielrekonstruktion"
+  },
+  {
+    "id": "WV_1_3",
+    "raum": "Kultur, Kirche und Unterhaltung",
+    "etage": "OG1",
+    "position_gltf": [
+      2.2,
+      3.8,
+      -12.84
+    ],
+    "historischer_raumgrundriss": "Spielrekonstruktion"
+  },
+  {
+    "id": "WV_2_0",
+    "raum": "Bildarchiv",
+    "etage": "OG2",
+    "position_gltf": [
+      -2.2,
+      7.6,
+      -2.62
+    ],
+    "historischer_raumgrundriss": "Spielrekonstruktion"
+  },
+  {
+    "id": "WV_2_1",
+    "raum": "Besprechung",
+    "etage": "OG2",
+    "position_gltf": [
+      2.2,
+      7.6,
+      -2.62
+    ],
+    "historischer_raumgrundriss": "Spielrekonstruktion"
+  },
+  {
+    "id": "WV_2_2",
+    "raum": "Fotolabor",
+    "etage": "OG2",
+    "position_gltf": [
+      -2.2,
+      7.6,
+      -12.84
+    ],
+    "historischer_raumgrundriss": "Spielrekonstruktion"
+  },
+  {
+    "id": "WV_2_3",
+    "raum": "Personalraum mit Waschraum und WC",
+    "etage": "OG2",
+    "position_gltf": [
+      2.2,
+      7.6,
+      -12.84
+    ],
+    "historischer_raumgrundriss": "Spielrekonstruktion"
+  },
+  {
+    "id": "WV_DG",
+    "raum": "Dachlager",
+    "etage": "DG",
+    "position_gltf": [
+      0.82,
+      11.4,
+      -11.7
+    ],
+    "historischer_raumgrundriss": "Spielrekonstruktion"
+  }
+]

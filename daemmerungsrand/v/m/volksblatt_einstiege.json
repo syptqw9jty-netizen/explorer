@@ -1,0 +1,128 @@
+[
+  {
+    "titel": "Straßeneingang",
+    "position": [
+      0,
+      0,
+      3.1
+    ],
+    "yaw": 0
+  },
+  {
+    "titel": "Anzeigenannahme",
+    "position": [
+      -2.2,
+      0.0,
+      -2.62
+    ],
+    "yaw": 1.45
+  },
+  {
+    "titel": "Versand",
+    "position": [
+      2.2,
+      0.0,
+      -2.62
+    ],
+    "yaw": -1.45
+  },
+  {
+    "titel": "Setzerei",
+    "position": [
+      -2.2,
+      0.0,
+      -12.84
+    ],
+    "yaw": 1.45
+  },
+  {
+    "titel": "Rotationsdruck",
+    "position": [
+      2.2,
+      0.0,
+      -12.84
+    ],
+    "yaw": -1.45
+  },
+  {
+    "titel": "Lokalredaktion",
+    "position": [
+      -2.2,
+      3.8,
+      -2.62
+    ],
+    "yaw": 1.45
+  },
+  {
+    "titel": "Schriftleitung",
+    "position": [
+      2.2,
+      3.8,
+      -2.62
+    ],
+    "yaw": -1.45
+  },
+  {
+    "titel": "Politik und Nachrichtendienst",
+    "position": [
+      -2.2,
+      3.8,
+      -12.84
+    ],
+    "yaw": 1.45
+  },
+  {
+    "titel": "Kultur, Kirche und Unterhaltung",
+    "position": [
+      2.2,
+      3.8,
+      -12.84
+    ],
+    "yaw": -1.45
+  },
+  {
+    "titel": "Bildarchiv",
+    "position": [
+      -2.2,
+      7.6,
+      -2.62
+    ],
+    "yaw": 1.45
+  },
+  {
+    "titel": "Besprechung",
+    "position": [
+      2.2,
+      7.6,
+      -2.62
+    ],
+    "yaw": -1.45
+  },
+  {
+    "titel": "Fotolabor",
+    "position": [
+      -2.2,
+      7.6,
+      -12.84
+    ],
+    "yaw": 1.45
+  },
+  {
+    "titel": "Personalraum mit Waschraum und WC",
+    "position": [
+      2.2,
+      7.6,
+      -12.84
+    ],
+    "yaw": -1.45
+  },
+  {
+    "titel": "Dachlager",
+    "position": [
+      0.82,
+      11.4,
+      -11.7
+    ],
+    "yaw": 3.14
+  }
+]
