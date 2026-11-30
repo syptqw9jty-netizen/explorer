@@ -726,7 +726,7 @@ function tramStep(t,dt,thr){if(ride===t){var acc=thr>0.1?0.9*thr:thr<-0.1?1.6*th
       var rest=Math.abs(zi-t.s),vm=Math.min(7,Math.sqrt(Math.max(0.02,2*0.7*rest))),fm=tramFrei(t);if(fm<4&&t.v<0.1)t.bk=(t.bk||0)+dt;else if(fm>6)t.bk=0;if(t.bk>20&&t.wer!=='ich')fm=Math.max(fm,5);if(fm<22){vm=Math.min(vm,Math.max(t.bk>20?0.6:0,Math.sqrt(Math.max(0,2*2.6*(fm-2.5)))));if(fm<16&&!(t.gl>0)){klingel(t);t.gl=3.5;if(t.wer&&t.wer!=='ich'&&!t.wer.kn&&!t.wer.aw)ausweichen(t.wer,{x:t.x,z:t.z,dx:t.dx*t.dir,dz:t.dz*t.dir},false)}}if(t.gl>0)t.gl-=dt;t.v+=Math.max((fm<22?-3.2:-1.2)*dt,Math.min(0.6*dt,vm-t.v));t.s+=t.dir*t.v*dt;
       if(rest<0.15){t.s=zi;t.v=0;if(zi>=t.s1-0.2||zi<=t.s0+0.2){t.wait=14;t.dir=-t.dir}else t.wait=8}}}
   tramPose(t)}
-function life(){if(Fig||!window.Figuren)return;Fig=window.Figuren(THREE,scene,MOB);
+function life(){if(Fig||!window.Figuren)return;Fig=window.Figuren(THREE,scene,MOB);(function(){var _mk=Fig.mk;Fig.mk=function(k,e,h){var p=_mk(k,e,h);if(!h)ALLF.push(p);return p}})();
   fetch('w/leben.json').then(function(r){return r.json()}).then(function(L){LB=L;var A=L.achsen,pw=mkPath(A['Westernstraße'].points),pb=mkPath(A['Bahnhofstraße'].points);
     /* Die Elektrische (Wagen A aus der Stadtgrundlage) fährt die ganze Linie: Bahnhofstraße – Westerntor – Westernstraße – Marienplatz – Rathausplatz – Schildern – Markt/Dom */
     var pl=mkPath(L.linie);LINE=pl;rails(pl);
@@ -1147,6 +1147,7 @@ function tierTick(dt){if(!TIER.on){tierInit();return}var lauf=hsp>3.2,auto=ride&
     o.position.set(E.x,y,E.z);o.rotation.y=E.ya})}
 /* ---------- Besetzung (Lieferung „Gesamtbesetzung“): eigene Figuren übernehmen die Bewegungen der Spielfiguren – Gehen, Stehen, Stürzen, Helfen, Gesten –
    über das vorhandene Umsetzen der Knochen (wie beim Fotografen). Jede Figur gibt es nur einmal gleichzeitig. ---------- */
+var ALLF=[];
 var BES={L:{},frei:null,n:0,t:0,
   G:{Reisender:'m',Helferin:'f',Drucker:'m',Zeitungsbote:'m',Stoffverkaeuferin:'f',Kundin_Marienplatz:'f',Angestellte_Gruenebaum:'f',Kundin_Gruenebaum:'f',Marktfrau:'f',Kind_Markt:'f',NSDAP_Rufer:'m',Schreibkraft:'f',Schulkind_Tafel:'f',Schulkind_Griffel:'m',Lehrkraft:'f',Gemeindemitglied_Buch:'m',Gemeindemitglied_Etui:'f',
      Brieftraeger:'m',Buchhaendlerin:'f',Kundin_Aelter:'f',Marktgaertner:'m',Mutter_Schulweg:'f',Schulvater:'m',Tram_Schaffner:'m',SA_Posten:'m'},
@@ -1154,7 +1155,7 @@ var BES={L:{},frei:null,n:0,t:0,
   /* Story-Rollen -> Figur (Rollen ohne passende Figur behalten ihre bisherige) */
   ROLLE:{bote:'Zeitungsbote',werk:'Drucker',deko:'Schreibkraft',kollegin:'Angestellte_Gruenebaum',verkauf:'Stoffverkaeuferin',markt:'Marktgaertner',kundin_markt:'Kundin_Marienplatz',parteibote:'NSDAP_Rufer',gemeinde:'Gemeindemitglied_Etui',nachbar:'Gemeindemitglied_Buch',kundin_tuer:'Kundin_Gruenebaum',ratsbote:'Brieftraeger',zeitung:'Marktfrau',sa:'SA_Posten'},
   /* Straßenleben: nur zivile Figuren, die keine Story-Rolle tragen */
-  STR:['Reisender','Helferin','Lehrkraft','Kundin_Aelter','Mutter_Schulweg','Schulvater','Buchhaendlerin','Kind_Markt','Schulkind_Tafel','Schulkind_Griffel','Brieftraeger','Schreibkraft','Stoffverkaeuferin','Kundin_Marienplatz','Kundin_Gruenebaum','Angestellte_Gruenebaum','Gemeindemitglied_Buch','Gemeindemitglied_Etui','Marktfrau']};
+  STR:['Helferin','Kundin_Aelter','Mutter_Schulweg','Buchhaendlerin','Kind_Markt','Schulkind_Tafel','Schulkind_Griffel','Brieftraeger','Schreibkraft','Stoffverkaeuferin','Kundin_Marienplatz','Kundin_Gruenebaum','Angestellte_Gruenebaum','Gemeindemitglied_Etui','Marktfrau']};
 /* Modelle mit überzeichnetem Kopf und krummer Haltung werden vorerst durch ruhigere ersetzt, bis bessere geliefert sind */
 BES.ERS={Drucker:'Schulvater',Marktgaertner:'Reisender',Zeitungsbote:'Gemeindemitglied_Buch'};
 function besURL(n){n=BES.ERS[n]||n;return 'v/b/'+n+(MOB?'_m':'_d')+'.glb?v=8'}
@@ -1195,15 +1196,15 @@ function besMimik(p,dt){var n=p.neu;if(!n||!n.kk)return;n.bt=(n.bt===undefined?1
   if(spr){var v=0,i;if(ST.an&&ST.src){ST.an.getByteTimeDomainData(ST.ad);for(i=0;i<128;i+=4)v=Math.max(v,Math.abs(ST.ad[i]-128));v=Math.min(1,v/55)}else{n.st=(n.st||0)+dt;v=Math.max(0,Math.sin(n.st*13.5))*(0.45+0.55*Math.abs(Math.sin(n.st*3.1)))*(Math.sin(n.st*0.9)>-0.75?1:0)}
     n.jw=(n.jw||0)+(v-(n.jw||0))*Math.min(1,dt*22);Fig.mimik(p,'JawOpen',n.jw*0.5);Fig.mimik(p,'MouthWide',n.jw*0.22*(0.5+0.5*Math.sin((n.st||0)*5.3)));Fig.mimik(p,'MouthRound',n.jw*0.25*(0.5+0.5*Math.sin((n.st||0)*4.1+2)));Fig.mimik(p,'BrowUp_L',n.jw*0.18);Fig.mimik(p,'BrowUp_R',n.jw*0.18);n.sp=1}
   else if(n.sp){n.sp=0;n.jw=0;['JawOpen','MouthWide','MouthRound','BrowUp_L','BrowUp_R'].forEach(function(k){Fig.mimik(p,k,0)})}}
-function besTick(dt){var i,p;try{tierLeben(dt);besGesten(dt)}catch(e){}for(i=0;i<ppl.length;i++){p=ppl[i];if(p.neu){if(p.leer){p.leer=0;if(p.bl)p.bl.scale.set(1,1,1)}}else if(!p.leer&&p!==hero&&p!==OP.dr&&p.o){p.leer=1;p.o.traverse(function(o){if(o.isMesh)o.visible=false});if(p.bl)p.bl.scale.set(0.001,0.001,0.001)}}BES.fr=(BES.fr||0)+1;for(i=0;i<ppl.length;i++){p=ppl[i];if(p.neu){var dq=Math.abs(p.x-me.x)+Math.abs(p.z-me.z);p.neu.aim=dq<40?1:0;if(dq<55||((BES.fr+i)&1)===0)Fig.folge(p);else p.neu.o.visible=p.o.visible;if(p.o.visible&&dq<25)try{besMimik(p,dt)}catch(e){}}}
+function besTick(dt){var i,p,PP=ALLF;if(BES.fr%120===0)for(i=PP.length-1;i>=0;i--)if(!PP[i].o||!PP[i].o.parent){if(PP[i].neu)try{besWeg(PP[i])}catch(e){}PP.splice(i,1)}try{tierLeben(dt);besGesten(dt)}catch(e){}for(i=0;i<PP.length;i++){p=PP[i];if(p.neu){if(p.leer){p.leer=0;if(p.bl)p.bl.scale.set(1,1,1)}}else if(!p.leer&&p!==hero&&p!==OP.dr&&p.o){p.leer=1;p.o.traverse(function(o){if(o.isMesh)o.visible=false});if(p.bl)p.bl.scale.set(0.001,0.001,0.001)}}BES.fr=(BES.fr||0)+1;for(i=0;i<PP.length;i++){p=PP[i];if(p.neu){var dq=Math.abs(p.x-me.x)+Math.abs(p.z-me.z);p.neu.aim=dq<40?1:0;if(dq<55||((BES.fr+i)&1)===0)Fig.folge(p);else p.neu.o.visible=p.o.visible;if(p.o.visible&&dq<25)try{besMimik(p,dt)}catch(e){}}}
   BES.t+=dt;if(BES.t<0.3||!Fig||!Fig.keys().length)return;BES.t=0;try{besRaeum()}catch(e){}
   /* Jede sichtbare Person trägt ein Modell aus der neuen Besetzung. Wer (noch) keines hat, bleibt unsichtbar; die alten Mantelfiguren liefern nur noch die Bewegung. Ein Modell darf mehrfach auftreten, wenn die Doppelgänger weit auseinander sind (kostet keinen zusätzlichen Speicher). */
-  var benutzt={},anz=0,INST={},n=performance.now(),d;for(i=0;i<ppl.length;i++){p=ppl[i];if(!p.bes||p.bes==='-')continue;if(p.rolleBes||p.innen){benutzt[p.bes]=1;continue}if(Math.hypot(p.x-me.x,p.z-me.z)>120&&!p.kn){besWeg(p);continue}benutzt[p.bes]=1;anz++;(INST[p.bes]=INST[p.bes]||[]).push(p)}
+  var benutzt={},anz=0,INST={},n=performance.now(),d;for(i=0;i<PP.length;i++){p=PP[i];if(!p.bes||p.bes==='-')continue;if(p.rolleBes||p.innen){benutzt[p.bes]=1;continue}if(Math.hypot(p.x-me.x,p.z-me.z)>120&&!p.kn){besWeg(p);continue}benutzt[p.bes]=1;anz++;(INST[p.bes]=INST[p.bes]||[]).push(p)}
   var maxI=MOB?(SPARM?9:14):30,maxD=MOB?(SPARM?5:8):22;if(anz>=maxI)return;
-  var b=null,bd=95;for(i=0;i<ppl.length;i++){p=ppl[i];if(p.neu||p.bes||p===hero||p===OP.dr||p.kn||!p.o||!p.o.visible||(p.besT||0)>n)continue;d=Math.hypot(p.x-me.x,p.z-me.z);if(d<bd){bd=d;b=p}}
+  var b=null,bd=95;for(i=0;i<PP.length;i++){p=PP[i];if(p.neu||p.bes||p===hero||p===OP.dr||p.kn||!p.o||!p.o.visible||(p.besT||0)>n)continue;d=Math.hypot(p.x-me.x,p.z-me.z);if(d<bd){bd=d;b=p}}
   if(!b)return;var gut=function(k){var g=BES.G[k];return g===b.sx||(b.sx!=='f'&&b.sx!=='m')},nm=null;
-  if(Object.keys(INST).length<maxD)nm=BES.STR.filter(function(k){return !benutzt[k]&&gut(k)})[0]||null;
-  if(!nm){var bz=99;Object.keys(INST).forEach(function(k){if(!gut(k)||BES.STR.indexOf(k)<0)return;var L=INST[k],ok=true;for(var q=0;q<L.length;q++)if(Math.hypot(L[q].x-b.x,L[q].z-b.z)<35)ok=false;if(ok&&L.length<bz){bz=L.length;nm=k}})}
+  if(Object.keys(INST).length<maxD)nm=BES.STR.filter(function(k){return !benutzt[k]&&gut(k)})[0]||BES.STR.filter(function(k){return !benutzt[k]})[0]||null;
+  if(!nm){var bz=99;Object.keys(INST).forEach(function(k){if(BES.STR.indexOf(k)<0||k==='Brieftraeger')return;var L=INST[k],ok=true;for(var q=0;q<L.length;q++)if(Math.hypot(L[q].x-b.x,L[q].z-b.z)<35)ok=false;if(ok&&L.length<bz){bz=L.length;nm=k}})}
   if(!nm){b.besT=n+4000;return}b.bes=nm;besSetz(b,nm)}
 /* ---------- Fahrrad: zu Fuß hingehen, von links aufsteigen (Bein über den Sattel), treten, lenken, anhalten, absteigen ---------- */
 function radAuf(v){if(ride||!hero||hero.seq||FZ.bl)return;v.mode='park';v.v=0;steig(hero,v,false,true,false,function(){ride=v;v.sre=false;v.mode='me';v.chk=true;v.v=0;v.st=0;v.neu=true;FZ.raus=0;PED.g=PED.b=0;vel.x=vel.z=0;view='aussen';me.x=v.x;me.z=v.z;me.pitch=-0.2;me.yaw=v.yaw+Math.PI;lookIdle=9;label();
