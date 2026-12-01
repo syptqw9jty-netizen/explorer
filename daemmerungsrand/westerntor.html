@@ -2932,6 +2932,12 @@ function atCine(dt){var C=AT.cine;C.t+=dt;var w=vbW(5.05,4.25),y=VB.y+3.8,k=Math
    Redaktion, Kollegen, Aufträge, Zeilen und Urteile sind erfunden; das Westfälische Volksblatt, seine Adresse, die Ernennung vom 30. Januar und das Verbot für den 3.–5. März sind belegt
    (Chronik PB-008, PB-009, PB-012). Für den 30./31. Januar ist keine örtliche Kundgebung belegt – das Spiel erfindet keine. Die Fahne ist Spielmanuskript, nie Originalseite. ---------- */
 var AT={on:0,ph:'',tag:1,a:null,film:0,F:[],S:[],Z:[],W:{red:0,leute:0,amt:0},wahl:-1,ton:-1};
+/* Notausstieg: ?neu=tag setzt den Arbeitstag zurück, ?neu=alles löscht den ganzen Spielstand.
+   Nötig, weil eine laufende Szene die Bedienleiste ausblendet – wer darin feststeckt, kommt sonst
+   nicht mehr ans Zahnrad. */
+try{var _nq=/[?&]neu=([a-z]+)/.exec(location.search);
+  if(_nq){if(_nq[1]==='alles'){localStorage.clear()}else{['ab32-tag','ab32-story'].forEach(function(k){try{localStorage.removeItem(k)}catch(e){}})}
+    try{history.replaceState(null,'',location.pathname)}catch(e){}}}catch(e){}
 try{var _at=JSON.parse(localStorage.getItem('ab32-tag')||'null');if(_at){AT.on=_at.on;AT.ph=_at.ph;AT.a=_at.a;AT.film=_at.film;AT.F=_at.F||[];AT.S=_at.S||[];AT.Z=_at.Z||[];AT.L=_at.L||null;AT.P=_at.P||[];AT.V=_at.V||null;AT.W=_at.W||AT.W;AT.W.amt=AT.W.amt||0;AT.tag=_at.tag||1}}catch(e){}
 function atSave(){try{localStorage.setItem('ab32-tag',JSON.stringify({on:AT.on,ph:AT.ph,a:AT.a,film:AT.film,F:AT.F,S:AT.S,Z:AT.Z,L:AT.L,P:AT.P,V:AT.V,W:AT.W,tag:AT.tag}))}catch(e){}}
 /* Motive: [Name, x, z, Höhe der Bildmitte, größte Entfernung] */
