@@ -2932,6 +2932,32 @@ function atCine(dt){var C=AT.cine;C.t+=dt;var w=vbW(5.05,4.25),y=VB.y+3.8,k=Math
    Redaktion, Kollegen, Aufträge, Zeilen und Urteile sind erfunden; das Westfälische Volksblatt, seine Adresse, die Ernennung vom 30. Januar und das Verbot für den 3.–5. März sind belegt
    (Chronik PB-008, PB-009, PB-012). Für den 30./31. Januar ist keine örtliche Kundgebung belegt – das Spiel erfindet keine. Die Fahne ist Spielmanuskript, nie Originalseite. ---------- */
 var AT={on:0,ph:'',tag:1,a:null,film:0,F:[],S:[],Z:[],W:{red:0,leute:0,amt:0},wahl:-1,ton:-1};
+/* Sichtfenster für die Fehlersuche: ?diag=1 blendet eine kleine Tafel ein, die auch dann noch
+   nachgeführt wird, wenn die Bildschleife steht. Zeigt Bilder je Sekunde, den letzten Fehler,
+   den Stand der Erzählung und was geladen ist. Für Berichte vom Gerät. */
+try{if(/[?&]diag=1/.test(location.search)){window.__DIAG={f:0,err:[],t0:Date.now()};
+  window.addEventListener('error',function(e){var m=(e.message||'')+' @'+(e.lineno||'?')+':'+(e.colno||'?');
+    if(window.__DIAG.err.indexOf(m)<0)window.__DIAG.err.push(m);if(window.__DIAG.err.length>4)window.__DIAG.err.shift()});
+  window.addEventListener('unhandledrejection',function(e){var m='Promise: '+((e.reason&&e.reason.message)||e.reason);
+    if(window.__DIAG.err.indexOf(m)<0)window.__DIAG.err.push(m)});
+  document.addEventListener('DOMContentLoaded',function(){
+    var d=document.createElement('div');d.id='diagbox';
+    d.style.cssText='position:fixed;left:6px;top:6px;z-index:99999;max-width:68vw;background:rgba(10,10,12,.86);color:#e9e4d8;font:11px/1.35 ui-monospace,Menlo,monospace;padding:7px 9px;border:1px solid rgba(233,228,216,.3);border-radius:3px;white-space:pre-wrap;pointer-events:none';
+    document.body.appendChild(d);
+    var letzte=0,fps=0;
+    setInterval(function(){
+      var D=window.__DIAG,n=D.f,dt=(Date.now()-D.t0)/1000;fps=n-letzte;letzte=n;
+      var z=[];
+      z.push('v13-47  Bilder/s '+fps+'  gesamt '+n);
+      try{var E=window.__ex?window.__ex():null;
+        if(!E){z.push('__ex fehlt — Skript nicht fertig')}
+        else{
+          z.push('Start '+(E.AT?'ja':'?')+'  AT.on '+(E.AT?E.AT.on:'?')+'  ph '+(E.AT?E.AT.ph:'?'));
+          z.push('me '+[E.me.x|0,E.me.y.toFixed(1),E.me.z|0].join(' / '));
+          z.push('LND '+(E.LND&&E.LND.o?'an':'aus')+'  FLP '+(E.FLP&&E.FLP.o?'an':'aus')+'  SYB '+(E.SYB&&E.SYB.o?'an':'aus')+'  ASS '+(E.ASS&&E.ASS.o?E.ASS.o.children.length:0));
+        }}catch(e){z.push('Lesefehler: '+e.message)}
+      z.push(D.err.length?('FEHLER\n'+D.err.join('\n')):'kein Fehler gemeldet');
+      d.textContent=z.join('\n')},1000)})}}catch(e){}
 /* Notausstieg: ?neu=tag setzt den Arbeitstag zurück, ?neu=alles löscht den ganzen Spielstand.
    Nötig, weil eine laufende Szene die Bedienleiste ausblendet – wer darin feststeckt, kommt sonst
    nicht mehr ans Zahnrad. */
@@ -3435,7 +3461,7 @@ renderer.domElement.addEventListener('webglcontextlost',function(e){e.preventDef
 var FILL=new THREE.DirectionalLight(0xfff0dc,0);scene.add(FILL);scene.add(FILL.target);var JAW=null,blk={a:2,b:3.1};fetch('w/muetze.json').then(function(r){return r.json()}).then(function(j){JAW=j}).catch(function(){});
 /* Bildschleife mit selbstregelnder Auflösung */
 var last=performance.now(),fAcc=0,fN=0,bob=0,hsp=0,hyaw=0,uiT=0;
-function frame(now){requestAnimationFrame(frame);var dt=Math.min(0.1,(now-last)/1000);last=now;if(window.__dt)dt=window.__dt;if(MOB&&window.innerHeight>window.innerWidth&&window.innerWidth<900)return; /* hochkant: Spiel steht, Hinweis zum Drehen liegt darüber */
+function frame(now){requestAnimationFrame(frame);if(window.__DIAG)window.__DIAG.f++;var dt=Math.min(0.1,(now-last)/1000);last=now;if(window.__dt)dt=window.__dt;if(MOB&&window.innerHeight>window.innerWidth&&window.innerWidth<900)return; /* hochkant: Spiel steht, Hinweis zum Drehen liegt darüber */
   var cp=Math.cos(me.pitch);fwd.set(-Math.sin(me.yaw)*cp,Math.sin(me.pitch),-Math.cos(me.yaw)*cp);
   if(!started)musikStep(dt);
   if(started){var fx=(keys.d||keys.arrowright?1:0)-(keys.a||keys.arrowleft?1:0)+mv.x,fz=(keys.s||keys.arrowdown?1:0)-(keys.w||keys.arrowup?1:0)+mv.y,l,moved=0,i;if(OP.on||ANS.auf||SYN.in||VB.sitz||DA.kl||DA.st||AT.box||AT.cine||CH.open||KIN.sitz||hero&&hero.seq)fx=fz=0;var _bz=fz;if(BAL.in){vel.x=vel.z=0;}l=Math.hypot(fx,fz);
