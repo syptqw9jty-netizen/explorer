@@ -1524,7 +1524,7 @@ function landNebel(){if(!scene.fog)return;
   var weit=(landIn(me.x,me.z)||(typeof FLP!=='undefined'&&FLP.o&&flpIn(me.x,me.z)))?1:0,k=Math.max(weit,hoch),
     ziel=LND.f0*(1-k)+0.00135*k;
   LND.fz+=(ziel-LND.fz)*0.22;
-  if(typeof AN!=='undefined')AN.f0=LND.fz;
+  if(typeof AN!=='undefined'&&AN.fc)AN.f0=LND.fz;
   if(typeof BHF==='undefined'||!BHF.o)scene.fog.density=LND.fz}
 /* Das Gelände wird erst geladen, wenn man ihm nahe kommt: 22 MB und rund 780.000 Dreiecke
    beim Spielstart haben das Spiel auf dem Handy ausgebremst. In der Stadt ist davon ohnehin
@@ -2216,7 +2216,7 @@ function anRauch(dt,t){var off=AN.off||0,ch=anW(6.6+off,4.95,-15.5),v=AN.v||0,L=
   var q=0.35+0.65*still;if(AN.qualm)AN.qualm.forEach(function(p,i){p.t+=dt;if(p.t<0)return;if(p.t>p.L||p.x===undefined){p.t=p.t>p.L?p.t-p.L:p.t;var w=anW(-34+Math.random()*48+off*0.4,0.5+Math.random()*2.6,-10.8-Math.random()*6.5);p.x=w.x;p.y=w.y;p.z=w.z}
     var k=p.t/p.L;p.o.visible=true;p.o.position.set(p.x+wind.x*p.t*0.3,p.y+k*1.5,p.z+wind.z*p.t*0.3);var sc=3.5+k*6;p.o.scale.set(sc*1.4,sc*0.6,sc);p.o.material.opacity=Math.sin(k*Math.PI)*0.42*q})}
 /* Nebel am Bahnhof dichter, solange man in der Nähe des Zuges ist */
-function anNebel(){if(!BHF.o||!scene.fog)return;if(!AN.f0){AN.f0=scene.fog.density;AN.fc=scene.fog.color.clone()}var d=Math.hypot(camera.position.x-BHF.cx,camera.position.z-BHF.cz),w=Math.max(0,Math.min(1,(170-d)/90));scene.fog.density=AN.f0*(1+2.0*w);scene.fog.color.copy(AN.fc).lerp(new THREE.Color(0.6,0.59,0.57),w*0.45)}
+function anNebel(){if(!BHF.o||!scene.fog)return;if(!AN.f0||!AN.fc){if(!AN.f0)AN.f0=scene.fog.density;if(!AN.fc)AN.fc=scene.fog.color.clone()}var d=Math.hypot(camera.position.x-BHF.cx,camera.position.z-BHF.cz),w=Math.max(0,Math.min(1,(170-d)/90));scene.fog.density=AN.f0*(1+2.0*w);scene.fog.color.copy(AN.fc).lerp(new THREE.Color(0.6,0.59,0.57),w*0.45)}
 /* Zuggeräusche, im Browser erzeugt (kein Tonmaterial vorhanden): Pfiff aus der Ferne, Rollen und Schienenstöße je nach Tempo und Nähe,
    Bremsenquietschen beim Halten, danach Dampfzischen in Abständen; dazu das Bahnhofsgeräusch als Schleife, leiser mit Abstand. */
 var ZT={};
