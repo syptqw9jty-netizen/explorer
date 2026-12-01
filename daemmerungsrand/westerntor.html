@@ -1526,9 +1526,15 @@ function landNebel(){if(!scene.fog)return;
   LND.fz+=(ziel-LND.fz)*0.22;
   if(typeof AN!=='undefined')AN.f0=LND.fz;
   if(typeof BHF==='undefined'||!BHF.o)scene.fog.density=LND.fz}
+/* Das Gelände wird erst geladen, wenn man ihm nahe kommt: 22 MB und rund 780.000 Dreiecke
+   beim Spielstart haben das Spiel auf dem Handy ausgebremst. In der Stadt ist davon ohnehin
+   nichts zu sehen. */
+function landNah(){if(me.z>560)return true;
+  try{if(Math.hypot(me.x-FLP.x,me.z-FLP.z)<900)return true}catch(e){}
+  return false}
 function landTick(){var n=performance.now();if(n-LND.t<600)return;LND.t=n;
   if(!LND.an)return;
-  if(!LND.on)landBau();
+  if(!LND.on&&landNah())landBau();
   try{landNebel()}catch(e){}}
 
 /* ===== Dinge am Weg =====
