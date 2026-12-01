@@ -2935,7 +2935,9 @@ var AT={on:0,ph:'',tag:1,a:null,film:0,F:[],S:[],Z:[],W:{red:0,leute:0,amt:0},wa
 /* Sichtfenster für die Fehlersuche: ?diag=1 blendet eine kleine Tafel ein, die auch dann noch
    nachgeführt wird, wenn die Bildschleife steht. Zeigt Bilder je Sekunde, den letzten Fehler,
    den Stand der Erzählung und was geladen ist. Für Berichte vom Gerät. */
-try{if(/[?&]diag=1/.test(location.search)){window.__DIAG={f:0,err:[],t0:Date.now()};
+try{if(/[?&]diag=1/.test(location.search)){window.__DIAG={f:0,err:[],t0:Date.now(),lauf:1};
+  try{var _lz=(+sessionStorage.getItem('diaglauf')||0)+1;sessionStorage.setItem('diaglauf',_lz);window.__DIAG.lauf=_lz}catch(_e){}
+  
   window.addEventListener('error',function(e){var m=(e.message||'')+' @'+(e.lineno||'?')+':'+(e.colno||'?');
     if(window.__DIAG.err.indexOf(m)<0)window.__DIAG.err.push(m);if(window.__DIAG.err.length>4)window.__DIAG.err.shift()});
   window.addEventListener('unhandledrejection',function(e){var m='Promise: '+((e.reason&&e.reason.message)||e.reason);
@@ -2948,12 +2950,14 @@ try{if(/[?&]diag=1/.test(location.search)){window.__DIAG={f:0,err:[],t0:Date.now
     setInterval(function(){
       var D=window.__DIAG,n=D.f,dt=(Date.now()-D.t0)/1000;fps=n-letzte;letzte=n;
       var z=[];
-      z.push('v13-47  Bilder/s '+fps+'  gesamt '+n);
+      z.push('v13-49  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
       try{var E=window.__ex?window.__ex():null;
         if(!E){z.push('__ex fehlt — Skript nicht fertig')}
         else{
           z.push('Start '+(E.AT?'ja':'?')+'  AT.on '+(E.AT?E.AT.on:'?')+'  ph '+(E.AT?E.AT.ph:'?'));
           z.push('me '+[E.me.x|0,E.me.y.toFixed(1),E.me.z|0].join(' / '));
+          try{var I=E.renderer.info;z.push('Zeichnungen '+I.render.calls+'  Dreiecke '+(I.render.triangles/1000|0)+'k  Formen '+I.memory.geometries+'  Bilder '+I.memory.textures);
+            if(window.performance&&performance.memory)z.push('Speicher '+(performance.memory.usedJSHeapSize/1048576|0)+' MB')}catch(e){}
           z.push('LND '+(E.LND&&E.LND.o?'an':'aus')+'  FLP '+(E.FLP&&E.FLP.o?'an':'aus')+'  SYB '+(E.SYB&&E.SYB.o?'an':'aus')+'  ASS '+(E.ASS&&E.ASS.o?E.ASS.o.children.length:0));
         }}catch(e){z.push('Lesefehler: '+e.message)}
       z.push(D.err.length?('FEHLER\n'+D.err.join('\n')):'kein Fehler gemeldet');
