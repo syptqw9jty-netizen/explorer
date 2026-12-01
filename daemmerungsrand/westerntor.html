@@ -547,9 +547,15 @@ function texFit(t,lim){var im=t&&t.image;if(!im||t._f||t.isDataTexture||t.isComp
   t.onUpdate=function(){t.onUpdate=null;var i=t.image,r=(TXR.get(i)||1)-1;TXR.set(i,r);t.image=TX1;if(r<=0)texZu(i)}}
 /* doppelt geladene Bilder erst freigeben, wenn feststeht, dass keine behaltene Textur sie noch braucht */
 var ZUL=[];function zuLeer(){var L=ZUL;ZUL=[];L.forEach(function(im){if(im&&!(TXR.get(im)>0))texZu(im)})}
-function texAlle(o,lim){o.traverse(function(q){if(!q.material)return;(Array.isArray(q.material)?q.material:[q.material]).forEach(function(m){TXK.forEach(function(k){if(m[k])texFit(m[k],lim)})})})}
+/* Speicher je Kanal statt pauschal: Die Farbe traegt die sichtbare Zeichnung und behaelt ihre Groesse.
+   Relief (normalMap) kommt mit der halben, Rauheit, Metall und Verschattung mit der viertel Kantenlaenge
+   aus — das ist in Spielen ueblich und im Bild nicht zu sehen, spart am Telefon aber drei Viertel
+   des Speichers dieser Kanaele. Nur fuer das Telefon; am Rechner bleibt alles wie geliefert. */
+var TXLIM={map:1,emissiveMap:1,alphaMap:1,normalMap:0.5,roughnessMap:0.25,metalnessMap:0.25,aoMap:0.25};
+function texAlle(o,lim){o.traverse(function(q){if(!q.material)return;(Array.isArray(q.material)?q.material:[q.material]).forEach(function(m){TXK.forEach(function(k){
+  if(m[k])texFit(m[k],Math.max(256,Math.round(lim*(TXLIM[k]||1))))})})})}
 LD.load=function(u,ok,pr,er){return LD0(u,function(g){/* Rathaus nah: die Fassadenfarbe bleibt auch auf dem Telefon in 2K (Relief und Rauheit weiter 1K) */if(u.indexOf('v/m/rh_nah')===0)g.scene.traverse(function(q){if(q.material)(Array.isArray(q.material)?q.material:[q.material]).forEach(function(m){if(m.map){texFit(m.map,2048);m.map.anisotropy=ANI}})});if(u.indexOf('w/t/')!==0)texAlle(g.scene,/^l\/|^v\/(fahrer|fotograf|m\/pesag|m\/rh_|m\/sg_nah|m\/platzring|m\/dom|m\/ph_street|m\/an_|m\/syn_|m\/res35|m\/hbf|m\/bstr)/.test(u)?1024:512);ok(g)},pr,er)};
-function mat(m){var n=m.name||m.uuid,c=MC[n];if(c){TXK.forEach(function(k){if(m[k]&&m[k]!==c[k]){if(!ZUL.length)setTimeout(zuLeer,0);ZUL.push(m[k].image);m[k].dispose()}});m.dispose();return c}TXK.forEach(function(k){if(m[k])texFit(m[k],512)});
+function mat(m){var n=m.name||m.uuid,c=MC[n];if(c){TXK.forEach(function(k){if(m[k]&&m[k]!==c[k]){if(!ZUL.length)setTimeout(zuLeer,0);ZUL.push(m[k].image);m[k].dispose()}});m.dispose();return c}TXK.forEach(function(k){if(m[k])texFit(m[k],Math.max(256,Math.round(512*(TXLIM[k]||1))))});
   if(m.transparent){m.depthWrite=false;m.envMapIntensity=1.3}else m.envMapIntensity=0.55;
   /* Stadtweite Grundflächen liegen deckungsgleich unter dem feineren Pflaster: nach hinten schieben, sonst flimmert der Boden. Dazu Belag aus Weltkoordinaten und einzelne Pfützen. */
   /* Rasenflächen aller Art bekommen denselben Rasen wie der große Boden (gleiche Farbe, gleiche Erdstellen): so fällt auch deckungsgleiches Übereinanderliegen nicht mehr als Streifen auf */
