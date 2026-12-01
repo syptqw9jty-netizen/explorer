@@ -503,7 +503,7 @@ var nav=null,obst=[],me={x:-20,z:16,y:0,yaw:0,pitch:0},started=false,tram=null;
 var HG={},chunks=[];
 var OC={},OCN=0;
 function occT(i,j){var k=i+'_'+j,t=OC[k];if(t)return t;t=OC[k]={d:null};var im=new Image();im.onload=function(){var c=document.createElement('canvas');c.width=c.height=500;var g=c.getContext('2d');g.drawImage(im,0,0);var px=g.getImageData(0,0,500,500).data,d=new Uint8Array(250000),q;for(q=0;q<250000;q++)d[q]=px[q*4]>127?1:0;t.d=d;c.width=c.height=1};im.src='w/occ/'+k+'.png';return t}
-function occAt(x,z){if(vbIn(x,z))return vbFrei(x,z)?0:1;if(gbIn(x,z)){var gq=gbUT(x,z);return gbStand(gq[0],gq[1],GB.v,0.05)===null?1:0}var gx=(x+1250)*2,gz=(z+1350)*2;if(gx<0||gz<0||gx>=5500||gz>=4500)return 1;var i=Math.floor(gx/500),j=Math.floor(gz/500),t=occT(i,j);if(!t.d)return 0;return t.d[(Math.floor(gz)-j*500)*500+Math.floor(gx)-i*500]}
+function occAt(x,z){if(sybIn(x,z))return sybFrei(x,z)?0:1;if(vbIn(x,z))return vbFrei(x,z)?0:1;if(gbIn(x,z)){var gq=gbUT(x,z);return gbStand(gq[0],gq[1],GB.v,0.05)===null?1:0}var gx=(x+1250)*2,gz=(z+1350)*2;if(gx<0||gz<0||gx>=5500||gz>=4500)return 1;var i=Math.floor(gx/500),j=Math.floor(gz/500),t=occT(i,j);if(!t.d)return 0;return t.d[(Math.floor(gz)-j*500)*500+Math.floor(gx)-i*500]}
 /* Bodenhöhe aus dem Modell (Gehwege, Rasenkanten, Inseln liegen 10–20 cm über der Fahrbahn), in 0,5-cm-Schritten */
 var HT={};function hoeT(i,j){var k=i+'_'+j,t=HT[k];if(t)return t;t=HT[k]={d:null};var im=new Image();im.onload=function(){var c=document.createElement('canvas');c.width=c.height=500;var g=c.getContext('2d');g.drawImage(im,0,0);var px=g.getImageData(0,0,500,500).data,d=new Uint8Array(250000),q;for(q=0;q<250000;q++)d[q]=px[q*4];t.d=d;c.width=c.height=1};im.src='w/hoe/'+k+'.png';return t}
 
@@ -528,7 +528,7 @@ function gbInnen(){if(!GB.ok||!Fig||!Fig.keys().length)return;var d=Math.hypot(m
   if(!GBI.an&&d<45&&!tuer){GBI.an=1;[['Angestellte_Gruenebaum',[2.66,3.13],[1.26,4.06]],['Kundin_Gruenebaum',[1.26,4.06],[2.66,3.13]]].forEach(function(e){var a=gbWelt(e[1][0],e[1][1]),b=gbWelt(e[2][0],e[2][1]),q=besTraeger('f','idle_neutral');q.x=a[0];q.z=a[1];q.y=GB.y;q.yaw=Math.atan2(b[0]-a[0],b[1]-a[1]);q.still=true;q.rolleBes='innen';q.sx='f';q.innen=1;ppl.push(q);GBI.p.push(q);besSetz(q,e[0])})}
   if(GBI.an&&tuer&&GBI.p.length){GBI.p.forEach(function(q){var i=ppl.indexOf(q);if(i>=0)ppl.splice(i,1);besWeg(q);scene.remove(q.o);if(q.bl)scene.remove(q.bl)});GBI.p=[]}}
 function gbIn(x,z){return GB.ok&&x>520&&x<562&&z>-180&&z<-140&&imP(SGP,x,z)}
-function hAt(x,z){if(DA.auf&&daNah(x,z)){var dh=daH(x,z);if(dh>2.5)return dh}if(vbIn(x,z)){var _v=vbL(x,z),vh=vbH(_v[0],_v[1],VB.v);return VB.y+(vh===null?Math.round(VB.v/3.8)*3.8:vh)}if(gbIn(x,z)){var gq=gbUT(x,z),gh=gbStand(gq[0],gq[1],GB.v,0);if(gh!==null)return GB.y+gh}if(KIN&&KIN.oc&&x>KIN.bb[0]&&x<KIN.bb[1]&&z>KIN.bb[2]&&z<KIN.bb[3]){var kd=x-KIN.x,ke=z-KIN.z,ka=kd*KIN.c-ke*KIN.s,kb=kd*KIN.s+ke*KIN.c;if(kb<-12.094&&kb>-45&&ka>-12&&ka<12)return KIN.g/200+KINDY+kinH(kb)}var gx=(x+1250)*2,gz=(z+1350)*2;if(gx<0||gz<0||gx>=5500||gz>=4500)return 0;var i=Math.floor(gx/500),j=Math.floor(gz/500),t=hoeT(i,j);if(!t.d)return 0;return Math.min(0.7,t.d[(Math.floor(gz)-j*500)*500+Math.floor(gx)-i*500]/200)}
+function hAt(x,z){if(sybIn(x,z)){var _sh=sybH(x,z);if(_sh!==null)return _sh}if(DA.auf&&daNah(x,z)){var dh=daH(x,z);if(dh>2.5)return dh}if(vbIn(x,z)){var _v=vbL(x,z),vh=vbH(_v[0],_v[1],VB.v);return VB.y+(vh===null?Math.round(VB.v/3.8)*3.8:vh)}if(gbIn(x,z)){var gq=gbUT(x,z),gh=gbStand(gq[0],gq[1],GB.v,0);if(gh!==null)return GB.y+gh}if(KIN&&KIN.oc&&x>KIN.bb[0]&&x<KIN.bb[1]&&z>KIN.bb[2]&&z<KIN.bb[3]){var kd=x-KIN.x,ke=z-KIN.z,ka=kd*KIN.c-ke*KIN.s,kb=kd*KIN.s+ke*KIN.c;if(kb<-12.094&&kb>-45&&ka>-12&&ka<12)return KIN.g/200+KINDY+kinH(kb)}var gx=(x+1250)*2,gz=(z+1350)*2;if(gx<0||gz<0||gx>=5500||gz>=4500)return 0;var i=Math.floor(gx/500),j=Math.floor(gz/500),t=hoeT(i,j);if(!t.d)return 0;return Math.min(0.7,t.d[(Math.floor(gz)-j*500)*500+Math.floor(gx)-i*500]/200)}
 /* begehbar ist alles, was im Modell nicht höher als etwa 0,7 m ist: Straßen, Plätze, Höfe, Rasen */
 function canWalk(x,z){if(DA.auf&&daNah(x,z))return daFrei(x,z);var m=0.3;return !(occAt(x,z)||occAt(x+m,z)||occAt(x-m,z)||occAt(x,z+m)||occAt(x,z-m))}
 function place(p){me.x=p.ost;me.z=-p.nord;me.yaw=Math.atan2(-(p.zo-p.ost),(p.zn-p.nord));me.pitch=-0.2;hyaw=me.yaw+Math.PI;vel.x=vel.z=0;if(hero)hero.yaw=hyaw;if(!canWalk(me.x,me.z)){for(var a=0;a<60;a++){var r=1+a*0.5,t=a*2.4;if(canWalk(me.x+Math.cos(t)*r,me.z+Math.sin(t)*r)){me.x+=Math.cos(t)*r;me.z+=Math.sin(t)*r;break}}}shC.x=1e9}
@@ -1329,7 +1329,7 @@ function npcStep(p,dt){var far=Math.hypot(p.x-camera.position.x,p.z-camera.posit
   p.o.visible=!far;if(far){p.bl.visible=false;if(p.ge){p.ge.t+=dt;if(p.ge.t>4)p.ge=null}return}if(p.still&&!p.innen)p.y=hAt(p.x,p.z);var nd=Math.hypot(me.x-p.x,me.z-p.z);p.af=!p.af;if(nd>26&&p.af&&!p.ge){p.ad=dt}else{Fig.animate(p,dt+(p.ad||0));p.ad=0}var kz=nd<6&&!ride?Math.atan2(me.x-p.x,me.z-p.z):p.yaw;if(p.bz){if(p.bz.v>0)p.bz.v-=dt;else{kz=Math.atan2(p.bz.x-p.x,p.bz.z-p.z);p.bz.t-=dt;if(p.bz.t<=0)p.bz=null}}Fig.kopf(p,kz,dt);if(p.ge)geste(p,dt);else if(p.hu>0&&nd<30){p.hph=(p.hph||0)+dt*p.v*2.2;var hk=Math.max(0,Math.sin(p.hph))*Math.min(1,p.hu/3);Fig.haltung(p,{s1:[0.1*hk,0,0.16*hk],hd:[0,0,-0.08*hk],rt:[0.12*hk],rc:[-0.2*hk]},1)}else if(p.arb&&nd<26)Fig.haltung(p,vbArbeit(p),1);else if(p.hal&&nd<30)Fig.haltung(p,p.hal,1)}
 $('view').addEventListener('click',function(){if(ride&&ride.car)return;view=ride?(view==='innen'?'aussen':'innen'):(view==='ich'?'schulter':'ich');label()});
 function label(){var n=({ich:'Ich',schulter:'Schulter',innen:'Innen',aussen:'Außen'})[view],b=$('view');b.textContent='';b.setAttribute('aria-label','Ansicht · '+n);b.setAttribute('data-k',n.charAt(0))}label();
-$('act').addEventListener('click',function(){if(FZ.bl)return;var v;if(KIN.sitz||actT==='Hinsetzen'){kinSetz();return}if(actT==='Synagoge · Eintreten'&&SYN.nah){synRein();return}if(actT==='Platz nehmen'&&VB.nah){vbSitz();return}if(DA.nah&&/steigen$/.test(actT)){daKlettern(DA.nah);return}if(ANS.nah&&!ride){if(ANS.nah.url){/* begehbares Kino von 1935: eigener Rundgang, bewusster Vorgriff */sub('Zeitsprung: Residenz-Theater, 3. August 1935','Der Rundgang öffnet sich in einem eigenen Fenster.',6);window.open(ANS.nah.url,'_blank');return}ansZeig(ANS.nah);return}if(ride&&ride.car===2&&ride.mode==='me'){if(Math.abs(ride.v)>0.4)FZ.raus=1;else fzAus();return}if(hero&&hero.seq)return;if(LE.nah&&actT==='Ansprechen'){leRede(LE.nah);return}if(ST.wart&&!ride&&FA&&Math.hypot(me.x-FA.x,me.z-FA.z)<7){stEinsteigen();return}
+$('act').addEventListener('click',function(){if(FZ.bl)return;var v;if(KIN.sitz||actT==='Hinsetzen'){kinSetz();return}if(actT==='Synagoge · Eintreten'&&SYN.nah){synRein();return}if(actT.indexOf('Vorhang · ')===0){sybVorhang((SYN.vk+1)%SYN.VH.length);return}if(actT==='Platz nehmen'&&VB.nah){vbSitz();return}if(DA.nah&&/steigen$/.test(actT)){daKlettern(DA.nah);return}if(ANS.nah&&!ride){if(ANS.nah.url){/* begehbares Kino von 1935: eigener Rundgang, bewusster Vorgriff */sub('Zeitsprung: Residenz-Theater, 3. August 1935','Der Rundgang öffnet sich in einem eigenen Fenster.',6);window.open(ANS.nah.url,'_blank');return}ansZeig(ANS.nah);return}if(ride&&ride.car===2&&ride.mode==='me'){if(Math.abs(ride.v)>0.4)FZ.raus=1;else fzAus();return}if(hero&&hero.seq)return;if(LE.nah&&actT==='Ansprechen'){leRede(LE.nah);return}if(ST.wart&&!ride&&FA&&Math.hypot(me.x-FA.x,me.z-FA.z)<7){stEinsteigen();return}
   if(!ride&&FA&&FA.bereit&&hero&&Math.hypot(me.x-FA.x,me.z-FA.z)<6){FA.bereit=false;sub('');steig(hero,FA,true,true,false,function(){ride=FA;FA.sre=true;FA.los=true;view='aussen';me.pitch=-0.2;me.yaw=FA.yaw+Math.PI;lookIdle=9;label()});if(OP.dr&&!OP.dr.seq&&!OP.dr.im){OP.geht=false;OP.warte=false;steig(OP.dr,FA,false,false,false,null)}return}
   if(ride&&ride.car){v=ride;if(hero&&Math.abs(v.v)<0.7&&(v.car===2||v.done)){ride=null;v.v=0;if(v.mode==='me')v.mode='park';view='schulter';label();me.x=hero.x;me.z=hero.z;steig(hero,v,v.sre,true,true,function(){if(v===FA){FA.car=2;FA.besetzt=!!(OP.dr&&OP.dr.im)}sub('')})}return}
   if(!ride&&SG.near&&SG.st===0){sgLaden();return}
@@ -1369,12 +1369,143 @@ function ansZeig(a,id){var p=ANS.K[id||a.docs[0]],e=$('ans'),h='<button id="ansx
 var SYN={"x":848.34,"z":-383.59,"ya":-1.3969,"cx":857.3,"cz":-398.4,"fp":[[866.1,-410.2],[869.6,-390.3],[848.4,-386.6],[844.9,-406.4]],"bb":[839,874,-423,-384],"cut":[[[851.0,-403.9],[854.1,-386.5],[843.8,-384.7],[840.7,-402.1]],[[860.0,-403.5],[862.8,-387.9],[852.5,-386.1],[849.7,-401.6]],[[870.6,-401.8],[872.7,-390.2],[861.0,-388.1],[859.0,-399.8]],[[853.8,-400.5],[851.7,-400.2],[852.0,-395.5],[850.7,-395.4],[849.6,-401.9],[843.0,-400.7],[839.8,-405.1],[846.9,-410.2]],[[861.1,-405.5],[854.4,-400.6],[852.0,-400.2],[845.6,-409.1],[854.1,-415.3]],[[871.5,-412.6],[859.7,-404.3],[853.1,-413.7],[865.0,-422.0]]]};SYN.cut.forEach(function(p){var a=1e9,b=-1e9,c=1e9,d=-1e9;p.forEach(function(q){a=Math.min(a,q[0]);b=Math.max(b,q[0]);c=Math.min(c,q[1]);d=Math.max(d,q[1])});p.bb=[a,b,c,d]});
 SYN.ST=[{n:'Frauenempore',p:[-1.65,5.68,5.7],l:[0,3.7,-8.5]},{n:'Im Saal',p:[0,1.65,4.2],l:[0,2.6,-8.5]}];
 SYN.VH=[{n:'Schabbat',t:'purpurner Vorhang mit Goldstickerei',v:[0.12,0.04,0.08],s:[0.67,0.41,0.1]},{n:'Hohe Feiertage',t:'Weiß mit Silber',v:[0.86,0.85,0.8],s:[0.62,0.63,0.66]},{n:'Tischa beAw',t:'schwarzer Stoff, ohne Zier',v:[0.02,0.02,0.02],s:null}];
+/* ===== Synagoge Am Busdorf · begehbar =====
+   Lieferung „Paderborn 1933 · Synagoge begehbar": ein Modell mit Straßenraum, Vorbau, Portal, Vorraum,
+   Betsaal, Emporentreppe, Frauenempore und beiden Seitengalerien in einem Koordinatensystem. Es löst die
+   bisherige Außenfassung und die getrennte Innenstudie an dieser Stelle ab. Ortsanker und Drehung bleiben
+   die des alten Außenmodells; die Lage ist weiterhin angenähert, eine amtliche Georeferenzierung steht aus.
+   Begehbarkeit aus navigation.json der Lieferung: 22 ebene Flächen mit Höhe h = h0 + hx·x + hz·z und
+   31 Hindernissen, die nur in ihrem Fußhöhenbereich sperren. Die Fußhöhe entscheidet zwischen Saal und
+   Empore. Straße und Gehweg der Lieferung sind nicht übernommen, dort gilt weiter die Stadtkarte.
+   Drei Abweichungen von der Lieferung, alle wegen der Begehbarkeitsprüfung des Spiels, die rundum 0,30 m
+   mit abtastet: die Stufenhöhe ist von 0,225 m auf 0,42 m gesetzt (0,30 m auf einer Treppe mit 64 % Steigung
+   sind 0,19 m mehr), Hindernisse werden gegen die Höhe der betretenen Fläche geprüft, und die Öffnung im
+   Emporenboden ist am Treppenaustritt um 0,70 m zurückgenommen. Flächen und Hindernisse sind sonst unverändert.
+   Fläche: [h0, hx, hz, [x,z,…], Name] · Hindernis: [x0, x1, z0, z1, Fußhöhe von, bis] */
+var SYB={an:1,on:0,ld:0,o:null,inn:null,v:0,drin:0,t:0,tz:0,tf:[],ty:0,auf:0,
+ x:848.34,z:-383.59,ya:-1.3969,y:0,cx:857.3,cz:-398.4,ra:0.19,st:0.42,mv:null,ms:null,
+ bb:[839,872,-412,-382],
+ A:[
+  [0.22,0,0,[-2.94,-5.12,-2.015,-5.12,-2.015,-2.68,-2.94,-2.68],"Zugang · Tor"],
+  [0.37,0,0,[-3.39,-5.12,-2.94,-5.12,-2.94,-2.68,-3.39,-2.68],"Zugang · Zweite Stufe"],
+  [0.51,0,0,[-3.84,-5.12,-3.39,-5.12,-3.39,-2.68,-3.84,-2.68],"Zugang · Dritte Stufe"],
+  [0.62,0,0,[-6.37,-5.12,-3.84,-5.12,-3.84,-2.68,-6.37,-2.68],"Zugang · Podest"],
+  [0.22,0,0,[-2.94,0.61,-2.015,0.61,-2.015,2.49,-2.94,2.49],"Zweiter Durchlass"],
+  [0.37,0,0,[-3.39,0.61,-2.94,0.61,-2.94,2.49,-3.39,2.49],"Zweiter Durchlass"],
+  [0.51,0,0,[-3.84,0.61,-3.39,0.61,-3.39,2.49,-3.84,2.49],"Zweiter Durchlass"],
+  [0.62,0,0,[-4.29,0.61,-3.84,0.61,-3.84,2.49,-4.29,2.49],"Zweiter Durchlass"],
+  [0.62,0,0,[-5.67,-2.75,-4.285,-2.75,-4.285,2.49,-5.67,2.49],"Hofweg"],
+  [0.63,0,0,[-9.17,-4.785,-6.34,-4.785,-6.34,-3.015,-9.17,-3.015],"Portal"],
+  [0.62,0,0,[-16.98,-6.945,-8.99,-6.945,-8.99,-1.09,-16.98,-1.09],"Vorraum"],
+  [0.62,0,0,[-14.06,-7.42,-11.94,-7.42,-11.94,-6.87,-14.06,-6.87],"Saalöffnung"],
+  [0.642,0,0,[-19.85,-7.12,-20.85,-8.42,-21.45,-9.6,-21.45,-15.5,-16.33,-20.56,-9.67,-20.56,-4.55,-15.5,-4.55,-9.6,-6.15,-7.12],"Betsaal"],
+  [0.635,0,0,[-14.06,-7.45,-11.94,-7.45,-11.94,-6.89,-14.06,-6.89],"Schwelle zum Betsaal"],
+  [0.62,0,0,[-16.86,-6.51,-15.68,-6.51,-15.68,-5.79,-16.86,-5.79],"Treppenantritt"],
+  [4.37,0,0.64103,[-16.86,-5.85,-15.68,-5.85,-15.68,-2.73,-16.86,-2.73],"Treppenlauf unten"],
+  [2.62,0,0,[-16.86,-2.735,-14.4,-2.735,-14.4,-1.585,-16.86,-1.585],"Zwischenpodest"],
+  [0.87,0,-0.64103,[-15.59,-5.85,-14.4,-5.85,-14.4,-2.73,-15.59,-2.73],"Treppenlauf oben"],
+  [4.62,0,0,[-15.59,-6.52,-14.4,-6.52,-14.4,-5.845,-15.59,-5.845],"Oberer Austritt"],
+  [4.62,0,0,[-19.35,-7.1,-6.65,-7.1,-7.12,-6.38,-9.94,-3.76,-16.06,-3.76,-18.88,-6.38],"Frauenempore"],
+  [4.62,0,0,[-18.39,-6.58,-19.32,-6.58,-21.37,-8.72,-21.37,-15.28,-19.43,-17.32,-18.39,-17.32],"Seitenempore links"],
+  [4.62,0,0,[-7.61,-6.58,-6.68,-6.58,-4.63,-8.72,-4.63,-15.28,-6.57,-17.32,-7.61,-17.32],"Seitenempore rechts"]
+ ],
+ H:[
+  [-17.501,-14.154,-15.754,-14.706,0.28,1.3],
+  [-11.846,-8.499,-15.754,-14.706,0.28,1.3],
+  [-18.199,-14.154,-14.396,-13.348,0.28,1.3],
+  [-11.846,-7.801,-14.396,-13.348,0.28,1.3],
+  [-18.199,-14.154,-13.038,-11.99,0.28,1.3],
+  [-11.846,-7.801,-13.038,-11.99,0.28,1.3],
+  [-18.199,-14.154,-11.68,-10.632,0.28,1.3],
+  [-11.846,-7.801,-11.68,-10.632,0.28,1.3],
+  [-18.199,-14.154,-10.322,-9.274,0.28,1.3],
+  [-11.846,-7.801,-10.322,-9.274,0.28,1.3],
+  [-18.199,-14.154,-8.964,-7.916,0.28,1.3],
+  [-11.846,-7.801,-8.964,-7.916,0.28,1.3],
+  [-17.501,-14.154,-7.606,-7.12,0.28,1.3],
+  [-11.846,-8.499,-7.606,-7.12,0.28,1.3],
+  [-13.975,-12.025,-17.63,-16.21,0.2,1.4],
+  [-15.91,-10.09,-20.79,-17.76,0.2,1.4],
+  [-18.54,-18.36,-7.15,-6.86,0.2,1.4],
+  [-15.89,-15.71,-7.15,-6.86,0.2,1.4],
+  [-10.29,-10.11,-7.15,-6.86,0.2,1.4],
+  [-7.64,-7.46,-7.15,-6.86,0.2,1.4],
+  [-16.98,-14.3,-5.73,-1.13,0.37,0.67],
+  [-17.02,-15.62,-6.19,-1.08,4.45,4.8],
+  [-15.615,-14.29,-5.15,-1.08,4.45,4.8],
+  [-18.67,-18.37,-7.87,-7.57,0.25,1.5],
+  [-18.67,-18.37,-10.8,-10.5,0.25,1.5],
+  [-18.67,-18.37,-13.85,-13.55,0.25,1.5],
+  [-18.67,-18.37,-17.02,-16.72,0.25,1.5],
+  [-7.63,-7.33,-7.87,-7.57,0.25,1.5],
+  [-7.63,-7.33,-10.8,-10.5,0.25,1.5],
+  [-7.63,-7.33,-13.85,-13.55,0.25,1.5],
+  [-7.63,-7.33,-17.02,-16.72,0.25,1.5]
+ ]};
+function sybLok(x,z){var dx=x-SYB.x,dz=z-SYB.z,c=Math.cos(SYB.ya),s=Math.sin(SYB.ya);return[c*dx-s*dz,s*dx+c*dz]}
+function sybImP(P,x,z){var n=P.length/2,i,j,d=false;for(i=0,j=n-1;i<n;j=i++){var xi=P[i*2],zi=P[i*2+1],xj=P[j*2],zj=P[j*2+1];
+  if((zi>z)!==(zj>z)&&x<(xj-xi)*(z-zi)/(zj-zi)+xi)d=!d}return d}
+/* Fußhöhe der Fläche unter einem Punkt; v ist die bisherige Fußhöhe und entscheidet zwischen den Geschossen */
+function sybFl(lx,lz,v){var i,bh=null,lo=null;
+  for(i=0;i<SYB.A.length;i++){var a=SYB.A[i];if(!sybImP(a[3],lx,lz))continue;
+    var h=a[0]+a[1]*lx+a[2]*lz;
+    if(h<=v+SYB.st&&(bh===null||h>bh))bh=h;
+    if(lo===null||h<lo)lo=h}
+  return bh!==null?bh:lo}
+function sybSperr(lx,lz,v){var i,o;for(i=0;i<SYB.H.length;i++){o=SYB.H[i];
+  if(v>=o[4]&&v<=o[5]&&lx>o[0]&&lx<o[1]&&lz>o[2]&&lz<o[3])return 1}return 0}
+/* im Grundstück? Dort gilt nur die Lieferung, nicht die Stadtkarte */
+function sybIn(x,z){if(typeof SYB==='undefined'||!SYB.o||!SYB.an)return false;if(x<SYB.bb[0]||x>SYB.bb[1]||z<SYB.bb[2]||z>SYB.bb[3])return false;
+  var q=sybLok(x,z);return q[0]>-21.6&&q[0]<-2.02&&q[1]>-20.8&&q[1]<2.55}
+function sybFrei(x,z){var q=sybLok(x,z),h=sybFl(q[0],q[1],SYB.v);
+  if(h===null)return false;if(h>SYB.v+SYB.st)return false;
+  return !sybSperr(q[0],q[1],h)}
+function sybH(x,z){var q=sybLok(x,z),h=sybFl(q[0],q[1],SYB.v);return h===null?null:SYB.y+h}
+/* Türflügel: öffnen bei Annäherung von beiden Seiten, schließen wieder */
+function sybTuer(dt){if(!SYB.tf.length)return;var q=sybLok(me.x,me.z),
+  d=Math.hypot(q[0]+6.8,q[1]+3.9),ziel=d<3.6?1:0,sp=ziel?1.6:0.9;
+  SYB.ty+=(ziel-SYB.ty)*Math.min(1,dt*sp);
+  if(Math.abs(SYB.ty-ziel)<0.004)SYB.ty=ziel;
+  var e=SYB.ty*SYB.ty*(3-2*SYB.ty),i;
+  for(i=0;i<SYB.tf.length;i++){var f=SYB.tf[i];f.o.rotation.y=f.w*e}
+  if(ziel!==SYB.auf&&Math.abs(SYB.ty-ziel)<0.02){SYB.auf=ziel;try{spiel('tuer',0.45,0.8)}catch(x){}}}
+function sybBau(){if(SYB.on)return;SYB.on=1;
+  LD.load('v/m/syb.glb?v=1',function(g){var o=g.scene;SYB.y=hAt(SYB.cx,SYB.cz);
+    o.traverse(function(q){if(!q.isMesh)return;var gl=q.material&&q.material.transparent;
+      q.castShadow=!gl;q.receiveShadow=true;
+      (Array.isArray(q.material)?q.material:[q.material]).forEach(function(m){if(!m)return;m.envMapIntensity=0.45;if(m.map)m.map.anisotropy=ANI;
+        if(m.name==='vorhang')SYB.mv=m;if(m.name==='stickerei')SYB.ms=m})});
+    /* Straßenraum und Nachbarbauten der Lieferung bleiben aus: dort gilt die Stadtkarte */
+    var sr=o.getObjectByName('Am_Busdorf_Strassenraum');if(sr)sr.visible=false;
+    SYB.tf=[];['Eisentuer_Links','Eisentuer_Rechts'].forEach(function(n){var t=o.getObjectByName(n);
+      if(t)SYB.tf.push({o:t,w:(t.userData&&t.userData.openYaw)||0})});
+    SYB.inn=['Betsaal_und_Frauenempore','Windfang_und_Saalzugang','Emporentreppe_mit_Podest','Seitenempore_Links','Seitenempore_Rechts','Fenstergruppe_Links','Fenstergruppe_Rechts','Bruestung_und_Leuchter_am_Toraschrein','Bogenrahmung_Ostwand'].map(function(n){return o.getObjectByName(n)}).filter(Boolean);
+    o.position.set(SYB.x,SYB.y,SYB.z);o.rotation.y=SYB.ya;
+    try{schmutz(o)}catch(e){}
+    scene.add(o);SYB.o=o;shC.x=1e9},undefined,function(){SYB.on=0;SYB.err=1})}
+function sybTick(dt){if(!SYB.an)return;var d=Math.hypot(me.x-SYB.cx,me.z-SYB.cz);
+  if(!SYB.on&&d<(MOB?240:350))sybBau();
+  if(!SYB.o)return;
+  SYB.o.visible=d<(MOB?300:460);
+  var nah=d<(MOB?55:80),i;
+  for(i=0;i<SYB.inn.length;i++)SYB.inn[i].visible=nah;
+  SYB.drin=sybIn(me.x,me.z);
+  if(SYB.drin){var h=sybH(me.x,me.z);if(h!==null)SYB.v=h-SYB.y}
+  else if(SYB.v>0.3&&d>14)SYB.v=0;
+  if(nah)sybTuer(dt||0.05)}
+/* im Betsaal oder auf den Emporen: dort lässt sich die Vorhangfassung wechseln */
+function sybSaal(){if(!SYB.drin||SYB.v<0.5)return false;var q=sybLok(me.x,me.z);return q[1]<-7}
+function sybVorhang(k){var V=SYN.VH[k];if(!V)return;SYN.vk=k;
+  if(SYB.mv)SYB.mv.color.setRGB(V.v[0],V.v[1],V.v[2]);
+  if(SYB.ms){SYB.ms.visible=!!V.s;if(V.s)SYB.ms.color.setRGB(V.s[0],V.s[1],V.s[2])}
+  sub(V.n+': '+V.t,'Nach Jenny Aloni. Stickmuster und genauer Farbton sind offen.',6)}
+
 function synSchnitt(x,z){var b=SYN.bb;if(x<b[0]||x>b[1]||z<b[2]||z>b[3])return false;if(imP(SYN.fp,x,z))return true;for(var i=0;i<SYN.cut.length;i++){b=SYN.cut[i].bb;if(x>=b[0]&&x<=b[1]&&z>=b[2]&&z<=b[3]&&imP(SYN.cut[i],x,z))return true}return false}
 function synOcc(){var i=Math.floor((SYN.cx+1250)/250),j=Math.floor((SYN.cz+1350)/250),t=occT(i,j),u,v,x,z,b=SYN.bb;var h=hoeT(i,j),g;if(!t.d||!h.d)return;SYN.oc=1;g=h.d[(Math.floor((-378+1350)*2)-j*500)*500+Math.floor((852+1250)*2)-i*500];for(v=0;v<500;v++){z=(j*500+v+0.5)/2-1350;if(z<b[2]||z>b[3])continue;for(u=0;u<500;u++){x=(i*500+u+0.5)/2-1250;if(x<b[0]||x>b[1])continue;if(imP(SYN.fp,x,z))t.d[v*500+u]=1;else if(synSchnitt(x,z)){t.d[v*500+u]=0;h.d[v*500+u]=g/* Vorplatz: alte Haushöhe aus dem Raster nehmen */}}}}
 function synTick(){var d=Math.hypot(me.x-SYN.cx,me.z-SYN.cz),i,a,b,m=1e9;if(!SYN.oc&&d<420)synOcc();
-  if(!SYN.on&&d<(MOB?230:340)){SYN.on=1;LD.load('v/m/syn_aussen.glb',function(g){var o=g.scene;o.traverse(function(q){if(q.isMesh){var gl=q.material.transparent;q.castShadow=!gl;q.receiveShadow=!gl;q.material.envMapIntensity=0.5;if(q.material.map)q.material.map.anisotropy=ANI}});o.position.set(SYN.x,hAt(SYN.cx,SYN.cz),SYN.z);o.rotation.y=SYN.ya;try{schmutz(o)}catch(e){}scene.add(o);SYN.o=o;shC.x=1e9},undefined,function(){SYN.on=0;SYN.err=1})}
+  if(false&&!SYN.on&&d<(MOB?230:340)){SYN.on=1;LD.load('v/m/syn_aussen.glb',function(g){var o=g.scene;o.traverse(function(q){if(q.isMesh){var gl=q.material.transparent;q.castShadow=!gl;q.receiveShadow=!gl;q.material.envMapIntensity=0.5;if(q.material.map)q.material.map.anisotropy=ANI}});o.position.set(SYN.x,hAt(SYN.cx,SYN.cz),SYN.z);o.rotation.y=SYN.ya;try{schmutz(o)}catch(e){}scene.add(o);SYN.o=o;shC.x=1e9},undefined,function(){SYN.on=0;SYN.err=1})}
   if(SYN.o){SYN.o.visible=d<(MOB?300:460);if(!SYN.y&&d<120&&SYN.oc){SYN.y=1;SYN.o.position.y=hAt(SYN.fp[2][0]+1.5,SYN.fp[2][1]+3)}}
-  /* Abstand zur Hauskante */for(i=0;i<4;i++){a=SYN.fp[i];b=SYN.fp[(i+1)%4];var ex=b[0]-a[0],ez=b[1]-a[1],k=kl(((me.x-a[0])*ex+(me.z-a[1])*ez)/(ex*ex+ez*ez),0,1);m=Math.min(m,Math.hypot(me.x-a[0]-ex*k,me.z-a[1]-ez*k))}SYN.nah=!!SYN.o&&m<4.5&&!ride}
+  /* Abstand zur Hauskante */for(i=0;i<4;i++){a=SYN.fp[i];b=SYN.fp[(i+1)%4];var ex=b[0]-a[0],ez=b[1]-a[1],k=kl(((me.x-a[0])*ex+(me.z-a[1])*ez)/(ex*ex+ez*ez),0,1);m=Math.min(m,Math.hypot(me.x-a[0]-ex*k,me.z-a[1]-ez*k))}SYN.nah=false}
 function synLicht(sc){sc.add(new THREE.AmbientLight(0xfff1d8,0.55));sc.add(new THREE.HemisphereLight(0xdfe6ea,0x3a2c1e,0.5));var s=new THREE.DirectionalLight(0xffe2b0,0.7);s.position.set(6,13,4);sc.add(s);sc.background=new THREE.Color(0x0d0b09);if(scene.environment)sc.environment=scene.environment}
 function synStand(k){SYN.sk=k;var S=SYN.ST[k],c=SYN.cam;c.position.set(S.p[0],S.p[1],S.p[2]);var dx=S.l[0]-S.p[0],dy=S.l[1]-S.p[1],dz=S.l[2]-S.p[2];me.yaw=Math.atan2(-dx,-dz);me.pitch=Math.atan2(dy,Math.hypot(dx,dz));$('synb').textContent='Standpunkt · '+S.n}
 function synVorhang(k){SYN.vk=k;var V=SYN.VH[k];if(SYN.mv)SYN.mv.color.setRGB(V.v[0],V.v[1],V.v[2]);if(SYN.ms){SYN.ms.visible=!!V.s;if(V.s)SYN.ms.color.setRGB(V.s[0],V.s[1],V.s[2])}$('synv').textContent='Vorhang · '+V.n;sub(V.n+': '+V.t,'Nach Jenny Aloni. Stickmuster und genauer Farbton sind offen.',6)}
@@ -1690,7 +1821,8 @@ var near=null,actT='';
 function actBtn(){var b=$('act'),tx='';near=null;if(ST.wart&&!ride&&FA&&!(hero&&hero.seq)&&Math.hypot(me.x-FA.x,me.z-FA.z)<7)tx='Einsteigen';else if(!ride&&FA&&FA.bereit&&Math.hypot(me.x-FA.x,me.z-FA.z)<6)tx='Einsteigen · Fahrt zum Westerntor';else if(!ride&&SG.near&&SG.st===0&&$('sz').style.display!=='block')tx='Rathausplatz 7 · Eintreten';else if(ride&&ride.car===2&&ride.mode==='me')tx=FZ.raus?'Hält an …':ride.name+' · Aussteigen';else if(hero&&hero.seq)tx='';else if(ride)tx=ride.car?(Math.abs(ride.v)<0.7&&(ride.car===2||ride.done)?ride.name+' · Aussteigen':''):ride.name+' · Aussteigen';else{for(var i=0;i<TR.length;i++){var t=TR[i],ax=me.x-t.x,az=me.z-t.z,al=Math.abs(ax*t.dx+az*t.dz),sd=Math.abs(-ax*t.dz+az*t.dx);if(al<t.half+2.5&&sd<t.wid+3.5){near=t;tx=t.name+' · Einsteigen'}}if(!near){var bd=1e9;for(i=0;i<VEH.length;i++){var c=VEH[i];if(c.car!==2||c.besetzt||c.mode==='tour')continue;var cx=me.x-c.x,cz=me.z-c.z,cl=Math.abs(cx*c.dx+cz*c.dz),cs=Math.abs(-cx*c.dz+cz*c.dx),cd=Math.hypot(cx,cz);if(cl<c.half+(c.D.fr?1.2:2.4)&&cs<c.wid+(c.D.fr?1.4:2.4)&&cd<bd){bd=cd;near=c;tx=c.name+(c.D.fr?' · Aufsteigen':' · Fahren')}}}}
   LE.nah=null;if(!tx&&!ride){LE.nah=leNah();if(LE.nah)tx='Ansprechen'}
   if(KIN.sitz)tx='Aufstehen';else if(KIN.saal&&KIN.platz>=0&&(!tx||tx==='Ansprechen')){LE.nah=null;tx='Hinsetzen'}
-  if(SYN.nah&&(!tx||tx==='Ansprechen')&&!(hero&&hero.seq)){LE.nah=null;tx='Synagoge · Eintreten'}if(VB.nah&&(!tx||tx==='Ansprechen')){LE.nah=null;tx='Platz nehmen'}if(DA.nah&&(!tx||tx==='Ansprechen')){LE.nah=null;tx=(DA.nah[4]?'Kisten · ':'Leiter · ')+(DA.auf?'Hinuntersteigen':'Hinaufsteigen')}
+  if(SYN.nah&&(!tx||tx==='Ansprechen')&&!(hero&&hero.seq)){LE.nah=null;tx='Synagoge · Eintreten'}
+  try{if(sybSaal()&&(!tx||tx==='Ansprechen')&&!(hero&&hero.seq)){LE.nah=null;tx='Vorhang · '+SYN.VH[(SYN.vk+1)%SYN.VH.length].n}}catch(e){}if(VB.nah&&(!tx||tx==='Ansprechen')){LE.nah=null;tx='Platz nehmen'}if(DA.nah&&(!tx||tx==='Ansprechen')){LE.nah=null;tx=(DA.nah[4]?'Kisten · ':'Leiter · ')+(DA.auf?'Hinuntersteigen':'Hinaufsteigen')}
   ANS.nah=null;if(!ride&&!(hero&&hero.seq)&&(!tx||tx==='Ansprechen')){ANS.nah=ansNah();if(ANS.nah){LE.nah=null;tx=ANS.nah.t+' · '+(ANS.nah.akt||'Lesen')}}
   var fu=!!(ride&&ride.car===2&&ride.mode==='me');if(fu!==PED.an){PED.an=fu;PED.g=PED.b=0;$('ped').style.display=fu?'flex':'none';$('kamb').style.display=$('view').style.display=fu?'none':''}if(fu){var rz=ride.v<0.3&&ride.v>-9&&(ride.v<-0.05||PED.b&&ride.v<0.3)?'Zurück':'Bremse';if(rz!==PED.tx){PED.tx=rz;var pb=$('pb');pb.setAttribute('aria-label',rz);pb.className='g ib '+(rz==='Zurück'?'ic-zurueck':'ic-brems')}}
   var sb=!ride&&!(hero&&hero.seq)&&!!naechster(1.7,false);if(sb!==GTA.sbA){GTA.sbA=sb;$('schub').style.display=sb?'flex':'none'}
@@ -2648,11 +2780,11 @@ var ROSS={an:0,o:null,m:{},L:[
 /* ===== Probefassade (Test) =====
    Eine einzelne Hausfront aus der Lieferung „Paderborn 1933 · Innenstadt und Häuserfronten" (CC0 1.0),
    zusammengesetzt nach der mitgelieferten Montageliste (05_Montagebeispiel/Montage.json): 63 Teile.
-   Sie steht frei auf der offenen Fläche südlich der Synagoge, damit Maßstab, Teile und Material ohne
+   Sie steht frei auf dem Platz am Westerntor, keine 20 m vom Startpunkt, damit Maßstab, Teile und Material ohne
    Nachbarbebauung zu prüfen sind. Adresse und Aufbau der Musterfassade sind laut Lieferung fiktiv;
    sie gehört an keine belegte Stelle und ersetzt kein Haus der Stadt. Schalter im Zahnrad: „Probefassade (Test)".
    Eintrag: [Datei, x nach rechts, y nach oben, z zur Straße, Drehung um Y in Grad, Maßstab] */
-var HS={an:0,o:null,C:{},lad:0,t:0,x:860,z:-344,ry:0,M:[
+var HS={an:0,o:null,C:{},lad:0,t:0,x:16,z:16,ry:-2.356,M:[
 ["028",-2.2,0.5,0,0,1],
 ["018",0.05,0.13,0,0,1],
 ["016",2.38,0.14,0,0,1],
@@ -2780,7 +2912,7 @@ function natTick(){var n=performance.now(),i,j,k;if(n-NAT.t<320)return;NAT.t=n;
   for(k in NAT.K)if(!halt[k])natWegK(k);
   natStamm();natBaeume()}
 
-function atTick(){try{atGruss();missStep();atRuf()}catch(e){}try{schauTick()}catch(e){}try{reqTick()}catch(e){}try{natTick()}catch(e){}try{rossTick()}catch(e){}try{hsTick()}catch(e){}if(!RUHE.kino&&performance.now()-RUHE.t>24000&&ruheOk()){RUHE.kino=1;RUHE.ein=0;RUHE.w=Math.atan2(camera.position.x-hero.o.position.x,camera.position.z-hero.o.position.z);RUHE.r=Math.hypot(camera.position.x-hero.o.position.x,camera.position.z-hero.o.position.z);document.body.classList.add('kinoruhe')}if(!RUHE.an&&started&&performance.now()-RUHE.t>5000&&!AT.box&&!CH.open&&!kam){RUHE.an=1;document.body.classList.add('ruhe')}atHud();atPosten();try{atKasten()}catch(e){}if(!AT.on&&AT.tag===1&&OP.done&&!OP.on&&!KS.on&&!CH.open&&!AT.hi){AT.ht=(AT.ht||0)+1;if(AT.ht>240){AT.hi=1;var _n=0;try{_n=+localStorage.getItem('ab32-ath')||0;localStorage.setItem('ab32-ath',_n+1)}catch(e){}if(_n<2)sub('Das Volksblatt sucht einen Bildberichter.','Menü → „Arbeitstag 1 beginnen“ · Rosenstraße 13–15',10)}}if(!AT.on||AT.box||CH.open)return;if(AT.ph==='konf'&&!AT.kf&&VB.in&&VB.v>3.4&&VB.v<4.2){var w=vbW(5.05,4.25);if(Math.hypot(me.x-w[0],me.z-w[1])<3.4)atKonfStart()}
+function atTick(){try{atGruss();missStep();atRuf()}catch(e){}try{schauTick()}catch(e){}try{reqTick()}catch(e){}try{natTick()}catch(e){}try{sybTick(0.33)}catch(e){}try{rossTick()}catch(e){}try{hsTick()}catch(e){}if(!RUHE.kino&&performance.now()-RUHE.t>24000&&ruheOk()){RUHE.kino=1;RUHE.ein=0;RUHE.w=Math.atan2(camera.position.x-hero.o.position.x,camera.position.z-hero.o.position.z);RUHE.r=Math.hypot(camera.position.x-hero.o.position.x,camera.position.z-hero.o.position.z);document.body.classList.add('kinoruhe')}if(!RUHE.an&&started&&performance.now()-RUHE.t>5000&&!AT.box&&!CH.open&&!kam){RUHE.an=1;document.body.classList.add('ruhe')}atHud();atPosten();try{atKasten()}catch(e){}if(!AT.on&&AT.tag===1&&OP.done&&!OP.on&&!KS.on&&!CH.open&&!AT.hi){AT.ht=(AT.ht||0)+1;if(AT.ht>240){AT.hi=1;var _n=0;try{_n=+localStorage.getItem('ab32-ath')||0;localStorage.setItem('ab32-ath',_n+1)}catch(e){}if(_n<2)sub('Das Volksblatt sucht einen Bildberichter.','Menü → „Arbeitstag 1 beginnen“ · Rosenstraße 13–15',10)}}if(!AT.on||AT.box||CH.open)return;if(AT.ph==='konf'&&!AT.kf&&VB.in&&VB.v>3.4&&VB.v<4.2){var w=vbW(5.05,4.25);if(Math.hypot(me.x-w[0],me.z-w[1])<3.4)atKonfStart()}
   if(AT.ph==='stadt'&&AT.F.length>=1&&VB.in&&VB.v>3.4&&!AT.hin){AT.hin=1;sub('Mit '+AT.F.length+(AT.F.length===1?' Aufnahme':' Aufnahmen')+' zurück?','Am Schreibtisch Platz nehmen und die Abzüge sichten.',6)}}
 function wegTick(){ZIEL=ziel();if(ZIEL){if(!KEG){KEG=new THREE.Group();KEG.add(kegel(18,1.1,2.4,0.34));KEG.add(kegel(5,1.25,1.5,0.3));KEG.r=scheibe(1.5,0.75);KEG.add(KEG.r);scene.add(KEG)}KEG.position.set(ZIEL.x,hAt(ZIEL.x,ZIEL.z)+0.06,ZIEL.z);KEG.visible=Math.hypot(ZIEL.x-me.x,ZIEL.z-me.z)>3.5}else if(KEG)KEG.visible=false;
   if(ZT)ZT.spuren.forEach(function(p){if(p.id==='sg-boykott')return;var d=Math.hypot(me.x-p.anker[0],me.z+p.anker[1]);if(p.mx===undefined&&d<170){var f=frei(p.anker[0],-p.anker[1]);if(f){p.mx=f[0];p.mz=f[1]}}
@@ -2884,7 +3016,7 @@ function frame(now){requestAnimationFrame(frame);var dt=Math.min(0.1,(now-last)/
 (function(){try{var p0=+(sessionStorage.getItem('ab32-mupos')||0);if(p0>0)MU.pos.platz=p0}catch(e){}try{var t=new Audio('a/still.mp3');t.volume=0.01;var p=t.play();if(p&&p.then)p.then(function(){try{t.pause()}catch(e){}tonInit()}).catch(function(){})}catch(e){}})();
 requestAnimationFrame(frame);
 window.__ALB=function(){return ALB};window.__k=function(p,t){kPh=p;kT=t};window.__SG=SG;window.__ein=function(){return SEQ.map(function(S){return[S.ph,Math.round(S.t*10)/10,S.held]})};window.__act=function(){$('act').click();return $('act').textContent};window.__PED=PED;window.__FZ=FZ;window.__SYN=SYN;window.__KIN=KIN;window.__AN=AN;AN.rauchTest=function(n,dt){for(var i=0;i<n;i++)anRauch(dt||0.05,AN.t)};window.__BST=BST;window.__BHF=BHF;window.__bhfL=bhfL;window.__kinLod=kinLod;window.__kinW=kinW;window.__ANS=ANS;window.__vehIch=vehIch;window.__fzOrt=fzOrt;window.__fzHit=fzHit;window.__mv=mv;window.__ride=function(){return ride};window.__fahr=function(v){if(hero){hero.im=null;hero.seq=null}ride=v;v.sre=false;v.mode='me';v.v=0;view='aussen';me.yaw=v.yaw+Math.PI;me.pitch=-0.2;label()};window.__keys=keys;window.__eng=function(v){var r=[];[1,-1].forEach(function(s){var dx=v.dx,dz=v.dz,h=v.half*0.9*s,w=v.wid*0.7,px=v.x+dx*h,pz=v.z+dz*h;r.push([occAt(px-dz*w,pz+dx*w),occAt(px+dz*w,pz-dx*w),occAt(px,pz),tramBlock(px,pz),vehStoss(v,v.x,v.z,v.yaw),vehFrei(v,v.x,v.z,v.yaw)])});return JSON.stringify(r)};window.__op=function(a){if(a==='start'){spielOrt(0);opStart()}return[OP.on,OP.st,OP.li,Math.round(OP.t*10)/10,OP.dr&&OP.dr.bereit,OP.warte,FA&&FA.bereit]};window.__veh=function(){return VEH.map(function(v){return[v.name,v.mode,Math.round(v.x),Math.round(v.z),Math.round(v.v*10)/10]})};window.__VEH=VEH;window.__st=function(){return{n:ST.s.node,ph:ST.ph,q:ST.q.length,qi:ST.qi,wart:ST.wart,fz:ST.fz,nach:ST.nach,fl:ST.s.flags,z:stZiel(),fa:FA&&[Math.round(FA.x),Math.round(FA.z),FA.mode,FA.done,+FA.v.toFixed(1),Math.round(FA.d),Math.round(FA.s1),FA.td,+FA.st.toFixed(2),+(FA.stau||0).toFixed(1)],ride:!!ride,karte:ST.karte}};window.__ST=ST;window.__LE=LE;window.__leute=function(){var p=leNah();if(!p)return 'niemand';leRede(p);return[p.pid,p.prof,ST.q,LE.H.fragen.length]};window.__vorn=function(){return FA?[vorn(FA),SEQ.length,VEH.indexOf(FA),FA.mode,FA.v,FA.stau,FA.d,FA.s1,FA.td,ST.warte,window.__dt]:null};window.__stTat=function(i,x){stTat(i,x)};window.__stx=function(){stWeiterZeile()};window.__mu=function(){var D=MU.d[MU.akt];return{rolle:MU.soll,n:D&&D.n,t:D&&+D.el.currentTime.toFixed(1),p:D&&D.el.paused,dS:+MU.dS.toFixed(1),dR:+MU.dR.toFixed(1),dB:+MU.dB.toFixed(1),dK:+MU.dK.toFixed(2),sp:+MU.sp.toFixed(2),g:+MU.g.gain.value.toFixed(3),still:+MU.still.toFixed(1),ges:MU.gesehen}};window.__MU=MU;window.__snd=function(){return{ok:SND.ok,buf:Object.keys(SB).length,loops:Object.keys(SL).map(function(k){return k+':'+SL[k].gain.value.toFixed(2)}),tm:TM}};window.__weg=function(){return[ZIEL,MRK.length,FOG.reduce(function(a,b){return a+b},0)]};window.__PAP=function(){return PAP};window.__fahrt=function(){spielOrt(0);fahrtStart()};window.__FA=function(){return FA&&FA.o?[Math.round(FA.s),Math.round(FA.s1),FA.done,Math.round(FA.x),Math.round(FA.z)]:null};window.__TL=TL;document.addEventListener('keydown',function(e){var W=$('wahl');if(W.style.display!=='flex'||(e.key!=='ArrowDown'&&e.key!=='ArrowUp'))return;var b=Array.prototype.slice.call(W.querySelectorAll('button')),i=b.indexOf(document.activeElement);if(!b.length)return;e.preventDefault();e.stopPropagation();b[(i+(e.key==='ArrowDown'?1:-1)+b.length)%b.length].focus()},true);
-window.__g=function(){return{renderer:renderer,RG:RG,LEB:LEB,TBS:TBS,RPL:RPL,TB:TB,GL:GL,ppl:ppl,hero:hero,Fig:Fig,VEH:VEH,FA:FA,OP:OP,THREE:THREE,scene:scene,hAt:hAt,canWalk:canWalk,LB:LB,pAt:pAt,mkPath:mkPath,camera:camera}};window.__MC=MC;window.__wx=WXU;window.__rsp=RSP;window.__aob=AOB;window.__vog=VOG;window.__rch=RCH;window.__sb=function(){return Object.keys(SB).concat(Object.keys(SLQ).map(function(k){return 'L:'+k}))};window.__qlm=QLM;window.__tgG=tramGaeste;window.__tr=TR;window.__spz=SPUR;window.__bl=BL;window.__bes={setz:besSetz,weg:besWeg,Fig:function(){return Fig},BES:BES,ppl:function(){return ppl},tier:TIER};window.__abd=ABD;window.__spur=function(){spurSetz();return SPUR.i};window.__atem=ATEM;window.__abdF=abdFenster;window.__lat=LAT;window.__sun=sun;window.__ex=function(){return{renderer:renderer,HS:HS,hsBau:hsBau,hsTick:hsTick,Fig:Fig,me:me,atRuf:atRuf,atRufStufe:atRufStufe,ppl:ppl,ROSS:ROSS,rossBau:rossBau,rossTick:rossTick,NAT:NAT,UNP:UNP,natTick:natTick,REQ:REQ,reqTick:reqTick,reqBau:reqBau,SG:SG,SCHAU:SCHAU,ST:ST,AT:AT,atDanach:atDanach,ATD:ATD,atStimme:atStimme,atStart:atStart,atTisch:atTisch,atFoto:atFoto,atZiel:atZiel,ALB:ALB,scene:scene,DA:DA,daH:daH,daKlettern:daKlettern,daTop:daTop,GTA:GTA,VB:VB,ROS:ROS,vbSitz:vbSitz,vbW:vbW,VBI:VBI,chZeigen:chZeigen,chJournal:chJournal,chPos:chPos,KS:KS,ksStart07b:ksStart07b,stAnker:stAnker,ST:ST,GB:GB,gbWelt:gbWelt,gbUT:gbUT,TIER:TIER,tierTick:tierTick,BES:BES,stFigur:stFigur,tramStep:tramStep,tramFrei:tramFrei,crash:crash,SCH:SCH,npcStep:npcStep,SND:SND,lebenTick:lebenTick,radAuf:radAuf,radAb:radAb,hero:function(){return hero},helfer:helfer,vehKI:vehKI,fahrerStep:fahrerStep,started:function(){return started},vorn:vorn,FAH:FAH,ausweichen:ausweichen,hupe:hupe,pAt:pAt,canWalk:canWalk,hAt:hAt,GTA:GTA,springen:springen,schubsen:schubsen,stoss:stoss,ppl:ppl,me:me,VEH:VEH,fzEin:fzEin,ride:function(){return ride},keys:keys,hero:function(){return hero},VEH:VEH,TR:TR,dome:typeof dome!=='undefined'?dome:null,scene:scene}};window.__me=me;window.__w={set:function(o){for(var k in o)me[k]=o[k];shC.x=1e9},me:me,tr:TR,ppl:ppl,st:function(){return{view:view,ride:ride&&ride.name,hero:!!hero,n:ppl.length,tr:TR.map(function(t){return[t.name,Math.round(t.x),Math.round(t.z),Math.round(t.s),t.lx,Math.round(t.half*10)/10,Math.round(t.wid*10)/10]})}},info:function(){var i=renderer.info;return[i.render.calls,i.render.triangles,i.memory.geometries,i.memory.textures,PR,TL.filter(function(t){return t.s===2}).length,Object.keys(MC).length]},start:function(){OP.done=true;$('go').click()},walk:canWalk};
+window.__g=function(){return{renderer:renderer,RG:RG,LEB:LEB,TBS:TBS,RPL:RPL,TB:TB,GL:GL,ppl:ppl,hero:hero,Fig:Fig,VEH:VEH,FA:FA,OP:OP,THREE:THREE,scene:scene,hAt:hAt,canWalk:canWalk,LB:LB,pAt:pAt,mkPath:mkPath,camera:camera}};window.__MC=MC;window.__wx=WXU;window.__rsp=RSP;window.__aob=AOB;window.__vog=VOG;window.__rch=RCH;window.__sb=function(){return Object.keys(SB).concat(Object.keys(SLQ).map(function(k){return 'L:'+k}))};window.__qlm=QLM;window.__tgG=tramGaeste;window.__tr=TR;window.__spz=SPUR;window.__bl=BL;window.__bes={setz:besSetz,weg:besWeg,Fig:function(){return Fig},BES:BES,ppl:function(){return ppl},tier:TIER};window.__abd=ABD;window.__spur=function(){spurSetz();return SPUR.i};window.__atem=ATEM;window.__abdF=abdFenster;window.__lat=LAT;window.__sun=sun;window.__ex=function(){return{renderer:renderer,SYB:SYB,sybIn:sybIn,sybSaal:sybSaal,sybVorhang:sybVorhang,sybTuer:sybTuer,sybH:sybH,sybFrei:sybFrei,sybLok:sybLok,sybTick:sybTick,HS:HS,hsBau:hsBau,hsTick:hsTick,Fig:Fig,me:me,atRuf:atRuf,atRufStufe:atRufStufe,ppl:ppl,ROSS:ROSS,rossBau:rossBau,rossTick:rossTick,NAT:NAT,UNP:UNP,natTick:natTick,REQ:REQ,reqTick:reqTick,reqBau:reqBau,SG:SG,SCHAU:SCHAU,ST:ST,AT:AT,atDanach:atDanach,ATD:ATD,atStimme:atStimme,atStart:atStart,atTisch:atTisch,atFoto:atFoto,atZiel:atZiel,ALB:ALB,scene:scene,DA:DA,daH:daH,daKlettern:daKlettern,daTop:daTop,GTA:GTA,VB:VB,ROS:ROS,vbSitz:vbSitz,vbW:vbW,VBI:VBI,chZeigen:chZeigen,chJournal:chJournal,chPos:chPos,KS:KS,ksStart07b:ksStart07b,stAnker:stAnker,ST:ST,GB:GB,gbWelt:gbWelt,gbUT:gbUT,TIER:TIER,tierTick:tierTick,BES:BES,stFigur:stFigur,tramStep:tramStep,tramFrei:tramFrei,crash:crash,SCH:SCH,npcStep:npcStep,SND:SND,lebenTick:lebenTick,radAuf:radAuf,radAb:radAb,hero:function(){return hero},helfer:helfer,vehKI:vehKI,fahrerStep:fahrerStep,started:function(){return started},vorn:vorn,FAH:FAH,ausweichen:ausweichen,hupe:hupe,pAt:pAt,canWalk:canWalk,hAt:hAt,GTA:GTA,springen:springen,schubsen:schubsen,stoss:stoss,ppl:ppl,me:me,VEH:VEH,fzEin:fzEin,ride:function(){return ride},keys:keys,hero:function(){return hero},VEH:VEH,TR:TR,dome:typeof dome!=='undefined'?dome:null,scene:scene}};window.__me=me;window.__w={set:function(o){for(var k in o)me[k]=o[k];shC.x=1e9},me:me,tr:TR,ppl:ppl,st:function(){return{view:view,ride:ride&&ride.name,hero:!!hero,n:ppl.length,tr:TR.map(function(t){return[t.name,Math.round(t.x),Math.round(t.z),Math.round(t.s),t.lx,Math.round(t.half*10)/10,Math.round(t.wid*10)/10]})}},info:function(){var i=renderer.info;return[i.render.calls,i.render.triangles,i.memory.geometries,i.memory.textures,PR,TL.filter(function(t){return t.s===2}).length,Object.keys(MC).length]},start:function(){OP.done=true;$('go').click()},walk:canWalk};
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(function(){});
 })();
 </script></body></html>
