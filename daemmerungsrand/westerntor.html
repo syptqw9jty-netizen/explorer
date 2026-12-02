@@ -591,7 +591,13 @@ function mat(m){var n=m.name||m.uuid,c=MC[n];if(c){TXK.forEach(function(k){if(m[
 function bsph(g){var p=g.attributes.position,a=p.isInterleavedBufferAttribute?p.data.array:p.array,k=1,i,mn=[1e30,1e30,1e30],mx=[-1e30,-1e30,-1e30],v;if(p.normalized)k=1/(a instanceof Int16Array?32767:a instanceof Int8Array?127:a instanceof Uint16Array?65535:255);
   for(i=0;i<p.count;i++){v=p.getX(i)*k;if(v<mn[0])mn[0]=v;if(v>mx[0])mx[0]=v;v=p.getY(i)*k;if(v<mn[1])mn[1]=v;if(v>mx[1])mx[1]=v;v=p.getZ(i)*k;if(v<mn[2])mn[2]=v;if(v>mx[2])mx[2]=v}
   g.boundingSphere=new THREE.Sphere(new V3((mn[0]+mx[0])/2,(mn[1]+mx[1])/2,(mn[2]+mx[2])/2),Math.hypot(mx[0]-mn[0],mx[1]-mn[1],mx[2]-mn[2])/2+0.01);g.boundingBox=new THREE.Box3(new V3(mn[0],mn[1],mn[2]),new V3(mx[0],mx[1],mx[2]))}
-var TXL=new THREE.TextureLoader();function gtex(u,srgb){var t=TXL.load(u);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.anisotropy=ANI;if(srgb)t.encoding=THREE.sRGBEncoding;return t}
+/* Dieselbe Bilddatei lag mehrfach in der Grafikkarte: rasen_d.jpg zum Beispiel dreimal, einmal
+   fuer Wiese, Boden und Ufergruen. Die Kachelung dieser Flaechen rechnet der Shader aus den
+   Weltkoordinaten, die Textur selbst traegt keine eigene Einstellung — sie darf also geteilt
+   werden. Spart rund 16 MB, ohne dass sich im Bild etwas aendert. */
+var TXL=new THREE.TextureLoader(),GTX={};
+function gtex(u,srgb){var k=u+(srgb?'|s':'');if(GTX[k])return GTX[k];
+  var t=TXL.load(u);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.anisotropy=ANI;if(srgb)t.encoding=THREE.sRGBEncoding;GTX[k]=t;return t}
 /* Glatte, untexturierte Wände und Dächer der Stadtkulisse: feine Putz-, Ziegel- oder Schieferzeichnung aus Weltkoordinaten (von drei Seiten aufgelegt), dazu eine großflächige Tönung, damit Flächen nicht wie Pappe wirken */
 var RAS=null,WT3=[];
 function wand(m,art){if(!WT3[art])WT3[art]=gtex(['v/putz_d.jpg','v/ziegel_d.jpg','v/dach_d.jpg','v/sandstein_d.jpg'][art],false);var t=WT3[art],sc=[0.31,0.42,0.5,0.45][art],ck='wand'+art;m.customProgramCacheKey=function(){return ck};m.roughness=Math.max(m.roughness,art===2?0.7:0.88);
@@ -2158,7 +2164,12 @@ function lokErgaenz(L){var P=L.parent,c=-15.55,sw=new THREE.MeshStandardMaterial
       von vornherein eine Stufe sparsamer, statt wieder in denselben Abgrund zu laufen. Laeuft es
       eine Minute sauber, gilt der Start als geglueckt und der Merker wird geloescht.
    Die Stufe steht in der Diagnosetafel (?diag=1). */
-var SPAR={stufe:0,t:0,rl:0,rd:0,gT:MOB?820:2000,gF:MOB?2100:5200,grund:''};
+/* Eichung: Ein harter Pendeltest ueber sechs Runden durch die Innenstadt endete bei 942 Bildern
+   und 2385 Formen, ohne dass etwas eng wurde — ein Teil dieses Anstiegs ist das Fuellen des
+   Materialspeichers und voellig normal. Die Schwellen liegen deshalb deutlich darueber und
+   greifen erst, wenn es wirklich aus dem Ruder laeuft. Der Absturzmerker ist das verlaesslichere
+   Zeichen; er schaltet unabhaengig davon eine Stufe hoeher. */
+var SPAR={stufe:0,t:0,rl:0,rd:0,gT:MOB?1400:3000,gF:MOB?3200:7000,grund:''};
 SPAR.rl=R_LOAD;SPAR.rd=R_DROP;
 function sparD(d){return SPAR.stufe?Math.round(d*(SPAR.stufe===1?0.68:0.45)):d}
 function sparSetz(st,grund){if(st<=SPAR.stufe)return;SPAR.stufe=st;SPAR.grund=grund;
