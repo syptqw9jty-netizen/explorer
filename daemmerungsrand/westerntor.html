@@ -1860,7 +1860,7 @@ function flpOcc(){if(FLP.oc)return;var b=FLP.bb,i0=Math.floor((b[0]+1250)/250),i
    Spielfreiheit: Eine Ballonfahrt über Paderborn im März 1933 ist nicht belegt; der
    Schaustellerballon stand bei Volksfesten gefesselt. Flugmodell, Windfeld und Höhen sind
    erfunden und nicht gerechnet. Der Fahrer steht auf dem Trapez, wie es die Schausteller taten. */
-var BAL={an:1,in:0,id:1,o:null,ty:-2.72,x:0,y:0,z:0,vy:0,w0:1.1,t:0,alt:null,hud:0,maxh:0,start:0};
+var BAL={an:1,in:0,id:1,o:null,ty:-2.08,x:0,y:0,z:0,vy:0,w0:1.1,t:0,alt:null,hud:0,maxh:0,start:0};
 function balModell(){if(!FLP.o)return null;var g=FLP.G&&FLP.G[BAL.id];return g||null}
 function balAuf(){if(BAL.in||ride)return;var o=balModell();if(!o)return;
   /* Der Fahrer hängt unter der Trapezstange, wie es die Schausteller taten: die Stange liegt
@@ -1900,6 +1900,62 @@ function balStep(dt,fx,fz){if(!BAL.in||!BAL.o)return;
   BAL.o.rotation.y=wa*0.35;var pe=performance.now()*0.00052;BAL.o.rotation.z=Math.sin(pe)*0.022*Math.min(1,h/25);BAL.o.rotation.x=Math.cos(pe*0.83)*0.018*Math.min(1,h/25);
   if(performance.now()-BAL.hud>240){BAL.hud=performance.now();
     $('lbl').textContent=h<1.2?'BALLON · AM BODEN':'BALLON · '+Math.round(h)+' M · '+(BAL.vy>0.25?'STEIGT':BAL.vy<-0.25?'SINKT':'HÄLT')}}
+/* ===== Weidenkorb am Schaustellerballon =====
+   Das gelieferte Modell bringt Huelle, Aufhaengung und Trapezstange mit, aber keinen Korb -
+   gefahren wurde am Trapez haengend. Nils wollte einen Korb, also bekommt das Spiel einen dazu;
+   das Modell selbst bleibt unangetastet (es wird nichts daran geloescht oder vereinfacht).
+   Masse: 1,20 m im Quadrat, 1,10 m hoch, Boden 2,15 m unter der Stange, vier Leinen zu den
+   Stangenenden. Das Geflecht ist auf eine Leinwand gezeichnet statt als Textur geliefert -
+   eigenes Werk, keine fremde Vorlage.
+   Erfunden, kein historischer Beleg fuer genau diesen Korb: steht so in den Quellen. */
+var KORBTX=null;
+function korbTextur(){if(KORBTX)return KORBTX;
+  /* Weidengeflecht: schmale Staebe, abwechselnd waagerecht und senkrecht ueber einen Kettfaden
+     gelegt. Feiner gezeichnet als beim ersten Versuch - aus einem halben Meter Abstand sah das
+     grobe Muster nach Kacheln aus, nicht nach Weide. 512 Bildpunkte, 40 Reihen. */
+  var N=512,Z=40,c=document.createElement('canvas');c.width=c.height=N;var g=c.getContext('2d'),z=N/Z;
+  g.fillStyle='#7d6239';g.fillRect(0,0,N,N);
+  var toene=['#b2905f','#a58453','#9c7b4c','#ab8b5b','#937043'];
+  for(var j=0;j<Z;j++)for(var i=0;i<Z;i++){
+    var waag=((i+j)%2)===0,x=i*z,y=j*z,t=toene[(i*7+j*3)%toene.length];
+    g.fillStyle=t;
+    if(waag)g.fillRect(x+0.5,y+z*0.22,z-1,z*0.56);
+    else g.fillRect(x+z*0.22,y+0.5,z*0.56,z-1);
+    g.strokeStyle='rgba(58,40,20,.42)';g.lineWidth=0.8;
+    if(waag)g.strokeRect(x+0.5,y+z*0.22,z-1,z*0.56);else g.strokeRect(x+z*0.22,y+0.5,z*0.56,z-1);
+    g.fillStyle='rgba(255,240,210,.10)';
+    if(waag)g.fillRect(x+1,y+z*0.26,z-2,z*0.14);else g.fillRect(x+z*0.26,y+1,z*0.14,z-2)}
+  g.fillStyle='rgba(40,28,14,.13)';
+  for(var k=0;k<2400;k++)g.fillRect(Math.random()*N,Math.random()*N,1.2,1.2);
+  KORBTX=new THREE.CanvasTexture(c);KORBTX.wrapS=KORBTX.wrapT=THREE.RepeatWrapping;
+  KORBTX.encoding=THREE.sRGBEncoding;KORBTX.anisotropy=Math.min(8,ANI);return KORBTX}
+function balKorb(o){if(!o||o.__korb)return;o.__korb=1;
+  var B=1.20, H=1.10, BO=-2.15, W=0.055;          /* Breite, Hoehe, Boden unter der Stange, Wandstaerke */
+  var tx=korbTextur();
+  var mw=new THREE.MeshStandardMaterial({map:tx,color:0xffffff,roughness:0.95,metalness:0});
+  mw.map.repeat.set(3,2.2);
+  var ml=new THREE.MeshStandardMaterial({color:0x4a3524,roughness:0.8,metalness:0});   /* Leder am Rand */
+  var ms=new THREE.MeshStandardMaterial({color:0xcbbb93,roughness:0.9,metalness:0});   /* Leinen */
+  var G=new THREE.Group();G.position.y=BO;
+  var bodenG=new THREE.BoxGeometry(B,0.07,B);
+  G.add(new THREE.Mesh(bodenG,ml));
+  var wandG=new THREE.BoxGeometry(B,H,W),seitG=new THREE.BoxGeometry(W,H,B-2*W);
+  [[0,0,(B-W)/2],[0,0,-(B-W)/2]].forEach(function(p){var m=new THREE.Mesh(wandG,mw);m.position.set(p[0],H/2,p[2]);G.add(m)});
+  [[(B-W)/2,0,0],[-(B-W)/2,0,0]].forEach(function(p){var m=new THREE.Mesh(seitG,mw);m.position.set(p[0],H/2,p[2]);G.add(m)});
+  var randG=new THREE.BoxGeometry(B+0.06,0.09,0.09);
+  [[0,(B)/2,0],[0,-(B)/2,0]].forEach(function(p){var m=new THREE.Mesh(randG,ml);m.position.set(0,H,p[1]);G.add(m)});
+  var randG2=new THREE.BoxGeometry(0.09,0.09,B+0.06);
+  [[(B)/2],[-(B)/2]].forEach(function(p){var m=new THREE.Mesh(randG2,ml);m.position.set(p[0],H,0);G.add(m)});
+  /* vier Leinen vom Rand hinauf zu den Enden der Trapezstange (x = +-0.53, y = 0) */
+  var lg=new THREE.CylinderGeometry(0.018,0.018,1,6,1,true),e=(B-0.08)/2,hoch=-BO-H;
+  [[e,e],[e,-e],[-e,e],[-e,-e]].forEach(function(q){
+    var zx=q[0]>0?0.53:-0.53, m=new THREE.Mesh(lg,ms);
+    var ax=(q[0]+zx)/2, az=q[1]/2, dx=zx-q[0], dz=-q[1], l=Math.sqrt(dx*dx+dz*dz+hoch*hoch);
+    m.scale.y=l; m.position.set(ax,H+hoch/2,az);
+    m.quaternion.setFromUnitVectors(new V3(0,1,0),new V3(dx,hoch,dz).normalize());
+    G.add(m)});
+  G.traverse(function(q){if(q.isMesh){q.castShadow=true;q.receiveShadow=true}});
+  o.add(G);o.__korbG=G}
 function balNah(){if(BAL.in||ride||!FLP.o||!FLP.fg)return false;var o=balModell();if(!o)return false;
   var w=new THREE.Vector3();o.getWorldPosition(w);return Math.hypot(me.x-w.x,me.z-w.z)<6.5&&Math.abs(me.y-w.y)<6}
 function balUnten(){return BAL.in&&BAL.y-hAt(BAL.x,BAL.z)<1.2&&Math.abs(BAL.vy)<0.7}
@@ -1932,7 +1988,7 @@ function flpFg(an){var i;
         var M=Array.isArray(q.material)?q.material:[q.material];
         M.forEach(function(m){if(m){m.envMapIntensity=0.45;if(m.map)m.map.anisotropy=ANI}})});
       o.position.set(f[1],0,f[2]);o.rotation.y=f[3]*Math.PI/180;
-      FLP.o.add(o);FLP.G[id]=o},undefined,function(){delete FLP.G[id]})})}
+      FLP.o.add(o);FLP.G[id]=o;if(id===BAL.id){try{balKorb(o)}catch(e){}}},undefined,function(){delete FLP.G[id]})})}
 function flpBau(){if(FLP.on)return;FLP.on=1;
   LD.load('v/f/platz.glb?v=1',function(g){var o=g.scene;var _lh=null;try{_lh=landH(FLP.x,FLP.z)}catch(e){}FLP.y=_lh===null?0:_lh;
     o.traverse(function(q){if(!q.isMesh)return;var gl=q.material&&q.material.transparent;
