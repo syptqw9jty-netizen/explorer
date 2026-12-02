@@ -3228,7 +3228,7 @@ try{if(/[?&]diag=1/.test(location.search)){window.__DIAG={f:0,err:[],t0:Date.now
     setInterval(function(){
       var D=window.__DIAG,n=D.f,dt=(Date.now()-D.t0)/1000;fps=n-letzte;letzte=n;
       var z=[];
-      z.push('v13-65  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
+      z.push('v13-66  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
       try{var E=window.__ex?window.__ex():null;
         if(!E){z.push('__ex fehlt — Skript nicht fertig')}
         else{
@@ -3750,13 +3750,17 @@ function gkZiel(e){var d=Math.max(0,Math.hypot(e.cx-me.x,e.cz-me.z)-Math.hypot(e
 /* Materialbibliothek: Texturen werden einmal geladen und von allen Haeusern geteilt; am Telefon die halbe Kantenlaenge (w/gk/tex512) */
 var GKL=null,GKM={},GKT={};
 fetch('w/gk/lib.json').then(function(r){return r.json()}).then(function(l){GKL=l}).catch(function(){GKL={}});
-function gkTex(f,srgb){var k=f+(srgb?'|s':'');if(GKT[k])return GKT[k];var t=new THREE.TextureLoader().load('w/gk/'+(MOB?'tex512/':'tex/')+f);
+/* Telefon: Farbe 512, Relief und Rauheit 256 (wie TXLIM: im Bild nicht zu sehen, spart drei Viertel dieser Kanaele) */
+function gkTex(f,srgb,klein){var k=f+(srgb?'|s':'');if(GKT[k])return GKT[k];var t=new THREE.TextureLoader().load('w/gk/'+(MOB?(klein?'tex256/':'tex512/'):'tex/')+f);
   t.flipY=false;t.wrapS=t.wrapT=THREE.RepeatWrapping;t.anisotropy=ANI;if(srgb)t.encoding=THREE.sRGBEncoding;GKT[k]=t;return t}
 function gkMat(m){var n=m.name||'';if(GKM[n]){if(GKM[n]!==m)m.dispose();return GKM[n]}var s=(GKL&&GKL[n])||{};
-  if(s.map)m.map=gkTex(s.map,1);if(s.mr){var t=gkTex(s.mr);m.roughnessMap=t;m.metalnessMap=t}
-  if(s.nor){m.normalMap=gkTex(s.nor);var ns=s.ns||1;m.normalScale=new THREE.Vector2(ns,-ns)}
+  if(s.map)m.map=gkTex(s.map,1);if(s.mr){var t=gkTex(s.mr,0,1);m.roughnessMap=t;m.metalnessMap=t}
+  if(s.nor){m.normalMap=gkTex(s.nor,0,1);var ns=s.ns||1;m.normalScale=new THREE.Vector2(ns,-ns)}
   if(s.emi){m.emissiveMap=gkTex(s.emi,1)}
-  if(m.isMeshStandardMaterial)m.envMapIntensity=0.5;m.needsUpdate=true;GKM[n]=m;return m}
+  /* Glas der Pakete ist durchsichtig, dahinter liegt aber kein Raum: man saehe durch das Haus. Wie bei den
+     Stadtkacheln deshalb dunkles, spiegelndes Glas (Erdgeschosse mit Raum haben eigene Innenmodelle). */
+  if(/^gk:glas/.test(n)){m.transparent=false;m.opacity=1;m.depthWrite=true;if(m.color)m.color.setRGB(0.045,0.05,0.055);m.roughness=0.12;m.metalness=0.35}
+  if(m.isMeshStandardMaterial)m.envMapIntensity=/^gk:glas/.test(n)?1.0:0.5;m.needsUpdate=true;GKM[n]=m;return m}
 function gkFrei(o){o.traverse(function(q){if(q.geometry)q.geometry.dispose();var m=q.material;if(m&&/^gk:low_/.test(m.name||'')&&GKM[m.name]===m){delete GKM[m.name];
     var s=(GKL&&GKL[m.name])||{};if(s.map&&GKT[s.map+'|s']){GKT[s.map+'|s'].dispose();delete GKT[s.map+'|s']}m.dispose()}});if(o.parent)o.parent.remove(o)}
 function gkLade(e,i){GK.busy++;e.s=1;var f=e.e[i][1];

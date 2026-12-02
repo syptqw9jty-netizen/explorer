@@ -180,3 +180,14 @@ for e in out:
                 mn[i] = min(mn[i], a['min'][i]); mx[i] = max(mx[i], a['max'][i])
     e['b'] = [round(mn[0], 2), round(mn[2], 2), round(mx[0], 2), round(mx[2], 2), round(mx[1], 1)]
 json.dump(out, open(os.path.join(OUT, 'reg.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+
+# Telefon, Relief und Rauheit: Viertel der Kantenlaenge (w/gk/tex256)
+os.makedirs(os.path.join(OUT, 'tex256'), exist_ok=True)
+for f in os.listdir(os.path.join(OUT, 'tex')):
+    if f.startswith('fern_') or not ('_nor' in f or '_orm' in f or '_rough' in f):
+        continue
+    d = os.path.join(OUT, 'tex256', f)
+    if not os.path.exists(d):
+        im = Image.open(os.path.join(OUT, 'tex', f))
+        im2 = im.resize((max(64, im.size[0] // 4), max(64, im.size[1] // 4)), Image.LANCZOS)
+        (im2.convert('RGB').save(d, quality=88) if f.endswith('.jpg') else im2.save(d))
