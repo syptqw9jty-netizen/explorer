@@ -74,7 +74,7 @@ Nichts ist gelöscht: Alles, was nicht im Spiel steht, liegt in den Originalpake
 
 ## Konflikte und Entscheidungen
 
-- Marienplatz 16 (P03a, Fachwerkhaus 1565): liegt im Schutzradius des Residenz-Kinos (1935) und ist deshalb noch nicht sichtbar. Für März 1933 wäre P03a richtig. Entscheidung bei Nils: Kino-Außenbau gegen P03a tauschen (Kino für spätere Zeitebene behalten)?
+- Marienplatz 16 (P03a, Fachwerkhaus 1565) steht seit v13-67 am Marienplatz. Das Residenz-Kino (1935) wurde an die Stelle eines langen Füllhauses an der Pader (x 470, z −499) umgesetzt, Grundriss und Begehbarkeit wandern mit.
 - Rathausplatz/Schildern (P03): handgebaute Platzfassung bleibt führend; P03-Häuser dort nur als Baustein.
 - Klingenthal-Original (447k Dreiecke) mit LOD 108k/30k im Nachtstand: noch nicht gegen das Spielmodell getauscht.
 

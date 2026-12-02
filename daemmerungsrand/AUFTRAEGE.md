@@ -44,7 +44,7 @@ Stand 2. Dez. 2026, 15:30, Version v13-66. Status: **erledigt** · **teilweise**
 | Häuserfronten an echte Häuser (Zweck des 147-MB-Pakets) | teilweise: 368 hausgenaue Häuser aus P01–P11 ersetzen die Füllbebauung; Bausteine an bestehenden Häusern offen |
 | Probefassade raus | offen (Schalter ab Werk aus) |
 | Dom begehbar (P02) | offen – nächster Block |
-| Marienplatz 16 (P03a) gegen Kino-Außenbau | Entscheidung bei Nils |
+| Marienplatz 16 (P03a) statt Kino; Kino an Stelle eines langen Füllhauses an der Pader | erledigt (v13-67) |
 | P06a Inselbad, P08b, P09, P10 (äußere Viertel, Natur) | offen |
 | Innenräume der Pakete (Erdgeschosse, Kirchen) | offen |
 | Ortsklänge P12 | erledigt · ungeprüft (v13-65) |
