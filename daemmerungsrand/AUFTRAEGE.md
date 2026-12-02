@@ -1,0 +1,79 @@
+# AUFTRÄGE · Der Besucher · Paderborn 1933
+
+Eine Liste für alles, was bestellt wurde: Nacht-Prompts 1./2. Dez., 4-Stunden-Sprint, Bedienkonzept, offene Punkte v13-44.
+Stand 2. Dez. 2026, 15:30, Version v13-66. Status: **erledigt** · **teilweise** · **offen** · **ungeprüft** (gebaut, nicht am iPhone geprüft).
+
+## Speicher und Technik
+| Auftrag | Status | Fundstelle |
+|---|---|---|
+| Texturen am Telefon je Kanal begrenzt | erledigt | v13-5x, 00:44 |
+| CPU-Kopien der Modelle freigeben | erledigt | 01:07 |
+| Bahnhof, Dom, Synagoge, Gelände entladen ab 900 m | erledigt | 01:24 |
+| Speicherwächter + Absturzmerker | erledigt | 01:35 |
+| Doppelte Texturen teilen | erledigt | 01:54 |
+| sparsam=1 durch Automatik ersetzt | erledigt | 07:33 |
+| Fehlermeldung statt schwarzem Bildschirm, Brotkrumenspur | erledigt | 06:39–07:22 |
+| syn_aussen/syn_innen.glb + tote Zweige entfernt | erledigt | 06bf676 |
+| Materialbibliothek (615 MB Kopien → 14 MB; Telefon 512/256) | erledigt · ungeprüft | v13-63, v13-66 |
+| Fernstufen der Häuser (LOD2 mit Fassadenbild) als Ring um den Spieler | erledigt · ungeprüft | v13-63 |
+| KTX2/Basis | offen (Werkzeug in dieser Umgebung nicht freigegeben) | – |
+| Zonen-Raster mit festen Budgets, BUDGET.md, Prüfskript | offen | – |
+| Fehler „reading 'r'“ beim Teleportieren | ungeprüft: in 30 Testsprüngen nicht aufgetreten | v13-63 |
+| 404 auf w/occ|hoe 2_12…3_13 (Kartenrand) | offen (harmlos) | – |
+| Basismessung an 6 Punkten | erledigt (Rechner, Testbrowser) | Bericht 2. Dez. |
+
+## Sichtbare Fehler
+| Auftrag | Status |
+|---|---|
+| Litfaßsäule auf den Gleisen | erledigt (v13-64, jetzt Bahnhofsvorplatz) |
+| Requisitentafeln aus der Welt | erledigt (abgeschaltet; Code bleibt als Testhilfe) |
+| Weidenkorb am Ballon | erledigt (08:21) |
+| Synagoge im Ortsmenü | erledigt (08:21) |
+| Lok vorne unvollständig | offen |
+| Räder + Treibstangen drehen | offen |
+| Ausstieg auf anderem Gleis, Intro +10–20 s | offen |
+| Unterführung Bahnhof | offen |
+| Schwebende Objekte (Prüfskript) | offen |
+| Synagoge: Eingangstreppe links doppelt | offen (Stelle noch nicht gefunden) |
+| Laufen in Gebäuden (Synagoge, Verlagshaus) | offen |
+| Dom-Fenster in der Luft | offen |
+
+## Stadt und Welt
+| Auftrag | Status |
+|---|---|
+| Häuserfronten an echte Häuser (Zweck des 147-MB-Pakets) | teilweise: 368 hausgenaue Häuser aus P01–P11 ersetzen die Füllbebauung; Bausteine an bestehenden Häusern offen |
+| Probefassade raus | offen (Schalter ab Werk aus) |
+| Dom begehbar (P02) | offen – nächster Block |
+| Marienplatz 16 (P03a) gegen Kino-Außenbau | Entscheidung bei Nils |
+| P06a Inselbad, P08b, P09, P10 (äußere Viertel, Natur) | offen |
+| Innenräume der Pakete (Erdgeschosse, Kirchen) | offen |
+| Ortsklänge P12 | erledigt · ungeprüft (v13-65) |
+| Ton Landfahrten (24 Rollen) | offen |
+| Laternen/Bänke konsistent | offen |
+| NPC-Dichte (Rathaus/Markt voller, keine leeren Gebiete) | offen |
+| Regen: Spuren und Spritzer in Pfützen | offen |
+| Stadtrand bis z≈900 ausdünnen | offen |
+| Flugplatz-Übergang | offen |
+| Ballon: Kollision mit Dächern, Kamera außen/innen | offen |
+| Waldkulisse am Handy | offen |
+| Jahreszeit: Laubkronen kahl | offen |
+
+## Bedienung
+| Auftrag | Status |
+|---|---|
+| Rechner: Pointer Lock, E/Q/M/Tab, Rechtsklick Kamera | erledigt · ungeprüft (v13-64) |
+| Gamepad: Sticks, A/B/X/Y, Start/Select, Rütteln | erledigt · ungeprüft (v13-64) |
+| Haptik-Modul | vorhanden (hap()), um Gamepad-Rütteln ergänzt |
+| Aktionsschicht (Geräte → Aktionen) | teilweise (Rechner/Pad laufen über feste Plätze; Touch noch alt) |
+| Interface „Rahmen und Bild“ (unsichtbare Zonen, R-Bogen, max. 3 Knöpfe) | offen |
+| Kombinationen (Flanken, Abrollen, Lauschen, Serie …) | offen |
+
+## Neue Spielwelten
+| Auftrag | Status |
+|---|---|
+| Auto-Landfahrt Route A | offen |
+| Pader schwimmen / Inselbad | offen |
+| Flugzeug Klemm fliegbar | offen |
+
+## Reihenfolge für den nächsten Block
+1. Dom begehbar (P02) · 2. Synagoge-Treppe, schwebende Objekte, Laufen in Gebäuden · 3. Bahnhof (Lok, Räder, Ausstieg, Unterführung) · 4. Interface „Rahmen und Bild“ + Kombinationen · 5. P06a/P08b/P09/P10 in die Gesamtkarte · 6. Erdgeschoss-Innenräume · 7. KTX2 + Zonenbudgets · 8. NPC-Dichte, Laternen, Regenspuren · 9. Landfahrt, Pader, Flugzeug
