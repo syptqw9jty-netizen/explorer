@@ -1,0 +1,2863 @@
+{
+"texturen": {
+"ziegel_diff_1k_d749b6.jpg": [
+"P01_Bahnhofstrasse/texturen/ziegel/2k/ziegel_diff_2k.jpg",
+"P01_Bahnhofstrasse/texturen/ziegel/1k/ziegel_diff_1k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/ziegel/2k/ziegel_diff_2k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/ziegel/1k/ziegel_diff_1k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/ziegel/2k/ziegel_diff_2k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/ziegel/1k/ziegel_diff_1k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/ziegel/2k/ziegel_diff_2k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/ziegel/1k/ziegel_diff_1k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/ziegel/2k/ziegel_diff_2k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/ziegel/1k/ziegel_diff_1k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/ziegel/2k/ziegel_diff_2k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/ziegel/1k/ziegel_diff_1k.jpg",
+"P07_Liboriberg_Stadtring/texturen/ziegel/2k/ziegel_diff_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/ziegel/1k/ziegel_diff_1k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/ziegel/2k/ziegel_diff_2k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/ziegel/1k/ziegel_diff_1k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/ziegel/2k/ziegel_diff_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/ziegel/1k/ziegel_diff_1k.jpg"
+],
+"ziegel_orm_1k_7645bb.jpg": [
+"P01_Bahnhofstrasse/texturen/ziegel/2k/ziegel_orm_2k.jpg",
+"P01_Bahnhofstrasse/texturen/ziegel/1k/ziegel_orm_1k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/ziegel/2k/ziegel_orm_2k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/ziegel/1k/ziegel_orm_1k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/ziegel/2k/ziegel_orm_2k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/ziegel/1k/ziegel_orm_1k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/ziegel/2k/ziegel_orm_2k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/ziegel/1k/ziegel_orm_1k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/ziegel/2k/ziegel_orm_2k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/ziegel/1k/ziegel_orm_1k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/ziegel/2k/ziegel_orm_2k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/ziegel/1k/ziegel_orm_1k.jpg",
+"P07_Liboriberg_Stadtring/texturen/ziegel/2k/ziegel_orm_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/ziegel/1k/ziegel_orm_1k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/ziegel/2k/ziegel_orm_2k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/ziegel/1k/ziegel_orm_1k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/ziegel/2k/ziegel_orm_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/ziegel/1k/ziegel_orm_1k.jpg"
+],
+"ziegel_nor_gl_1k_1857cc.jpg": [
+"P01_Bahnhofstrasse/texturen/ziegel/2k/ziegel_nor_gl_2k.jpg",
+"P01_Bahnhofstrasse/texturen/ziegel/1k/ziegel_nor_gl_1k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/ziegel/2k/ziegel_nor_gl_2k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/ziegel/1k/ziegel_nor_gl_1k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/ziegel/2k/ziegel_nor_gl_2k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/ziegel/1k/ziegel_nor_gl_1k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/ziegel/2k/ziegel_nor_gl_2k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/ziegel/1k/ziegel_nor_gl_1k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/ziegel/2k/ziegel_nor_gl_2k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/ziegel/1k/ziegel_nor_gl_1k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/ziegel/2k/ziegel_nor_gl_2k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/ziegel/1k/ziegel_nor_gl_1k.jpg",
+"P07_Liboriberg_Stadtring/texturen/ziegel/2k/ziegel_nor_gl_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/ziegel/1k/ziegel_nor_gl_1k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/ziegel/2k/ziegel_nor_gl_2k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/ziegel/1k/ziegel_nor_gl_1k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/ziegel/2k/ziegel_nor_gl_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/ziegel/1k/ziegel_nor_gl_1k.jpg"
+],
+"stein_diff_1k_7eb4bb.jpg": [
+"P01_Bahnhofstrasse/texturen/stein/2k/stein_diff_2k.jpg",
+"P01_Bahnhofstrasse/texturen/stein/1k/stein_diff_1k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/stein/2k/stein_diff_2k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/stein/1k/stein_diff_1k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/stein/2k/stein_diff_2k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/stein/1k/stein_diff_1k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/stein/2k/stein_diff_2k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/stein/1k/stein_diff_1k.jpg",
+"P05a_Kirchen/texturen/stein/2k/stein_diff_2k.jpg",
+"P05a_Kirchen/texturen/stein/1k/stein_diff_1k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/stein/2k/stein_diff_2k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/stein/2k/stein_diff_2k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/stein/1k/stein_diff_1k.jpg",
+"P07_Liboriberg_Stadtring/texturen/stein/2k/stein_diff_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/stein/1k/stein_diff_1k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/stein/2k/stein_diff_2k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/stein/1k/stein_diff_1k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/stein/2k/stein_diff_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/stein/1k/stein_diff_1k.jpg"
+],
+"stein_orm_1k_3af5ee.jpg": [
+"P01_Bahnhofstrasse/texturen/stein/2k/stein_orm_2k.jpg",
+"P01_Bahnhofstrasse/texturen/stein/1k/stein_orm_1k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/stein/2k/stein_orm_2k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/stein/1k/stein_orm_1k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/stein/2k/stein_orm_2k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/stein/1k/stein_orm_1k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/stein/2k/stein_orm_2k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/stein/1k/stein_orm_1k.jpg",
+"P05a_Kirchen/texturen/stein/2k/stein_orm_2k.jpg",
+"P05a_Kirchen/texturen/stein/1k/stein_orm_1k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/stein/2k/stein_orm_2k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/stein/2k/stein_orm_2k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/stein/1k/stein_orm_1k.jpg",
+"P07_Liboriberg_Stadtring/texturen/stein/2k/stein_orm_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/stein/1k/stein_orm_1k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/stein/2k/stein_orm_2k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/stein/1k/stein_orm_1k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/stein/2k/stein_orm_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/stein/1k/stein_orm_1k.jpg"
+],
+"stein_nor_gl_1k_616c43.jpg": [
+"P01_Bahnhofstrasse/texturen/stein/2k/stein_nor_gl_2k.jpg",
+"P01_Bahnhofstrasse/texturen/stein/1k/stein_nor_gl_1k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/stein/2k/stein_nor_gl_2k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/stein/1k/stein_nor_gl_1k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/stein/2k/stein_nor_gl_2k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/stein/1k/stein_nor_gl_1k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/stein/2k/stein_nor_gl_2k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/stein/1k/stein_nor_gl_1k.jpg",
+"P05a_Kirchen/texturen/stein/2k/stein_nor_gl_2k.jpg",
+"P05a_Kirchen/texturen/stein/1k/stein_nor_gl_1k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/stein/2k/stein_nor_gl_2k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/stein/2k/stein_nor_gl_2k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/stein/1k/stein_nor_gl_1k.jpg",
+"P07_Liboriberg_Stadtring/texturen/stein/2k/stein_nor_gl_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/stein/1k/stein_nor_gl_1k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/stein/2k/stein_nor_gl_2k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/stein/1k/stein_nor_gl_1k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/stein/2k/stein_nor_gl_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/stein/1k/stein_nor_gl_1k.jpg"
+],
+"holz_diff_1k_489614.jpg": [
+"P01_Bahnhofstrasse/texturen/holz/2k/holz_diff_2k.jpg",
+"P01_Bahnhofstrasse/texturen/holz/1k/holz_diff_1k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/holz/2k/holz_diff_2k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/holz/1k/holz_diff_1k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/holz/2k/holz_diff_2k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/holz/1k/holz_diff_1k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/holz/2k/holz_diff_2k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/holz/1k/holz_diff_1k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/holz/2k/holz_diff_2k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/holz/1k/holz_diff_1k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/holz/2k/holz_diff_2k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/holz/1k/holz_diff_1k.jpg",
+"P07_Liboriberg_Stadtring/texturen/holz/2k/holz_diff_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/holz/1k/holz_diff_1k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/holz/2k/holz_diff_2k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/holz/1k/holz_diff_1k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/holz/2k/holz_diff_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/holz/1k/holz_diff_1k.jpg"
+],
+"holz_orm_1k_6ed76c.jpg": [
+"P01_Bahnhofstrasse/texturen/holz/2k/holz_orm_2k.jpg",
+"P01_Bahnhofstrasse/texturen/holz/1k/holz_orm_1k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/holz/2k/holz_orm_2k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/holz/1k/holz_orm_1k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/holz/2k/holz_orm_2k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/holz/1k/holz_orm_1k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/holz/2k/holz_orm_2k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/holz/1k/holz_orm_1k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/holz/2k/holz_orm_2k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/holz/1k/holz_orm_1k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/holz/2k/holz_orm_2k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/holz/1k/holz_orm_1k.jpg",
+"P07_Liboriberg_Stadtring/texturen/holz/2k/holz_orm_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/holz/1k/holz_orm_1k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/holz/2k/holz_orm_2k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/holz/1k/holz_orm_1k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/holz/2k/holz_orm_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/holz/1k/holz_orm_1k.jpg"
+],
+"holz_nor_gl_1k_4a4bc8.jpg": [
+"P01_Bahnhofstrasse/texturen/holz/2k/holz_nor_gl_2k.jpg",
+"P01_Bahnhofstrasse/texturen/holz/1k/holz_nor_gl_1k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/holz/2k/holz_nor_gl_2k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/holz/1k/holz_nor_gl_1k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/holz/2k/holz_nor_gl_2k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/holz/1k/holz_nor_gl_1k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/holz/2k/holz_nor_gl_2k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/holz/1k/holz_nor_gl_1k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/holz/2k/holz_nor_gl_2k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/holz/1k/holz_nor_gl_1k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/holz/2k/holz_nor_gl_2k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/holz/1k/holz_nor_gl_1k.jpg",
+"P07_Liboriberg_Stadtring/texturen/holz/2k/holz_nor_gl_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/holz/1k/holz_nor_gl_1k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/holz/2k/holz_nor_gl_2k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/holz/1k/holz_nor_gl_1k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/holz/2k/holz_nor_gl_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/holz/1k/holz_nor_gl_1k.jpg"
+],
+"dach_diff_1k_895a5c.jpg": [
+"P01_Bahnhofstrasse/texturen/dach/2k/dach_diff_2k.jpg",
+"P01_Bahnhofstrasse/texturen/dach/1k/dach_diff_1k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/dach/2k/dach_diff_2k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/dach/1k/dach_diff_1k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/dach/2k/dach_diff_2k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/dach/1k/dach_diff_1k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/dach/2k/dach_diff_2k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/dach/1k/dach_diff_1k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/dach/2k/dach_diff_2k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/dach/1k/dach_diff_1k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/dach/2k/dach_diff_2k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/dach/1k/dach_diff_1k.jpg",
+"P07_Liboriberg_Stadtring/texturen/dach/2k/dach_diff_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/dach/1k/dach_diff_1k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/dach/2k/dach_diff_2k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/dach/1k/dach_diff_1k.jpg"
+],
+"dach_orm_1k_32ca90.jpg": [
+"P01_Bahnhofstrasse/texturen/dach/2k/dach_orm_2k.jpg",
+"P01_Bahnhofstrasse/texturen/dach/1k/dach_orm_1k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/dach/2k/dach_orm_2k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/dach/1k/dach_orm_1k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/dach/2k/dach_orm_2k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/dach/1k/dach_orm_1k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/dach/2k/dach_orm_2k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/dach/1k/dach_orm_1k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/dach/2k/dach_orm_2k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/dach/1k/dach_orm_1k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/dach/2k/dach_orm_2k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/dach/1k/dach_orm_1k.jpg",
+"P07_Liboriberg_Stadtring/texturen/dach/2k/dach_orm_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/dach/1k/dach_orm_1k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/dach/2k/dach_orm_2k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/dach/1k/dach_orm_1k.jpg"
+],
+"dach_nor_gl_1k_3eeaec.jpg": [
+"P01_Bahnhofstrasse/texturen/dach/2k/dach_nor_gl_2k.jpg",
+"P01_Bahnhofstrasse/texturen/dach/1k/dach_nor_gl_1k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/dach/2k/dach_nor_gl_2k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/dach/1k/dach_nor_gl_1k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/dach/2k/dach_nor_gl_2k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/dach/1k/dach_nor_gl_1k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/dach/2k/dach_nor_gl_2k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/dach/1k/dach_nor_gl_1k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/dach/2k/dach_nor_gl_2k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/dach/1k/dach_nor_gl_1k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/dach/2k/dach_nor_gl_2k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/dach/1k/dach_nor_gl_1k.jpg",
+"P07_Liboriberg_Stadtring/texturen/dach/2k/dach_nor_gl_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/dach/1k/dach_nor_gl_1k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/dach/2k/dach_nor_gl_2k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/dach/1k/dach_nor_gl_1k.jpg"
+],
+"fern_low_B005_c7aed6.jpg": [
+"P01_Bahnhofstrasse/texturen/fernfassaden/low_B005.jpg"
+],
+"fern_low_B006_fb427b.jpg": [
+"P01_Bahnhofstrasse/texturen/fernfassaden/low_B006.jpg"
+],
+"putz_diff_1k_2733f7.jpg": [
+"P01_Bahnhofstrasse/texturen/putz/2k/putz_diff_2k.jpg",
+"P01_Bahnhofstrasse/texturen/putz/1k/putz_diff_1k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/putz/2k/putz_diff_2k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/putz/1k/putz_diff_1k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/putz/2k/putz_diff_2k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/putz/1k/putz_diff_1k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/putz/2k/putz_diff_2k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/putz/1k/putz_diff_1k.jpg",
+"P05a_Kirchen/texturen/putz/2k/putz_diff_2k.jpg",
+"P05a_Kirchen/texturen/putz/1k/putz_diff_1k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/putz/2k/putz_diff_2k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/putz/1k/putz_diff_1k.jpg",
+"P07_Liboriberg_Stadtring/texturen/putz/2k/putz_diff_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/putz/1k/putz_diff_1k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/putz/2k/putz_diff_2k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/putz/1k/putz_diff_1k.jpg"
+],
+"putz_orm_1k_ae53ed.jpg": [
+"P01_Bahnhofstrasse/texturen/putz/2k/putz_orm_2k.jpg",
+"P01_Bahnhofstrasse/texturen/putz/1k/putz_orm_1k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/putz/2k/putz_orm_2k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/putz/1k/putz_orm_1k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/putz/2k/putz_orm_2k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/putz/1k/putz_orm_1k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/putz/2k/putz_orm_2k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/putz/1k/putz_orm_1k.jpg",
+"P05a_Kirchen/texturen/putz/2k/putz_orm_2k.jpg",
+"P05a_Kirchen/texturen/putz/1k/putz_orm_1k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/putz/2k/putz_orm_2k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/putz/1k/putz_orm_1k.jpg",
+"P07_Liboriberg_Stadtring/texturen/putz/2k/putz_orm_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/putz/1k/putz_orm_1k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/putz/2k/putz_orm_2k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/putz/1k/putz_orm_1k.jpg"
+],
+"putz_nor_gl_1k_0db8ad.jpg": [
+"P01_Bahnhofstrasse/texturen/putz/2k/putz_nor_gl_2k.jpg",
+"P01_Bahnhofstrasse/texturen/putz/1k/putz_nor_gl_1k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/putz/2k/putz_nor_gl_2k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/putz/1k/putz_nor_gl_1k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/putz/2k/putz_nor_gl_2k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/putz/1k/putz_nor_gl_1k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/putz/2k/putz_nor_gl_2k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/putz/1k/putz_nor_gl_1k.jpg",
+"P05a_Kirchen/texturen/putz/2k/putz_nor_gl_2k.jpg",
+"P05a_Kirchen/texturen/putz/1k/putz_nor_gl_1k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/putz/2k/putz_nor_gl_2k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/putz/1k/putz_nor_gl_1k.jpg",
+"P07_Liboriberg_Stadtring/texturen/putz/2k/putz_nor_gl_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/putz/1k/putz_nor_gl_1k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/putz/2k/putz_nor_gl_2k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/putz/1k/putz_nor_gl_1k.jpg"
+],
+"schiefer_diff_1k_f7bc9c.jpg": [
+"P01_Bahnhofstrasse/texturen/schiefer/2k/schiefer_diff_2k.jpg",
+"P01_Bahnhofstrasse/texturen/schiefer/1k/schiefer_diff_1k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/schiefer/2k/schiefer_diff_2k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/schiefer/1k/schiefer_diff_1k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/schiefer/2k/schiefer_diff_2k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/schiefer/1k/schiefer_diff_1k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/schiefer/2k/schiefer_diff_2k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/schiefer/1k/schiefer_diff_1k.jpg",
+"P05a_Kirchen/texturen/schiefer/2k/schiefer_diff_2k.jpg",
+"P05a_Kirchen/texturen/schiefer/1k/schiefer_diff_1k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/schiefer/2k/schiefer_diff_2k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/schiefer/1k/schiefer_diff_1k.jpg",
+"P07_Liboriberg_Stadtring/texturen/schiefer/2k/schiefer_diff_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/schiefer/1k/schiefer_diff_1k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/schiefer/2k/schiefer_diff_2k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/schiefer/1k/schiefer_diff_1k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/schiefer/2k/schiefer_diff_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/schiefer/1k/schiefer_diff_1k.jpg"
+],
+"schiefer_orm_1k_c6bf60.jpg": [
+"P01_Bahnhofstrasse/texturen/schiefer/2k/schiefer_orm_2k.jpg",
+"P01_Bahnhofstrasse/texturen/schiefer/1k/schiefer_orm_1k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/schiefer/2k/schiefer_orm_2k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/schiefer/1k/schiefer_orm_1k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/schiefer/2k/schiefer_orm_2k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/schiefer/1k/schiefer_orm_1k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/schiefer/2k/schiefer_orm_2k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/schiefer/1k/schiefer_orm_1k.jpg",
+"P05a_Kirchen/texturen/schiefer/2k/schiefer_orm_2k.jpg",
+"P05a_Kirchen/texturen/schiefer/1k/schiefer_orm_1k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/schiefer/2k/schiefer_orm_2k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/schiefer/1k/schiefer_orm_1k.jpg",
+"P07_Liboriberg_Stadtring/texturen/schiefer/2k/schiefer_orm_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/schiefer/1k/schiefer_orm_1k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/schiefer/2k/schiefer_orm_2k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/schiefer/1k/schiefer_orm_1k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/schiefer/2k/schiefer_orm_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/schiefer/1k/schiefer_orm_1k.jpg"
+],
+"schiefer_nor_gl_1k_d6e0bc.jpg": [
+"P01_Bahnhofstrasse/texturen/schiefer/2k/schiefer_nor_gl_2k.jpg",
+"P01_Bahnhofstrasse/texturen/schiefer/1k/schiefer_nor_gl_1k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/schiefer/2k/schiefer_nor_gl_2k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/schiefer/1k/schiefer_nor_gl_1k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/schiefer/2k/schiefer_nor_gl_2k.jpg",
+"P03a_Marienplatz16_Vorgaengerhaus/texturen/schiefer/1k/schiefer_nor_gl_1k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/schiefer/2k/schiefer_nor_gl_2k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/schiefer/1k/schiefer_nor_gl_1k.jpg",
+"P05a_Kirchen/texturen/schiefer/2k/schiefer_nor_gl_2k.jpg",
+"P05a_Kirchen/texturen/schiefer/1k/schiefer_nor_gl_1k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/schiefer/2k/schiefer_nor_gl_2k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/schiefer/1k/schiefer_nor_gl_1k.jpg",
+"P07_Liboriberg_Stadtring/texturen/schiefer/2k/schiefer_nor_gl_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/schiefer/1k/schiefer_nor_gl_1k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/schiefer/2k/schiefer_nor_gl_2k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/schiefer/1k/schiefer_nor_gl_1k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/schiefer/2k/schiefer_nor_gl_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/schiefer/1k/schiefer_nor_gl_1k.jpg"
+],
+"fern_low_B007_4fec11.jpg": [
+"P01_Bahnhofstrasse/texturen/fernfassaden/low_B007.jpg"
+],
+"kalk_diff_1k_eb7455.jpg": [
+"P01_Bahnhofstrasse/texturen/kalk/2k/kalk_diff_2k.jpg",
+"P01_Bahnhofstrasse/texturen/kalk/1k/kalk_diff_1k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/kalk/2k/kalk_diff_2k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/kalk/1k/kalk_diff_1k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/kalk/2k/kalk_diff_2k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/kalk/1k/kalk_diff_1k.jpg",
+"P05a_Kirchen/texturen/kalk/2k/kalk_diff_2k.jpg",
+"P05a_Kirchen/texturen/kalk/1k/kalk_diff_1k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/kalk/2k/kalk_diff_2k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/kalk/1k/kalk_diff_1k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/kalk/2k/kalk_diff_2k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/kalk/1k/kalk_diff_1k.jpg",
+"P07_Liboriberg_Stadtring/texturen/kalk/2k/kalk_diff_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/kalk/1k/kalk_diff_1k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/kalk/2k/kalk_diff_2k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/kalk/1k/kalk_diff_1k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/kalk/2k/kalk_diff_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/kalk/1k/kalk_diff_1k.jpg"
+],
+"kalk_orm_1k_3731e5.jpg": [
+"P01_Bahnhofstrasse/texturen/kalk/2k/kalk_orm_2k.jpg",
+"P01_Bahnhofstrasse/texturen/kalk/1k/kalk_orm_1k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/kalk/2k/kalk_orm_2k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/kalk/1k/kalk_orm_1k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/kalk/2k/kalk_orm_2k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/kalk/1k/kalk_orm_1k.jpg",
+"P05a_Kirchen/texturen/kalk/2k/kalk_orm_2k.jpg",
+"P05a_Kirchen/texturen/kalk/1k/kalk_orm_1k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/kalk/2k/kalk_orm_2k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/kalk/1k/kalk_orm_1k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/kalk/2k/kalk_orm_2k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/kalk/1k/kalk_orm_1k.jpg",
+"P07_Liboriberg_Stadtring/texturen/kalk/2k/kalk_orm_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/kalk/1k/kalk_orm_1k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/kalk/2k/kalk_orm_2k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/kalk/1k/kalk_orm_1k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/kalk/2k/kalk_orm_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/kalk/1k/kalk_orm_1k.jpg"
+],
+"kalk_nor_gl_1k_179292.jpg": [
+"P01_Bahnhofstrasse/texturen/kalk/2k/kalk_nor_gl_2k.jpg",
+"P01_Bahnhofstrasse/texturen/kalk/1k/kalk_nor_gl_1k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/kalk/2k/kalk_nor_gl_2k.jpg",
+"P03_Schildern_Markt_Domplatz/texturen/kalk/1k/kalk_nor_gl_1k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/kalk/2k/kalk_nor_gl_2k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/kalk/1k/kalk_nor_gl_1k.jpg",
+"P05a_Kirchen/texturen/kalk/2k/kalk_nor_gl_2k.jpg",
+"P05a_Kirchen/texturen/kalk/1k/kalk_nor_gl_1k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/kalk/2k/kalk_nor_gl_2k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/kalk/1k/kalk_nor_gl_1k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/kalk/2k/kalk_nor_gl_2k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/kalk/1k/kalk_nor_gl_1k.jpg",
+"P07_Liboriberg_Stadtring/texturen/kalk/2k/kalk_nor_gl_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/kalk/1k/kalk_nor_gl_1k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/kalk/2k/kalk_nor_gl_2k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/kalk/1k/kalk_nor_gl_1k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/kalk/2k/kalk_nor_gl_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/kalk/1k/kalk_nor_gl_1k.jpg"
+],
+"sign8_42192a.png": [
+"P01_Bahnhofstrasse/texturen/schilder/sign8.png"
+],
+"fern_low_B008_420f1d.jpg": [
+"P01_Bahnhofstrasse/texturen/fernfassaden/low_B008.jpg"
+],
+"fern_low_B009_46fe9b.jpg": [
+"P01_Bahnhofstrasse/texturen/fernfassaden/low_B009.jpg"
+],
+"fern_low_B010_8fe29a.jpg": [
+"P01_Bahnhofstrasse/texturen/fernfassaden/low_B010.jpg"
+],
+"fern_low_B011_c2d3b6.jpg": [
+"P01_Bahnhofstrasse/texturen/fernfassaden/low_B011.jpg"
+],
+"fern_low_B012_29867d.jpg": [
+"P01_Bahnhofstrasse/texturen/fernfassaden/low_B012.jpg"
+],
+"fern_low_B013_366780.jpg": [
+"P01_Bahnhofstrasse/texturen/fernfassaden/low_B013.jpg"
+],
+"fern_low_B014_33efa1.jpg": [
+"P01_Bahnhofstrasse/texturen/fernfassaden/low_B014.jpg"
+],
+"fern_low_B015_0c38ad.jpg": [
+"P01_Bahnhofstrasse/texturen/fernfassaden/low_B015.jpg"
+],
+"sign16_02632f.png": [
+"P01_Bahnhofstrasse/texturen/schilder/sign16.png"
+],
+"fern_low_B016_89fc32.jpg": [
+"P01_Bahnhofstrasse/texturen/fernfassaden/low_B016.jpg"
+],
+"fern_low_B017_9a901f.jpg": [
+"P01_Bahnhofstrasse/texturen/fernfassaden/low_B017.jpg"
+],
+"fern_low_B018_81141d.jpg": [
+"P01_Bahnhofstrasse/texturen/fernfassaden/low_B018.jpg"
+],
+"fern_low_B019_3c35b9.jpg": [
+"P01_Bahnhofstrasse/texturen/fernfassaden/low_B019.jpg"
+],
+"fern_low_B021_2ba47f.jpg": [
+"P01_Bahnhofstrasse/texturen/fernfassaden/low_B021.jpg"
+],
+"fern_low_B023_1296da.jpg": [
+"P01_Bahnhofstrasse/texturen/fernfassaden/low_B023.jpg"
+],
+"gelb_diff_1k_378c63.jpg": [
+"P01_Bahnhofstrasse/texturen/gelb/2k/gelb_diff_2k.jpg",
+"P01_Bahnhofstrasse/texturen/gelb/1k/gelb_diff_1k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/gelb/2k/gelb_diff_2k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/gelb/1k/gelb_diff_1k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/gelb/2k/gelb_diff_2k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/gelb/1k/gelb_diff_1k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/gelb/2k/gelb_diff_2k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/gelb/1k/gelb_diff_1k.jpg"
+],
+"gelb_orm_1k_7f0c50.jpg": [
+"P01_Bahnhofstrasse/texturen/gelb/2k/gelb_orm_2k.jpg",
+"P01_Bahnhofstrasse/texturen/gelb/1k/gelb_orm_1k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/gelb/2k/gelb_orm_2k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/gelb/1k/gelb_orm_1k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/gelb/2k/gelb_orm_2k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/gelb/1k/gelb_orm_1k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/gelb/2k/gelb_orm_2k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/gelb/1k/gelb_orm_1k.jpg"
+],
+"gelb_nor_gl_1k_f60a29.jpg": [
+"P01_Bahnhofstrasse/texturen/gelb/2k/gelb_nor_gl_2k.jpg",
+"P01_Bahnhofstrasse/texturen/gelb/1k/gelb_nor_gl_1k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/gelb/2k/gelb_nor_gl_2k.jpg",
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/gelb/1k/gelb_nor_gl_1k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/gelb/2k/gelb_nor_gl_2k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/gelb/1k/gelb_nor_gl_1k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/gelb/2k/gelb_nor_gl_2k.jpg",
+"P08a_Riemeke_Personstrasse/texturen/gelb/1k/gelb_nor_gl_1k.jpg"
+],
+"fern_low_B025_43c227.jpg": [
+"P01_Bahnhofstrasse/texturen/fernfassaden/low_B025.jpg"
+],
+"fern_low_B026_81f093.jpg": [
+"P01_Bahnhofstrasse/texturen/fernfassaden/low_B026.jpg"
+],
+"fern_low_B027_dcaeae.jpg": [
+"P01_Bahnhofstrasse/texturen/fernfassaden/low_B027.jpg"
+],
+"fern_low_B028_f4d979.jpg": [
+"P01_Bahnhofstrasse/texturen/fernfassaden/low_B028.jpg"
+],
+"fern_low_B032_9dbcd8.jpg": [
+"P01_Bahnhofstrasse/texturen/fernfassaden/low_B032.jpg"
+],
+"fern_low_B03a_82368d.jpg": [
+"P01_Bahnhofstrasse/texturen/fernfassaden/low_B03a.jpg"
+],
+"fern_low_B11a_6632d1.jpg": [
+"P01_Bahnhofstrasse/texturen/fernfassaden/low_B11a.jpg"
+],
+"fern_low_S1_973fab.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_S1.jpg"
+],
+"fern_low_S3_7bf055.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_S3.jpg"
+],
+"fern_low_S5_0b831e.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_S5.jpg"
+],
+"fern_low_S7_fba8f4.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_S7.jpg"
+],
+"fern_low_S9_4e3c89.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_S9.jpg"
+],
+"fern_low_S11_61fdb4.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_S11.jpg"
+],
+"fern_low_S13_d648e5.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_S13.jpg"
+],
+"fern_low_S15_5fd04d.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_S15.jpg"
+],
+"fern_low_S17_ea0927.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_S17.jpg"
+],
+"fern_low_S19_0fdf26.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_S19.jpg"
+],
+"fern_low_S21_336bc0.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_S21.jpg"
+],
+"fern_low_M3_c6b7c8.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_M3.jpg"
+],
+"signM5_359639.png": [
+"P03_Schildern_Markt_Domplatz/texturen/schilder/signM5.png"
+],
+"fern_low_M5_2cfe0b.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_M5.jpg"
+],
+"fern_low_M7_e1b45f.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_M7.jpg"
+],
+"fern_low_M9_d35482.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_M9.jpg"
+],
+"fern_low_M11_506533.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_M11.jpg"
+],
+"fern_low_M13_cf29ad.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_M13.jpg"
+],
+"fern_low_M15_0c167d.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_M15.jpg"
+],
+"fern_low_M17_735a80.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_M17.jpg"
+],
+"signM19_6c57be.png": [
+"P03_Schildern_Markt_Domplatz/texturen/schilder/signM19.png"
+],
+"fern_low_M19_8beee8.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_M19.jpg"
+],
+"fern_low_M21_209ebf.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_M21.jpg"
+],
+"fern_low_M23_eba11f.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_M23.jpg"
+],
+"fern_low_M25_ff7889.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_M25.jpg"
+],
+"fern_low_M14_2012ee.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_M14.jpg"
+],
+"fern_low_M10_099e71.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_M10.jpg"
+],
+"fern_low_M8_674662.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_M8.jpg"
+],
+"fern_low_M6_03db64.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_M6.jpg"
+],
+"fern_low_M4_24fd3a.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_M4.jpg"
+],
+"fern_low_M2_e841bb.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_M2.jpg"
+],
+"fern_low_S14_ded0ec.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_S14.jpg"
+],
+"fern_low_S12_ab6a8e.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_S12.jpg"
+],
+"fern_low_S10_118aba.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_S10.jpg"
+],
+"signS8_d2bf83.png": [
+"P03_Schildern_Markt_Domplatz/texturen/schilder/signS8.png"
+],
+"fern_low_S8_4ed4cd.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_S8.jpg"
+],
+"fern_low_S6_21efca.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_S6.jpg"
+],
+"fern_low_S4_b1d4e4.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_S4.jpg"
+],
+"signS2_af29d1.png": [
+"P03_Schildern_Markt_Domplatz/texturen/schilder/signS2.png"
+],
+"fern_low_S2_1572bb.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_S2.jpg"
+],
+"fern_low_D3_0047af.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_D3.jpg"
+],
+"fern_low_D4_377e10.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_D4.jpg"
+],
+"fern_low_D6_a77c85.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_D6.jpg"
+],
+"fern_low_D8_846aff.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_D8.jpg"
+],
+"fern_low_D10_193534.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_D10.jpg"
+],
+"fern_low_D11_100eac.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_D11.jpg"
+],
+"fern_low_D12_4bf44b.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_D12.jpg"
+],
+"fern_low_D13_58ae95.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_D13.jpg"
+],
+"fern_low_D14_cc7710.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_D14.jpg"
+],
+"fern_low_D15_6507f7.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_D15.jpg"
+],
+"fern_low_D16_698e63.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_D16.jpg"
+],
+"fern_low_D18_4a1b4d.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_D18.jpg"
+],
+"fern_low_D20_72f628.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_D20.jpg"
+],
+"fern_low_D22_e8e2c1.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_D22.jpg"
+],
+"fern_low_D26_f20aa3.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_D26.jpg"
+],
+"fern_low_D28_1803e7.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_D28.jpg"
+],
+"fern_low_DP1_8d42d4.jpg": [
+"P03_Schildern_Markt_Domplatz/texturen/fernfassaden/low_DP1.jpg"
+],
+"fern_low_KAM1_631082.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM1.jpg"
+],
+"fern_low_KAM3_8e2eb9.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM3.jpg"
+],
+"fern_low_KAM5_172cc9.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM5.jpg"
+],
+"fern_low_KAM7_b5ab50.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM7.jpg"
+],
+"fern_low_KAM8_70284e.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM8.jpg"
+],
+"fern_low_KAM9_5803ec.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM9.jpg"
+],
+"fern_low_KAM10_20af44.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM10.jpg"
+],
+"fern_low_KAM11_017cd5.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM11.jpg"
+],
+"fern_low_KAM12_363156.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM12.jpg"
+],
+"fern_low_KAM13_2601d5.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM13.jpg"
+],
+"fern_low_KAM14_62e95a.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM14.jpg"
+],
+"fern_low_KAM15_ab6b19.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM15.jpg"
+],
+"fern_low_KAM16_4b78d5.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM16.jpg"
+],
+"signKAM17_8afd0e.png": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/schilder/signKAM17.png"
+],
+"fern_low_KAM17_ea8311.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM17.jpg"
+],
+"fern_low_KAM18_e66b57.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM18.jpg"
+],
+"fern_low_KAM19_39a653.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM19.jpg"
+],
+"fern_low_KAM21_05b36f.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM21.jpg"
+],
+"fern_low_KAM23_2a814f.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM23.jpg"
+],
+"fern_low_KAM24_eb248a.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM24.jpg"
+],
+"fern_low_KAM25_122e63.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM25.jpg"
+],
+"fern_low_KAM26_2614fa.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM26.jpg"
+],
+"fern_low_KAM27_612d05.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM27.jpg"
+],
+"fern_low_KAM28_d1f5fe.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM28.jpg"
+],
+"fern_low_KAM29_a4661d.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM29.jpg"
+],
+"fern_low_KAM30_581dff.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM30.jpg"
+],
+"fern_low_KAM31_8662e5.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM31.jpg"
+],
+"fern_low_KAM32_49d692.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM32.jpg"
+],
+"fern_low_KAM33_d1097d.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM33.jpg"
+],
+"fern_low_KAM34_16f879.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM34.jpg"
+],
+"fern_low_KAM35_79c7be.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM35.jpg"
+],
+"fern_low_KAM36_0b5e69.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM36.jpg"
+],
+"fern_low_KAM37_29fd7f.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM37.jpg"
+],
+"fern_low_KAM38_25f678.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM38.jpg"
+],
+"fern_low_KAM39_f39f86.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM39.jpg"
+],
+"fern_low_KAM41_36d7da.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM41.jpg"
+],
+"fern_low_KAM43_ad6148.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM43.jpg"
+],
+"fern_low_KAM45_4374b8.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM45.jpg"
+],
+"fern_low_KAM47_70fe19.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM47.jpg"
+],
+"fern_low_KAM49_705150.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM49.jpg"
+],
+"fern_low_KAM51_85a357.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KAM51.jpg"
+],
+"fern_low_GRU1_9520ca.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_GRU1.jpg"
+],
+"fern_low_GRU2_9dee87.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_GRU2.jpg"
+],
+"fern_low_GRU3_66fcbb.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_GRU3.jpg"
+],
+"fern_low_GRU4_e6a2ad.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_GRU4.jpg"
+],
+"fern_low_GRU5_63496f.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_GRU5.jpg"
+],
+"fern_low_GRU6_4c36ab.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_GRU6.jpg"
+],
+"fern_low_GRU7_c80b9c.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_GRU7.jpg"
+],
+"fern_low_GRU8_e92197.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_GRU8.jpg"
+],
+"fern_low_GRU9_59feeb.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_GRU9.jpg"
+],
+"fern_low_GRU10_fe2eea.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_GRU10.jpg"
+],
+"fern_low_GRU11_640bdc.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_GRU11.jpg"
+],
+"fern_low_GRU12_5a0251.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_GRU12.jpg"
+],
+"fern_low_GRU13_d71959.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_GRU13.jpg"
+],
+"fern_low_GRU14_c4ca15.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_GRU14.jpg"
+],
+"fern_low_GRU15_f3fb14.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_GRU15.jpg"
+],
+"fern_low_GRU17_7a1924.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_GRU17.jpg"
+],
+"fern_low_HEI4_15e3e3.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI4.jpg"
+],
+"fern_low_HEI8_3bea84.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI8.jpg"
+],
+"fern_low_HEI10_1a50ec.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI10.jpg"
+],
+"fern_low_HEI12_082314.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI12.jpg"
+],
+"fern_low_HEI14_df6917.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI14.jpg"
+],
+"fern_low_HEI15_899119.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI15.jpg"
+],
+"fern_low_HEI16_00c82c.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI16.jpg"
+],
+"fern_low_HEI17_b30ce8.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI17.jpg"
+],
+"signHEI18_f4d9d2.png": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/schilder/signHEI18.png"
+],
+"fern_low_HEI18_3a3b0a.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI18.jpg"
+],
+"fern_low_HEI19_c130c7.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI19.jpg"
+],
+"fern_low_HEI20_88885d.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI20.jpg"
+],
+"fern_low_HEI21_40d22b.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI21.jpg"
+],
+"fern_low_HEI22_56db73.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI22.jpg"
+],
+"fern_low_HEI23_091d4e.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI23.jpg"
+],
+"fern_low_HEI24_59c11d.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI24.jpg"
+],
+"fern_low_HEI26_f2963e.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI26.jpg"
+],
+"fern_low_HEI27_61de57.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI27.jpg"
+],
+"fern_low_HEI28_7625d6.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI28.jpg"
+],
+"fern_low_HEI29_4a36b8.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI29.jpg"
+],
+"fern_low_HEI30_7ee7d7.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI30.jpg"
+],
+"fern_low_HEI31_a5a69f.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI31.jpg"
+],
+"fern_low_HEI32_54286b.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI32.jpg"
+],
+"fern_low_HEI33_393545.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI33.jpg"
+],
+"fern_low_HEI34_bd0b15.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI34.jpg"
+],
+"fern_low_HEI35_ac1c1e.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI35.jpg"
+],
+"fern_low_HEI36_f4040c.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI36.jpg"
+],
+"fern_low_HEI37_f777e1.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI37.jpg"
+],
+"fern_low_HEI38_40589d.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI38.jpg"
+],
+"fern_low_HEI39_2011a3.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI39.jpg"
+],
+"fern_low_HEI41_5da6ee.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI41.jpg"
+],
+"fern_low_KOE1_082644.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE1.jpg"
+],
+"fern_low_KOE3_f2c905.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE3.jpg"
+],
+"fern_low_KOE4_062ab5.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE4.jpg"
+],
+"fern_low_KOE5_46e7f1.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE5.jpg"
+],
+"fern_low_KOE6_b1a5f1.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE6.jpg"
+],
+"fern_low_KOE7_ae0ca9.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE7.jpg"
+],
+"fern_low_KOE8_9daba6.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE8.jpg"
+],
+"fern_low_KOE9_67ba13.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE9.jpg"
+],
+"fern_low_KOE10_8dfa38.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE10.jpg"
+],
+"fern_low_KOE11_f46bdd.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE11.jpg"
+],
+"fern_low_KOE12_dde90d.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE12.jpg"
+],
+"fern_low_KOE13_77f168.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE13.jpg"
+],
+"fern_low_KOE14_ba6c16.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE14.jpg"
+],
+"fern_low_KOE15_adfc9d.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE15.jpg"
+],
+"fern_low_KOE16_35b9b5.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE16.jpg"
+],
+"fern_low_KOE17_f7a48c.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE17.jpg"
+],
+"fern_low_KOE18_279ab6.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE18.jpg"
+],
+"fern_low_KOE19_6ec34d.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE19.jpg"
+],
+"fern_low_KOE20_d60e06.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE20.jpg"
+],
+"fern_low_KOE21_212d87.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE21.jpg"
+],
+"fern_low_KOE22_9a6e4f.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE22.jpg"
+],
+"fern_low_KOE23_1f0596.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE23.jpg"
+],
+"fern_low_KOE24_3614fb.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE24.jpg"
+],
+"fern_low_KOE25_d1e0fe.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE25.jpg"
+],
+"fern_low_KOE26_827028.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE26.jpg"
+],
+"fern_low_KOE27_6045f2.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE27.jpg"
+],
+"fern_low_KOE28_2f512f.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE28.jpg"
+],
+"fern_low_KOE29_a25328.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE29.jpg"
+],
+"fern_low_KOE30_5aec08.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE30.jpg"
+],
+"fern_low_KOE31_46f700.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE31.jpg"
+],
+"fern_low_KOE32_c03ebd.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE32.jpg"
+],
+"fern_low_KOE33_3a369c.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE33.jpg"
+],
+"fern_low_KOE34_a0b8c7.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE34.jpg"
+],
+"fern_low_KOE35_a413a0.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE35.jpg"
+],
+"fern_low_KOE36_ce4a37.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE36.jpg"
+],
+"fern_low_KOE37_39f493.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE37.jpg"
+],
+"fern_low_KOE38_be83ed.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE38.jpg"
+],
+"fern_low_KOE39_da596a.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE39.jpg"
+],
+"fern_low_KOE40_a6cbbb.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE40.jpg"
+],
+"fern_low_KOE41_03cf4f.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE41.jpg"
+],
+"fern_low_KOE42_5be1fe.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE42.jpg"
+],
+"fern_low_KOE43_614d55.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE43.jpg"
+],
+"fern_low_KOE44_36274d.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE44.jpg"
+],
+"fern_low_KOE45_c5b482.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE45.jpg"
+],
+"fern_low_KOE46_ff25de.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE46.jpg"
+],
+"fern_low_KOE47_cfc744.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE47.jpg"
+],
+"fern_low_KOE48_da53ab.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE48.jpg"
+],
+"fern_low_KOE49_ce7fc3.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE49.jpg"
+],
+"fern_low_KOE50_15f75b.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE50.jpg"
+],
+"fern_low_KOE51_d77eb9.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE51.jpg"
+],
+"fern_low_KOE52_c7e772.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE52.jpg"
+],
+"fern_low_KOE53_00af28.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE53.jpg"
+],
+"fern_low_KOE54_436653.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE54.jpg"
+],
+"fern_low_KOE55_271091.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE55.jpg"
+],
+"fern_low_KOE56_020cfd.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE56.jpg"
+],
+"fern_low_KOE57_1ef28d.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE57.jpg"
+],
+"fern_low_KOE58_a46ad0.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE58.jpg"
+],
+"fern_low_KOE59_063621.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE59.jpg"
+],
+"fern_low_KOE60_ab2d73.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE60.jpg"
+],
+"fern_low_KOE61_a0df78.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE61.jpg"
+],
+"fern_low_KOE62_29b891.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE62.jpg"
+],
+"fern_low_KOE63_af0e1d.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE63.jpg"
+],
+"fern_low_KOE64_d876a8.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE64.jpg"
+],
+"fern_low_KOE65_fc9cd6.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE65.jpg"
+],
+"fern_low_KOE66_d3bc57.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE66.jpg"
+],
+"fern_low_KOE68_f78625.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE68.jpg"
+],
+"fern_low_KOE70_b9ef37.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE70.jpg"
+],
+"fern_low_KOE72_f7f02a.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE72.jpg"
+],
+"fern_low_KOE74_7db129.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE74.jpg"
+],
+"fern_low_KOE76_f23bf8.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE76.jpg"
+],
+"fern_low_KOE78_72c2ee.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE78.jpg"
+],
+"fern_low_KOE80_e227f9.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE80.jpg"
+],
+"fern_low_KOE82_3cb5d6.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_KOE82.jpg"
+],
+"signHEI25_f4b994.png": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/schilder/signHEI25.png"
+],
+"fern_low_HEI25_54e7ef.jpg": [
+"P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/texturen/fernfassaden/low_HEI25.jpg"
+],
+"fern_low_UE1_b93282.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_UE1.jpg"
+],
+"fern_low_UE3_9cb63a.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_UE3.jpg"
+],
+"fern_low_UE5_2d81d6.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_UE5.jpg"
+],
+"fern_low_UE7_3ddeab.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_UE7.jpg"
+],
+"fern_low_UE9_822034.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_UE9.jpg"
+],
+"fern_low_UE10_503f68.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_UE10.jpg"
+],
+"fern_low_UE11_1e59b5.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_UE11.jpg"
+],
+"fern_low_UE12_6df999.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_UE12.jpg"
+],
+"fern_low_UE13_babba7.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_UE13.jpg"
+],
+"fern_low_UE14_9d5ade.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_UE14.jpg"
+],
+"fern_low_UE15_257620.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_UE15.jpg"
+],
+"fern_low_UE16_c899a3.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_UE16.jpg"
+],
+"fern_low_UE17_0e32d2.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_UE17.jpg"
+],
+"fern_low_UE18_1935a2.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_UE18.jpg"
+],
+"fern_low_UE19_29762e.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_UE19.jpg"
+],
+"fern_low_UE20_681e98.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_UE20.jpg"
+],
+"fern_low_UE21_7d26d2.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_UE21.jpg"
+],
+"fern_low_UE22_642de4.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_UE22.jpg"
+],
+"fern_low_UE23_525aec.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_UE23.jpg"
+],
+"fern_low_UE24_b53d10.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_UE24.jpg"
+],
+"fern_low_UE25_183710.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_UE25.jpg"
+],
+"fern_low_UE26_d7d63f.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_UE26.jpg"
+],
+"fern_low_UE28_316b70.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_UE28.jpg"
+],
+"fern_low_UE29_471890.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_UE29.jpg"
+],
+"fern_low_UE30_06d0fb.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_UE30.jpg"
+],
+"fern_low_DI2_d44f51.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_DI2.jpg"
+],
+"fern_low_DI4_387861.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_DI4.jpg"
+],
+"fern_low_DI6_0c9f51.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_DI6.jpg"
+],
+"fern_low_DI8_3f5057.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_DI8.jpg"
+],
+"fern_low_DI10_84ebc2.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_DI10.jpg"
+],
+"fern_low_DI12_3c2f95.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_DI12.jpg"
+],
+"fern_low_DI14_7e3597.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_DI14.jpg"
+],
+"fern_low_DI16_749fab.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_DI16.jpg"
+],
+"fern_low_DI18_87781d.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_DI18.jpg"
+],
+"fern_low_DI20_8ff35e.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_DI20.jpg"
+],
+"fern_low_DI22_b982e3.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_DI22.jpg"
+],
+"fern_low_DI24_2a97ad.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_DI24.jpg"
+],
+"fern_low_DI26_250c6f.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_DI26.jpg"
+],
+"fern_low_DI28_89dd79.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_DI28.jpg"
+],
+"fern_low_DI30_2cade8.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_DI30.jpg"
+],
+"fern_low_AB1_105c44.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_AB1.jpg"
+],
+"fern_low_AB2_6f7cce.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_AB2.jpg"
+],
+"fern_low_AB3_b3df54.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_AB3.jpg"
+],
+"fern_low_AB18_038f1a.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_AB18.jpg"
+],
+"fern_low_AB20_ca3382.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_AB20.jpg"
+],
+"fern_low_AB22_95ef17.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_AB22.jpg"
+],
+"fern_low_AB28_362097.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_AB28.jpg"
+],
+"fern_low_AB30_5d3527.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_AB30.jpg"
+],
+"fern_low_BU2_bbde60.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_BU2.jpg"
+],
+"fern_low_BU3_ebace2.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_BU3.jpg"
+],
+"fern_low_BU4_5bc038.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_BU4.jpg"
+],
+"fern_low_BU4a_7a600f.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_BU4a.jpg"
+],
+"fern_low_BU7_9_f121ff.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_BU7_9.jpg"
+],
+"fern_low_BU8_ba7617.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_BU8.jpg"
+],
+"fern_low_BU10_bac86e.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_BU10.jpg"
+],
+"fern_low_BU11_87e18b.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/fernfassaden/low_BU11.jpg"
+],
+"pflaster_diff_1k_4deb08.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/pflaster/2k/pflaster_diff_2k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/pflaster/1k/pflaster_diff_1k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/pflaster/2k/pflaster_diff_2k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/pflaster/1k/pflaster_diff_1k.jpg",
+"P07_Liboriberg_Stadtring/texturen/pflaster/2k/pflaster_diff_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/pflaster/1k/pflaster_diff_1k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/pflaster/2k/pflaster_diff_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/pflaster/1k/pflaster_diff_1k.jpg"
+],
+"pflaster_orm_1k_332d69.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/pflaster/2k/pflaster_orm_2k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/pflaster/1k/pflaster_orm_1k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/pflaster/2k/pflaster_orm_2k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/pflaster/1k/pflaster_orm_1k.jpg",
+"P07_Liboriberg_Stadtring/texturen/pflaster/2k/pflaster_orm_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/pflaster/1k/pflaster_orm_1k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/pflaster/2k/pflaster_orm_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/pflaster/1k/pflaster_orm_1k.jpg"
+],
+"pflaster_nor_gl_1k_844a45.jpg": [
+"P05b_Uekern_Busdorf_Abdinghof/texturen/pflaster/2k/pflaster_nor_gl_2k.jpg",
+"P05b_Uekern_Busdorf_Abdinghof/texturen/pflaster/1k/pflaster_nor_gl_1k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/pflaster/2k/pflaster_nor_gl_2k.jpg",
+"P06b_Paderquellen_Muehlenstrasse/texturen/pflaster/1k/pflaster_nor_gl_1k.jpg",
+"P07_Liboriberg_Stadtring/texturen/pflaster/2k/pflaster_nor_gl_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/pflaster/1k/pflaster_nor_gl_1k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/pflaster/2k/pflaster_nor_gl_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/pflaster/1k/pflaster_nor_gl_1k.jpg"
+],
+"fern_low_LB1a_cc90d3.jpg": [
+"P07_Liboriberg_Stadtring/texturen/fernfassaden/low_LB1a.jpg"
+],
+"fern_low_LB1b_9cb866.jpg": [
+"P07_Liboriberg_Stadtring/texturen/fernfassaden/low_LB1b.jpg"
+],
+"fern_low_LB1c_f8007a.jpg": [
+"P07_Liboriberg_Stadtring/texturen/fernfassaden/low_LB1c.jpg"
+],
+"fern_low_LB3_f371dd.jpg": [
+"P07_Liboriberg_Stadtring/texturen/fernfassaden/low_LB3.jpg"
+],
+"fern_low_LB5_4b0a66.jpg": [
+"P07_Liboriberg_Stadtring/texturen/fernfassaden/low_LB5.jpg"
+],
+"fern_low_LB7_6b4c7c.jpg": [
+"P07_Liboriberg_Stadtring/texturen/fernfassaden/low_LB7.jpg"
+],
+"fern_low_LB8_872860.jpg": [
+"P07_Liboriberg_Stadtring/texturen/fernfassaden/low_LB8.jpg"
+],
+"fern_low_LB10_2a0a0f.jpg": [
+"P07_Liboriberg_Stadtring/texturen/fernfassaden/low_LB10.jpg"
+],
+"fern_low_LB12_aaa155.jpg": [
+"P07_Liboriberg_Stadtring/texturen/fernfassaden/low_LB12.jpg"
+],
+"fern_low_LB13_18469c.jpg": [
+"P07_Liboriberg_Stadtring/texturen/fernfassaden/low_LB13.jpg"
+],
+"fern_low_LB15_39ef49.jpg": [
+"P07_Liboriberg_Stadtring/texturen/fernfassaden/low_LB15.jpg"
+],
+"fern_low_LB16_98b1a4.jpg": [
+"P07_Liboriberg_Stadtring/texturen/fernfassaden/low_LB16.jpg"
+],
+"fern_low_LB17_687a52.jpg": [
+"P07_Liboriberg_Stadtring/texturen/fernfassaden/low_LB17.jpg"
+],
+"fern_low_LB18_2224ca.jpg": [
+"P07_Liboriberg_Stadtring/texturen/fernfassaden/low_LB18.jpg"
+],
+"fern_low_LB19_c37e06.jpg": [
+"P07_Liboriberg_Stadtring/texturen/fernfassaden/low_LB19.jpg"
+],
+"fern_low_LB21_aaa155.jpg": [
+"P07_Liboriberg_Stadtring/texturen/fernfassaden/low_LB21.jpg"
+],
+"fern_low_LB23_530630.jpg": [
+"P07_Liboriberg_Stadtring/texturen/fernfassaden/low_LB23.jpg"
+],
+"fern_low_LB25_adf749.jpg": [
+"P07_Liboriberg_Stadtring/texturen/fernfassaden/low_LB25.jpg"
+],
+"fern_low_LB27_de6533.jpg": [
+"P07_Liboriberg_Stadtring/texturen/fernfassaden/low_LB27.jpg"
+],
+"fern_low_LB29_bf47e8.jpg": [
+"P07_Liboriberg_Stadtring/texturen/fernfassaden/low_LB29.jpg"
+],
+"fern_low_LB29a_577bf6.jpg": [
+"P07_Liboriberg_Stadtring/texturen/fernfassaden/low_LB29a.jpg"
+],
+"fern_low_LB31_7276a5.jpg": [
+"P07_Liboriberg_Stadtring/texturen/fernfassaden/low_LB31.jpg"
+],
+"fern_low_LB33_1fdf2d.jpg": [
+"P07_Liboriberg_Stadtring/texturen/fernfassaden/low_LB33.jpg"
+],
+"fern_low_LB35_b4cbb8.jpg": [
+"P07_Liboriberg_Stadtring/texturen/fernfassaden/low_LB35.jpg"
+],
+"bruchkalk_diff_1k_9b3293.jpg": [
+"P07_Liboriberg_Stadtring/texturen/bruchkalk/2k/bruchkalk_diff_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/bruchkalk/1k/bruchkalk_diff_1k.jpg"
+],
+"bruchkalk_orm_1k_5258df.jpg": [
+"P07_Liboriberg_Stadtring/texturen/bruchkalk/2k/bruchkalk_orm_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/bruchkalk/1k/bruchkalk_orm_1k.jpg"
+],
+"bruchkalk_nor_gl_1k_eb1fb7.jpg": [
+"P07_Liboriberg_Stadtring/texturen/bruchkalk/2k/bruchkalk_nor_gl_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/bruchkalk/1k/bruchkalk_nor_gl_1k.jpg"
+],
+"lehm_diff_1k_3bdd7b.jpg": [
+"P07_Liboriberg_Stadtring/texturen/lehm/2k/lehm_diff_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/lehm/1k/lehm_diff_1k.jpg"
+],
+"lehm_orm_1k_ef1866.jpg": [
+"P07_Liboriberg_Stadtring/texturen/lehm/2k/lehm_orm_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/lehm/1k/lehm_orm_1k.jpg"
+],
+"lehm_nor_gl_1k_9ecc14.jpg": [
+"P07_Liboriberg_Stadtring/texturen/lehm/2k/lehm_nor_gl_2k.jpg",
+"P07_Liboriberg_Stadtring/texturen/lehm/1k/lehm_nor_gl_1k.jpg"
+],
+"oliv_diff_1k_6723a1.jpg": [
+"P11_Strassenverkehr_PESAG_Bathe/texturen/oliv/2k/oliv_diff_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/oliv/1k/oliv_diff_1k.jpg"
+],
+"oliv_orm_1k_21c4f7.jpg": [
+"P11_Strassenverkehr_PESAG_Bathe/texturen/oliv/2k/oliv_orm_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/oliv/1k/oliv_orm_1k.jpg"
+],
+"oliv_nor_gl_1k_17e1fd.jpg": [
+"P11_Strassenverkehr_PESAG_Bathe/texturen/oliv/2k/oliv_nor_gl_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/oliv/1k/oliv_nor_gl_1k.jpg"
+],
+"signMotanol_ae5db8.png": [
+"P11_Strassenverkehr_PESAG_Bathe/texturen/schilder/signMotanol.png"
+],
+"signLeuna_be2e43.png": [
+"P11_Strassenverkehr_PESAG_Bathe/texturen/schilder/signLeuna.png"
+],
+"signBenz_408b0c.png": [
+"P11_Strassenverkehr_PESAG_Bathe/texturen/schilder/signBenz.png"
+],
+"signSaeulenmarke_e382f2.png": [
+"P11_Strassenverkehr_PESAG_Bathe/texturen/schilder/signSaeulenmarke.png"
+],
+"gummi_diff_1k_6bbf1a.jpg": [
+"P11_Strassenverkehr_PESAG_Bathe/texturen/gummi/2k/gummi_diff_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/gummi/1k/gummi_diff_1k.jpg"
+],
+"gummi_orm_1k_47f932.jpg": [
+"P11_Strassenverkehr_PESAG_Bathe/texturen/gummi/2k/gummi_orm_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/gummi/1k/gummi_orm_1k.jpg"
+],
+"gummi_nor_gl_1k_d3aeda.jpg": [
+"P11_Strassenverkehr_PESAG_Bathe/texturen/gummi/2k/gummi_nor_gl_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/gummi/1k/gummi_nor_gl_1k.jpg"
+],
+"signEcht_7f819e.png": [
+"P11_Strassenverkehr_PESAG_Bathe/texturen/schilder/signEcht.png"
+],
+"signDahl_2e7fda.png": [
+"P11_Strassenverkehr_PESAG_Bathe/texturen/schilder/signDahl.png"
+],
+"signBuslinie_3a3891.png": [
+"P11_Strassenverkehr_PESAG_Bathe/texturen/schilder/signBuslinie.png"
+],
+"karmin_diff_1k_359116.jpg": [
+"P11_Strassenverkehr_PESAG_Bathe/texturen/karmin/2k/karmin_diff_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/karmin/1k/karmin_diff_1k.jpg"
+],
+"karmin_orm_1k_ccd987.jpg": [
+"P11_Strassenverkehr_PESAG_Bathe/texturen/karmin/2k/karmin_orm_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/karmin/1k/karmin_orm_1k.jpg"
+],
+"karmin_nor_gl_1k_4956e4.jpg": [
+"P11_Strassenverkehr_PESAG_Bathe/texturen/karmin/2k/karmin_nor_gl_2k.jpg",
+"P11_Strassenverkehr_PESAG_Bathe/texturen/karmin/1k/karmin_nor_gl_1k.jpg"
+],
+"signTelefon_37329d.png": [
+"P11_Strassenverkehr_PESAG_Bathe/texturen/schilder/signTelefon.png"
+],
+"signGefahrKurve_061c25.png": [
+"P11_Strassenverkehr_PESAG_Bathe/texturen/schilder/signGefahrKurve.png"
+],
+"signGefahrKreuzung_0384aa.png": [
+"P11_Strassenverkehr_PESAG_Bathe/texturen/schilder/signGefahrKreuzung.png"
+],
+"signGefahrBahnschranke_0b3808.png": [
+"P11_Strassenverkehr_PESAG_Bathe/texturen/schilder/signGefahrBahnschranke.png"
+]
+},
+"modelle": {
+"P01/modelle_B005_LOD0.glb": "P01_Bahnhofstrasse/modelle/B005_LOD0.glb",
+"P01/modelle_B005_LOD1.glb": "P01_Bahnhofstrasse/modelle/B005_LOD1.glb",
+"P01/modelle_B005_LOD2.glb": "P01_Bahnhofstrasse/modelle/B005_LOD2.glb",
+"P01/modelle_B006_LOD0.glb": "P01_Bahnhofstrasse/modelle/B006_LOD0.glb",
+"P01/modelle_B006_LOD1.glb": "P01_Bahnhofstrasse/modelle/B006_LOD1.glb",
+"P01/modelle_B006_LOD2.glb": "P01_Bahnhofstrasse/modelle/B006_LOD2.glb",
+"P01/modelle_B007_LOD0.glb": "P01_Bahnhofstrasse/modelle/B007_LOD0.glb",
+"P01/modelle_B007_LOD1.glb": "P01_Bahnhofstrasse/modelle/B007_LOD1.glb",
+"P01/modelle_B007_LOD2.glb": "P01_Bahnhofstrasse/modelle/B007_LOD2.glb",
+"P01/modelle_B008_LOD0.glb": "P01_Bahnhofstrasse/modelle/B008_LOD0.glb",
+"P01/modelle_B008_LOD1.glb": "P01_Bahnhofstrasse/modelle/B008_LOD1.glb",
+"P01/modelle_B008_LOD2.glb": "P01_Bahnhofstrasse/modelle/B008_LOD2.glb",
+"P01/modelle_B009_LOD0.glb": "P01_Bahnhofstrasse/modelle/B009_LOD0.glb",
+"P01/modelle_B009_LOD1.glb": "P01_Bahnhofstrasse/modelle/B009_LOD1.glb",
+"P01/modelle_B009_LOD2.glb": "P01_Bahnhofstrasse/modelle/B009_LOD2.glb",
+"P01/modelle_B010_LOD0.glb": "P01_Bahnhofstrasse/modelle/B010_LOD0.glb",
+"P01/modelle_B010_LOD1.glb": "P01_Bahnhofstrasse/modelle/B010_LOD1.glb",
+"P01/modelle_B010_LOD2.glb": "P01_Bahnhofstrasse/modelle/B010_LOD2.glb",
+"P01/modelle_B011_LOD0.glb": "P01_Bahnhofstrasse/modelle/B011_LOD0.glb",
+"P01/modelle_B011_LOD1.glb": "P01_Bahnhofstrasse/modelle/B011_LOD1.glb",
+"P01/modelle_B011_LOD2.glb": "P01_Bahnhofstrasse/modelle/B011_LOD2.glb",
+"P01/modelle_B012_LOD0.glb": "P01_Bahnhofstrasse/modelle/B012_LOD0.glb",
+"P01/modelle_B012_LOD1.glb": "P01_Bahnhofstrasse/modelle/B012_LOD1.glb",
+"P01/modelle_B012_LOD2.glb": "P01_Bahnhofstrasse/modelle/B012_LOD2.glb",
+"P01/modelle_B013_LOD0.glb": "P01_Bahnhofstrasse/modelle/B013_LOD0.glb",
+"P01/modelle_B013_LOD1.glb": "P01_Bahnhofstrasse/modelle/B013_LOD1.glb",
+"P01/modelle_B013_LOD2.glb": "P01_Bahnhofstrasse/modelle/B013_LOD2.glb",
+"P01/modelle_B014_LOD0.glb": "P01_Bahnhofstrasse/modelle/B014_LOD0.glb",
+"P01/modelle_B014_LOD1.glb": "P01_Bahnhofstrasse/modelle/B014_LOD1.glb",
+"P01/modelle_B014_LOD2.glb": "P01_Bahnhofstrasse/modelle/B014_LOD2.glb",
+"P01/modelle_B015_LOD0.glb": "P01_Bahnhofstrasse/modelle/B015_LOD0.glb",
+"P01/modelle_B015_LOD1.glb": "P01_Bahnhofstrasse/modelle/B015_LOD1.glb",
+"P01/modelle_B015_LOD2.glb": "P01_Bahnhofstrasse/modelle/B015_LOD2.glb",
+"P01/modelle_B016_LOD0.glb": "P01_Bahnhofstrasse/modelle/B016_LOD0.glb",
+"P01/modelle_B016_LOD1.glb": "P01_Bahnhofstrasse/modelle/B016_LOD1.glb",
+"P01/modelle_B016_LOD2.glb": "P01_Bahnhofstrasse/modelle/B016_LOD2.glb",
+"P01/modelle_B017_LOD0.glb": "P01_Bahnhofstrasse/modelle/B017_LOD0.glb",
+"P01/modelle_B017_LOD1.glb": "P01_Bahnhofstrasse/modelle/B017_LOD1.glb",
+"P01/modelle_B017_LOD2.glb": "P01_Bahnhofstrasse/modelle/B017_LOD2.glb",
+"P01/modelle_B018_LOD0.glb": "P01_Bahnhofstrasse/modelle/B018_LOD0.glb",
+"P01/modelle_B018_LOD1.glb": "P01_Bahnhofstrasse/modelle/B018_LOD1.glb",
+"P01/modelle_B018_LOD2.glb": "P01_Bahnhofstrasse/modelle/B018_LOD2.glb",
+"P01/modelle_B019_LOD0.glb": "P01_Bahnhofstrasse/modelle/B019_LOD0.glb",
+"P01/modelle_B019_LOD1.glb": "P01_Bahnhofstrasse/modelle/B019_LOD1.glb",
+"P01/modelle_B019_LOD2.glb": "P01_Bahnhofstrasse/modelle/B019_LOD2.glb",
+"P01/modelle_B021_LOD0.glb": "P01_Bahnhofstrasse/modelle/B021_LOD0.glb",
+"P01/modelle_B021_LOD1.glb": "P01_Bahnhofstrasse/modelle/B021_LOD1.glb",
+"P01/modelle_B021_LOD2.glb": "P01_Bahnhofstrasse/modelle/B021_LOD2.glb",
+"P01/modelle_B023_LOD0.glb": "P01_Bahnhofstrasse/modelle/B023_LOD0.glb",
+"P01/modelle_B023_LOD1.glb": "P01_Bahnhofstrasse/modelle/B023_LOD1.glb",
+"P01/modelle_B023_LOD2.glb": "P01_Bahnhofstrasse/modelle/B023_LOD2.glb",
+"P01/modelle_B025_LOD0.glb": "P01_Bahnhofstrasse/modelle/B025_LOD0.glb",
+"P01/modelle_B025_LOD1.glb": "P01_Bahnhofstrasse/modelle/B025_LOD1.glb",
+"P01/modelle_B025_LOD2.glb": "P01_Bahnhofstrasse/modelle/B025_LOD2.glb",
+"P01/modelle_B026_LOD0.glb": "P01_Bahnhofstrasse/modelle/B026_LOD0.glb",
+"P01/modelle_B026_LOD1.glb": "P01_Bahnhofstrasse/modelle/B026_LOD1.glb",
+"P01/modelle_B026_LOD2.glb": "P01_Bahnhofstrasse/modelle/B026_LOD2.glb",
+"P01/modelle_B027_LOD0.glb": "P01_Bahnhofstrasse/modelle/B027_LOD0.glb",
+"P01/modelle_B027_LOD1.glb": "P01_Bahnhofstrasse/modelle/B027_LOD1.glb",
+"P01/modelle_B027_LOD2.glb": "P01_Bahnhofstrasse/modelle/B027_LOD2.glb",
+"P01/modelle_B028_LOD0.glb": "P01_Bahnhofstrasse/modelle/B028_LOD0.glb",
+"P01/modelle_B028_LOD1.glb": "P01_Bahnhofstrasse/modelle/B028_LOD1.glb",
+"P01/modelle_B028_LOD2.glb": "P01_Bahnhofstrasse/modelle/B028_LOD2.glb",
+"P01/modelle_B032_LOD0.glb": "P01_Bahnhofstrasse/modelle/B032_LOD0.glb",
+"P01/modelle_B032_LOD1.glb": "P01_Bahnhofstrasse/modelle/B032_LOD1.glb",
+"P01/modelle_B032_LOD2.glb": "P01_Bahnhofstrasse/modelle/B032_LOD2.glb",
+"P01/modelle_B03a_LOD0.glb": "P01_Bahnhofstrasse/modelle/B03a_LOD0.glb",
+"P01/modelle_B03a_LOD1.glb": "P01_Bahnhofstrasse/modelle/B03a_LOD1.glb",
+"P01/modelle_B03a_LOD2.glb": "P01_Bahnhofstrasse/modelle/B03a_LOD2.glb",
+"P01/modelle_B11a_LOD0.glb": "P01_Bahnhofstrasse/modelle/B11a_LOD0.glb",
+"P01/modelle_B11a_LOD1.glb": "P01_Bahnhofstrasse/modelle/B11a_LOD1.glb",
+"P01/modelle_B11a_LOD2.glb": "P01_Bahnhofstrasse/modelle/B11a_LOD2.glb",
+"P01/requisiten_baum.glb": "P01_Bahnhofstrasse/requisiten/baum.glb",
+"P01/requisiten_karre.glb": "P01_Bahnhofstrasse/requisiten/karre.glb",
+"P01/requisiten_kisten.glb": "P01_Bahnhofstrasse/requisiten/kisten.glb",
+"P01/requisiten_leuchte.glb": "P01_Bahnhofstrasse/requisiten/leuchte.glb",
+"P01/requisiten_mast.glb": "P01_Bahnhofstrasse/requisiten/mast.glb",
+"P01/requisiten_schuppen.glb": "P01_Bahnhofstrasse/requisiten/schuppen.glb",
+"P01/requisiten_zaun.glb": "P01_Bahnhofstrasse/requisiten/zaun.glb",
+"P03/modelle_S1_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/S1_LOD0.glb",
+"P03/modelle_S1_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/S1_LOD1.glb",
+"P03/modelle_S1_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/S1_LOD2.glb",
+"P03/modelle_S3_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/S3_LOD0.glb",
+"P03/modelle_S3_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/S3_LOD1.glb",
+"P03/modelle_S3_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/S3_LOD2.glb",
+"P03/modelle_S5_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/S5_LOD0.glb",
+"P03/modelle_S5_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/S5_LOD1.glb",
+"P03/modelle_S5_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/S5_LOD2.glb",
+"P03/modelle_S7_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/S7_LOD0.glb",
+"P03/modelle_S7_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/S7_LOD1.glb",
+"P03/modelle_S7_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/S7_LOD2.glb",
+"P03/modelle_S9_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/S9_LOD0.glb",
+"P03/modelle_S9_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/S9_LOD1.glb",
+"P03/modelle_S9_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/S9_LOD2.glb",
+"P03/modelle_S11_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/S11_LOD0.glb",
+"P03/modelle_S11_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/S11_LOD1.glb",
+"P03/modelle_S11_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/S11_LOD2.glb",
+"P03/modelle_S13_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/S13_LOD0.glb",
+"P03/modelle_S13_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/S13_LOD1.glb",
+"P03/modelle_S13_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/S13_LOD2.glb",
+"P03/modelle_S15_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/S15_LOD0.glb",
+"P03/modelle_S15_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/S15_LOD1.glb",
+"P03/modelle_S15_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/S15_LOD2.glb",
+"P03/modelle_S17_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/S17_LOD0.glb",
+"P03/modelle_S17_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/S17_LOD1.glb",
+"P03/modelle_S17_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/S17_LOD2.glb",
+"P03/modelle_S19_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/S19_LOD0.glb",
+"P03/modelle_S19_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/S19_LOD1.glb",
+"P03/modelle_S19_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/S19_LOD2.glb",
+"P03/modelle_S21_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/S21_LOD0.glb",
+"P03/modelle_S21_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/S21_LOD1.glb",
+"P03/modelle_S21_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/S21_LOD2.glb",
+"P03/modelle_M3_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/M3_LOD0.glb",
+"P03/modelle_M3_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/M3_LOD1.glb",
+"P03/modelle_M3_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/M3_LOD2.glb",
+"P03/modelle_M5_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/M5_LOD0.glb",
+"P03/modelle_M5_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/M5_LOD1.glb",
+"P03/modelle_M5_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/M5_LOD2.glb",
+"P03/modelle_M7_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/M7_LOD0.glb",
+"P03/modelle_M7_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/M7_LOD1.glb",
+"P03/modelle_M7_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/M7_LOD2.glb",
+"P03/modelle_M9_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/M9_LOD0.glb",
+"P03/modelle_M9_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/M9_LOD1.glb",
+"P03/modelle_M9_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/M9_LOD2.glb",
+"P03/modelle_M11_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/M11_LOD0.glb",
+"P03/modelle_M11_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/M11_LOD1.glb",
+"P03/modelle_M11_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/M11_LOD2.glb",
+"P03/modelle_M13_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/M13_LOD0.glb",
+"P03/modelle_M13_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/M13_LOD1.glb",
+"P03/modelle_M13_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/M13_LOD2.glb",
+"P03/modelle_M15_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/M15_LOD0.glb",
+"P03/modelle_M15_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/M15_LOD1.glb",
+"P03/modelle_M15_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/M15_LOD2.glb",
+"P03/modelle_M17_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/M17_LOD0.glb",
+"P03/modelle_M17_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/M17_LOD1.glb",
+"P03/modelle_M17_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/M17_LOD2.glb",
+"P03/modelle_M19_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/M19_LOD0.glb",
+"P03/modelle_M19_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/M19_LOD1.glb",
+"P03/modelle_M19_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/M19_LOD2.glb",
+"P03/modelle_M21_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/M21_LOD0.glb",
+"P03/modelle_M21_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/M21_LOD1.glb",
+"P03/modelle_M21_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/M21_LOD2.glb",
+"P03/modelle_M23_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/M23_LOD0.glb",
+"P03/modelle_M23_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/M23_LOD1.glb",
+"P03/modelle_M23_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/M23_LOD2.glb",
+"P03/modelle_M25_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/M25_LOD0.glb",
+"P03/modelle_M25_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/M25_LOD1.glb",
+"P03/modelle_M25_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/M25_LOD2.glb",
+"P03/modelle_M14_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/M14_LOD0.glb",
+"P03/modelle_M14_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/M14_LOD1.glb",
+"P03/modelle_M14_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/M14_LOD2.glb",
+"P03/modelle_M10_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/M10_LOD0.glb",
+"P03/modelle_M10_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/M10_LOD1.glb",
+"P03/modelle_M10_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/M10_LOD2.glb",
+"P03/modelle_M8_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/M8_LOD0.glb",
+"P03/modelle_M8_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/M8_LOD1.glb",
+"P03/modelle_M8_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/M8_LOD2.glb",
+"P03/modelle_M6_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/M6_LOD0.glb",
+"P03/modelle_M6_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/M6_LOD1.glb",
+"P03/modelle_M6_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/M6_LOD2.glb",
+"P03/modelle_M4_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/M4_LOD0.glb",
+"P03/modelle_M4_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/M4_LOD1.glb",
+"P03/modelle_M4_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/M4_LOD2.glb",
+"P03/modelle_M2_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/M2_LOD0.glb",
+"P03/modelle_M2_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/M2_LOD1.glb",
+"P03/modelle_M2_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/M2_LOD2.glb",
+"P03/modelle_S14_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/S14_LOD0.glb",
+"P03/modelle_S14_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/S14_LOD1.glb",
+"P03/modelle_S14_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/S14_LOD2.glb",
+"P03/modelle_S12_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/S12_LOD0.glb",
+"P03/modelle_S12_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/S12_LOD1.glb",
+"P03/modelle_S12_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/S12_LOD2.glb",
+"P03/modelle_S10_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/S10_LOD0.glb",
+"P03/modelle_S10_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/S10_LOD1.glb",
+"P03/modelle_S10_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/S10_LOD2.glb",
+"P03/modelle_S8_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/S8_LOD0.glb",
+"P03/modelle_S8_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/S8_LOD1.glb",
+"P03/modelle_S8_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/S8_LOD2.glb",
+"P03/modelle_S6_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/S6_LOD0.glb",
+"P03/modelle_S6_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/S6_LOD1.glb",
+"P03/modelle_S6_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/S6_LOD2.glb",
+"P03/modelle_S4_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/S4_LOD0.glb",
+"P03/modelle_S4_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/S4_LOD1.glb",
+"P03/modelle_S4_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/S4_LOD2.glb",
+"P03/modelle_S2_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/S2_LOD0.glb",
+"P03/modelle_S2_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/S2_LOD1.glb",
+"P03/modelle_S2_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/S2_LOD2.glb",
+"P03/modelle_D3_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/D3_LOD0.glb",
+"P03/modelle_D3_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/D3_LOD1.glb",
+"P03/modelle_D3_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/D3_LOD2.glb",
+"P03/modelle_D4_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/D4_LOD0.glb",
+"P03/modelle_D4_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/D4_LOD1.glb",
+"P03/modelle_D4_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/D4_LOD2.glb",
+"P03/modelle_D6_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/D6_LOD0.glb",
+"P03/modelle_D6_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/D6_LOD1.glb",
+"P03/modelle_D6_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/D6_LOD2.glb",
+"P03/modelle_D8_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/D8_LOD0.glb",
+"P03/modelle_D8_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/D8_LOD1.glb",
+"P03/modelle_D8_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/D8_LOD2.glb",
+"P03/modelle_D10_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/D10_LOD0.glb",
+"P03/modelle_D10_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/D10_LOD1.glb",
+"P03/modelle_D10_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/D10_LOD2.glb",
+"P03/modelle_D11_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/D11_LOD0.glb",
+"P03/modelle_D11_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/D11_LOD1.glb",
+"P03/modelle_D11_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/D11_LOD2.glb",
+"P03/modelle_D12_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/D12_LOD0.glb",
+"P03/modelle_D12_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/D12_LOD1.glb",
+"P03/modelle_D12_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/D12_LOD2.glb",
+"P03/modelle_D13_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/D13_LOD0.glb",
+"P03/modelle_D13_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/D13_LOD1.glb",
+"P03/modelle_D13_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/D13_LOD2.glb",
+"P03/modelle_D14_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/D14_LOD0.glb",
+"P03/modelle_D14_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/D14_LOD1.glb",
+"P03/modelle_D14_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/D14_LOD2.glb",
+"P03/modelle_D15_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/D15_LOD0.glb",
+"P03/modelle_D15_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/D15_LOD1.glb",
+"P03/modelle_D15_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/D15_LOD2.glb",
+"P03/modelle_D16_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/D16_LOD0.glb",
+"P03/modelle_D16_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/D16_LOD1.glb",
+"P03/modelle_D16_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/D16_LOD2.glb",
+"P03/modelle_D18_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/D18_LOD0.glb",
+"P03/modelle_D18_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/D18_LOD1.glb",
+"P03/modelle_D18_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/D18_LOD2.glb",
+"P03/modelle_D20_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/D20_LOD0.glb",
+"P03/modelle_D20_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/D20_LOD1.glb",
+"P03/modelle_D20_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/D20_LOD2.glb",
+"P03/modelle_D22_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/D22_LOD0.glb",
+"P03/modelle_D22_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/D22_LOD1.glb",
+"P03/modelle_D22_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/D22_LOD2.glb",
+"P03/modelle_D26_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/D26_LOD0.glb",
+"P03/modelle_D26_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/D26_LOD1.glb",
+"P03/modelle_D26_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/D26_LOD2.glb",
+"P03/modelle_D28_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/D28_LOD0.glb",
+"P03/modelle_D28_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/D28_LOD1.glb",
+"P03/modelle_D28_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/D28_LOD2.glb",
+"P03/modelle_DP1_LOD0.glb": "P03_Schildern_Markt_Domplatz/modelle/DP1_LOD0.glb",
+"P03/modelle_DP1_LOD1.glb": "P03_Schildern_Markt_Domplatz/modelle/DP1_LOD1.glb",
+"P03/modelle_DP1_LOD2.glb": "P03_Schildern_Markt_Domplatz/modelle/DP1_LOD2.glb",
+"P03/requisiten_Neptunkump_LOD0.glb": "P03_Schildern_Markt_Domplatz/requisiten/Neptunkump_LOD0.glb",
+"P03/requisiten_Neptunkump_LOD1.glb": "P03_Schildern_Markt_Domplatz/requisiten/Neptunkump_LOD1.glb",
+"P03/requisiten_Neptunkump_LOD2.glb": "P03_Schildern_Markt_Domplatz/requisiten/Neptunkump_LOD2.glb",
+"P03/requisiten_Marktstand_LOD0.glb": "P03_Schildern_Markt_Domplatz/requisiten/Marktstand_LOD0.glb",
+"P03/requisiten_Marktstand_LOD1.glb": "P03_Schildern_Markt_Domplatz/requisiten/Marktstand_LOD1.glb",
+"P03/requisiten_Marktstand_LOD2.glb": "P03_Schildern_Markt_Domplatz/requisiten/Marktstand_LOD2.glb",
+"P03/requisiten_Tuchstand_LOD0.glb": "P03_Schildern_Markt_Domplatz/requisiten/Tuchstand_LOD0.glb",
+"P03/requisiten_Tuchstand_LOD1.glb": "P03_Schildern_Markt_Domplatz/requisiten/Tuchstand_LOD1.glb",
+"P03/requisiten_Tuchstand_LOD2.glb": "P03_Schildern_Markt_Domplatz/requisiten/Tuchstand_LOD2.glb",
+"P03/requisiten_Henkelkorb_LOD0.glb": "P03_Schildern_Markt_Domplatz/requisiten/Henkelkorb_LOD0.glb",
+"P03/requisiten_Henkelkorb_LOD1.glb": "P03_Schildern_Markt_Domplatz/requisiten/Henkelkorb_LOD1.glb",
+"P03/requisiten_Henkelkorb_LOD2.glb": "P03_Schildern_Markt_Domplatz/requisiten/Henkelkorb_LOD2.glb",
+"P03a/modelle_M16_LOD0.glb": "P03a_Marienplatz16_Vorgaengerhaus/modelle/M16_LOD0.glb",
+"P03a/modelle_M16_LOD1.glb": "P03a_Marienplatz16_Vorgaengerhaus/modelle/M16_LOD1.glb",
+"P03a/modelle_M16_LOD2.glb": "P03a_Marienplatz16_Vorgaengerhaus/modelle/M16_LOD2.glb",
+"P04/modelle_KAM1_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM1_LOD0.glb",
+"P04/modelle_KAM1_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM1_LOD1.glb",
+"P04/modelle_KAM1_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM1_LOD2.glb",
+"P04/modelle_KAM3_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM3_LOD0.glb",
+"P04/modelle_KAM3_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM3_LOD1.glb",
+"P04/modelle_KAM3_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM3_LOD2.glb",
+"P04/modelle_KAM5_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM5_LOD0.glb",
+"P04/modelle_KAM5_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM5_LOD1.glb",
+"P04/modelle_KAM5_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM5_LOD2.glb",
+"P04/modelle_KAM7_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM7_LOD0.glb",
+"P04/modelle_KAM7_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM7_LOD1.glb",
+"P04/modelle_KAM7_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM7_LOD2.glb",
+"P04/modelle_KAM8_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM8_LOD0.glb",
+"P04/modelle_KAM8_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM8_LOD1.glb",
+"P04/modelle_KAM8_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM8_LOD2.glb",
+"P04/modelle_KAM9_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM9_LOD0.glb",
+"P04/modelle_KAM9_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM9_LOD1.glb",
+"P04/modelle_KAM9_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM9_LOD2.glb",
+"P04/modelle_KAM10_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM10_LOD0.glb",
+"P04/modelle_KAM10_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM10_LOD1.glb",
+"P04/modelle_KAM10_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM10_LOD2.glb",
+"P04/modelle_KAM11_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM11_LOD0.glb",
+"P04/modelle_KAM11_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM11_LOD1.glb",
+"P04/modelle_KAM11_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM11_LOD2.glb",
+"P04/modelle_KAM12_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM12_LOD0.glb",
+"P04/modelle_KAM12_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM12_LOD1.glb",
+"P04/modelle_KAM12_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM12_LOD2.glb",
+"P04/modelle_KAM13_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM13_LOD0.glb",
+"P04/modelle_KAM13_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM13_LOD1.glb",
+"P04/modelle_KAM13_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM13_LOD2.glb",
+"P04/modelle_KAM14_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM14_LOD0.glb",
+"P04/modelle_KAM14_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM14_LOD1.glb",
+"P04/modelle_KAM14_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM14_LOD2.glb",
+"P04/modelle_KAM15_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM15_LOD0.glb",
+"P04/modelle_KAM15_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM15_LOD1.glb",
+"P04/modelle_KAM15_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM15_LOD2.glb",
+"P04/modelle_KAM16_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM16_LOD0.glb",
+"P04/modelle_KAM16_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM16_LOD1.glb",
+"P04/modelle_KAM16_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM16_LOD2.glb",
+"P04/modelle_KAM17_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM17_LOD0.glb",
+"P04/modelle_KAM17_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM17_LOD1.glb",
+"P04/modelle_KAM17_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM17_LOD2.glb",
+"P04/modelle_KAM18_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM18_LOD0.glb",
+"P04/modelle_KAM18_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM18_LOD1.glb",
+"P04/modelle_KAM18_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM18_LOD2.glb",
+"P04/modelle_KAM19_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM19_LOD0.glb",
+"P04/modelle_KAM19_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM19_LOD1.glb",
+"P04/modelle_KAM19_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM19_LOD2.glb",
+"P04/modelle_KAM21_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM21_LOD0.glb",
+"P04/modelle_KAM21_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM21_LOD1.glb",
+"P04/modelle_KAM21_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM21_LOD2.glb",
+"P04/modelle_KAM23_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM23_LOD0.glb",
+"P04/modelle_KAM23_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM23_LOD1.glb",
+"P04/modelle_KAM23_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM23_LOD2.glb",
+"P04/modelle_KAM24_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM24_LOD0.glb",
+"P04/modelle_KAM24_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM24_LOD1.glb",
+"P04/modelle_KAM24_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM24_LOD2.glb",
+"P04/modelle_KAM25_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM25_LOD0.glb",
+"P04/modelle_KAM25_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM25_LOD1.glb",
+"P04/modelle_KAM25_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM25_LOD2.glb",
+"P04/modelle_KAM26_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM26_LOD0.glb",
+"P04/modelle_KAM26_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM26_LOD1.glb",
+"P04/modelle_KAM26_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM26_LOD2.glb",
+"P04/modelle_KAM27_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM27_LOD0.glb",
+"P04/modelle_KAM27_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM27_LOD1.glb",
+"P04/modelle_KAM27_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM27_LOD2.glb",
+"P04/modelle_KAM28_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM28_LOD0.glb",
+"P04/modelle_KAM28_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM28_LOD1.glb",
+"P04/modelle_KAM28_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM28_LOD2.glb",
+"P04/modelle_KAM29_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM29_LOD0.glb",
+"P04/modelle_KAM29_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM29_LOD1.glb",
+"P04/modelle_KAM29_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM29_LOD2.glb",
+"P04/modelle_KAM30_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM30_LOD0.glb",
+"P04/modelle_KAM30_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM30_LOD1.glb",
+"P04/modelle_KAM30_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM30_LOD2.glb",
+"P04/modelle_KAM31_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM31_LOD0.glb",
+"P04/modelle_KAM31_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM31_LOD1.glb",
+"P04/modelle_KAM31_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM31_LOD2.glb",
+"P04/modelle_KAM32_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM32_LOD0.glb",
+"P04/modelle_KAM32_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM32_LOD1.glb",
+"P04/modelle_KAM32_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM32_LOD2.glb",
+"P04/modelle_KAM33_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM33_LOD0.glb",
+"P04/modelle_KAM33_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM33_LOD1.glb",
+"P04/modelle_KAM33_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM33_LOD2.glb",
+"P04/modelle_KAM34_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM34_LOD0.glb",
+"P04/modelle_KAM34_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM34_LOD1.glb",
+"P04/modelle_KAM34_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM34_LOD2.glb",
+"P04/modelle_KAM35_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM35_LOD0.glb",
+"P04/modelle_KAM35_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM35_LOD1.glb",
+"P04/modelle_KAM35_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM35_LOD2.glb",
+"P04/modelle_KAM36_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM36_LOD0.glb",
+"P04/modelle_KAM36_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM36_LOD1.glb",
+"P04/modelle_KAM36_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM36_LOD2.glb",
+"P04/modelle_KAM37_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM37_LOD0.glb",
+"P04/modelle_KAM37_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM37_LOD1.glb",
+"P04/modelle_KAM37_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM37_LOD2.glb",
+"P04/modelle_KAM38_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM38_LOD0.glb",
+"P04/modelle_KAM38_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM38_LOD1.glb",
+"P04/modelle_KAM38_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM38_LOD2.glb",
+"P04/modelle_KAM39_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM39_LOD0.glb",
+"P04/modelle_KAM39_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM39_LOD1.glb",
+"P04/modelle_KAM39_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM39_LOD2.glb",
+"P04/modelle_KAM41_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM41_LOD0.glb",
+"P04/modelle_KAM41_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM41_LOD1.glb",
+"P04/modelle_KAM41_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM41_LOD2.glb",
+"P04/modelle_KAM43_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM43_LOD0.glb",
+"P04/modelle_KAM43_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM43_LOD1.glb",
+"P04/modelle_KAM43_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM43_LOD2.glb",
+"P04/modelle_KAM45_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM45_LOD0.glb",
+"P04/modelle_KAM45_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM45_LOD1.glb",
+"P04/modelle_KAM45_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM45_LOD2.glb",
+"P04/modelle_KAM47_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM47_LOD0.glb",
+"P04/modelle_KAM47_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM47_LOD1.glb",
+"P04/modelle_KAM47_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM47_LOD2.glb",
+"P04/modelle_KAM49_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM49_LOD0.glb",
+"P04/modelle_KAM49_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM49_LOD1.glb",
+"P04/modelle_KAM49_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM49_LOD2.glb",
+"P04/modelle_KAM51_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM51_LOD0.glb",
+"P04/modelle_KAM51_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM51_LOD1.glb",
+"P04/modelle_KAM51_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KAM51_LOD2.glb",
+"P04/modelle_GRU1_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU1_LOD0.glb",
+"P04/modelle_GRU1_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU1_LOD1.glb",
+"P04/modelle_GRU1_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU1_LOD2.glb",
+"P04/modelle_GRU2_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU2_LOD0.glb",
+"P04/modelle_GRU2_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU2_LOD1.glb",
+"P04/modelle_GRU2_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU2_LOD2.glb",
+"P04/modelle_GRU3_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU3_LOD0.glb",
+"P04/modelle_GRU3_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU3_LOD1.glb",
+"P04/modelle_GRU3_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU3_LOD2.glb",
+"P04/modelle_GRU4_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU4_LOD0.glb",
+"P04/modelle_GRU4_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU4_LOD1.glb",
+"P04/modelle_GRU4_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU4_LOD2.glb",
+"P04/modelle_GRU5_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU5_LOD0.glb",
+"P04/modelle_GRU5_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU5_LOD1.glb",
+"P04/modelle_GRU5_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU5_LOD2.glb",
+"P04/modelle_GRU6_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU6_LOD0.glb",
+"P04/modelle_GRU6_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU6_LOD1.glb",
+"P04/modelle_GRU6_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU6_LOD2.glb",
+"P04/modelle_GRU7_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU7_LOD0.glb",
+"P04/modelle_GRU7_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU7_LOD1.glb",
+"P04/modelle_GRU7_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU7_LOD2.glb",
+"P04/modelle_GRU8_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU8_LOD0.glb",
+"P04/modelle_GRU8_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU8_LOD1.glb",
+"P04/modelle_GRU8_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU8_LOD2.glb",
+"P04/modelle_GRU9_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU9_LOD0.glb",
+"P04/modelle_GRU9_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU9_LOD1.glb",
+"P04/modelle_GRU9_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU9_LOD2.glb",
+"P04/modelle_GRU10_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU10_LOD0.glb",
+"P04/modelle_GRU10_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU10_LOD1.glb",
+"P04/modelle_GRU10_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU10_LOD2.glb",
+"P04/modelle_GRU11_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU11_LOD0.glb",
+"P04/modelle_GRU11_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU11_LOD1.glb",
+"P04/modelle_GRU11_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU11_LOD2.glb",
+"P04/modelle_GRU12_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU12_LOD0.glb",
+"P04/modelle_GRU12_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU12_LOD1.glb",
+"P04/modelle_GRU12_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU12_LOD2.glb",
+"P04/modelle_GRU13_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU13_LOD0.glb",
+"P04/modelle_GRU13_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU13_LOD1.glb",
+"P04/modelle_GRU13_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU13_LOD2.glb",
+"P04/modelle_GRU14_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU14_LOD0.glb",
+"P04/modelle_GRU14_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU14_LOD1.glb",
+"P04/modelle_GRU14_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU14_LOD2.glb",
+"P04/modelle_GRU15_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU15_LOD0.glb",
+"P04/modelle_GRU15_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU15_LOD1.glb",
+"P04/modelle_GRU15_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU15_LOD2.glb",
+"P04/modelle_GRU17_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU17_LOD0.glb",
+"P04/modelle_GRU17_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU17_LOD1.glb",
+"P04/modelle_GRU17_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/GRU17_LOD2.glb",
+"P04/modelle_HEI2_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI2_LOD0.glb",
+"P04/modelle_HEI2_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI2_LOD1.glb",
+"P04/modelle_HEI2_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI2_LOD2.glb",
+"P04/modelle_HEI4_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI4_LOD0.glb",
+"P04/modelle_HEI4_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI4_LOD1.glb",
+"P04/modelle_HEI4_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI4_LOD2.glb",
+"P04/modelle_HEI8_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI8_LOD0.glb",
+"P04/modelle_HEI8_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI8_LOD1.glb",
+"P04/modelle_HEI8_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI8_LOD2.glb",
+"P04/modelle_HEI10_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI10_LOD0.glb",
+"P04/modelle_HEI10_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI10_LOD1.glb",
+"P04/modelle_HEI10_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI10_LOD2.glb",
+"P04/modelle_HEI12_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI12_LOD0.glb",
+"P04/modelle_HEI12_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI12_LOD1.glb",
+"P04/modelle_HEI12_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI12_LOD2.glb",
+"P04/modelle_HEI14_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI14_LOD0.glb",
+"P04/modelle_HEI14_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI14_LOD1.glb",
+"P04/modelle_HEI14_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI14_LOD2.glb",
+"P04/modelle_HEI15_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI15_LOD0.glb",
+"P04/modelle_HEI15_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI15_LOD1.glb",
+"P04/modelle_HEI15_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI15_LOD2.glb",
+"P04/modelle_HEI16_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI16_LOD0.glb",
+"P04/modelle_HEI16_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI16_LOD1.glb",
+"P04/modelle_HEI16_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI16_LOD2.glb",
+"P04/modelle_HEI17_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI17_LOD0.glb",
+"P04/modelle_HEI17_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI17_LOD1.glb",
+"P04/modelle_HEI17_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI17_LOD2.glb",
+"P04/modelle_HEI18_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI18_LOD0.glb",
+"P04/modelle_HEI18_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI18_LOD1.glb",
+"P04/modelle_HEI18_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI18_LOD2.glb",
+"P04/modelle_HEI19_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI19_LOD0.glb",
+"P04/modelle_HEI19_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI19_LOD1.glb",
+"P04/modelle_HEI19_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI19_LOD2.glb",
+"P04/modelle_HEI20_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI20_LOD0.glb",
+"P04/modelle_HEI20_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI20_LOD1.glb",
+"P04/modelle_HEI20_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI20_LOD2.glb",
+"P04/modelle_HEI21_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI21_LOD0.glb",
+"P04/modelle_HEI21_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI21_LOD1.glb",
+"P04/modelle_HEI21_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI21_LOD2.glb",
+"P04/modelle_HEI22_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI22_LOD0.glb",
+"P04/modelle_HEI22_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI22_LOD1.glb",
+"P04/modelle_HEI22_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI22_LOD2.glb",
+"P04/modelle_HEI23_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI23_LOD0.glb",
+"P04/modelle_HEI23_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI23_LOD1.glb",
+"P04/modelle_HEI23_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI23_LOD2.glb",
+"P04/modelle_HEI24_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI24_LOD0.glb",
+"P04/modelle_HEI24_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI24_LOD1.glb",
+"P04/modelle_HEI24_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI24_LOD2.glb",
+"P04/modelle_HEI26_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI26_LOD0.glb",
+"P04/modelle_HEI26_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI26_LOD1.glb",
+"P04/modelle_HEI26_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI26_LOD2.glb",
+"P04/modelle_HEI27_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI27_LOD0.glb",
+"P04/modelle_HEI27_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI27_LOD1.glb",
+"P04/modelle_HEI27_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI27_LOD2.glb",
+"P04/modelle_HEI28_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI28_LOD0.glb",
+"P04/modelle_HEI28_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI28_LOD1.glb",
+"P04/modelle_HEI28_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI28_LOD2.glb",
+"P04/modelle_HEI29_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI29_LOD0.glb",
+"P04/modelle_HEI29_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI29_LOD1.glb",
+"P04/modelle_HEI29_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI29_LOD2.glb",
+"P04/modelle_HEI30_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI30_LOD0.glb",
+"P04/modelle_HEI30_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI30_LOD1.glb",
+"P04/modelle_HEI30_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI30_LOD2.glb",
+"P04/modelle_HEI31_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI31_LOD0.glb",
+"P04/modelle_HEI31_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI31_LOD1.glb",
+"P04/modelle_HEI31_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI31_LOD2.glb",
+"P04/modelle_HEI32_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI32_LOD0.glb",
+"P04/modelle_HEI32_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI32_LOD1.glb",
+"P04/modelle_HEI32_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI32_LOD2.glb",
+"P04/modelle_HEI33_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI33_LOD0.glb",
+"P04/modelle_HEI33_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI33_LOD1.glb",
+"P04/modelle_HEI33_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI33_LOD2.glb",
+"P04/modelle_HEI34_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI34_LOD0.glb",
+"P04/modelle_HEI34_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI34_LOD1.glb",
+"P04/modelle_HEI34_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI34_LOD2.glb",
+"P04/modelle_HEI35_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI35_LOD0.glb",
+"P04/modelle_HEI35_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI35_LOD1.glb",
+"P04/modelle_HEI35_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI35_LOD2.glb",
+"P04/modelle_HEI36_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI36_LOD0.glb",
+"P04/modelle_HEI36_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI36_LOD1.glb",
+"P04/modelle_HEI36_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI36_LOD2.glb",
+"P04/modelle_HEI37_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI37_LOD0.glb",
+"P04/modelle_HEI37_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI37_LOD1.glb",
+"P04/modelle_HEI37_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI37_LOD2.glb",
+"P04/modelle_HEI38_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI38_LOD0.glb",
+"P04/modelle_HEI38_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI38_LOD1.glb",
+"P04/modelle_HEI38_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI38_LOD2.glb",
+"P04/modelle_HEI39_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI39_LOD0.glb",
+"P04/modelle_HEI39_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI39_LOD1.glb",
+"P04/modelle_HEI39_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI39_LOD2.glb",
+"P04/modelle_HEI41_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI41_LOD0.glb",
+"P04/modelle_HEI41_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI41_LOD1.glb",
+"P04/modelle_HEI41_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI41_LOD2.glb",
+"P04/modelle_KOE1_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE1_LOD0.glb",
+"P04/modelle_KOE1_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE1_LOD1.glb",
+"P04/modelle_KOE1_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE1_LOD2.glb",
+"P04/modelle_KOE3_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE3_LOD0.glb",
+"P04/modelle_KOE3_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE3_LOD1.glb",
+"P04/modelle_KOE3_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE3_LOD2.glb",
+"P04/modelle_KOE4_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE4_LOD0.glb",
+"P04/modelle_KOE4_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE4_LOD1.glb",
+"P04/modelle_KOE4_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE4_LOD2.glb",
+"P04/modelle_KOE5_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE5_LOD0.glb",
+"P04/modelle_KOE5_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE5_LOD1.glb",
+"P04/modelle_KOE5_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE5_LOD2.glb",
+"P04/modelle_KOE6_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE6_LOD0.glb",
+"P04/modelle_KOE6_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE6_LOD1.glb",
+"P04/modelle_KOE6_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE6_LOD2.glb",
+"P04/modelle_KOE7_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE7_LOD0.glb",
+"P04/modelle_KOE7_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE7_LOD1.glb",
+"P04/modelle_KOE7_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE7_LOD2.glb",
+"P04/modelle_KOE8_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE8_LOD0.glb",
+"P04/modelle_KOE8_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE8_LOD1.glb",
+"P04/modelle_KOE8_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE8_LOD2.glb",
+"P04/modelle_KOE9_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE9_LOD0.glb",
+"P04/modelle_KOE9_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE9_LOD1.glb",
+"P04/modelle_KOE9_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE9_LOD2.glb",
+"P04/modelle_KOE10_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE10_LOD0.glb",
+"P04/modelle_KOE10_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE10_LOD1.glb",
+"P04/modelle_KOE10_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE10_LOD2.glb",
+"P04/modelle_KOE11_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE11_LOD0.glb",
+"P04/modelle_KOE11_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE11_LOD1.glb",
+"P04/modelle_KOE11_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE11_LOD2.glb",
+"P04/modelle_KOE12_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE12_LOD0.glb",
+"P04/modelle_KOE12_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE12_LOD1.glb",
+"P04/modelle_KOE12_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE12_LOD2.glb",
+"P04/modelle_KOE13_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE13_LOD0.glb",
+"P04/modelle_KOE13_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE13_LOD1.glb",
+"P04/modelle_KOE13_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE13_LOD2.glb",
+"P04/modelle_KOE14_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE14_LOD0.glb",
+"P04/modelle_KOE14_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE14_LOD1.glb",
+"P04/modelle_KOE14_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE14_LOD2.glb",
+"P04/modelle_KOE15_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE15_LOD0.glb",
+"P04/modelle_KOE15_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE15_LOD1.glb",
+"P04/modelle_KOE15_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE15_LOD2.glb",
+"P04/modelle_KOE16_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE16_LOD0.glb",
+"P04/modelle_KOE16_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE16_LOD1.glb",
+"P04/modelle_KOE16_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE16_LOD2.glb",
+"P04/modelle_KOE17_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE17_LOD0.glb",
+"P04/modelle_KOE17_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE17_LOD1.glb",
+"P04/modelle_KOE17_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE17_LOD2.glb",
+"P04/modelle_KOE18_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE18_LOD0.glb",
+"P04/modelle_KOE18_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE18_LOD1.glb",
+"P04/modelle_KOE18_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE18_LOD2.glb",
+"P04/modelle_KOE19_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE19_LOD0.glb",
+"P04/modelle_KOE19_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE19_LOD1.glb",
+"P04/modelle_KOE19_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE19_LOD2.glb",
+"P04/modelle_KOE20_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE20_LOD0.glb",
+"P04/modelle_KOE20_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE20_LOD1.glb",
+"P04/modelle_KOE20_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE20_LOD2.glb",
+"P04/modelle_KOE21_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE21_LOD0.glb",
+"P04/modelle_KOE21_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE21_LOD1.glb",
+"P04/modelle_KOE21_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE21_LOD2.glb",
+"P04/modelle_KOE22_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE22_LOD0.glb",
+"P04/modelle_KOE22_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE22_LOD1.glb",
+"P04/modelle_KOE22_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE22_LOD2.glb",
+"P04/modelle_KOE23_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE23_LOD0.glb",
+"P04/modelle_KOE23_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE23_LOD1.glb",
+"P04/modelle_KOE23_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE23_LOD2.glb",
+"P04/modelle_KOE24_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE24_LOD0.glb",
+"P04/modelle_KOE24_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE24_LOD1.glb",
+"P04/modelle_KOE24_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE24_LOD2.glb",
+"P04/modelle_KOE25_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE25_LOD0.glb",
+"P04/modelle_KOE25_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE25_LOD1.glb",
+"P04/modelle_KOE25_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE25_LOD2.glb",
+"P04/modelle_KOE26_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE26_LOD0.glb",
+"P04/modelle_KOE26_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE26_LOD1.glb",
+"P04/modelle_KOE26_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE26_LOD2.glb",
+"P04/modelle_KOE27_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE27_LOD0.glb",
+"P04/modelle_KOE27_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE27_LOD1.glb",
+"P04/modelle_KOE27_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE27_LOD2.glb",
+"P04/modelle_KOE28_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE28_LOD0.glb",
+"P04/modelle_KOE28_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE28_LOD1.glb",
+"P04/modelle_KOE28_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE28_LOD2.glb",
+"P04/modelle_KOE29_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE29_LOD0.glb",
+"P04/modelle_KOE29_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE29_LOD1.glb",
+"P04/modelle_KOE29_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE29_LOD2.glb",
+"P04/modelle_KOE30_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE30_LOD0.glb",
+"P04/modelle_KOE30_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE30_LOD1.glb",
+"P04/modelle_KOE30_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE30_LOD2.glb",
+"P04/modelle_KOE31_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE31_LOD0.glb",
+"P04/modelle_KOE31_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE31_LOD1.glb",
+"P04/modelle_KOE31_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE31_LOD2.glb",
+"P04/modelle_KOE32_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE32_LOD0.glb",
+"P04/modelle_KOE32_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE32_LOD1.glb",
+"P04/modelle_KOE32_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE32_LOD2.glb",
+"P04/modelle_KOE33_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE33_LOD0.glb",
+"P04/modelle_KOE33_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE33_LOD1.glb",
+"P04/modelle_KOE33_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE33_LOD2.glb",
+"P04/modelle_KOE34_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE34_LOD0.glb",
+"P04/modelle_KOE34_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE34_LOD1.glb",
+"P04/modelle_KOE34_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE34_LOD2.glb",
+"P04/modelle_KOE35_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE35_LOD0.glb",
+"P04/modelle_KOE35_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE35_LOD1.glb",
+"P04/modelle_KOE35_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE35_LOD2.glb",
+"P04/modelle_KOE36_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE36_LOD0.glb",
+"P04/modelle_KOE36_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE36_LOD1.glb",
+"P04/modelle_KOE36_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE36_LOD2.glb",
+"P04/modelle_KOE37_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE37_LOD0.glb",
+"P04/modelle_KOE37_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE37_LOD1.glb",
+"P04/modelle_KOE37_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE37_LOD2.glb",
+"P04/modelle_KOE38_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE38_LOD0.glb",
+"P04/modelle_KOE38_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE38_LOD1.glb",
+"P04/modelle_KOE38_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE38_LOD2.glb",
+"P04/modelle_KOE39_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE39_LOD0.glb",
+"P04/modelle_KOE39_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE39_LOD1.glb",
+"P04/modelle_KOE39_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE39_LOD2.glb",
+"P04/modelle_KOE40_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE40_LOD0.glb",
+"P04/modelle_KOE40_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE40_LOD1.glb",
+"P04/modelle_KOE40_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE40_LOD2.glb",
+"P04/modelle_KOE41_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE41_LOD0.glb",
+"P04/modelle_KOE41_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE41_LOD1.glb",
+"P04/modelle_KOE41_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE41_LOD2.glb",
+"P04/modelle_KOE42_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE42_LOD0.glb",
+"P04/modelle_KOE42_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE42_LOD1.glb",
+"P04/modelle_KOE42_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE42_LOD2.glb",
+"P04/modelle_KOE43_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE43_LOD0.glb",
+"P04/modelle_KOE43_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE43_LOD1.glb",
+"P04/modelle_KOE43_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE43_LOD2.glb",
+"P04/modelle_KOE44_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE44_LOD0.glb",
+"P04/modelle_KOE44_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE44_LOD1.glb",
+"P04/modelle_KOE44_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE44_LOD2.glb",
+"P04/modelle_KOE45_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE45_LOD0.glb",
+"P04/modelle_KOE45_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE45_LOD1.glb",
+"P04/modelle_KOE45_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE45_LOD2.glb",
+"P04/modelle_KOE46_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE46_LOD0.glb",
+"P04/modelle_KOE46_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE46_LOD1.glb",
+"P04/modelle_KOE46_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE46_LOD2.glb",
+"P04/modelle_KOE47_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE47_LOD0.glb",
+"P04/modelle_KOE47_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE47_LOD1.glb",
+"P04/modelle_KOE47_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE47_LOD2.glb",
+"P04/modelle_KOE48_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE48_LOD0.glb",
+"P04/modelle_KOE48_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE48_LOD1.glb",
+"P04/modelle_KOE48_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE48_LOD2.glb",
+"P04/modelle_KOE49_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE49_LOD0.glb",
+"P04/modelle_KOE49_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE49_LOD1.glb",
+"P04/modelle_KOE49_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE49_LOD2.glb",
+"P04/modelle_KOE50_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE50_LOD0.glb",
+"P04/modelle_KOE50_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE50_LOD1.glb",
+"P04/modelle_KOE50_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE50_LOD2.glb",
+"P04/modelle_KOE51_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE51_LOD0.glb",
+"P04/modelle_KOE51_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE51_LOD1.glb",
+"P04/modelle_KOE51_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE51_LOD2.glb",
+"P04/modelle_KOE52_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE52_LOD0.glb",
+"P04/modelle_KOE52_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE52_LOD1.glb",
+"P04/modelle_KOE52_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE52_LOD2.glb",
+"P04/modelle_KOE53_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE53_LOD0.glb",
+"P04/modelle_KOE53_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE53_LOD1.glb",
+"P04/modelle_KOE53_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE53_LOD2.glb",
+"P04/modelle_KOE54_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE54_LOD0.glb",
+"P04/modelle_KOE54_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE54_LOD1.glb",
+"P04/modelle_KOE54_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE54_LOD2.glb",
+"P04/modelle_KOE55_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE55_LOD0.glb",
+"P04/modelle_KOE55_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE55_LOD1.glb",
+"P04/modelle_KOE55_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE55_LOD2.glb",
+"P04/modelle_KOE56_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE56_LOD0.glb",
+"P04/modelle_KOE56_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE56_LOD1.glb",
+"P04/modelle_KOE56_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE56_LOD2.glb",
+"P04/modelle_KOE57_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE57_LOD0.glb",
+"P04/modelle_KOE57_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE57_LOD1.glb",
+"P04/modelle_KOE57_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE57_LOD2.glb",
+"P04/modelle_KOE58_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE58_LOD0.glb",
+"P04/modelle_KOE58_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE58_LOD1.glb",
+"P04/modelle_KOE58_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE58_LOD2.glb",
+"P04/modelle_KOE59_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE59_LOD0.glb",
+"P04/modelle_KOE59_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE59_LOD1.glb",
+"P04/modelle_KOE59_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE59_LOD2.glb",
+"P04/modelle_KOE60_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE60_LOD0.glb",
+"P04/modelle_KOE60_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE60_LOD1.glb",
+"P04/modelle_KOE60_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE60_LOD2.glb",
+"P04/modelle_KOE61_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE61_LOD0.glb",
+"P04/modelle_KOE61_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE61_LOD1.glb",
+"P04/modelle_KOE61_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE61_LOD2.glb",
+"P04/modelle_KOE62_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE62_LOD0.glb",
+"P04/modelle_KOE62_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE62_LOD1.glb",
+"P04/modelle_KOE62_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE62_LOD2.glb",
+"P04/modelle_KOE63_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE63_LOD0.glb",
+"P04/modelle_KOE63_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE63_LOD1.glb",
+"P04/modelle_KOE63_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE63_LOD2.glb",
+"P04/modelle_KOE64_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE64_LOD0.glb",
+"P04/modelle_KOE64_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE64_LOD1.glb",
+"P04/modelle_KOE64_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE64_LOD2.glb",
+"P04/modelle_KOE65_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE65_LOD0.glb",
+"P04/modelle_KOE65_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE65_LOD1.glb",
+"P04/modelle_KOE65_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE65_LOD2.glb",
+"P04/modelle_KOE66_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE66_LOD0.glb",
+"P04/modelle_KOE66_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE66_LOD1.glb",
+"P04/modelle_KOE66_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE66_LOD2.glb",
+"P04/modelle_KOE68_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE68_LOD0.glb",
+"P04/modelle_KOE68_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE68_LOD1.glb",
+"P04/modelle_KOE68_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE68_LOD2.glb",
+"P04/modelle_KOE70_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE70_LOD0.glb",
+"P04/modelle_KOE70_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE70_LOD1.glb",
+"P04/modelle_KOE70_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE70_LOD2.glb",
+"P04/modelle_KOE72_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE72_LOD0.glb",
+"P04/modelle_KOE72_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE72_LOD1.glb",
+"P04/modelle_KOE72_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE72_LOD2.glb",
+"P04/modelle_KOE74_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE74_LOD0.glb",
+"P04/modelle_KOE74_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE74_LOD1.glb",
+"P04/modelle_KOE74_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE74_LOD2.glb",
+"P04/modelle_KOE76_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE76_LOD0.glb",
+"P04/modelle_KOE76_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE76_LOD1.glb",
+"P04/modelle_KOE76_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE76_LOD2.glb",
+"P04/modelle_KOE78_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE78_LOD0.glb",
+"P04/modelle_KOE78_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE78_LOD1.glb",
+"P04/modelle_KOE78_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE78_LOD2.glb",
+"P04/modelle_KOE80_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE80_LOD0.glb",
+"P04/modelle_KOE80_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE80_LOD1.glb",
+"P04/modelle_KOE80_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE80_LOD2.glb",
+"P04/modelle_KOE82_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE82_LOD0.glb",
+"P04/modelle_KOE82_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE82_LOD1.glb",
+"P04/modelle_KOE82_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/KOE82_LOD2.glb",
+"P04/modelle_HEI25_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI25_LOD0.glb",
+"P04/modelle_HEI25_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI25_LOD1.glb",
+"P04/modelle_HEI25_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/modelle/HEI25_LOD2.glb",
+"P04/requisiten_Walzbank_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/requisiten/Walzbank_LOD0.glb",
+"P04/requisiten_Walzbank_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/requisiten/Walzbank_LOD1.glb",
+"P04/requisiten_Walzbank_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/requisiten/Walzbank_LOD2.glb",
+"P04/requisiten_Wagenrad_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/requisiten/Wagenrad_LOD0.glb",
+"P04/requisiten_Wagenrad_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/requisiten/Wagenrad_LOD1.glb",
+"P04/requisiten_Wagenrad_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/requisiten/Wagenrad_LOD2.glb",
+"P04/requisiten_Buecherregal_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/requisiten/Buecherregal_LOD0.glb",
+"P04/requisiten_Buecherregal_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/requisiten/Buecherregal_LOD1.glb",
+"P04/requisiten_Buecherregal_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/requisiten/Buecherregal_LOD2.glb",
+"P04/requisiten_Sattelgestell_LOD0.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/requisiten/Sattelgestell_LOD0.glb",
+"P04/requisiten_Sattelgestell_LOD1.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/requisiten/Sattelgestell_LOD1.glb",
+"P04/requisiten_Sattelgestell_LOD2.glb": "P04_Kamp_Heiersstrasse_Koenigstrasse_Grube/requisiten/Sattelgestell_LOD2.glb",
+"P05a/modelle_Abdinghof_LOD0.glb": "P05a_Kirchen/modelle/Abdinghof_LOD0.glb",
+"P05a/modelle_Abdinghof_LOD1.glb": "P05a_Kirchen/modelle/Abdinghof_LOD1.glb",
+"P05a/modelle_Abdinghof_LOD2.glb": "P05a_Kirchen/modelle/Abdinghof_LOD2.glb",
+"P05a/modelle_Gau_LOD0.glb": "P05a_Kirchen/modelle/Gau_LOD0.glb",
+"P05a/modelle_Gau_LOD1.glb": "P05a_Kirchen/modelle/Gau_LOD1.glb",
+"P05a/modelle_Gau_LOD2.glb": "P05a_Kirchen/modelle/Gau_LOD2.glb",
+"P05a/modelle_Markt_LOD0.glb": "P05a_Kirchen/modelle/Markt_LOD0.glb",
+"P05a/modelle_Markt_LOD1.glb": "P05a_Kirchen/modelle/Markt_LOD1.glb",
+"P05a/modelle_Markt_LOD2.glb": "P05a_Kirchen/modelle/Markt_LOD2.glb",
+"P05a/modelle_Busdorf_LOD0.glb": "P05a_Kirchen/modelle/Busdorf_LOD0.glb",
+"P05a/modelle_Busdorf_LOD1.glb": "P05a_Kirchen/modelle/Busdorf_LOD1.glb",
+"P05a/modelle_Busdorf_LOD2.glb": "P05a_Kirchen/modelle/Busdorf_LOD2.glb",
+"P05a/modelle_Barthol_LOD0.glb": "P05a_Kirchen/modelle/Barthol_LOD0.glb",
+"P05a/modelle_Barthol_LOD1.glb": "P05a_Kirchen/modelle/Barthol_LOD1.glb",
+"P05a/modelle_Barthol_LOD2.glb": "P05a_Kirchen/modelle/Barthol_LOD2.glb",
+"P05b/modelle_UE1_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE1_LOD0.glb",
+"P05b/modelle_UE1_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE1_LOD1.glb",
+"P05b/modelle_UE1_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE1_LOD2.glb",
+"P05b/modelle_UE3_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE3_LOD0.glb",
+"P05b/modelle_UE3_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE3_LOD1.glb",
+"P05b/modelle_UE3_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE3_LOD2.glb",
+"P05b/modelle_UE5_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE5_LOD0.glb",
+"P05b/modelle_UE5_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE5_LOD1.glb",
+"P05b/modelle_UE5_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE5_LOD2.glb",
+"P05b/modelle_UE7_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE7_LOD0.glb",
+"P05b/modelle_UE7_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE7_LOD1.glb",
+"P05b/modelle_UE7_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE7_LOD2.glb",
+"P05b/modelle_UE9_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE9_LOD0.glb",
+"P05b/modelle_UE9_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE9_LOD1.glb",
+"P05b/modelle_UE9_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE9_LOD2.glb",
+"P05b/modelle_UE10_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE10_LOD0.glb",
+"P05b/modelle_UE10_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE10_LOD1.glb",
+"P05b/modelle_UE10_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE10_LOD2.glb",
+"P05b/modelle_UE11_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE11_LOD0.glb",
+"P05b/modelle_UE11_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE11_LOD1.glb",
+"P05b/modelle_UE11_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE11_LOD2.glb",
+"P05b/modelle_UE12_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE12_LOD0.glb",
+"P05b/modelle_UE12_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE12_LOD1.glb",
+"P05b/modelle_UE12_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE12_LOD2.glb",
+"P05b/modelle_UE13_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE13_LOD0.glb",
+"P05b/modelle_UE13_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE13_LOD1.glb",
+"P05b/modelle_UE13_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE13_LOD2.glb",
+"P05b/modelle_UE14_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE14_LOD0.glb",
+"P05b/modelle_UE14_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE14_LOD1.glb",
+"P05b/modelle_UE14_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE14_LOD2.glb",
+"P05b/modelle_UE15_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE15_LOD0.glb",
+"P05b/modelle_UE15_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE15_LOD1.glb",
+"P05b/modelle_UE15_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE15_LOD2.glb",
+"P05b/modelle_UE16_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE16_LOD0.glb",
+"P05b/modelle_UE16_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE16_LOD1.glb",
+"P05b/modelle_UE16_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE16_LOD2.glb",
+"P05b/modelle_UE17_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE17_LOD0.glb",
+"P05b/modelle_UE17_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE17_LOD1.glb",
+"P05b/modelle_UE17_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE17_LOD2.glb",
+"P05b/modelle_UE18_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE18_LOD0.glb",
+"P05b/modelle_UE18_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE18_LOD1.glb",
+"P05b/modelle_UE18_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE18_LOD2.glb",
+"P05b/modelle_UE19_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE19_LOD0.glb",
+"P05b/modelle_UE19_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE19_LOD1.glb",
+"P05b/modelle_UE19_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE19_LOD2.glb",
+"P05b/modelle_UE20_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE20_LOD0.glb",
+"P05b/modelle_UE20_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE20_LOD1.glb",
+"P05b/modelle_UE20_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE20_LOD2.glb",
+"P05b/modelle_UE21_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE21_LOD0.glb",
+"P05b/modelle_UE21_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE21_LOD1.glb",
+"P05b/modelle_UE21_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE21_LOD2.glb",
+"P05b/modelle_UE22_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE22_LOD0.glb",
+"P05b/modelle_UE22_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE22_LOD1.glb",
+"P05b/modelle_UE22_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE22_LOD2.glb",
+"P05b/modelle_UE23_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE23_LOD0.glb",
+"P05b/modelle_UE23_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE23_LOD1.glb",
+"P05b/modelle_UE23_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE23_LOD2.glb",
+"P05b/modelle_UE24_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE24_LOD0.glb",
+"P05b/modelle_UE24_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE24_LOD1.glb",
+"P05b/modelle_UE24_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE24_LOD2.glb",
+"P05b/modelle_UE25_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE25_LOD0.glb",
+"P05b/modelle_UE25_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE25_LOD1.glb",
+"P05b/modelle_UE25_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE25_LOD2.glb",
+"P05b/modelle_UE26_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE26_LOD0.glb",
+"P05b/modelle_UE26_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE26_LOD1.glb",
+"P05b/modelle_UE26_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE26_LOD2.glb",
+"P05b/modelle_UE28_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE28_LOD0.glb",
+"P05b/modelle_UE28_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE28_LOD1.glb",
+"P05b/modelle_UE28_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE28_LOD2.glb",
+"P05b/modelle_UE29_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE29_LOD0.glb",
+"P05b/modelle_UE29_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE29_LOD1.glb",
+"P05b/modelle_UE29_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE29_LOD2.glb",
+"P05b/modelle_UE30_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE30_LOD0.glb",
+"P05b/modelle_UE30_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE30_LOD1.glb",
+"P05b/modelle_UE30_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/UE30_LOD2.glb",
+"P05b/modelle_DI2_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI2_LOD0.glb",
+"P05b/modelle_DI2_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI2_LOD1.glb",
+"P05b/modelle_DI2_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI2_LOD2.glb",
+"P05b/modelle_DI4_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI4_LOD0.glb",
+"P05b/modelle_DI4_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI4_LOD1.glb",
+"P05b/modelle_DI4_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI4_LOD2.glb",
+"P05b/modelle_DI6_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI6_LOD0.glb",
+"P05b/modelle_DI6_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI6_LOD1.glb",
+"P05b/modelle_DI6_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI6_LOD2.glb",
+"P05b/modelle_DI8_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI8_LOD0.glb",
+"P05b/modelle_DI8_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI8_LOD1.glb",
+"P05b/modelle_DI8_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI8_LOD2.glb",
+"P05b/modelle_DI10_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI10_LOD0.glb",
+"P05b/modelle_DI10_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI10_LOD1.glb",
+"P05b/modelle_DI10_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI10_LOD2.glb",
+"P05b/modelle_DI12_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI12_LOD0.glb",
+"P05b/modelle_DI12_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI12_LOD1.glb",
+"P05b/modelle_DI12_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI12_LOD2.glb",
+"P05b/modelle_DI14_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI14_LOD0.glb",
+"P05b/modelle_DI14_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI14_LOD1.glb",
+"P05b/modelle_DI14_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI14_LOD2.glb",
+"P05b/modelle_DI16_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI16_LOD0.glb",
+"P05b/modelle_DI16_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI16_LOD1.glb",
+"P05b/modelle_DI16_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI16_LOD2.glb",
+"P05b/modelle_DI18_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI18_LOD0.glb",
+"P05b/modelle_DI18_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI18_LOD1.glb",
+"P05b/modelle_DI18_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI18_LOD2.glb",
+"P05b/modelle_DI20_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI20_LOD0.glb",
+"P05b/modelle_DI20_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI20_LOD1.glb",
+"P05b/modelle_DI20_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI20_LOD2.glb",
+"P05b/modelle_DI22_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI22_LOD0.glb",
+"P05b/modelle_DI22_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI22_LOD1.glb",
+"P05b/modelle_DI22_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI22_LOD2.glb",
+"P05b/modelle_DI24_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI24_LOD0.glb",
+"P05b/modelle_DI24_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI24_LOD1.glb",
+"P05b/modelle_DI24_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI24_LOD2.glb",
+"P05b/modelle_DI26_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI26_LOD0.glb",
+"P05b/modelle_DI26_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI26_LOD1.glb",
+"P05b/modelle_DI26_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI26_LOD2.glb",
+"P05b/modelle_DI28_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI28_LOD0.glb",
+"P05b/modelle_DI28_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI28_LOD1.glb",
+"P05b/modelle_DI28_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI28_LOD2.glb",
+"P05b/modelle_DI30_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI30_LOD0.glb",
+"P05b/modelle_DI30_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI30_LOD1.glb",
+"P05b/modelle_DI30_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/DI30_LOD2.glb",
+"P05b/modelle_AB1_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/AB1_LOD0.glb",
+"P05b/modelle_AB1_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/AB1_LOD1.glb",
+"P05b/modelle_AB1_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/AB1_LOD2.glb",
+"P05b/modelle_AB2_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/AB2_LOD0.glb",
+"P05b/modelle_AB2_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/AB2_LOD1.glb",
+"P05b/modelle_AB2_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/AB2_LOD2.glb",
+"P05b/modelle_AB3_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/AB3_LOD0.glb",
+"P05b/modelle_AB3_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/AB3_LOD1.glb",
+"P05b/modelle_AB3_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/AB3_LOD2.glb",
+"P05b/modelle_AB18_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/AB18_LOD0.glb",
+"P05b/modelle_AB18_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/AB18_LOD1.glb",
+"P05b/modelle_AB18_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/AB18_LOD2.glb",
+"P05b/modelle_AB20_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/AB20_LOD0.glb",
+"P05b/modelle_AB20_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/AB20_LOD1.glb",
+"P05b/modelle_AB20_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/AB20_LOD2.glb",
+"P05b/modelle_AB22_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/AB22_LOD0.glb",
+"P05b/modelle_AB22_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/AB22_LOD1.glb",
+"P05b/modelle_AB22_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/AB22_LOD2.glb",
+"P05b/modelle_AB28_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/AB28_LOD0.glb",
+"P05b/modelle_AB28_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/AB28_LOD1.glb",
+"P05b/modelle_AB28_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/AB28_LOD2.glb",
+"P05b/modelle_AB30_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/AB30_LOD0.glb",
+"P05b/modelle_AB30_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/AB30_LOD1.glb",
+"P05b/modelle_AB30_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/AB30_LOD2.glb",
+"P05b/modelle_BU2_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/BU2_LOD0.glb",
+"P05b/modelle_BU2_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/BU2_LOD1.glb",
+"P05b/modelle_BU2_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/BU2_LOD2.glb",
+"P05b/modelle_BU3_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/BU3_LOD0.glb",
+"P05b/modelle_BU3_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/BU3_LOD1.glb",
+"P05b/modelle_BU3_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/BU3_LOD2.glb",
+"P05b/modelle_BU4_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/BU4_LOD0.glb",
+"P05b/modelle_BU4_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/BU4_LOD1.glb",
+"P05b/modelle_BU4_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/BU4_LOD2.glb",
+"P05b/modelle_BU4a_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/BU4a_LOD0.glb",
+"P05b/modelle_BU4a_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/BU4a_LOD1.glb",
+"P05b/modelle_BU4a_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/BU4a_LOD2.glb",
+"P05b/modelle_BU7_9_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/BU7_9_LOD0.glb",
+"P05b/modelle_BU7_9_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/BU7_9_LOD1.glb",
+"P05b/modelle_BU7_9_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/BU7_9_LOD2.glb",
+"P05b/modelle_BU8_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/BU8_LOD0.glb",
+"P05b/modelle_BU8_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/BU8_LOD1.glb",
+"P05b/modelle_BU8_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/BU8_LOD2.glb",
+"P05b/modelle_BU10_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/BU10_LOD0.glb",
+"P05b/modelle_BU10_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/BU10_LOD1.glb",
+"P05b/modelle_BU10_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/BU10_LOD2.glb",
+"P05b/modelle_BU11_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/BU11_LOD0.glb",
+"P05b/modelle_BU11_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/BU11_LOD1.glb",
+"P05b/modelle_BU11_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/BU11_LOD2.glb",
+"P05b/modelle_Alexius_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/Alexius_LOD0.glb",
+"P05b/modelle_Alexius_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/Alexius_LOD1.glb",
+"P05b/modelle_Alexius_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/Alexius_LOD2.glb",
+"P05b/modelle_Busdorf_Kreuzgang_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/Busdorf_Kreuzgang_LOD0.glb",
+"P05b/modelle_Busdorf_Kreuzgang_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/Busdorf_Kreuzgang_LOD1.glb",
+"P05b/modelle_Busdorf_Kreuzgang_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/Busdorf_Kreuzgang_LOD2.glb",
+"P05b/modelle_Abdinghof_Portal_LOD0.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/Abdinghof_Portal_LOD0.glb",
+"P05b/modelle_Abdinghof_Portal_LOD1.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/Abdinghof_Portal_LOD1.glb",
+"P05b/modelle_Abdinghof_Portal_LOD2.glb": "P05b_Uekern_Busdorf_Abdinghof/modelle/Abdinghof_Portal_LOD2.glb",
+"P06b/modelle_Kehl_LOD0.glb": "P06b_Paderquellen_Muehlenstrasse/modelle/Kehl_LOD0.glb",
+"P06b/modelle_Kehl_LOD1.glb": "P06b_Paderquellen_Muehlenstrasse/modelle/Kehl_LOD1.glb",
+"P06b/modelle_Kehl_LOD2.glb": "P06b_Paderquellen_Muehlenstrasse/modelle/Kehl_LOD2.glb",
+"P06b/modelle_Quellfassung_LOD0.glb": "P06b_Paderquellen_Muehlenstrasse/modelle/Quellfassung_LOD0.glb",
+"P06b/modelle_Quellfassung_LOD1.glb": "P06b_Paderquellen_Muehlenstrasse/modelle/Quellfassung_LOD1.glb",
+"P06b/modelle_Quellfassung_LOD2.glb": "P06b_Paderquellen_Muehlenstrasse/modelle/Quellfassung_LOD2.glb",
+"P06b/modelle_Waschbohlen_LOD0.glb": "P06b_Paderquellen_Muehlenstrasse/modelle/Waschbohlen_LOD0.glb",
+"P06b/modelle_Waschbohlen_LOD1.glb": "P06b_Paderquellen_Muehlenstrasse/modelle/Waschbohlen_LOD1.glb",
+"P06b/modelle_Waschbohlen_LOD2.glb": "P06b_Paderquellen_Muehlenstrasse/modelle/Waschbohlen_LOD2.glb",
+"P06b/modelle_Schlachthofbruecke_LOD0.glb": "P06b_Paderquellen_Muehlenstrasse/modelle/Schlachthofbruecke_LOD0.glb",
+"P06b/modelle_Schlachthofbruecke_LOD1.glb": "P06b_Paderquellen_Muehlenstrasse/modelle/Schlachthofbruecke_LOD1.glb",
+"P06b/modelle_Schlachthofbruecke_LOD2.glb": "P06b_Paderquellen_Muehlenstrasse/modelle/Schlachthofbruecke_LOD2.glb",
+"P07/modelle_LB1a_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/LB1a_LOD0.glb",
+"P07/modelle_LB1a_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/LB1a_LOD1.glb",
+"P07/modelle_LB1a_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/LB1a_LOD2.glb",
+"P07/modelle_LB1b_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/LB1b_LOD0.glb",
+"P07/modelle_LB1b_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/LB1b_LOD1.glb",
+"P07/modelle_LB1b_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/LB1b_LOD2.glb",
+"P07/modelle_LB1c_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/LB1c_LOD0.glb",
+"P07/modelle_LB1c_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/LB1c_LOD1.glb",
+"P07/modelle_LB1c_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/LB1c_LOD2.glb",
+"P07/modelle_LB3_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/LB3_LOD0.glb",
+"P07/modelle_LB3_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/LB3_LOD1.glb",
+"P07/modelle_LB3_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/LB3_LOD2.glb",
+"P07/modelle_LB5_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/LB5_LOD0.glb",
+"P07/modelle_LB5_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/LB5_LOD1.glb",
+"P07/modelle_LB5_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/LB5_LOD2.glb",
+"P07/modelle_LB7_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/LB7_LOD0.glb",
+"P07/modelle_LB7_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/LB7_LOD1.glb",
+"P07/modelle_LB7_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/LB7_LOD2.glb",
+"P07/modelle_LB8_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/LB8_LOD0.glb",
+"P07/modelle_LB8_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/LB8_LOD1.glb",
+"P07/modelle_LB8_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/LB8_LOD2.glb",
+"P07/modelle_LB10_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/LB10_LOD0.glb",
+"P07/modelle_LB10_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/LB10_LOD1.glb",
+"P07/modelle_LB10_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/LB10_LOD2.glb",
+"P07/modelle_LB12_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/LB12_LOD0.glb",
+"P07/modelle_LB12_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/LB12_LOD1.glb",
+"P07/modelle_LB12_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/LB12_LOD2.glb",
+"P07/modelle_LB13_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/LB13_LOD0.glb",
+"P07/modelle_LB13_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/LB13_LOD1.glb",
+"P07/modelle_LB13_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/LB13_LOD2.glb",
+"P07/modelle_LB15_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/LB15_LOD0.glb",
+"P07/modelle_LB15_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/LB15_LOD1.glb",
+"P07/modelle_LB15_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/LB15_LOD2.glb",
+"P07/modelle_LB16_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/LB16_LOD0.glb",
+"P07/modelle_LB16_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/LB16_LOD1.glb",
+"P07/modelle_LB16_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/LB16_LOD2.glb",
+"P07/modelle_LB17_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/LB17_LOD0.glb",
+"P07/modelle_LB17_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/LB17_LOD1.glb",
+"P07/modelle_LB17_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/LB17_LOD2.glb",
+"P07/modelle_LB18_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/LB18_LOD0.glb",
+"P07/modelle_LB18_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/LB18_LOD1.glb",
+"P07/modelle_LB18_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/LB18_LOD2.glb",
+"P07/modelle_LB19_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/LB19_LOD0.glb",
+"P07/modelle_LB19_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/LB19_LOD1.glb",
+"P07/modelle_LB19_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/LB19_LOD2.glb",
+"P07/modelle_LB21_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/LB21_LOD0.glb",
+"P07/modelle_LB21_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/LB21_LOD1.glb",
+"P07/modelle_LB21_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/LB21_LOD2.glb",
+"P07/modelle_LB23_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/LB23_LOD0.glb",
+"P07/modelle_LB23_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/LB23_LOD1.glb",
+"P07/modelle_LB23_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/LB23_LOD2.glb",
+"P07/modelle_LB25_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/LB25_LOD0.glb",
+"P07/modelle_LB25_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/LB25_LOD1.glb",
+"P07/modelle_LB25_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/LB25_LOD2.glb",
+"P07/modelle_LB27_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/LB27_LOD0.glb",
+"P07/modelle_LB27_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/LB27_LOD1.glb",
+"P07/modelle_LB27_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/LB27_LOD2.glb",
+"P07/modelle_LB29_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/LB29_LOD0.glb",
+"P07/modelle_LB29_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/LB29_LOD1.glb",
+"P07/modelle_LB29_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/LB29_LOD2.glb",
+"P07/modelle_LB29a_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/LB29a_LOD0.glb",
+"P07/modelle_LB29a_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/LB29a_LOD1.glb",
+"P07/modelle_LB29a_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/LB29a_LOD2.glb",
+"P07/modelle_LB31_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/LB31_LOD0.glb",
+"P07/modelle_LB31_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/LB31_LOD1.glb",
+"P07/modelle_LB31_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/LB31_LOD2.glb",
+"P07/modelle_LB33_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/LB33_LOD0.glb",
+"P07/modelle_LB33_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/LB33_LOD1.glb",
+"P07/modelle_LB33_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/LB33_LOD2.glb",
+"P07/modelle_LB35_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/LB35_LOD0.glb",
+"P07/modelle_LB35_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/LB35_LOD1.glb",
+"P07/modelle_LB35_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/LB35_LOD2.glb",
+"P07/modelle_Maspernturm_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Maspernturm_LOD0.glb",
+"P07/modelle_Maspernturm_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Maspernturm_LOD1.glb",
+"P07/modelle_Maspernturm_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Maspernturm_LOD2.glb",
+"P07/modelle_Heiersturm_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Heiersturm_LOD0.glb",
+"P07/modelle_Heiersturm_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Heiersturm_LOD1.glb",
+"P07/modelle_Heiersturm_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Heiersturm_LOD2.glb",
+"P07/modelle_Hufeisenturm_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Hufeisenturm_LOD0.glb",
+"P07/modelle_Hufeisenturm_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Hufeisenturm_LOD1.glb",
+"P07/modelle_Hufeisenturm_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Hufeisenturm_LOD2.glb",
+"P07/modelle_Busdorfturm_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Busdorfturm_LOD0.glb",
+"P07/modelle_Busdorfturm_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Busdorfturm_LOD1.glb",
+"P07/modelle_Busdorfturm_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Busdorfturm_LOD2.glb",
+"P07/modelle_Kasselerturm_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Kasselerturm_LOD0.glb",
+"P07/modelle_Kasselerturm_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Kasselerturm_LOD1.glb",
+"P07/modelle_Kasselerturm_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Kasselerturm_LOD2.glb",
+"P07/modelle_Liboriturm_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Liboriturm_LOD0.glb",
+"P07/modelle_Liboriturm_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Liboriturm_LOD1.glb",
+"P07/modelle_Liboriturm_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Liboriturm_LOD2.glb",
+"P07/modelle_Hopheiturm_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Hopheiturm_LOD0.glb",
+"P07/modelle_Hopheiturm_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Hopheiturm_LOD1.glb",
+"P07/modelle_Hopheiturm_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Hopheiturm_LOD2.glb",
+"P07/modelle_Rosenturm_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Rosenturm_LOD0.glb",
+"P07/modelle_Rosenturm_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Rosenturm_LOD1.glb",
+"P07/modelle_Rosenturm_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Rosenturm_LOD2.glb",
+"P07/modelle_Franziskanerturm_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Franziskanerturm_LOD0.glb",
+"P07/modelle_Franziskanerturm_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Franziskanerturm_LOD1.glb",
+"P07/modelle_Franziskanerturm_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Franziskanerturm_LOD2.glb",
+"P07/modelle_Feuerwehr_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Feuerwehr_LOD0.glb",
+"P07/modelle_Feuerwehr_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Feuerwehr_LOD1.glb",
+"P07/modelle_Feuerwehr_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Feuerwehr_LOD2.glb",
+"P07/modelle_Pankratius_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Pankratius_LOD0.glb",
+"P07/modelle_Pankratius_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Pankratius_LOD1.glb",
+"P07/modelle_Pankratius_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Pankratius_LOD2.glb",
+"P07/modelle_Reichsbank_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Reichsbank_LOD0.glb",
+"P07/modelle_Reichsbank_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Reichsbank_LOD1.glb",
+"P07/modelle_Reichsbank_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Reichsbank_LOD2.glb",
+"P07/modelle_Wollhalle_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Wollhalle_LOD0.glb",
+"P07/modelle_Wollhalle_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Wollhalle_LOD1.glb",
+"P07/modelle_Wollhalle_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Wollhalle_LOD2.glb",
+"P07/modelle_Liboriuskapelle_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Liboriuskapelle_LOD0.glb",
+"P07/modelle_Liboriuskapelle_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Liboriuskapelle_LOD1.glb",
+"P07/modelle_Liboriuskapelle_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Liboriuskapelle_LOD2.glb",
+"P07/modelle_Neutor_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Neutor_LOD0.glb",
+"P07/modelle_Neutor_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Neutor_LOD1.glb",
+"P07/modelle_Neutor_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Neutor_LOD2.glb",
+"P07/modelle_Heiersburg_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Heiersburg_LOD0.glb",
+"P07/modelle_Heiersburg_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Heiersburg_LOD1.glb",
+"P07/modelle_Heiersburg_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Heiersburg_LOD2.glb",
+"P07/modelle_Haltepunkt_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Haltepunkt_LOD0.glb",
+"P07/modelle_Haltepunkt_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Haltepunkt_LOD1.glb",
+"P07/modelle_Haltepunkt_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Haltepunkt_LOD2.glb",
+"P07/modelle_Spital_Giebel_A_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Spital_Giebel_A_LOD0.glb",
+"P07/modelle_Spital_Giebel_A_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Spital_Giebel_A_LOD1.glb",
+"P07/modelle_Spital_Giebel_A_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Spital_Giebel_A_LOD2.glb",
+"P07/modelle_Spital_Zwischenhaus_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Spital_Zwischenhaus_LOD0.glb",
+"P07/modelle_Spital_Zwischenhaus_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Spital_Zwischenhaus_LOD1.glb",
+"P07/modelle_Spital_Zwischenhaus_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Spital_Zwischenhaus_LOD2.glb",
+"P07/modelle_Spital_Giebel_B_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Spital_Giebel_B_LOD0.glb",
+"P07/modelle_Spital_Giebel_B_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Spital_Giebel_B_LOD1.glb",
+"P07/modelle_Spital_Giebel_B_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Spital_Giebel_B_LOD2.glb",
+"P07/modelle_Spital_Giebel_C_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Spital_Giebel_C_LOD0.glb",
+"P07/modelle_Spital_Giebel_C_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Spital_Giebel_C_LOD1.glb",
+"P07/modelle_Spital_Giebel_C_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Spital_Giebel_C_LOD2.glb",
+"P07/modelle_Spital_Giebel_D_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Spital_Giebel_D_LOD0.glb",
+"P07/modelle_Spital_Giebel_D_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Spital_Giebel_D_LOD1.glb",
+"P07/modelle_Spital_Giebel_D_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Spital_Giebel_D_LOD2.glb",
+"P07/modelle_Spital_Giebel_E_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Spital_Giebel_E_LOD0.glb",
+"P07/modelle_Spital_Giebel_E_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Spital_Giebel_E_LOD1.glb",
+"P07/modelle_Spital_Giebel_E_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Spital_Giebel_E_LOD2.glb",
+"P07/modelle_Spital_Giebel_F_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Spital_Giebel_F_LOD0.glb",
+"P07/modelle_Spital_Giebel_F_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Spital_Giebel_F_LOD1.glb",
+"P07/modelle_Spital_Giebel_F_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Spital_Giebel_F_LOD2.glb",
+"P07/modelle_Westernmauer_1_Mauer_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Westernmauer_1_Mauer_LOD0.glb",
+"P07/modelle_Westernmauer_1_Mauer_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Westernmauer_1_Mauer_LOD1.glb",
+"P07/modelle_Westernmauer_1_Mauer_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Westernmauer_1_Mauer_LOD2.glb",
+"P07/modelle_Westernmauer_4_Mauer_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Westernmauer_4_Mauer_LOD0.glb",
+"P07/modelle_Westernmauer_4_Mauer_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Westernmauer_4_Mauer_LOD1.glb",
+"P07/modelle_Westernmauer_4_Mauer_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Westernmauer_4_Mauer_LOD2.glb",
+"P07/modelle_Spitalmauer_1_Mauer_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Spitalmauer_1_Mauer_LOD0.glb",
+"P07/modelle_Spitalmauer_1_Mauer_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Spitalmauer_1_Mauer_LOD1.glb",
+"P07/modelle_Spitalmauer_1_Mauer_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Spitalmauer_1_Mauer_LOD2.glb",
+"P07/modelle_Heiersmauer_1_Mauer_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Heiersmauer_1_Mauer_LOD0.glb",
+"P07/modelle_Heiersmauer_1_Mauer_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Heiersmauer_1_Mauer_LOD1.glb",
+"P07/modelle_Heiersmauer_1_Mauer_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Heiersmauer_1_Mauer_LOD2.glb",
+"P07/modelle_Heiersmauer_2_Mauer_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Heiersmauer_2_Mauer_LOD0.glb",
+"P07/modelle_Heiersmauer_2_Mauer_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Heiersmauer_2_Mauer_LOD1.glb",
+"P07/modelle_Heiersmauer_2_Mauer_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Heiersmauer_2_Mauer_LOD2.glb",
+"P07/modelle_Heiersmauer_3_Mauer_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Heiersmauer_3_Mauer_LOD0.glb",
+"P07/modelle_Heiersmauer_3_Mauer_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Heiersmauer_3_Mauer_LOD1.glb",
+"P07/modelle_Heiersmauer_3_Mauer_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Heiersmauer_3_Mauer_LOD2.glb",
+"P07/modelle_Heiersmauer_4_Mauer_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Heiersmauer_4_Mauer_LOD0.glb",
+"P07/modelle_Heiersmauer_4_Mauer_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Heiersmauer_4_Mauer_LOD1.glb",
+"P07/modelle_Heiersmauer_4_Mauer_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Heiersmauer_4_Mauer_LOD2.glb",
+"P07/modelle_Giersmauer_1_Mauer_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Giersmauer_1_Mauer_LOD0.glb",
+"P07/modelle_Giersmauer_1_Mauer_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Giersmauer_1_Mauer_LOD1.glb",
+"P07/modelle_Giersmauer_1_Mauer_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Giersmauer_1_Mauer_LOD2.glb",
+"P07/modelle_Giersmauer_2_Mauer_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Giersmauer_2_Mauer_LOD0.glb",
+"P07/modelle_Giersmauer_2_Mauer_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Giersmauer_2_Mauer_LOD1.glb",
+"P07/modelle_Giersmauer_2_Mauer_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Giersmauer_2_Mauer_LOD2.glb",
+"P07/modelle_Busdorfmauer_1_Mauer_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Busdorfmauer_1_Mauer_LOD0.glb",
+"P07/modelle_Busdorfmauer_1_Mauer_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Busdorfmauer_1_Mauer_LOD1.glb",
+"P07/modelle_Busdorfmauer_1_Mauer_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Busdorfmauer_1_Mauer_LOD2.glb",
+"P07/modelle_Busdorfmauer_2_Mauer_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Busdorfmauer_2_Mauer_LOD0.glb",
+"P07/modelle_Busdorfmauer_2_Mauer_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Busdorfmauer_2_Mauer_LOD1.glb",
+"P07/modelle_Busdorfmauer_2_Mauer_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Busdorfmauer_2_Mauer_LOD2.glb",
+"P07/modelle_Busdorfmauer_3_Mauer_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Busdorfmauer_3_Mauer_LOD0.glb",
+"P07/modelle_Busdorfmauer_3_Mauer_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Busdorfmauer_3_Mauer_LOD1.glb",
+"P07/modelle_Busdorfmauer_3_Mauer_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Busdorfmauer_3_Mauer_LOD2.glb",
+"P07/modelle_Busdorfmauer_4_Mauer_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Busdorfmauer_4_Mauer_LOD0.glb",
+"P07/modelle_Busdorfmauer_4_Mauer_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Busdorfmauer_4_Mauer_LOD1.glb",
+"P07/modelle_Busdorfmauer_4_Mauer_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Busdorfmauer_4_Mauer_LOD2.glb",
+"P07/modelle_Liboriberg_Ost_1_Mauer_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Liboriberg_Ost_1_Mauer_LOD0.glb",
+"P07/modelle_Liboriberg_Ost_1_Mauer_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Liboriberg_Ost_1_Mauer_LOD1.glb",
+"P07/modelle_Liboriberg_Ost_1_Mauer_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Liboriberg_Ost_1_Mauer_LOD2.glb",
+"P07/modelle_Liboriberg_Ost_2_Mauer_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Liboriberg_Ost_2_Mauer_LOD0.glb",
+"P07/modelle_Liboriberg_Ost_2_Mauer_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Liboriberg_Ost_2_Mauer_LOD1.glb",
+"P07/modelle_Liboriberg_Ost_2_Mauer_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Liboriberg_Ost_2_Mauer_LOD2.glb",
+"P07/modelle_Liboriberg_Ost_3_Mauer_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Liboriberg_Ost_3_Mauer_LOD0.glb",
+"P07/modelle_Liboriberg_Ost_3_Mauer_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Liboriberg_Ost_3_Mauer_LOD1.glb",
+"P07/modelle_Liboriberg_Ost_3_Mauer_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Liboriberg_Ost_3_Mauer_LOD2.glb",
+"P07/modelle_Liboriberg_West_1_Mauer_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Liboriberg_West_1_Mauer_LOD0.glb",
+"P07/modelle_Liboriberg_West_1_Mauer_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Liboriberg_West_1_Mauer_LOD1.glb",
+"P07/modelle_Liboriberg_West_1_Mauer_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Liboriberg_West_1_Mauer_LOD2.glb",
+"P07/modelle_Liboriberg_West_2_Mauer_LOD0.glb": "P07_Liboriberg_Stadtring/modelle/Liboriberg_West_2_Mauer_LOD0.glb",
+"P07/modelle_Liboriberg_West_2_Mauer_LOD1.glb": "P07_Liboriberg_Stadtring/modelle/Liboriberg_West_2_Mauer_LOD1.glb",
+"P07/modelle_Liboriberg_West_2_Mauer_LOD2.glb": "P07_Liboriberg_Stadtring/modelle/Liboriberg_West_2_Mauer_LOD2.glb",
+"P08a/modelle_PE41_LOD0.glb": "P08a_Riemeke_Personstrasse/modelle/PE41_LOD0.glb",
+"P08a/modelle_PE41_LOD1.glb": "P08a_Riemeke_Personstrasse/modelle/PE41_LOD1.glb",
+"P08a/modelle_PE41_LOD2.glb": "P08a_Riemeke_Personstrasse/modelle/PE41_LOD2.glb",
+"P08a/modelle_PE42_LOD0.glb": "P08a_Riemeke_Personstrasse/modelle/PE42_LOD0.glb",
+"P08a/modelle_PE42_LOD1.glb": "P08a_Riemeke_Personstrasse/modelle/PE42_LOD1.glb",
+"P08a/modelle_PE42_LOD2.glb": "P08a_Riemeke_Personstrasse/modelle/PE42_LOD2.glb",
+"P08a/modelle_PE43_LOD0.glb": "P08a_Riemeke_Personstrasse/modelle/PE43_LOD0.glb",
+"P08a/modelle_PE43_LOD1.glb": "P08a_Riemeke_Personstrasse/modelle/PE43_LOD1.glb",
+"P08a/modelle_PE43_LOD2.glb": "P08a_Riemeke_Personstrasse/modelle/PE43_LOD2.glb",
+"P08a/modelle_PE44_LOD0.glb": "P08a_Riemeke_Personstrasse/modelle/PE44_LOD0.glb",
+"P08a/modelle_PE44_LOD1.glb": "P08a_Riemeke_Personstrasse/modelle/PE44_LOD1.glb",
+"P08a/modelle_PE44_LOD2.glb": "P08a_Riemeke_Personstrasse/modelle/PE44_LOD2.glb",
+"P08a/modelle_PE45_LOD0.glb": "P08a_Riemeke_Personstrasse/modelle/PE45_LOD0.glb",
+"P08a/modelle_PE45_LOD1.glb": "P08a_Riemeke_Personstrasse/modelle/PE45_LOD1.glb",
+"P08a/modelle_PE45_LOD2.glb": "P08a_Riemeke_Personstrasse/modelle/PE45_LOD2.glb",
+"P08a/modelle_PE46_LOD0.glb": "P08a_Riemeke_Personstrasse/modelle/PE46_LOD0.glb",
+"P08a/modelle_PE46_LOD1.glb": "P08a_Riemeke_Personstrasse/modelle/PE46_LOD1.glb",
+"P08a/modelle_PE46_LOD2.glb": "P08a_Riemeke_Personstrasse/modelle/PE46_LOD2.glb",
+"P08a/modelle_PE47_LOD0.glb": "P08a_Riemeke_Personstrasse/modelle/PE47_LOD0.glb",
+"P08a/modelle_PE47_LOD1.glb": "P08a_Riemeke_Personstrasse/modelle/PE47_LOD1.glb",
+"P08a/modelle_PE47_LOD2.glb": "P08a_Riemeke_Personstrasse/modelle/PE47_LOD2.glb",
+"P08a/modelle_PE48_LOD0.glb": "P08a_Riemeke_Personstrasse/modelle/PE48_LOD0.glb",
+"P08a/modelle_PE48_LOD1.glb": "P08a_Riemeke_Personstrasse/modelle/PE48_LOD1.glb",
+"P08a/modelle_PE48_LOD2.glb": "P08a_Riemeke_Personstrasse/modelle/PE48_LOD2.glb",
+"P08a/modelle_PE49_LOD0.glb": "P08a_Riemeke_Personstrasse/modelle/PE49_LOD0.glb",
+"P08a/modelle_PE49_LOD1.glb": "P08a_Riemeke_Personstrasse/modelle/PE49_LOD1.glb",
+"P08a/modelle_PE49_LOD2.glb": "P08a_Riemeke_Personstrasse/modelle/PE49_LOD2.glb",
+"P08a/modelle_PE50_LOD0.glb": "P08a_Riemeke_Personstrasse/modelle/PE50_LOD0.glb",
+"P08a/modelle_PE50_LOD1.glb": "P08a_Riemeke_Personstrasse/modelle/PE50_LOD1.glb",
+"P08a/modelle_PE50_LOD2.glb": "P08a_Riemeke_Personstrasse/modelle/PE50_LOD2.glb",
+"P08a/modelle_PE51_LOD0.glb": "P08a_Riemeke_Personstrasse/modelle/PE51_LOD0.glb",
+"P08a/modelle_PE51_LOD1.glb": "P08a_Riemeke_Personstrasse/modelle/PE51_LOD1.glb",
+"P08a/modelle_PE51_LOD2.glb": "P08a_Riemeke_Personstrasse/modelle/PE51_LOD2.glb",
+"P08a/modelle_PE52_LOD0.glb": "P08a_Riemeke_Personstrasse/modelle/PE52_LOD0.glb",
+"P08a/modelle_PE52_LOD1.glb": "P08a_Riemeke_Personstrasse/modelle/PE52_LOD1.glb",
+"P08a/modelle_PE52_LOD2.glb": "P08a_Riemeke_Personstrasse/modelle/PE52_LOD2.glb",
+"P08a/modelle_PE54_LOD0.glb": "P08a_Riemeke_Personstrasse/modelle/PE54_LOD0.glb",
+"P08a/modelle_PE54_LOD1.glb": "P08a_Riemeke_Personstrasse/modelle/PE54_LOD1.glb",
+"P08a/modelle_PE54_LOD2.glb": "P08a_Riemeke_Personstrasse/modelle/PE54_LOD2.glb",
+"P08a/modelle_RI54_LOD0.glb": "P08a_Riemeke_Personstrasse/modelle/RI54_LOD0.glb",
+"P08a/modelle_RI54_LOD1.glb": "P08a_Riemeke_Personstrasse/modelle/RI54_LOD1.glb",
+"P08a/modelle_RI54_LOD2.glb": "P08a_Riemeke_Personstrasse/modelle/RI54_LOD2.glb",
+"P08a/modelle_RI56_LOD0.glb": "P08a_Riemeke_Personstrasse/modelle/RI56_LOD0.glb",
+"P08a/modelle_RI56_LOD1.glb": "P08a_Riemeke_Personstrasse/modelle/RI56_LOD1.glb",
+"P08a/modelle_RI56_LOD2.glb": "P08a_Riemeke_Personstrasse/modelle/RI56_LOD2.glb",
+"P08a/requisiten_PE51_Hof_LOD0.glb": "P08a_Riemeke_Personstrasse/requisiten/PE51_Hof_LOD0.glb",
+"P08a/requisiten_PE51_Hof_LOD1.glb": "P08a_Riemeke_Personstrasse/requisiten/PE51_Hof_LOD1.glb",
+"P08a/requisiten_PE51_Hof_LOD2.glb": "P08a_Riemeke_Personstrasse/requisiten/PE51_Hof_LOD2.glb",
+"P08a/requisiten_PE43_Hof_LOD0.glb": "P08a_Riemeke_Personstrasse/requisiten/PE43_Hof_LOD0.glb",
+"P08a/requisiten_PE43_Hof_LOD1.glb": "P08a_Riemeke_Personstrasse/requisiten/PE43_Hof_LOD1.glb",
+"P08a/requisiten_PE43_Hof_LOD2.glb": "P08a_Riemeke_Personstrasse/requisiten/PE43_Hof_LOD2.glb",
+"P08a/requisiten_PE41_Hof_LOD0.glb": "P08a_Riemeke_Personstrasse/requisiten/PE41_Hof_LOD0.glb",
+"P08a/requisiten_PE41_Hof_LOD1.glb": "P08a_Riemeke_Personstrasse/requisiten/PE41_Hof_LOD1.glb",
+"P08a/requisiten_PE41_Hof_LOD2.glb": "P08a_Riemeke_Personstrasse/requisiten/PE41_Hof_LOD2.glb",
+"P08a/requisiten_PE45_Hof_LOD0.glb": "P08a_Riemeke_Personstrasse/requisiten/PE45_Hof_LOD0.glb",
+"P08a/requisiten_PE45_Hof_LOD1.glb": "P08a_Riemeke_Personstrasse/requisiten/PE45_Hof_LOD1.glb",
+"P08a/requisiten_PE45_Hof_LOD2.glb": "P08a_Riemeke_Personstrasse/requisiten/PE45_Hof_LOD2.glb",
+"P08a/requisiten_PE47_Hof_LOD0.glb": "P08a_Riemeke_Personstrasse/requisiten/PE47_Hof_LOD0.glb",
+"P08a/requisiten_PE47_Hof_LOD1.glb": "P08a_Riemeke_Personstrasse/requisiten/PE47_Hof_LOD1.glb",
+"P08a/requisiten_PE47_Hof_LOD2.glb": "P08a_Riemeke_Personstrasse/requisiten/PE47_Hof_LOD2.glb",
+"P08a/requisiten_PE49_Hof_LOD0.glb": "P08a_Riemeke_Personstrasse/requisiten/PE49_Hof_LOD0.glb",
+"P08a/requisiten_PE49_Hof_LOD1.glb": "P08a_Riemeke_Personstrasse/requisiten/PE49_Hof_LOD1.glb",
+"P08a/requisiten_PE49_Hof_LOD2.glb": "P08a_Riemeke_Personstrasse/requisiten/PE49_Hof_LOD2.glb",
+"P08a/requisiten_PE54_Hof_LOD0.glb": "P08a_Riemeke_Personstrasse/requisiten/PE54_Hof_LOD0.glb",
+"P08a/requisiten_PE54_Hof_LOD1.glb": "P08a_Riemeke_Personstrasse/requisiten/PE54_Hof_LOD1.glb",
+"P08a/requisiten_PE54_Hof_LOD2.glb": "P08a_Riemeke_Personstrasse/requisiten/PE54_Hof_LOD2.glb",
+"P08a/requisiten_PE44_Hof_LOD0.glb": "P08a_Riemeke_Personstrasse/requisiten/PE44_Hof_LOD0.glb",
+"P08a/requisiten_PE44_Hof_LOD1.glb": "P08a_Riemeke_Personstrasse/requisiten/PE44_Hof_LOD1.glb",
+"P08a/requisiten_PE44_Hof_LOD2.glb": "P08a_Riemeke_Personstrasse/requisiten/PE44_Hof_LOD2.glb",
+"P08a/requisiten_PE50_Hof_LOD0.glb": "P08a_Riemeke_Personstrasse/requisiten/PE50_Hof_LOD0.glb",
+"P08a/requisiten_PE50_Hof_LOD1.glb": "P08a_Riemeke_Personstrasse/requisiten/PE50_Hof_LOD1.glb",
+"P08a/requisiten_PE50_Hof_LOD2.glb": "P08a_Riemeke_Personstrasse/requisiten/PE50_Hof_LOD2.glb",
+"P08a/requisiten_PE48_Hof_LOD0.glb": "P08a_Riemeke_Personstrasse/requisiten/PE48_Hof_LOD0.glb",
+"P08a/requisiten_PE48_Hof_LOD1.glb": "P08a_Riemeke_Personstrasse/requisiten/PE48_Hof_LOD1.glb",
+"P08a/requisiten_PE48_Hof_LOD2.glb": "P08a_Riemeke_Personstrasse/requisiten/PE48_Hof_LOD2.glb",
+"P08a/requisiten_PE42_Hof_LOD0.glb": "P08a_Riemeke_Personstrasse/requisiten/PE42_Hof_LOD0.glb",
+"P08a/requisiten_PE42_Hof_LOD1.glb": "P08a_Riemeke_Personstrasse/requisiten/PE42_Hof_LOD1.glb",
+"P08a/requisiten_PE42_Hof_LOD2.glb": "P08a_Riemeke_Personstrasse/requisiten/PE42_Hof_LOD2.glb",
+"P08a/requisiten_PE46_Hof_LOD0.glb": "P08a_Riemeke_Personstrasse/requisiten/PE46_Hof_LOD0.glb",
+"P08a/requisiten_PE46_Hof_LOD1.glb": "P08a_Riemeke_Personstrasse/requisiten/PE46_Hof_LOD1.glb",
+"P08a/requisiten_PE46_Hof_LOD2.glb": "P08a_Riemeke_Personstrasse/requisiten/PE46_Hof_LOD2.glb",
+"P08a/requisiten_Strassenlicht_Sued_LOD0.glb": "P08a_Riemeke_Personstrasse/requisiten/Strassenlicht_Sued_LOD0.glb",
+"P08a/requisiten_Strassenlicht_Sued_LOD1.glb": "P08a_Riemeke_Personstrasse/requisiten/Strassenlicht_Sued_LOD1.glb",
+"P08a/requisiten_Strassenlicht_Sued_LOD2.glb": "P08a_Riemeke_Personstrasse/requisiten/Strassenlicht_Sued_LOD2.glb",
+"P08a/requisiten_Strassenlicht_Mitte_LOD0.glb": "P08a_Riemeke_Personstrasse/requisiten/Strassenlicht_Mitte_LOD0.glb",
+"P08a/requisiten_Strassenlicht_Mitte_LOD1.glb": "P08a_Riemeke_Personstrasse/requisiten/Strassenlicht_Mitte_LOD1.glb",
+"P08a/requisiten_Strassenlicht_Mitte_LOD2.glb": "P08a_Riemeke_Personstrasse/requisiten/Strassenlicht_Mitte_LOD2.glb",
+"P08a/requisiten_Strassenlicht_Nord_LOD0.glb": "P08a_Riemeke_Personstrasse/requisiten/Strassenlicht_Nord_LOD0.glb",
+"P08a/requisiten_Strassenlicht_Nord_LOD1.glb": "P08a_Riemeke_Personstrasse/requisiten/Strassenlicht_Nord_LOD1.glb",
+"P08a/requisiten_Strassenlicht_Nord_LOD2.glb": "P08a_Riemeke_Personstrasse/requisiten/Strassenlicht_Nord_LOD2.glb",
+"P11/modelle_Bathe_Kassenhaus_LOD0.glb": "P11_Strassenverkehr_PESAG_Bathe/modelle/Bathe_Kassenhaus_LOD0.glb",
+"P11/modelle_Bathe_Kassenhaus_LOD1.glb": "P11_Strassenverkehr_PESAG_Bathe/modelle/Bathe_Kassenhaus_LOD1.glb",
+"P11/modelle_Bathe_Kassenhaus_LOD2.glb": "P11_Strassenverkehr_PESAG_Bathe/modelle/Bathe_Kassenhaus_LOD2.glb",
+"P11/modelle_Bathe_Dach_LOD0.glb": "P11_Strassenverkehr_PESAG_Bathe/modelle/Bathe_Dach_LOD0.glb",
+"P11/modelle_Bathe_Dach_LOD1.glb": "P11_Strassenverkehr_PESAG_Bathe/modelle/Bathe_Dach_LOD1.glb",
+"P11/modelle_Bathe_Dach_LOD2.glb": "P11_Strassenverkehr_PESAG_Bathe/modelle/Bathe_Dach_LOD2.glb",
+"P11/requisiten_Bathe_Zapfsaeule_LOD0.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Bathe_Zapfsaeule_LOD0.glb",
+"P11/requisiten_Bathe_Zapfsaeule_LOD1.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Bathe_Zapfsaeule_LOD1.glb",
+"P11/requisiten_Bathe_Zapfsaeule_LOD2.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Bathe_Zapfsaeule_LOD2.glb",
+"P11/requisiten_Bathe_Ausleger_LOD0.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Bathe_Ausleger_LOD0.glb",
+"P11/requisiten_Bathe_Ausleger_LOD1.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Bathe_Ausleger_LOD1.glb",
+"P11/requisiten_Bathe_Ausleger_LOD2.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Bathe_Ausleger_LOD2.glb",
+"P11/requisiten_Bathe_Oelwagen_LOD0.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Bathe_Oelwagen_LOD0.glb",
+"P11/requisiten_Bathe_Oelwagen_LOD1.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Bathe_Oelwagen_LOD1.glb",
+"P11/requisiten_Bathe_Oelwagen_LOD2.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Bathe_Oelwagen_LOD2.glb",
+"P11/modelle_Depot_Halle_LOD0.glb": "P11_Strassenverkehr_PESAG_Bathe/modelle/Depot_Halle_LOD0.glb",
+"P11/modelle_Depot_Halle_LOD1.glb": "P11_Strassenverkehr_PESAG_Bathe/modelle/Depot_Halle_LOD1.glb",
+"P11/modelle_Depot_Halle_LOD2.glb": "P11_Strassenverkehr_PESAG_Bathe/modelle/Depot_Halle_LOD2.glb",
+"P11/requisiten_Depot_Gleisfaecher_LOD0.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Depot_Gleisfaecher_LOD0.glb",
+"P11/requisiten_Depot_Gleisfaecher_LOD1.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Depot_Gleisfaecher_LOD1.glb",
+"P11/requisiten_Depot_Gleisfaecher_LOD2.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Depot_Gleisfaecher_LOD2.glb",
+"P11/requisiten_Depot_Zungen_LOD0.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Depot_Zungen_LOD0.glb",
+"P11/requisiten_Depot_Zungen_LOD1.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Depot_Zungen_LOD1.glb",
+"P11/requisiten_Depot_Zungen_LOD2.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Depot_Zungen_LOD2.glb",
+"P11/requisiten_Depot_Hebel_LOD0.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Depot_Hebel_LOD0.glb",
+"P11/requisiten_Depot_Hebel_LOD1.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Depot_Hebel_LOD1.glb",
+"P11/requisiten_Depot_Hebel_LOD2.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Depot_Hebel_LOD2.glb",
+"P11/requisiten_Depot_Mast_LOD0.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Depot_Mast_LOD0.glb",
+"P11/requisiten_Depot_Mast_LOD1.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Depot_Mast_LOD1.glb",
+"P11/requisiten_Depot_Mast_LOD2.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Depot_Mast_LOD2.glb",
+"P11/requisiten_Depot_Rosette_LOD0.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Depot_Rosette_LOD0.glb",
+"P11/requisiten_Depot_Rosette_LOD1.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Depot_Rosette_LOD1.glb",
+"P11/requisiten_Depot_Rosette_LOD2.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Depot_Rosette_LOD2.glb",
+"P11/modelle_Bus_Fahrzeug_LOD0.glb": "P11_Strassenverkehr_PESAG_Bathe/modelle/Bus_Fahrzeug_LOD0.glb",
+"P11/modelle_Bus_Fahrzeug_LOD1.glb": "P11_Strassenverkehr_PESAG_Bathe/modelle/Bus_Fahrzeug_LOD1.glb",
+"P11/modelle_Bus_Fahrzeug_LOD2.glb": "P11_Strassenverkehr_PESAG_Bathe/modelle/Bus_Fahrzeug_LOD2.glb",
+"P11/requisiten_Bus_Linientafel_LOD0.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Bus_Linientafel_LOD0.glb",
+"P11/requisiten_Bus_Linientafel_LOD1.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Bus_Linientafel_LOD1.glb",
+"P11/requisiten_Bus_Linientafel_LOD2.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Bus_Linientafel_LOD2.glb",
+"P11/modelle_Rapid_1930_LOD0.glb": "P11_Strassenverkehr_PESAG_Bathe/modelle/Rapid_1930_LOD0.glb",
+"P11/modelle_Rapid_1930_LOD1.glb": "P11_Strassenverkehr_PESAG_Bathe/modelle/Rapid_1930_LOD1.glb",
+"P11/modelle_Rapid_1930_LOD2.glb": "P11_Strassenverkehr_PESAG_Bathe/modelle/Rapid_1930_LOD2.glb",
+"P11/modelle_Feuer_Spritze_LOD0.glb": "P11_Strassenverkehr_PESAG_Bathe/modelle/Feuer_Spritze_LOD0.glb",
+"P11/modelle_Feuer_Spritze_LOD1.glb": "P11_Strassenverkehr_PESAG_Bathe/modelle/Feuer_Spritze_LOD1.glb",
+"P11/modelle_Feuer_Spritze_LOD2.glb": "P11_Strassenverkehr_PESAG_Bathe/modelle/Feuer_Spritze_LOD2.glb",
+"P11/modelle_Feuer_Gespann_LOD0.glb": "P11_Strassenverkehr_PESAG_Bathe/modelle/Feuer_Gespann_LOD0.glb",
+"P11/modelle_Feuer_Gespann_LOD1.glb": "P11_Strassenverkehr_PESAG_Bathe/modelle/Feuer_Gespann_LOD1.glb",
+"P11/modelle_Feuer_Gespann_LOD2.glb": "P11_Strassenverkehr_PESAG_Bathe/modelle/Feuer_Gespann_LOD2.glb",
+"P11/requisiten_Feuer_Haspel_LOD0.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Feuer_Haspel_LOD0.glb",
+"P11/requisiten_Feuer_Haspel_LOD1.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Feuer_Haspel_LOD1.glb",
+"P11/requisiten_Feuer_Haspel_LOD2.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Feuer_Haspel_LOD2.glb",
+"P11/modelle_Post_FeH32_LOD0.glb": "P11_Strassenverkehr_PESAG_Bathe/modelle/Post_FeH32_LOD0.glb",
+"P11/modelle_Post_FeH32_LOD1.glb": "P11_Strassenverkehr_PESAG_Bathe/modelle/Post_FeH32_LOD1.glb",
+"P11/modelle_Post_FeH32_LOD2.glb": "P11_Strassenverkehr_PESAG_Bathe/modelle/Post_FeH32_LOD2.glb",
+"P11/requisiten_Zeichen_Kurve_LOD0.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Zeichen_Kurve_LOD0.glb",
+"P11/requisiten_Zeichen_Kurve_LOD1.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Zeichen_Kurve_LOD1.glb",
+"P11/requisiten_Zeichen_Kurve_LOD2.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Zeichen_Kurve_LOD2.glb",
+"P11/requisiten_Zeichen_Kreuzung_LOD0.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Zeichen_Kreuzung_LOD0.glb",
+"P11/requisiten_Zeichen_Kreuzung_LOD1.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Zeichen_Kreuzung_LOD1.glb",
+"P11/requisiten_Zeichen_Kreuzung_LOD2.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Zeichen_Kreuzung_LOD2.glb",
+"P11/requisiten_Zeichen_Bahnschranke_LOD0.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Zeichen_Bahnschranke_LOD0.glb",
+"P11/requisiten_Zeichen_Bahnschranke_LOD1.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Zeichen_Bahnschranke_LOD1.glb",
+"P11/requisiten_Zeichen_Bahnschranke_LOD2.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Zeichen_Bahnschranke_LOD2.glb",
+"P11/requisiten_Zeichen_Kreuz_LOD0.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Zeichen_Kreuz_LOD0.glb",
+"P11/requisiten_Zeichen_Kreuz_LOD1.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Zeichen_Kreuz_LOD1.glb",
+"P11/requisiten_Zeichen_Kreuz_LOD2.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Zeichen_Kreuz_LOD2.glb",
+"P11/requisiten_Bogen_LOD0.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Bogen_LOD0.glb",
+"P11/requisiten_Bogen_LOD1.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Bogen_LOD1.glb",
+"P11/requisiten_Bogen_LOD2.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Bogen_LOD2.glb",
+"P11/requisiten_Fussstreifer_LOD0.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Fussstreifer_LOD0.glb",
+"P11/requisiten_Fussstreifer_LOD1.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Fussstreifer_LOD1.glb",
+"P11/requisiten_Fussstreifer_LOD2.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Fussstreifer_LOD2.glb",
+"P11/requisiten_Anbindering_LOD0.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Anbindering_LOD0.glb",
+"P11/requisiten_Anbindering_LOD1.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Anbindering_LOD1.glb",
+"P11/requisiten_Anbindering_LOD2.glb": "P11_Strassenverkehr_PESAG_Bathe/requisiten/Anbindering_LOD2.glb"
+}
+}
