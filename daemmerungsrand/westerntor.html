@@ -293,6 +293,24 @@ body:has(#ui[style*="flex"]) #st{display:block!important}
 <div id="hint">Links ziehen: gehen · rechts ziehen: umsehen · am Rechner W A S D und Maus ziehen, Umschalt für schnelles Gehen</div></div></div>
 <script src="three.min.js"></script><script src="GLTFLoader.js"></script><script src="SkeletonUtils.js"></script><script src="figuren.js?v=10"></script>
 <script>
+/* Notbremse gegen den stummen schwarzen Bildschirm: Wenn acht Sekunden nach dem Laden weder
+   Startknopf noch Bild da sind, steht hier wenigstens, woran es gelegen hat. Ein schwarzer
+   Schirm ohne Text ist die schlimmste aller Rueckmeldungen - daraus laesst sich nichts lernen.
+   Greift auch in der auf dem Hausbildschirm abgelegten App, wo man keine Adresse eintippen kann. */
+(function(){var ersterFehler='';
+ window.addEventListener('error',function(e){if(!ersterFehler)ersterFehler=(e.message||'Fehler')+' @'+(e.lineno||'?')+':'+(e.colno||'?')});
+ setTimeout(function(){try{
+   var go=document.getElementById('go'),cv=document.querySelector('canvas');
+   if(go&&go.offsetParent)return;            /* Startknopf da: alles gut */
+   if(cv&&cv.width>10&&!ersterFehler)return; /* es wird noch geladen, nur langsam: nicht stoeren */
+   var d=document.createElement('div');
+   d.style.cssText='position:fixed;inset:0;z-index:999999;background:#17150f;color:#e9e1cb;font:15px/1.5 Georgia,serif;padding:26px;overflow:auto';
+   d.innerHTML='<b style="font-size:19px">Das Spiel konnte nicht starten.</b><br><br>'+
+     (ersterFehler?('Meldung: <span style="color:#d8a</span>'+ersterFehler.replace(/</g,'&lt;')+'<br><br>'):'Keine Fehlermeldung - vermutlich hat die Grafik nicht genug Speicher bekommen.<br><br>')+
+     'Bildschirm: '+(window.devicePixelRatio||1)+'x, '+Math.round(window.innerWidth)+'x'+Math.round(window.innerHeight)+
+     '<br>Als App gestartet: '+((window.matchMedia&&window.matchMedia("(display-mode: standalone)").matches)||navigator.standalone?'ja':'nein')+
+     '<br><br><a href="westerntor.html?neu=alles&diag=1" style="color:#c9a86a">Noch einmal versuchen und alles zuruecksetzen</a>';
+   document.body.appendChild(d)}catch(e){}},20000)})();
 (function(){'use strict';
 var $=function(i){return document.getElementById(i)},V3=THREE.Vector3,MOB=/iPhone|iPad|iPod|Android|Mobile/.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&Math.min(screen.width,screen.height)<900);
 if(MOB||navigator.maxTouchPoints>0)document.body.classList.add('touch');
