@@ -124,3 +124,42 @@ for k,(P,Nn,U) in G.items():
 open(R+'/w/pader/pader.bin','wb').write(bin);json.dump(meta,open(R+'/w/pader/pader.json','w'))
 import pickle;pickle.dump((was,br,S,Wd),open('/tmp/pb.pkl','wb'))
 print({k:v['n'] for k,v in meta['teile'].items()},'bin',len(bin)//1024,'KB','linie',len(S),'m',round(ss[-1]),'maske',NW,NH)
+# --- Flusskarte: R = Abstand zum Ufer (0..6 m), G/B = Fliessrichtung (zum Ausgang P0 hin, entlang der Arme) ---
+import heapq
+from scipy import ndimage
+FR=1.5;FW,FH=int((X1-X0)/FR),int((Z1-Z0)/FR)
+im2=Image.new('L',(FW*4,FH*4),0);d2=ImageDraw.Draw(im2)
+for g in was.geoms:
+  d2.polygon([((p[0]-X0)/FR*4,(p[1]-Z0)/FR*4) for p in g.exterior.coords],fill=255)
+  for h in g.interiors:d2.polygon([((p[0]-X0)/FR*4,(p[1]-Z0)/FR*4) for p in h.coords],fill=0)
+wm=np.array(im2.resize((FW,FH),Image.BOX))>100
+dist=ndimage.distance_transform_edt(wm)*FR
+# geodaetischer Abstand vom Ausgang
+geo=np.full(wm.shape,np.inf);pq=[]
+ci,cj=int((P0[0]-X0)/FR),int((P0[1]-Z0)/FR)
+for j in range(cj-4,cj+5):
+  for i in range(ci-4,ci+5):
+    if 0<=j<FH and 0<=i<FW and wm[j,i]:geo[j,i]=0;heapq.heappush(pq,(0.0,j,i))
+while pq:
+  c,j,i=heapq.heappop(pq)
+  if c>geo[j,i]:continue
+  for dj,di,w in ((1,0,1),(-1,0,1),(0,1,1),(0,-1,1),(1,1,1.414),(1,-1,1.414),(-1,1,1.414),(-1,-1,1.414)):
+    a,b=j+dj,i+di
+    if 0<=a<FH and 0<=b<FW and wm[a,b]:
+      n=c+w*(1+0.6/(0.3+dist[a,b]))   # lieber durch die Mitte
+      if n<geo[a,b]:geo[a,b]=n;heapq.heappush(pq,(n,a,b))
+okg=np.isfinite(geo)
+_,(j2,i2)=ndimage.distance_transform_edt(~okg,return_indices=True)
+G2=np.where(okg,geo,0)[j2,i2]
+gz,gx=np.gradient(ndimage.gaussian_filter(G2,1.2))
+fx,fz=-gx,-gz;l=np.hypot(fx,fz)+1e-6;fx,fz=fx/l,fz/l
+ok=wm&np.isfinite(geo)
+fx[~ok]=-0.45;fz[~ok]=-0.89
+fx=ndimage.gaussian_filter(fx,1.5);fz=ndimage.gaussian_filter(fz,1.5);l=np.hypot(fx,fz)+1e-6;fx,fz=fx/l,fz/l
+# ausserhalb: Werte des naechsten Wasserfelds (damit am Rand nicht gemischt wird)
+_,(jj,ii)=ndimage.distance_transform_edt(~wm,return_indices=True)
+fx,fz=fx[jj,ii],fz[jj,ii]
+rgb=np.dstack([np.clip(dist/6,0,1)*255,(fx*0.5+0.5)*255,(fz*0.5+0.5)*255]).astype(np.uint8)
+Image.fromarray(rgb,'RGB').save(R+'/w/pader/fluss.png',optimize=True)
+meta['fluss']={'x0':X0,'z0':Z0,'r':FR,'w':FW,'h':FH};json.dump(meta,open(R+'/w/pader/pader.json','w'))
+print('Flusskarte',FW,FH,'erreicht',int(ok.sum()),'von',int(wm.sum()))
