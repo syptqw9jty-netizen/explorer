@@ -552,9 +552,18 @@ var ZUL=[];function zuLeer(){var L=ZUL;ZUL=[];L.forEach(function(im){if(im&&!(TX
    aus — das ist in Spielen ueblich und im Bild nicht zu sehen, spart am Telefon aber drei Viertel
    des Speichers dieser Kanaele. Nur fuer das Telefon; am Rechner bleibt alles wie geliefert. */
 var TXLIM={map:1,emissiveMap:1,alphaMap:1,normalMap:0.5,roughnessMap:0.25,metalnessMap:0.25,aoMap:0.25};
+/* Jedes Modell liegt nach dem Laden zweimal im Speicher: einmal als Zahlenfeld im Arbeitsspeicher,
+   einmal in der Grafikkarte. Die Stadtkacheln geben ihre Kopie nach dem Hochladen schon frei; alle
+   anderen Modelle taten das bisher nicht. Das Spiel liest diese Felder spaeter nirgends mehr —
+   es gibt keinen einzigen Strahlentest im Code, Hoehen und Hindernisse stehen in eigenen Tabellen.
+   Die Huellkugel wird vorher ausgerechnet, damit das Aussortieren hinter der Kamera weiter stimmt. */
+function cpuFrei(o){o.traverse(function(q){var g=q.geometry;if(!g||g._frei)return;g._frei=1;
+  try{if(!g.boundingSphere)bsph(g)}catch(e){}
+  try{for(var k in g.attributes){var at=g.attributes[k];if(at&&!at.isInterleavedBufferAttribute)at.onUploadCallback=function(){if(!window.__keep)this.array=null}}
+   if(g.index)g.index.onUploadCallback=function(){if(!window.__keep)this.array=null}}catch(e){}})}
 function texAlle(o,lim){o.traverse(function(q){if(!q.material)return;(Array.isArray(q.material)?q.material:[q.material]).forEach(function(m){TXK.forEach(function(k){
   if(m[k])texFit(m[k],Math.max(256,Math.round(lim*(TXLIM[k]||1))))})})})}
-LD.load=function(u,ok,pr,er){return LD0(u,function(g){/* Rathaus nah: die Fassadenfarbe bleibt auch auf dem Telefon in 2K (Relief und Rauheit weiter 1K) */if(u.indexOf('v/m/rh_nah')===0)g.scene.traverse(function(q){if(q.material)(Array.isArray(q.material)?q.material:[q.material]).forEach(function(m){if(m.map){texFit(m.map,2048);m.map.anisotropy=ANI}})});if(u.indexOf('w/t/')!==0)texAlle(g.scene,/^l\/|^v\/(fahrer|fotograf|m\/pesag|m\/rh_|m\/sg_nah|m\/platzring|m\/dom|m\/ph_street|m\/an_|m\/syn_|m\/res35|m\/hbf|m\/bstr)/.test(u)?1024:512);ok(g)},pr,er)};
+LD.load=function(u,ok,pr,er){return LD0(u,function(g){/* Rathaus nah: die Fassadenfarbe bleibt auch auf dem Telefon in 2K (Relief und Rauheit weiter 1K) */if(u.indexOf('v/m/rh_nah')===0)g.scene.traverse(function(q){if(q.material)(Array.isArray(q.material)?q.material:[q.material]).forEach(function(m){if(m.map){texFit(m.map,2048);m.map.anisotropy=ANI}})});if(u.indexOf('w/t/')!==0){texAlle(g.scene,/^l\/|^v\/(fahrer|fotograf|m\/pesag|m\/rh_|m\/sg_nah|m\/platzring|m\/dom|m\/ph_street|m\/an_|m\/syn_|m\/res35|m\/hbf|m\/bstr)/.test(u)?1024:512);cpuFrei(g.scene)}ok(g)},pr,er)};
 function mat(m){var n=m.name||m.uuid,c=MC[n];if(c){TXK.forEach(function(k){if(m[k]&&m[k]!==c[k]){if(!ZUL.length)setTimeout(zuLeer,0);ZUL.push(m[k].image);m[k].dispose()}});m.dispose();return c}TXK.forEach(function(k){if(m[k])texFit(m[k],Math.max(256,Math.round(512*(TXLIM[k]||1))))});
   if(m.transparent){m.depthWrite=false;m.envMapIntensity=1.3}else m.envMapIntensity=0.55;
   /* Stadtweite Grundflächen liegen deckungsgleich unter dem feineren Pflaster: nach hinten schieben, sonst flimmert der Boden. Dazu Belag aus Weltkoordinaten und einzelne Pfützen. */
