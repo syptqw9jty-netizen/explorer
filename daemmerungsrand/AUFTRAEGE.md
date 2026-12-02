@@ -77,3 +77,9 @@ Stand 2. Dez. 2026, 15:30, Version v13-66. Status: **erledigt** · **teilweise**
 
 ## Reihenfolge für den nächsten Block
 1. Dom begehbar (P02) · 2. Synagoge-Treppe, schwebende Objekte, Laufen in Gebäuden · 3. Bahnhof (Lok, Räder, Ausstieg, Unterführung) · 4. Interface „Rahmen und Bild“ + Kombinationen · 5. P06a/P08b/P09/P10 in die Gesamtkarte · 6. Erdgeschoss-Innenräume · 7. KTX2 + Zonenbudgets · 8. NPC-Dichte, Laternen, Regenspuren · 9. Landfahrt, Pader, Flugzeug
+
+## v13-75 · Pader (2. Dez. 2026, abends)
+- erledigt: Pader-Arme in der Stadt gut 1 m unter Gelaende, Ufermauern Kalkbruchstein mit Abdeckplatten, unten nass/veralgt; 7 Bruecken mit Bruestung, Stirnseite, Unterseite; Wasser dunkel, spiegelnd, zieht in Fliessrichtung; Bodenplatte per Maske ausgespart (w/pader/maske.png); Wasser nicht begehbar.
+- erledigt: Pader vor der Stadt bis Neuhaus (4,8 km) mit Boeschung, Aue, Schilf, Kopfweiden/Erlen, eingeschnittenem Bett, stetig fallendem Wasserspiegel; Ortsmenue „An der Pader, vor der Stadt"; Wassergeraeusch am Fluss.
+- offen: Schwimmen; Muehlen/Wehre (P06a/P06b Inselbad, Ottilienquelle); Fliessrichtung je Arm; Gelaender an Mauern entlang der Strassen; Uferlinie draussen unregelmaessiger.
+- Werkzeug: tools/pader_build.py (Quelle t000 Wasser + Fahrweg), Notschalter ?pader=0.
