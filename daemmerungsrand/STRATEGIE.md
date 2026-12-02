@@ -1,0 +1,45 @@
+# STRATEGIE · Der Besucher · Wachsen ohne Ruckeln
+
+Stand 2. Dez. 2026, v13-71. Ziel: Die Stadt darf auf das Zwei- bis Dreifache wachsen, das Spiel startet schnell,
+läuft auf dem iPhone flüssig und stürzt nicht ab. Qualität bleibt dort, wo man hinschaut.
+
+## Befund (gemessen, iPhone-Simulation)
+| Thema | Zahl | Ursache |
+|---|---|---|
+| Startdownload | 35 MB, davon 25 MB Stadtkacheln | Kacheln sind 250-m-Blöcke, alles zusammengeklebt, Zahlen ungepackt (C_-1_-1 allein 8 MB) |
+| Ruckler beim Laufen | ~110–140 Shader-Programme beim ersten Anblick übersetzt, ~1.000–1.500 Bilder nachgeladen | jedes Modell bringt eigene Materialien mit |
+| Speicher | 210 MB Texturen am Start → 400 MB nach einer Runde | vieles wird nie wieder freigegeben |
+| Größte Posten | Straßenausstattung 75 MB (1,2 km entfernt noch geladen), Laternen 56, Autos 52, Passanten 51, Rathaus 43 | 1K-Bilder am Telefon, eigene Ladelogik je Baustein |
+| Architektur | 4 Ladewege (Kacheln, Gesamtkarte, eigene Module, Requisiten) mit je eigenen Regeln | darum kehren dieselben Probleme wieder |
+
+## Grundsätze
+1. **Ein Weltregister.** Jedes Ding in der Welt ist ein Eintrag: Ort, Zelle, Detailstufen, Budgetklasse, Priorität.
+   Ein einziger Ladeweg lädt und entlädt alles nach Abstand und Budget. Bausteine laden nichts mehr selbst.
+2. **Eine Baustraße für Material.** Gelieferte Rohdaten gehen nie direkt ins Spiel. `tools/` baut daraus:
+   gemeinsame Materialbibliothek, Bildstufen (1K/512/256), gepackte Geometrie, Detailstufen, Fern-Atlas,
+   Prüfbericht (Bodenkontakt, Größe, Budget). Rohdaten liegen außerhalb der Webseite (GitHub Pages: max. 1 GB).
+3. **Wenige Materialien.** Bibliothek mit rund 60 Materialien statt tausender. Dadurch wenige Shader, die
+   im Ladebildschirm einmal vorab übersetzt werden. Keine Ruckler beim ersten Anblick mehr.
+4. **Zellen mit drei Ringen.** 125-m-Zellen. Nah: volle Modelle. Mitte: je Zelle ein zusammengefasstes Netz.
+   Fern: eine Fernstadt mit Atlas (wie die Fernstadt der Gesamtkarte, 2 Zeichenaufrufe für 300 Häuser).
+5. **Feste Budgets je Gerät.** iPhone: Texturen ≤ 250 MB, Zeichenaufrufe ≤ 400, Dreiecke ≤ 800 k. Der Wächter
+   spart zuerst in der Ferne, nie in der Nähe. Jede neue Lieferung muss ins Budget ihrer Zelle passen.
+6. **Start mit einer Zelle.** Nur die Startzelle (Ziel ≤ 8 MB), alles andere lädt im Spiel nach.
+7. **Messen vor jeder Auslieferung.** `profil.py` misst Start, Bildzeiten, Shader, Speicher; `?diag=1` misst auf dem
+   Gerät. Wird eine Zahl schlechter, geht die Version nicht raus.
+
+## Reihenfolge
+| # | Schritt | Wirkung |
+|---|---|---|
+| 1 | Materialbibliothek für Stadtkacheln, Laternen, Straßenausstattung, Autos; Shader im Ladebildschirm vorab | Ruckler ↓ |
+| 2 | Abstandsentladen für alle Bausteine (Ausstattung, Laternen, Autos, Passanten, Requisiten) | Speicher ↓, Abstürze ↓ |
+| 3 | Bildstufen am Telefon: Autos/Passanten/Ausstattung 512, Relief/Rauheit 256 | Speicher ↓ |
+| 4 | Stadtkacheln neu bauen: 125-m-Zellen, gepackte Geometrie, Mittel- und Fernstufe | Start ↓, Speicher ↓ |
+| 5 | Weltregister + ein Ladeweg; Module auf Einträge umstellen | Wachstum ohne neue Probleme |
+| 6 | Baustraße für die 2 GB neues Material (Prüfbericht, Budgets) | sicheres Einbauen |
+| 7 | Aufräumen: tote Zweige, doppelte Systeme, Testschalter | Wartbarkeit |
+
+## Regeln für neues Material
+- Hochladen als ZIP, je Paket ≤ 300 MB; Rohdaten bleiben außerhalb der Webseite.
+- Jedes Paket läuft durch die Baustraße und bekommt einen Prüfbericht: was eingebaut, was Baustein, was archiviert.
+- Nichts wird gelöscht. Was nicht im Spiel ist, steht in ASSETS.md mit Grund.
