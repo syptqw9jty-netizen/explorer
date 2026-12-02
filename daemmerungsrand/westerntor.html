@@ -3256,7 +3256,7 @@ try{if(/[?&]diag=1/.test(location.search)){window.__DIAG={f:0,err:[],t0:Date.now
     setInterval(function(){
       var D=window.__DIAG,n=D.f,dt=(Date.now()-D.t0)/1000;fps=n-letzte;letzte=n;
       var z=[];
-      z.push('v13-76  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
+      z.push('v13-77  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
       try{var E=window.__ex?window.__ex():null;
         if(!E){z.push('__ex fehlt — Skript nicht fertig')}
         else{
@@ -3815,7 +3815,7 @@ function padWasser(m,sh){m.color.setRGB(1,1,1);m.roughness=0.07;m.metalness=0;m.
         'g*=(.55+.6*pSp)*(1.-clamp(vViewPosition.z/180.,0.,.7));pNw=g;'+
         /* Schaumstreifen: laengs gezogen, am Ufer und hinter Engstellen */
         'vec2 fr=vec2(dot(wp,fl),dot(wp,nf));float fa=texture2D(uPN,vec2(fr.x*.035-wt*pSp*.035,fr.y*.21)).r*.65+texture2D(uPN,vec2(fr.x*.09-wt*pSp*.09,fr.y*.5)+.4).r*.35;'+
-        'pFo=smoothstep(.56,.84,fa)*(1.-smoothstep(.15,1.3,dd))*.75+smoothstep(.74,.9,fa)*.18;'+
+        'pFo=smoothstep(.56,.84,fa)*(1.-smoothstep(.15,1.3,dd))*.75+smoothstep(.74,.9,fa)*.18;\n#ifdef PADA\npFo=max(pFo,clamp(-vFl.z-1.,0.,1.)*smoothstep(.2,.62,fa));\n#endif\n'+
         /* Farbe: dunkles Oliv in der Tiefe, am Rand Grund (Kies, Kalk) durchscheinend */
         'vec3 deep=vec3(.016,.03,.024),bed=vec3(.085,.08,.055)*(.55+.9*texture2D(uPN,wp*.33).r);float tf=smoothstep(.1,2.4,dd);'+
         'diffuseColor.rgb=mix(bed,deep,.45+.55*tf)*(.85+.3*texture2D(uPN,(wp-fl*wt*pSp)*.02).r);diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.5,.5,.47),pFo);')
@@ -3860,6 +3860,11 @@ function padPrep(){if(PAD.L||!PAD.J||!UM.H)return;var L=PAD.J.linie.map(function
   for(i=0;i<L.length;i++){var p=L[i];p.reg=padInStadt(p.x,p.z)?0:1;if(p.reg){var t=umBoden0(p.x,p.z)-1.25;if(t<yw)yw=t}p.yw=yw}
   for(var w=0;w<3;w++)for(i=1;i<L.length-1;i++)L[i].yw=Math.min(L[i-1].yw,(L[i-1].yw+2*L[i].yw+L[i+1].yw)/4);
   for(i=0;i<L.length;i++){var a=L[Math.max(0,i-1)],b=L[Math.min(L.length-1,i+1)],dx=b.x-a.x,dz=b.z-a.z,l=Math.hypot(dx,dz)||1;L[i].nx=-dz/l;L[i].nz=dx/l}
+  /* Wehr 16 m hinter dem Stadtausgang: 35 cm Gefaelle; danach unregelmaessige Ufer (Buchten, Vorspruenge) */
+  for(i=3;i<L.length;i++)L[i].yw-=0.35;PAD.wehr=2;
+  /* Strassenbruecke: die Strasse vom Westerntor nach Norden (x -176) quert hier die Pader */
+  var bk=0;for(i=0;i<20;i++)if(Math.abs(L[i].x+176)<Math.abs(L[bk].x+176))bk=i;PAD.br={x:-176,z:L[bk].z,hw:3.8,hl:8.5,k:bk};
+  L.forEach(function(p,i){var r=Math.min(1,Math.max(0,(i-6)/12)),n1=umRausch(i*8,333,70)*0.7+umRausch(i*8,91,23)*0.3,n2=umRausch(i*8,777,70)*0.7+umRausch(i*8,15,23)*0.3;p.Wl=p.W*(1+r*(n1-0.5)*0.75);p.Wr=p.W*(1+r*(n2-0.5)*0.75)});
   PAD.gs=[];for(i=0;i<L.length-1;){var a0=i;while(i<L.length-1&&i-a0<50&&L[i+1].reg===L[a0+1>=L.length?a0:a0+1].reg)i++;if(i===a0)i++;PAD.gs.push([a0,i,L[Math.min(i,a0+1)].reg])}
   PAD.sh={};L.forEach(function(p,i){var k=Math.floor(p.x/48)+'_'+Math.floor(p.z/48);(PAD.sh[k]=PAD.sh[k]||[]).push(i)});PAD.L=L;
   /* fertige Umlandfelder am Fluss neu rechnen (Bett einschneiden) */
@@ -3868,22 +3873,23 @@ function padPrep(){if(PAD.L||!PAD.J||!UM.H)return;var L=PAD.J.linie.map(function
 /* naechster Punkt der Flusslinie (bis max m): Abstand, Wasserspiegel, Breite, Stadt (reg 0) oder Land (reg 1) */
 function padNah(x,z,max){var L=PAD.L;if(!L)return null;var i0=Math.floor(x/48),j0=Math.floor(z/48),best=null,bd=max,a,b,k;
   for(a=-1;a<=1;a++)for(b=-1;b<=1;b++){var Q=PAD.sh[(i0+a)+'_'+(j0+b)];if(!Q)continue;for(k=0;k<Q.length;k++){var i=Q[k];if(i>=L.length-1)continue;var p=L[i],q=L[i+1],ex=q.x-p.x,ez=q.z-p.z,ll=ex*ex+ez*ez||1,t=((x-p.x)*ex+(z-p.z)*ez)/ll;
-    if(t<0)t=i?0:-1;if(t>1)t=1;if(t<0)continue;var px=p.x+ex*t,pz=p.z+ez*t,d=Math.hypot(x-px,z-pz);if(d<bd){bd=d;best={d:d,i:i,t:t,yw:p.yw+(q.yw-p.yw)*t,W:p.W+(q.W-p.W)*t,reg:t<0.5?p.reg:q.reg}}}}
+    if(t<0)t=i?0:-1;if(t>1)t=1;if(t<0)continue;var px=p.x+ex*t,pz=p.z+ez*t,d=Math.hypot(x-px,z-pz);if(d<bd){bd=d;var sd=(x-px)*p.nx+(z-pz)*p.nz>=0;best={d:d,i:i,t:t,yw:p.yw+(q.yw-p.yw)*t,W:sd?p.Wr+(q.Wr-p.Wr)*t:p.Wl+(q.Wl-p.Wl)*t,reg:t<0.5?p.reg:q.reg}}}}
   return best}
 /* Querschnitt: Flussbett, steile untere Boeschung, flache obere Boeschung, Aue bis zum Gelaende */
 function padProf(d,yw,W,T0,F){if(d<=W)return yw-0.15-0.9*(1-(d/W)*(d/W));if(d<=W+1.2)return yw-0.15+0.5*(d-W)/1.2;if(d<=W+2.5)return yw+0.35+0.8*(d-W-1.2)/1.3;
   var t=padSS(W+2.5,F,d);return(yw+1.15)*(1-t)+(T0+0.06)*t}
 function padF(reg){return reg?45:18}
-function padH(x,z){if(!PAD.L)return null;var n=padNah(x,z,45);if(!n||n.d>padF(n.reg))return null;var T0=n.reg?umBoden0(x,z):-0.15;return padProf(n.d,n.yw,n.W,T0,padF(n.reg))}
+function padBr(x,z){var b=PAD.br;return b&&Math.abs(x-b.x)<b.hw&&Math.abs(z-b.z)<b.hl}
+function padH(x,z){if(!PAD.L)return null;if(padBr(x,z))return 0.04;var n=padNah(x,z,45);if(!n||n.d>padF(n.reg))return null;var T0=n.reg?umBoden0(x,z):-0.15;return padProf(n.d,n.yw,n.W,T0,padF(n.reg))}
 function padNass(x,z){if(PAD.M){var M=PAD.J.maske,i=Math.floor((x-M.x0)/M.r),j=Math.floor((z-M.z0)/M.r);if(i>=0&&j>=0&&i<M.w&&j<M.h&&PAD.M[j*M.w+i]>230)return 1}
-  if(PAD.L){var n=padNah(x,z,8);if(n&&n.d<n.W+0.15)return 1}return 0}
+  if(PAD.L){if(padBr(x,z))return 0;var n=padNah(x,z,8);if(n&&n.d<n.W+0.15)return 1}return 0}
 /* Kopfweiden und Erlen am Ufer (in die Baumliste der Umlandfelder) */
 function padWeiden(x0,z0,C,Lb){var L=PAD.L;for(var i=0;i<L.length;i+=2){var p=L[i];if(!p.reg||p.x<x0||p.x>=x0+C||p.z<z0||p.z>=z0+C)continue;
   [-1,1].forEach(function(sd){var h=umHash(i*7+(sd>0?3:0),i*13+1);if(h>0.46)return;var o=p.W+3.2+umHash(i,sd+9)*4.5;Lb.push([p.x+p.nx*o*sd,p.z+p.nz*o*sd,0,h<0.3?5.5+h*8:9+h*9])})}}
 /* Schilf: duerre Halme im Maerz */
-function padSchilfTex(){if(PAD.st)return PAD.st;PAD.st=umLeinwand(128,128,function(g,w,h){g.clearRect(0,0,w,h);for(var i=0;i<70;i++){var x=4+Math.random()*(w-8),hh=h*(0.45+Math.random()*0.55),b=(Math.random()-0.5)*18;
-    g.strokeStyle='rgba('+(120+Math.random()*50|0)+','+(98+Math.random()*40|0)+','+(60+Math.random()*30|0)+','+(0.75+Math.random()*0.25)+')';g.lineWidth=1+Math.random()*1.4;g.beginPath();g.moveTo(x,h);g.quadraticCurveTo(x+b*0.3,h-hh*0.5,x+b,h-hh);g.stroke();
-    if(Math.random()<0.3){g.fillStyle='rgba(95,72,45,.9)';g.fillRect(x+b-1.5,h-hh-6,3,8)}}});return PAD.st}
+function padSchilfTex(){if(PAD.st)return PAD.st;PAD.st=umLeinwand(128,128,function(g,w,h){g.clearRect(0,0,w,h);for(var i=0;i<34;i++){var x=4+Math.random()*(w-8),hh=h*(0.45+Math.random()*0.55),b=(Math.random()-0.5)*18;
+    g.strokeStyle='rgba('+(120+Math.random()*50|0)+','+(98+Math.random()*40|0)+','+(60+Math.random()*30|0)+','+(0.75+Math.random()*0.25)+')';g.lineWidth=0.6+Math.random()*1.1;g.beginPath();g.moveTo(x,h);g.quadraticCurveTo(x+b*0.3,h-hh*0.5,x+b,h-hh);g.stroke();
+    if(Math.random()<0.45){g.fillStyle='rgba('+(150+Math.random()*40|0)+','+(125+Math.random()*30|0)+','+(90+Math.random()*25|0)+',.85)';g.beginPath();g.ellipse(x+b+1,h-hh+5,2.2,8,0.15,0,6.3);g.fill()}}});return PAD.st}
 function padMat(){if(PAD.mat.w)return PAD.mat;umTexturen();var u=new THREE.MeshStandardMaterial({vertexColors:true});u.name='pader:ufer';ground(u,'v/rasen_d.jpg',null,0.33,0x8f9a78,0.5,{sc:0.33,t2:gtex('v/erde.jpg',false)});
   var w=padWasser(new THREE.MeshStandardMaterial(),0);w.name='pader:wasser';
   var s=new THREE.MeshStandardMaterial({map:padSchilfTex(),alphaTest:0.4,side:THREE.DoubleSide,roughness:1,metalness:0,envMapIntensity:0.2});s.name='pader:schilf';
@@ -3891,17 +3897,19 @@ function padMat(){if(PAD.mat.w)return PAD.mat;umTexturen();var u=new THREE.MeshS
 /* ein Abschnitt (50 Punkte = 400 m): Ufer/Aue, Wasserflaeche, Schilf */
 function padBau(g){var L=PAD.L,a=PAD.gs[g][0],b=PAD.gs[g][1],M=padMat(),reg=PAD.gs[g][2],F=padF(reg),i,k;
   var P=[],C=[],U=[],I=[],WP=[],WI=[],WF=[],SP=[],SU=[],SN=[],SI=[];
-  for(i=a;i<=b;i++){var p=L[i],W=p.W,O=reg?[-45,-36,-28,-21,-15,-(W+5.5),-(W+2.5),-(W+1.2),-W,-W*0.55,0,W*0.55,W,W+1.2,W+2.5,W+5.5,15,21,28,36,45]:[-18,-13.5,-(W+5.5),-(W+2.5),-(W+1.2),-W,-W*0.55,0,W*0.55,W,W+1.2,W+2.5,W+5.5,13.5,18];
-    O.forEach(function(o){var x=p.x+p.nx*o,z=p.z+p.nz*o,d=Math.abs(o),T0=padInStadt(x,z)?-0.15:umBoden0(x,z),y=padProf(d,p.yw,W,T0,F),c;
+  for(i=a;i<=b;i++){var p=L[i],W=p.W,sl=function(V){return reg?[45,36,28,21,15,V+5.5,V+2.5,V+1.2,V,V*0.55]:[18,13.5,V+5.5,V+2.5,V+1.2,V,V*0.55]},O=sl(p.Wl).map(function(o){return-o}).concat([0],sl(p.Wr).reverse());
+    O.forEach(function(o){var W=o<0?p.Wl:p.Wr,x=p.x+p.nx*o,z=p.z+p.nz*o,d=Math.abs(o),T0=padInStadt(x,z)?-0.15:umBoden0(x,z),y=padProf(d,p.yw,W,T0,F),c;
       if(d<=W+1.2)c=[0.095,0.085,0.062];else if(d<=W+2.5)c=[0.13,0.125,0.085];else{var f=reg?umFarbe(x,z):[0.62,0.66,0.55],t=padSS(W+2.5,F,d),au=reg?[0.15,0.2,0.11]:[0.5,0.55,0.42];c=[au[0]*(1-t)+f[0]*t,au[1]*(1-t)+f[1]*t,au[2]*(1-t)+f[2]*t]}
       if(!reg)c=[c[0]*4.2,c[1]*4.2,c[2]*4.2];P.push(x,y+0.02,z);C.push(Math.min(1,c[0]),Math.min(1,c[1]),Math.min(1,c[2]));U.push(x/7,z/7)});
-    var bw=W+0.7,tx=p.nz,tz=-p.nx;WP.push(p.x-p.nx*bw,p.yw,p.z-p.nz*bw,p.x,p.yw,p.z,p.x+p.nx*bw,p.yw,p.z+p.nz*bw);WF.push(tx,tz,-0.7,tx,tz,W,tx,tz,-0.7);
+    var bl=p.Wl+0.7,br=p.Wr+0.7,tx=p.nz,tz=-p.nx,wf=(i===PAD.wehr+1||i===PAD.wehr+2)?-2:-0.7;WP.push(p.x-p.nx*bl,p.yw,p.z-p.nz*bl,p.x,p.yw,p.z,p.x+p.nx*br,p.yw,p.z+p.nz*br);WF.push(tx,tz,wf,tx,tz,wf<-1?wf:Math.min(p.Wl,p.Wr),tx,tz,wf);
     /* Schilf an beiden Ufern */
-    [-1,1].forEach(function(sd){for(var r=0;r<4;r++){var h=umHash(i*11+r*5+(sd>0?1:0),i*3+r);if(h>0.68)continue;var o=(W-0.2+umHash(i+r,sd*7+r)*1.3)*sd,al=umHash(i*5+r,9)*0.9-0.45,x=p.x+p.nx*o+(p.nz*(r-1.5)*2.1),z=p.z+p.nz*o-(p.nx*(r-1.5)*2.1),y=padProf(Math.abs(o),p.yw,W,0,F)-0.05,hh=1.9+h*1.5,wd=0.9+h*0.7;
-      for(var q=0;q<2;q++){var an=al+q*Math.PI/2,cx=Math.cos(an)*wd*0.5,cz=Math.sin(an)*wd*0.5,bb=SP.length/3;SP.push(x-cx,y,z-cz,x+cx,y,z+cz,x+cx,y+hh,z+cz,x-cx,y+hh,z-cz);SU.push(0,0,1,0,1,1,0,1);SN.push(0,1,0,0,1,0,0,1,0,0,1,0);SI.push(bb,bb+1,bb+2,bb,bb+2,bb+3)}}})}
+    var dicht=umRausch(i*8,555,60);[-1,1].forEach(function(sd){var Ws=sd<0?p.Wl:p.Wr;for(var r=0;r<6;r++){var h=umHash(i*11+r*5+(sd>0?1:0),i*3+r);if(h>dicht*0.95)continue;var o=(Ws-0.4+umHash(i+r,sd*7+r)*1.6)*sd,al=umHash(i*5+r,9)*3.1,la=(umHash(i*3+r,sd+4)-0.5)*7.6,x=p.x+p.nx*o+p.nz*la,z=p.z+p.nz*o-p.nx*la,y=padProf(Math.abs(o),p.yw,Ws,0,F)-0.08,hh=1.3+umHash(r,i*7)*1.5,wd=0.55+h*0.6,ne=(umHash(i,r*3)-0.5)*0.5;
+      for(var q=0;q<2;q++){var an=al+q*Math.PI/2,cx=Math.cos(an)*wd*0.5,cz=Math.sin(an)*wd*0.5,bb=SP.length/3;SP.push(x-cx,y,z-cz,x+cx,y,z+cz,x+cx+ne,y+hh,z+cz+ne*0.5,x-cx+ne,y+hh,z-cz+ne*0.5);SU.push(0,0,1,0,1,1,0,1);SN.push(0,1,0,0,1,0,0,1,0,0,1,0);SI.push(bb,bb+1,bb+2,bb,bb+2,bb+3)}}})}
   var n=reg?21:15;for(i=0;i<b-a;i++)for(k=0;k<n-1;k++){var v=i*n+k;I.push(v,v+1,v+n,v+1,v+n+1,v+n)}
   for(i=0;i<b-a;i++)for(k=0;k<2;k++){var w=i*3+k;WI.push(w,w+1,w+3,w+1,w+4,w+3)}
   var G=new THREE.Group();G.name='pader:abschnitt';
+  if(PAD.br&&a<=PAD.br.k&&PAD.br.k<b){var B=PAD.br,bm=PAD.wehrM||(PAD.wehrM=padStein('v/quader_d.jpg',null,0xa39a8a)),bg=new THREE.Group();[[0,-0.28,0,B.hw*2,0.62,B.hl*2],[-B.hw+0.2,0.48,0,0.4,0.9,B.hl*2],[B.hw-0.2,0.48,0,0.4,0.9,B.hl*2]].forEach(function(q){var o=new THREE.Mesh(new THREE.BoxGeometry(q[3],q[4],q[5]),bm);o.position.set(B.x+q[0],q[1],B.z+q[2]);o.updateMatrix();o.receiveShadow=true;o.castShadow=!MOB;bg.add(o)});var dk=new THREE.Mesh(new THREE.PlaneGeometry(B.hw*2-0.8,B.hl*2).rotateX(-Math.PI/2),bm);dk.position.set(B.x,0.035,B.z);dk.updateMatrix();bg.add(dk);bg.children.forEach(function(o){o.matrixAutoUpdate=false});G.add(bg)}
+  if(a<=PAD.wehr&&PAD.wehr<b){var pw=L[PAD.wehr],wb=pw.Wl+pw.Wr+2.4,wm=PAD.wehrM||(PAD.wehrM=padStein('v/quader_d.jpg',null,0xa39a8a)),wo=new THREE.Mesh(new THREE.BoxGeometry(wb,0.7,1.3),wm);wo.position.set(pw.x+pw.nx*(pw.Wr-pw.Wl)/2,pw.yw-0.32,pw.z+pw.nz*(pw.Wr-pw.Wl)/2);wo.rotation.y=Math.atan2(-pw.nz,pw.nx);wo.updateMatrix();wo.receiveShadow=true;G.add(wo)}
   var gu=new THREE.BufferGeometry();gu.setAttribute('position',new THREE.Float32BufferAttribute(P,3));gu.setAttribute('color',new THREE.Float32BufferAttribute(C,3));gu.setAttribute('uv',new THREE.Float32BufferAttribute(U,2));gu.setIndex(I);gu.computeVertexNormals();
   var mu=new THREE.Mesh(gu,reg?UM.mat:M.u);mu.receiveShadow=true;G.add(mu);
   var gw=new THREE.BufferGeometry();gw.setAttribute('position',new THREE.Float32BufferAttribute(WP,3));gw.setAttribute('aFl',new THREE.Float32BufferAttribute(WF,3));gw.setIndex(WI);gw.computeVertexNormals();var mw=new THREE.Mesh(gw,M.w);mw.receiveShadow=true;G.add(mw);
