@@ -311,10 +311,21 @@ body:has(#ui[style*="flex"]) #st{display:block!important}
      '<br>Als App gestartet: '+((window.matchMedia&&window.matchMedia("(display-mode: standalone)").matches)||navigator.standalone?'ja':'nein')+
      '<br><br><a href="westerntor.html?neu=alles&diag=1" style="color:#c9a86a">Noch einmal versuchen und alles zuruecksetzen</a>';
    document.body.appendChild(d)}catch(e){}},20000)})();
+/* Brotkrumen: Die auf dem Hausbildschirm abgelegte App laesst sich nicht mit einer Adresse
+   befragen - dort kann man kein ?diag=1 eintippen. Also schreibt jeder Start mit, wie weit er
+   gekommen ist. Bleibt die App schwarz, steht beim naechsten Start in Safari unter ?diag=1,
+   an welcher Stelle sie aufgehoert hat. */
+function weit(w){try{localStorage.setItem('ab32-weit',JSON.stringify({w:w,t:Date.now(),
+  app:((window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches)||navigator.standalone)?1:0}))}catch(e){}}
+try{window.__weit=weit}catch(e){}
+/* Zuerst die Spur des vorigen Starts beiseitelegen, sonst ueberschreibt der Safari-Start,
+   mit dem man nachsieht, genau die Spur der App, die man sehen will. */
+try{var _vw=localStorage.getItem('ab32-weit');if(_vw)localStorage.setItem('ab32-weit-alt',_vw)}catch(e){}
+weit('Skript gestartet');
 (function(){'use strict';
 var $=function(i){return document.getElementById(i)},V3=THREE.Vector3,MOB=/iPhone|iPad|iPod|Android|Mobile/.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&Math.min(screen.width,screen.height)<900);
 if(MOB||navigator.maxTouchPoints>0)document.body.classList.add('touch');
-var renderer;try{renderer=new THREE.WebGLRenderer({canvas:$('cv'),antialias:true,powerPreference:'high-performance'})}catch(e){$('pt').textContent='Dieses Gerät unterstützt kein WebGL.';return}
+var renderer;try{renderer=new THREE.WebGLRenderer({canvas:$('cv'),antialias:true,powerPreference:'high-performance'});window.__weit('Grafik da')}catch(e){window.__weit('Grafik fehlgeschlagen: '+e.message);$('pt').textContent='Dieses Gerät unterstützt kein WebGL.';return}
 /* ein Modus: die Auflösung regelt sich selbst nach der Bildrate */
 var PRMAX=Math.min(window.devicePixelRatio||1,MOB?2:2),PRMIN=MOB?1.1:1,PR=Math.min(PRMAX,MOB?1.6:1.75);
 renderer.setPixelRatio(PR);renderer.outputEncoding=THREE.sRGBEncoding;/* Bildstimmung „diesiger Vormittag“: Filmkurve, danach entsättigt, härterer Kontrast, kühle Schatten und warme Lichter, Schwarz leicht angehoben. Liegt in der Tonwertstufe jedes Materials – kein Zwischenbild, kein zusätzlicher Speicher, die Kantenglättung bleibt. */
@@ -716,7 +727,7 @@ function pump(){if(busy>=2)return;if(!BHF.ok&&!BHF.fail||!BST.ok&&!BST.fail)retu
       for(var an in o.geometry.attributes)o.geometry.attributes[an].onUploadCallback=function(){if(!window.__keep)this.array=null};if(o.geometry.index)o.geometry.index.onUploadCallback=function(){if(!window.__keep)this.array=null};bsph(o.geometry)});
     scene.add(g.scene);if(tdist(best)<260)shC.x=1e9;status();pump()},undefined,function(e){window.__err=(window.__err||[]);window.__err.push(best.f+': '+(e&&e.message||e));busy--;best.s=0;best.err=(best.err||0)+1;if(best.err>3)best.s=9;setTimeout(pump,1500)});pump()}
 function status(){var need=0,got=0,i;for(i=0;i<TL.length;i++){var t=TL[i],d=tdist(t);if(d<160){need+=t.b;if(t.s===2)got+=t.b}}var ok=need>0&&got>=need;
-  if(!started){$('bar').firstChild.style.width=(need?Math.min(100,got/need*100):0)+'%';$('pt').textContent=ok?'Bereit':'Lade Stadt … '+Math.round(got/1048576)+' von '+Math.round(need/1048576)+' MB';if(ok){ready=true;$('go').style.display='block';try{if(OP.done){var _g=$('goa');_g.textContent=AT.on?'Arbeitstag fortsetzen':AT.tag>ATD.length?'Arbeitstage von vorn':'Arbeitstag '+AT.tag+' · '+atT().d.replace(/^[^,]*, /,'');_g.style.display='block'}}catch(e){}}}
+  if(!started){$('bar').firstChild.style.width=(need?Math.min(100,got/need*100):0)+'%';if(ok&&!status._m){status._m=1;window.__weit('Stadt bereit')}$('pt').textContent=ok?'Bereit':'Lade Stadt … '+Math.round(got/1048576)+' von '+Math.round(need/1048576)+' MB';if(ok){ready=true;$('go').style.display='block';try{if(OP.done){var _g=$('goa');_g.textContent=AT.on?'Arbeitstag fortsetzen':AT.tag>ATD.length?'Arbeitstage von vorn':'Arbeitstag '+AT.tag+' · '+atT().d.replace(/^[^,]*, /,'');_g.style.display='block'}}catch(e){}}}
   var tl=ST&&ST.per?ST.per.toUpperCase():'Paderborn 1933';$('lbl').textContent=ok?tl:tl+' · LÄDT …'}
 function sweep(){for(var i=0;i<TL.length;i++){var t=TL[i],d=tdist(t);if(t.s===2){if(d>R_DROP&&!t.all){scene.remove(t.o);t.o.traverse(function(o){if(o.geometry)o.geometry.dispose()});t.o=null;t.s=0}else t.o.visible=d<Math.min(650,(scene.fog&&scene.fog.density?2.05/scene.fog.density:650)+20)}}pump();status()}
 fetch('w/t/index.json').then(function(r){return r.json()}).then(function(M){domLaden();M.forEach(function(m){if(/^T01/.test(m.n)){T01F=m.f;return}TL.push({f:m.f,x:m.x,z:m.z,r:m.r,b:m.b,s:0,o:null,all:m.r>700||/^Boden|^T01/.test(m.n)})});sweep();setInterval(sweep,700)}).catch(function(){$('pt').textContent='Laden fehlgeschlagen. Bitte Seite neu laden.'});
@@ -731,7 +742,7 @@ function filmStart(){var F=$('film'),v=$('fv'),fin=false;function ende(){if(fin)
   v.addEventListener('timeupdate',function(){if(fin)return;var t=v.currentTime,x='';for(var i=0;i<CUE.length;i++)if(t>=CUE[i][0]&&t<CUE[i][1])x=CUE[i][2];$('fsub').textContent=x});v.addEventListener('ended',ende);v.addEventListener('error',ende);$('fskip').addEventListener('click',ende);
   $('fw1').addEventListener('click',function(){spielStart(0);if(OP.done)fahrtStart();else opStart()});$('fw2').addEventListener('click',function(){spielStart(1)});var p=v.play();if(p&&p.catch)p.catch(ende)}
 /* Spielbeginn: beim ersten Mal mit der Begegnung am Bahnhof, sonst dort weiter, wo der Standort gewählt ist */
-$('go').addEventListener('click',function(){if(!OP.done){$('go').style.display='none';$('pt').textContent='Der Zug fährt ein …';titelKarte();spielStart(0,true);anStart()}else spielStart()});$('goa').addEventListener('click',function(){spielStart();setTimeout(function(){try{if(!AT.on)atStart();else sub('Der Arbeitstag läuft: '+atT().d,'Der Wegweiser zeigt das nächste Ziel.',6)}catch(e){}},1600)});
+$('go').addEventListener('click',function(){window.__weit('Spiel gestartet');if(!OP.done){$('go').style.display='none';$('pt').textContent='Der Zug fährt ein …';titelKarte();spielStart(0,true);anStart()}else spielStart()});$('goa').addEventListener('click',function(){spielStart();setTimeout(function(){try{if(!AT.on)atStart();else sub('Der Arbeitstag läuft: '+atT().d,'Der Wegweiser zeigt das nächste Ziel.',6)}catch(e){}},1600)});
 /* Ladebilder: vollflächig, langsam wandernd, überblendend */
 var SP=[['b_schale','In der Dunkelkammer']],spi=-1,spT=0,spCur=null,spOff=false;
 function splashOff(){spOff=true;clearTimeout(spT);$('sl').innerHTML=''}
@@ -3051,7 +3062,7 @@ try{if(/[?&]diag=1/.test(location.search)){window.__DIAG={f:0,err:[],t0:Date.now
     setInterval(function(){
       var D=window.__DIAG,n=D.f,dt=(Date.now()-D.t0)/1000;fps=n-letzte;letzte=n;
       var z=[];
-      z.push('v13-54  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
+      z.push('v13-58  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
       try{var E=window.__ex?window.__ex():null;
         if(!E){z.push('__ex fehlt — Skript nicht fertig')}
         else{
@@ -3062,6 +3073,8 @@ try{if(/[?&]diag=1/.test(location.search)){window.__DIAG={f:0,err:[],t0:Date.now
           try{z.push('Sparstufe '+E.SPAR.stufe+(E.SPAR.grund?(' ('+E.SPAR.grund+')'):''))}catch(e){}
           z.push('LND '+(E.LND&&E.LND.o?'an':'aus')+'  FLP '+(E.FLP&&E.FLP.o?'an':'aus')+'  SYB '+(E.SYB&&E.SYB.o?'an':'aus')+'  ASS '+(E.ASS&&E.ASS.o?E.ASS.o.children.length:0));
         }}catch(e){z.push('Lesefehler: '+e.message)}
+      try{var _lw=JSON.parse(localStorage.getItem('ab32-weit-alt')||'null');
+        if(_lw)z.push('Letzter Start kam bis: '+_lw.w+(_lw.app?' (als App)':' (in Safari)')+', vor '+Math.round((Date.now()-_lw.t)/1000)+' s')}catch(e){}
       z.push(D.err.length?('FEHLER\n'+D.err.join('\n')):'kein Fehler gemeldet');
       d.textContent=z.join('\n')},1000)})}}catch(e){}
 /* Sparsamer Gang: ?sparsam=1 laesst die grossen Zuladungen von heute weg
