@@ -3253,7 +3253,7 @@ try{if(/[?&]diag=1/.test(location.search)){window.__DIAG={f:0,err:[],t0:Date.now
     setInterval(function(){
       var D=window.__DIAG,n=D.f,dt=(Date.now()-D.t0)/1000;fps=n-letzte;letzte=n;
       var z=[];
-      z.push('v13-72  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
+      z.push('v13-73  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
       try{var E=window.__ex?window.__ex():null;
         if(!E){z.push('__ex fehlt — Skript nicht fertig')}
         else{
@@ -3827,13 +3827,32 @@ function umHoefe(i,j){/* hoechstens ein Hof je Feld, nah an einer Chaussee */
   if(!best)return null;var S=best.R.S,k=best.k,q=S[Math.min(S.length-1,k+1)],dx=q[0]-best.p[0],dz=q[1]-best.p[1],l=Math.hypot(dx,dz)||1,sd=umHash(i,j)<0.5?-1:1;
   var cx=best.p[0]-dz/l*32*sd,cz=best.p[1]+dx/l*32*sd,s=LND.stadt;if(cx>s[0]-100&&cx<s[1]+100&&cz>s[2]-100&&cz<s[3]+100)return null;
   return{x:cx,z:cz,ya:Math.atan2(dx,dz)+(sd>0?Math.PI/2:-Math.PI/2)}}
+/* Strassenausstattung der Chausseen (Landfahrten-Assets): Telegrafenstangen alle 48 m auf einer Seite,
+   Chausseesteine alle 96 m auf beiden Seiten, ein Wegweiser am Stadtausgang je Chaussee. Nur im Umkreis
+   von 450 m, als Instanzen (ein Zeichenaufruf je Teil), neu gesetzt alle 120 m Weg. */
+var UMA={pos:null,o:{},M:{}};
+function umAusLaden(nr,cb){if(UMA.M[nr]){if(UMA.M[nr].T)cb(UMA.M[nr].T);else UMA.M[nr].q.push(cb);return}UMA.M[nr]={T:null,q:[cb]};
+  LD.load('v/a/'+('00'+nr).slice(-3)+'.glb?v=1',function(g){var T=[],b=new THREE.Box3().setFromObject(g.scene);g.scene.updateMatrixWorld(true);
+    g.scene.traverse(function(q){if(q.isMesh)T.push([q.geometry.clone().applyMatrix4(q.matrixWorld).translate(0,-b.min.y,0),q.material])});UMA.M[nr].T=T;UMA.M[nr].q.forEach(function(f){f(T)})})}
+function umAusTick(){if(!UM.str.length)return;var weit=MOB?320:450;if(UMA.pos&&Math.hypot(UMA.pos[0]-me.x,UMA.pos[1]-me.z)<120)return;UMA.pos=[me.x,me.z];
+  var L={60:[],59:[],58:[]},s=LND.stadt;
+  UM.str.forEach(function(R){var S=R.S;for(var k=0;k<S.length-1;k++){var p=S[k];if(Math.abs(p[0]-me.x)>weit||Math.abs(p[1]-me.z)>weit)continue;
+    var inS=p[0]>s[0]&&p[0]<s[1]&&p[1]>s[2]&&p[1]<s[3];if(inS)continue;var q=S[k+1],dx=q[0]-p[0],dz=q[1]-p[1],l=Math.hypot(dx,dz)||1,nx=-dz/l,nz=dx/l,ya=Math.atan2(dx,dz);
+    if(k%6===0)L[60].push([p[0]+nx*8.2,p[1]+nz*8.2,ya]);
+    if(k%12===3){L[59].push([p[0]+nx*4.9,p[1]+nz*4.9,ya]);L[59].push([p[0]-nx*4.9,p[1]-nz*4.9,ya+Math.PI])}
+    var pv=S[Math.max(0,k-1)],vorIn=pv[0]>s[0]&&pv[0]<s[1]&&pv[1]>s[2]&&pv[1]<s[3];if(vorIn)L[58].push([p[0]-nx*6,p[1]-nz*6,ya+Math.PI/2])}});
+  [60,59,58].forEach(function(nr){var A=L[nr];(UMA.o[nr]||[]).forEach(function(o){scene.remove(o);o.dispose()});UMA.o[nr]=[];if(!A.length)return;
+    umAusLaden(nr,function(T){if(UMA.pos[0]!==me.x&&Math.hypot(UMA.pos[0]-me.x,UMA.pos[1]-me.z)>200)return;(UMA.o[nr]||[]).forEach(function(o){scene.remove(o);o.dispose()});UMA.o[nr]=[];
+      var M=new THREE.Matrix4(),Q=new THREE.Quaternion(),E=new THREE.Euler(),V=new V3(),S1=new V3(1,1,1);
+      T.forEach(function(t){var m=new THREE.InstancedMesh(t[0],t[1],A.length);A.forEach(function(a,i){E.set(0,a[2],0);Q.setFromEuler(E);M.compose(V.set(a[0],umH(a[0],a[1])-0.05,a[1]),Q,S1);m.setMatrixAt(i,M)});
+        m.instanceMatrix.needsUpdate=true;m.castShadow=!MOB&&nr===60;m.frustumCulled=false;m.name='um:aus'+nr;UMA.o[nr].push(m);scene.add(m)})})})}
 /* ---- Verwaltung ---- */
 function umFeldWeg(k){var c=UM.ch[k];if(!c)return;[c.o,c.s].forEach(function(o){if(o){scene.remove(o);o.geometry.dispose()}});delete UM.ch[k]}
 /* Abstand zum Stadtrand: draussen positiv, drinnen die Tiefe als negative Zahl */
 function umNaheStadt(){var s=LND.stadt,dx=Math.max(s[0]-me.x,0,me.x-s[1]),dz=Math.max(s[2]-me.z,0,me.z-s[3]);if(dx||dz)return Math.hypot(dx,dz);return -Math.min(me.x-s[0],s[1]-me.x,me.z-s[2],s[3]-me.z)}
 function umTick(){if(!UM.an||!UM.H||!started||!UM.str.length)return;var n=performance.now();if(n-UM.t<500)return;UM.t=n;
   var rand=umNaheStadt(),aktiv=rand>-(MOB?600:900)||TRA.an;
-  if(!aktiv){if(Object.keys(UM.ch).length){Object.keys(UM.ch).forEach(umFeldWeg);umTafelnBauen();umNahBauen(true)}return}
+  if(!aktiv){if(Object.keys(UM.ch).length){Object.keys(UM.ch).forEach(umFeldWeg);umTafelnBauen();umNahBauen(true);[60,59,58].forEach(function(nr){(UMA.o[nr]||[]).forEach(function(o){scene.remove(o);o.dispose()});UMA.o[nr]=[]});UMA.pos=null;Object.keys(UM.hof).forEach(function(k){if(UM.hof[k].o)scene.remove(UM.hof[k].o);delete UM.hof[k]})}return}
   umTexturen();var C=UM.C,R=sparD(UM.R),gel=LND.on,neu=0,weg=0,i,j;
   var i0=Math.floor((me.x-R-UM.X0)/C),i1=Math.floor((me.x+R-UM.X0)/C),j0=Math.floor((me.z-R-UM.Z0)/C),j1=Math.floor((me.z+R-UM.Z0)/C);
   /* nicht mehr gebrauchte Felder */
@@ -3844,7 +3863,7 @@ function umTick(){if(!UM.an||!UM.H||!started||!UM.str.length)return;var n=perfor
     var k=i+'_'+j,fein=d<sparD(UM.RN),c=UM.ch[k];if(c&&c.fein===fein)continue;if(neu>=(MOB?1:2))continue;
     if(c)umFeldWeg(k);var o=umFeld(i,j,fein),st=umStrFeld(i,j);c=UM.ch[k]={o:o,s:st,fein:fein,cx:cx,cz:cz,inGel:inGel,b:umBaeume(i,j),hof:umHoefe(i,j),i:i,j:j};
     if(o){o.updateMatrix();scene.add(o)}if(st){st.updateMatrix();scene.add(st)}neu++}
-  if(neu||weg)umTafelnBauen();umNahBauen(false);umHoefeTick()}
+  if(neu||weg)umTafelnBauen();umNahBauen(false);umHoefeTick();umAusTick()}
 /* alle fernen Baeume: zwei Instanzennetze (Laub, Fichte) fuer das ganze Umland */
 function umTafelnBauen(){var A=[[],[]];Object.keys(UM.ch).forEach(function(k){UM.ch[k].b.forEach(function(b){A[b[2]].push(b)})});
   [0,1].forEach(function(t){var key=t?'tn':'tf',old=UM[key];if(old){scene.remove(old);old.dispose();UM[key]=null}if(!A[t].length)return;
