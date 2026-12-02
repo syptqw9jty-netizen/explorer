@@ -3253,7 +3253,7 @@ try{if(/[?&]diag=1/.test(location.search)){window.__DIAG={f:0,err:[],t0:Date.now
     setInterval(function(){
       var D=window.__DIAG,n=D.f,dt=(Date.now()-D.t0)/1000;fps=n-letzte;letzte=n;
       var z=[];
-      z.push('v13-69  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
+      z.push('v13-70  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
       try{var E=window.__ex?window.__ex():null;
         if(!E){z.push('__ex fehlt — Skript nicht fertig')}
         else{
@@ -3741,20 +3741,26 @@ if(GK.an)fetch('w/gk/reg.json').then(function(r){return r.json()}).then(function
     e.M=new THREE.Matrix4().set(m[0],m[1],m[2],m[3],m[4],m[5],m[6],m[7],m[8],m[9],m[10],m[11],0,0,0,1);
     /* Grundriss als gedrehtes Rechteck, 0,8 m Zugabe */
     var b=e.b,P=[[b[0]-0.8,b[1]-0.8],[b[2]+0.8,b[1]-0.8],[b[2]+0.8,b[3]+0.8],[b[0]-0.8,b[3]+0.8]];
-    e.fp=P.map(function(p){return[m[0]*p[0]+m[2]*p[1]+m[3],m[8]*p[0]+m[10]*p[1]+m[11]]});e.y0=null});
+    e.fp=e.a==='x'?e.w:P.map(function(p){return[m[0]*p[0]+m[2]*p[1]+m[3],m[8]*p[0]+m[10]*p[1]+m[11]]});e.y0=null});
   GK.alle=a;
   /* Warten, bis Bahnhof und Busdorf bekannt sind (Schutzzonen) */
   (function fertig(){if((!BHF.ok&&!BHF.fail)||(!BST.ok&&!BST.fail)){setTimeout(fertig,200);return}
     GK.reg=a.filter(function(e){return !gkGeschuetzt(e.cx,e.cz)});
     /* Raster fuer den Kachelschnitt: 20-m-Felder */
-    GK.grid={};GK.reg.forEach(function(e){if(e.a!=='m')return;var xs=e.fp.map(function(p){return p[0]}),zs=e.fp.map(function(p){return p[1]});
-      for(var i=Math.floor(Math.min.apply(null,xs)/20);i<=Math.floor(Math.max.apply(null,xs)/20);i++)for(var j=Math.floor(Math.min.apply(null,zs)/20);j<=Math.floor(Math.max.apply(null,zs)/20);j++)(GK.grid[i+'_'+j]=GK.grid[i+'_'+j]||[]).push(e.fp)});
+    GK.grid={};GK.hgrid={};GK.reg.forEach(function(e){if(e.a!=='m'&&e.a!=='x')return;var xs=e.fp.map(function(p){return p[0]}),zs=e.fp.map(function(p){return p[1]});
+      for(var i=Math.floor(Math.min.apply(null,xs)/20);i<=Math.floor(Math.max.apply(null,xs)/20);i++)for(var j=Math.floor(Math.min.apply(null,zs)/20);j<=Math.floor(Math.max.apply(null,zs)/20);j++){(GK.grid[i+'_'+j]=GK.grid[i+'_'+j]||[]).push(e.fp);if(e.a==='m')(GK.hgrid[i+'_'+j]=GK.hgrid[i+'_'+j]||[]).push(e.fp)}});
     gkFernLaden()})()}).catch(function(){GK.reg=[];GK.grid={}});
 else{GK.reg=[];GK.grid={}}
-function gkIn(x,z){var L=GK.grid&&GK.grid[Math.floor(x/20)+'_'+Math.floor(z/20)];if(!L)return false;for(var i=0;i<L.length;i++)if(imP(L[i],x,z))return true;return false}
+function gkIn(x,z,nurHaus){var L=(nurHaus?GK.hgrid:GK.grid);L=L&&L[Math.floor(x/20)+'_'+Math.floor(z/20)];if(!L)return false;for(var i=0;i<L.length;i++)if(imP(L[i],x,z))return true;return false}
+/* Schnittflaechen (a='x', z. B. Marienplatz Westseite): die alte Fuellbebauung ist dort entfernt, also wird auch die
+   Laufflaeche neu geschrieben – begehbar ist alles ausser den neuen Haeusern (einmal, sobald die Occ-Kacheln da sind) */
+function gkOcc(){if(!GK.reg)return;GK.reg.forEach(function(e){if(e.a!=='x'||e.oc)return;var b=e.g,I0=Math.floor((b[0]+1250)/250),I1=Math.floor((b[2]+1250)/250),J0=Math.floor((b[1]+1350)/250),J1=Math.floor((b[3]+1350)/250),i,j,L=[];
+  for(i=I0;i<=I1;i++)for(j=J0;j<=J1;j++){var t=occT(i,j);if(!t.d)return;L.push([i,j,t])}e.oc=1;
+  L.forEach(function(T){var i=T[0],j=T[1],t=T[2],u,v,x,z;for(v=0;v<500;v++){z=(j*500+v+0.5)/2-1350;if(z<b[1]||z>b[3])continue;for(u=0;u<500;u++){x=(i*500+u+0.5)/2-1250;if(x<b[0]||x>b[2])continue;if(imP(e.fp,x,z))t.d[v*500+u]=gkIn(x,z,1)?1:0}}})})}
 /* aus pump(): Fuellbebauung der Kachel dort herausschneiden, wo ein Paket-Haus steht (einmal, auf der CPU) */
 var GK_BAU=/^Putz|^Ziegel|^Werkstein|^Kalkstein|^Schiefer|^Fenster|^Dach|^Sonderbau|^Ferne|^Reparierter|^Fachwerk|^Holz$/;
-function gkKachel(o){if(!o.isMesh||!GK.an||!GK.grid)return;var n=(o.material&&o.material.name)||'';if(!GK_BAU.test(n))return;
+/* alles ausser Bodenbelaegen (wie beim Schnitt fuer Rathausplatz und Synagoge): auch Ladenfronten, Markisen, Glas */
+function gkKachel(o){if(!o.isMesh||!GK.an||!GK.grid)return;var n=(o.material&&o.material.name)||'';if(/^Boden|^Fahr|^Geh|^Wiese|^Klein|^Höfe|^Kies|^Fein|^Platz|^Wasser|Gleis|Schiene|Schwelle/.test(n))return;
   var g=o.geometry,p=g.attributes.position,ix=g.index,cnt=ix?ix.count:p.count,a=p.isInterleavedBufferAttribute?p.data.array:p.array,k=1,K=[],weg=0,i,q,j,M=o.matrixWorld,v=[new THREE.Vector3(),new THREE.Vector3(),new THREE.Vector3()];if(!a)return;
   if(p.normalized)k=1/(a instanceof Int16Array?32767:a instanceof Int8Array?127:a instanceof Uint16Array?65535:255);
   for(i=0;i<cnt;i+=3){for(q=0;q<3;q++){j=ix?ix.getX(i+q):i+q;v[q].set(p.getX(j)*k,p.getY(j)*k,p.getZ(j)*k).applyMatrix4(M)}
@@ -3799,9 +3805,9 @@ function gkLade(e,i){GK.busy++;e.s=1;var f=e.e[i][1];
     o.traverse(function(q){if(!q.isMesh)return;q.material=gkMat(q.material);q.castShadow=e.a==='m'&&e.e[i][0]===0&&!MOB;q.receiveShadow=true;try{bsph(q.geometry)}catch(x){}});
     try{schmutz(o)}catch(x){}try{cpuFrei(o)}catch(x){}
     if(e.o)gkFrei(e.o);e.o=o;e.l=i;scene.add(o);if(e.a==='m')gkVerberge(e,1)},undefined,function(){GK.busy--;e.s=9})}
-function gkTick(){if(!GK.reg||!GK.reg.length||!started||!GKL)return;var n=performance.now();if(n-GK.t<350)return;GK.t=n;
+function gkTick(){if(!GK.reg||!GK.reg.length||!started||!GKL)return;var n=performance.now();if(n-GK.t<350)return;GK.t=n;try{gkOcc()}catch(x){}
   var best=null,bd=1e9;
-  GK.reg.forEach(function(e){if(e.s)return;var z=gkZiel(e);
+  GK.reg.forEach(function(e){if(e.s||e.a==='x')return;var z=gkZiel(e);
     if(z<0){if(e.o){gkFrei(e.o);e.o=null;e.l=-1;if(e.a==='m')gkVerberge(e,0)}return}
     if(z!==e.l){var d=Math.hypot(e.cx-me.x,e.cz-me.z);if(d<bd){bd=d;best=[e,z]}}});
   if(best&&GK.busy<(MOB?1:2))gkLade(best[0],best[1])}
