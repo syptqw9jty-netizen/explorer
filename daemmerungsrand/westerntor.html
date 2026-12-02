@@ -334,7 +334,7 @@ THREE.ShaderChunk.tonemapping_pars_fragment=THREE.ShaderChunk.tonemapping_pars_f
 THREE.ShaderChunk.fog_pars_vertex='#ifdef USE_FOG\n\tvarying float fogDepth;\n\tvarying float vFogY;\n\tvarying float vFogS;\n#endif';
 THREE.ShaderChunk.fog_vertex='#ifdef USE_FOG\n\tfogDepth = - mvPosition.z;\n\tvFogY = dot( viewMatrix[1].xyz, mvPosition.xyz ) + cameraPosition.y;\n\tvFogS = dot( normalize( mvPosition.xyz ), mat3( viewMatrix ) * vec3( 0.908, 0.259, 0.330 ) );\n#endif';
 THREE.ShaderChunk.fog_pars_fragment=THREE.ShaderChunk.fog_pars_fragment.replace('varying float fogDepth;','varying float fogDepth;\n\tvarying float vFogY;\n\tvarying float vFogS;');
-THREE.ShaderChunk.fog_fragment='#ifdef USE_FOG\n\t#ifdef FOG_EXP2\n\t\tfloat fgd = fogDensity * mix( 1.5, 0.45, smoothstep( 0.0, 34.0, vFogY ) );\n\t\tfloat fogFactor = 1.0 - exp( - fgd * fgd * fogDepth * fogDepth );\n\t\tfogFactor = 1.0 - ( 1.0 - fogFactor ) * ( 1.0 - 0.5 * smoothstep( 70.0, 460.0, fogDepth ) );\n\t#else\n\t\tfloat fogFactor = smoothstep( fogNear, fogFar, fogDepth );\n\t#endif\n\tvec3 fgc = mix( fogColor, vec3( 1.0, 0.80, 0.56 ), pow( max( vFogS, 0.0 ), 3.0 ) * 0.5 );\n\t#ifdef TONE_MAPPING\n\t\tfgc = toneMapping( fgc );\n\t#endif\n\tfgc = linearToOutputTexel( vec4( fgc, 1.0 ) ).rgb;\n\tgl_FragColor.rgb = mix( gl_FragColor.rgb, fgc, fogFactor );\n#endif';
+THREE.ShaderChunk.fog_fragment='#ifdef USE_FOG\n\t#ifdef FOG_EXP2\n\t\tfloat fgd = fogDensity * mix( 1.5, 0.45, smoothstep( 0.0, 34.0, vFogY ) );\n\t\tfloat fogFactor = 1.0 - exp( - fgd * fgd * fogDepth * fogDepth );\n\t\tfogFactor = 1.0 - ( 1.0 - fogFactor ) * ( 1.0 - 0.5 * smoothstep( 70.0, 460.0, fogDepth ) );\n\t#else\n\t\tfloat fogFactor = smoothstep( fogNear, fogFar, fogDepth );\n\t#endif\n\tvec3 fgc = mix( fogColor, vec3( 1.0, 0.80, 0.56 ), pow( max( vFogS, 0.0 ), 3.0 ) * 0.5 );\n\t/* Luftperspektive: Ferne kuehler und blauer, im Gegenlicht nicht */\n\tfgc = mix( fgc, fgc * vec3( 0.84, 0.92, 1.1 ), smoothstep( 250.0, 1600.0, fogDepth ) * ( 1.0 - pow( max( vFogS, 0.0 ), 3.0 ) ) );\n\t#ifdef TONE_MAPPING\n\t\tfgc = toneMapping( fgc );\n\t#endif\n\tfgc = linearToOutputTexel( vec4( fgc, 1.0 ) ).rgb;\n\tgl_FragColor.rgb = mix( gl_FragColor.rgb, fgc, fogFactor );\n#endif';
 /* Wetter auf den Flächen: Schneedecke und Nässe, für alle freigegebenen Materialien (define WX) über einen gemeinsamen Wert gesteuert. WXU = [Schneedecke, Nässe, frei, frei] */
 var HAP={an:true,l:null};try{HAP.an=localStorage.getItem('ab32-hap')!=='0'}catch(e){}
 var WXU=new Float32Array(4);THREE.ShaderLib.physical.uniforms.uWx={value:WXU};THREE.ShaderLib.standard.uniforms.uWx={value:WXU};
@@ -3257,7 +3257,7 @@ try{if(/[?&]diag=1/.test(location.search)){window.__DIAG={f:0,err:[],t0:Date.now
     setInterval(function(){
       var D=window.__DIAG,n=D.f,dt=(Date.now()-D.t0)/1000;fps=n-letzte;letzte=n;
       var z=[];
-      z.push('v13-79  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
+      z.push('v13-80  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
       try{var E=window.__ex?window.__ex():null;
         if(!E){z.push('__ex fehlt — Skript nicht fertig')}
         else{
@@ -3711,7 +3711,7 @@ function umTexturen(){if(UM.mat)return;
     for(i=0;i<900;i++){var y=Math.random()*h,c=Math.random();var x=c<0.3?w*0.5+(Math.random()-0.5)*w*0.12:c<0.65?Math.random()*w*0.09:w-Math.random()*w*0.09;g.fillStyle='rgba('+(75+Math.random()*50|0)+','+(85+Math.random()*40|0)+','+(48+Math.random()*20|0)+','+(0.45+Math.random()*0.5)+')';g.fillRect(x,y,1.5+Math.random()*2.5,2+Math.random()*5)}return;g.fillStyle='#5f574a';g.fillRect(0,0,w,h);for(var i=0;i<2600;i++){var v=70+Math.random()*55|0;g.fillStyle='rgb('+v+','+(v-8)+','+(v-22)+')';g.fillRect(Math.random()*w,Math.random()*h,1+Math.random()*2,1+Math.random()*2)}
     g.fillStyle='rgba(60,52,42,.35)';g.fillRect(w*0.3,0,w*0.07,h);g.fillRect(w*0.63,0,w*0.07,h);g.fillStyle='rgba(70,80,55,.55)';g.fillRect(0,0,w*0.07,h);g.fillRect(w*0.93,0,w*0.07,h)});
   str.wrapS=str.wrapT=THREE.RepeatWrapping;
-  UM.smat=new THREE.MeshStandardMaterial({map:str,roughness:0.95,metalness:0,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2});UM.smat.name='um:chaussee';
+  UM.smat=new THREE.MeshStandardMaterial({map:str,color:0x857d6e,roughness:1,metalness:0,envMapIntensity:0.25,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2});UM.smat.name='um:chaussee';wolkenMat(UM.smat,'umstr1');
   /* Baumtafeln: links kahler Laubbaum (Maerz), rechts Fichte */
   var baum=umLeinwand(512,256,function(g,w,h){g.clearRect(0,0,w,h);g.strokeStyle='#3b342c';g.lineCap='round';
     for(var k=0;k<3;k++){g.globalAlpha=k?0.55:1;umKrumme(g,w*0.25,h,h*0.3,Math.PI/2,9-k*2,6)}g.globalAlpha=1;
@@ -4071,7 +4071,7 @@ function umTafelnBauen(){var A=[[],[],[]];Object.keys(UM.ch).forEach(function(k)
     A[t].forEach(function(b,i){var y=umH(b[0],b[1])-0.2;E.set(0,umHash(b[0]|0,b[1]|0)*3.14,0);Q.setFromEuler(E);var h=b[3];var kf=t===2?1.35:t?0.42:0.85;S.set(h*kf,h,h*kf);M.compose(V.set(b[0],y,b[1]),Q,S);m.setMatrixAt(i,M)});
     m.instanceMatrix.needsUpdate=true;m.castShadow=false;m.receiveShadow=false;m.frustumCulled=false;m.name='um:baeume';UM[key]=m;scene.add(m)})}
 /* nahe Laubbaeume als echtes Modell (kahle Winterbaeume aus dem Stadtbestand, v/gm) */
-function umNahBauen(leer){var N=UM.nah;if(!N){N=UM.nah={o:[],n:0,t:0,geo:null};LD.load('v/gm/079.glb?v=1',function(g){var T=[];g.scene.updateMatrixWorld(true);g.scene.traverse(function(q){if(q.isMesh)T.push([q.geometry.clone().applyMatrix4(q.matrixWorld),q.material])});
+function umNahBauen(leer){var N=UM.nah;if(!N){N=UM.nah={o:[],n:0,t:0,geo:null};LD.load('v/gm/079.glb?v=1',function(g){var T=[];g.scene.updateMatrixWorld(true);g.scene.traverse(function(q){if(q.isMesh){/* Rinde im Maerz nass und dunkel, nicht hellbeige */var mm=q.material.clone();if(mm.color)mm.color.multiplyScalar(0.5);T.push([q.geometry.clone().applyMatrix4(q.matrixWorld),mm])}});
     var b=new THREE.Box3();T.forEach(function(x){x[0].computeBoundingBox();b.union(x[0].boundingBox)});N.h=b.max.y-b.min.y||10;N.y0=b.min.y;N.geo=T})}
   if(!N.geo)return;var L=[];if(!leer)Object.keys(UM.ch).forEach(function(k){UM.ch[k].b.forEach(function(b){if(b[2]===0){var d=Math.hypot(b[0]-me.x,b[1]-me.z);if(d<(MOB?160:260))L.push([d,b])}})});
   L.sort(function(a,b){return a[0]-b[0]});L=L.slice(0,MOB?60:160);var sig=L.length?L[0][1][0]+L.length:0;if(sig===N.sig)return;N.sig=sig;
