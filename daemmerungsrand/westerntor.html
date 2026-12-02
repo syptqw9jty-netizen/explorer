@@ -1588,7 +1588,7 @@ function landNah(){if(me.z>560)return true;
    nichts flackert. */
 function landWeg(){['o','b','w'].forEach(function(k){if(LND[k]){tiefFrei(LND[k]);LND[k]=null}});
   LND.on=0;LND.f0=0;LND.fz=0;LND.hm=null}
-function landFern(){if(me.z>400)return false;
+function landFern(){if(TRA.an)return false;if(me.z>400)return false;
   try{if(Math.hypot(me.x-FLP.x,me.z-FLP.z)<1200)return false}catch(e){}
   return true}
 function landTick(){var n=performance.now();if(n-LND.t<600)return;LND.t=n;
@@ -2239,6 +2239,106 @@ function lokErgaenz(L){var P=L.parent,c=-15.55,sw=new THREE.MeshStandardMaterial
     add(new THREE.CylinderGeometry(0.33,0.33,1.05,18),sw,6.8,1.27,c+sd*1.1,Math.PI/2);[6.27,7.33].forEach(function(x){add(new THREE.CylinderGeometry(0.345,0.345,0.05,18),st,x,1.27,c+sd*1.1,Math.PI/2)});
     add(new THREE.BoxGeometry(0.95,0.36,0.34),sw,6.8,1.76,c+sd*1.02);add(new THREE.CylinderGeometry(0.035,0.035,1.7,8),st,5.42,1.27,c+sd*1.1,Math.PI/2);add(new THREE.BoxGeometry(0.26,0.2,0.12),st,4.6,1.27,c+sd*1.1)});
   add(new THREE.BoxGeometry(9.2,0.55,1.0),sw,3.4,1.2,c);add(new THREE.BoxGeometry(1.35,0.95,1.25),sw,6.85,1.78,c)}
+/* ===== Trailer-Modus =====
+   Aufruf mit ?trailer=1. Die Kamera fliegt 60 Sekunden lang 14 Einstellungen ab, abgestimmt auf
+   „The Cathedral Above the Roofs" (mu_dom) ab 0:00. Die Schnittzeiten liegen auf gemessenen
+   Einsaetzen des Stuecks, nicht auf glatten Sekunden; der Lautheitsverlauf wurde dafuer in
+   100-ms-Fenstern ausgewertet (leise bis 13 s, Atempause 13-20, Gipfel bei 27, hoechster
+   Gipfel 52-58).
+   Gedacht zum Mitschneiden mit der Bildschirmaufnahme auf einem Rechner mit Grafikkarte.
+   Waehrend des Trailers wird nichts abgeraeumt, damit zwischen den Orten nichts nachladen muss. */
+var TRA={an:0,ph:'',t0:0,tv:0,ende:0,aud:null,karte:null,vor:0,bereit:0};
+function traOrt(x,z){me.x=x;me.z=z;me.y=hAt(x,z);try{sweep();pump()}catch(e){}}
+function traRuhig(){try{return busy===0}catch(e){return true}}
+/* Jede Einstellung: ab Sekunde, Standort der Figur, Kamera von -> nach (jeweils Auge und Ziel,
+   relativ zum Boden an der Stelle). u laeuft von 0 bis 1 ueber die Dauer. */
+var TRAS=[
+ /* Bahnsteig: das Gebaeude steht bei x -498..-324, z 227..332, die Bahnsteige bei -413/278.
+    Kamera tief unter dem Hallendach entlang, die Reihe der Stuetzen gibt die Flucht. */
+ /* Bahnhof: Gebaeude x -498..-324, z 227..332. Erst die Totale von Sueden auf die Front,
+    dann die Figur davor. Die Bahnsteige liegen hinter dem Haus und sind von aussen nicht zu sehen. */
+ {ab:0.0, ort:[-404,205], yaw:0.1, kam:function(u,g){return [-404+u*6, g+7.5-u*1.2, 170-u*8, -414, g+6.0, 245]}},
+ {ab:4.8, ort:[-404,212], yaw:0.2, kam:function(u,g){return [-399-u*1.2, g+2.1, 200-u*2.5, -404, g+1.7, 212]}},
+ {ab:9.3, ort:[6,-4],     kam:function(u,g){var a=-0.5+u*0.8;return [6+Math.sin(a)*13, g+2.4, -4+Math.cos(a)*13, 2, g+2.0, -2]}},
+ {ab:13.1,ort:[300,-180], kam:function(u,g){return [250+u*70, g+58, -120-u*40, 480, g+18, -280]}},
+ {ab:15.8,ort:[384.5,-69.2],kam:function(u,g){return [376+u*9, g+2.2, -62-u*3, 386, g+5.5, -70]}},
+ {ab:20.3,ort:[376,-177], kam:function(u,g){var a=0.6+u*0.5;return [376+Math.sin(a)*15, g+2.6, -177+Math.cos(a)*15, 376, g+2.2, -177]}},
+ {ab:24.4,ort:[542,-157], kam:function(u,g){return [534-u*0.5, g+2.4, -148+u*4.5, 542, g+4.0, -157]}},
+ {ab:27.4,ort:[640,-360], kam:function(u,g){return [628, g+1.6+u*2.5, -352, 640, g+10+u*34, -372]}},
+ {ab:32.2,ort:[851,-372], kam:function(u,g){return [843+u*5, g+2.3, -363+u*4, 852, g+3.4, -378]}},
+ {ab:37.7,ort:[857.3,-398.4],kam:function(u,g){return [857.3, g+1.7+u*1.1, -392+u*3.5, 857.3, g+4.5+u*2.5, -404]}},
+ {ab:43.8,ort:[-486,1983],kam:function(u,g){return [-479, g+3.0+u*9, 1989, -486.1, g+4.0+u*7, 1983.5]}},
+ {ab:48.6,ort:[-486,1983],kam:function(u,g){return [-486.1+u*30, g+52+u*40, 1983.5-u*120, -420, g+10, 1500]}},
+ {ab:54.0,ort:[0,0],      kam:function(u,g){var k=Math.floor(u*4);
+    var P=[[8,g+1.9,-8, 0,g+2.0,0],[525,g+2.2,-182, 521,g+9,-190],[-404,g+2.0,222, -399,g+2.4,212],[378,g+1.75,-174, 376,g+1.7,-177]];
+    return P[Math.min(3,k)]}, orte:[[0,0],[521,-190],[-402,215],[376,-177]]},
+ {ab:57.4,ort:[640,-360], kam:function(u,g){return [628, g+3.0, -352, 640, g+26, -372]}}
+];
+var TRAENDE=60.0;
+function traKarte(an,txt){if(!TRA.karte){var d=document.createElement('div');d.id='trakarte';
+   d.style.cssText='position:fixed;inset:0;z-index:99998;display:flex;align-items:center;justify-content:center;'+
+    'flex-direction:column;background:rgba(32,27,24,.92);color:#F3E6CB;font-family:"Source Serif 4",Georgia,serif;'+
+    'text-align:center;opacity:0;transition:opacity .6s;pointer-events:none';
+   document.body.appendChild(d);TRA.karte=d}
+  if(txt!=null)TRA.karte.innerHTML=txt;
+  TRA.karte.style.opacity=an?'1':'0'}
+function traStart(){
+  TRA.an=1;TRA.ph='vorladen';TRA.vor=0;
+  try{var q=/[?&]ab=([0-9.]+)/.exec(location.search);TRA.abZeit=q?parseFloat(q[1]):0;
+      TRA.hilfe=/[?&]hilfe=1/.test(location.search)}catch(e){TRA.abZeit=0}
+  try{$('hud').style.display='none'}catch(e){}
+  document.querySelectorAll('button,.knopf,#lbl,#sub,#bar,#pt').forEach(function(e){try{e.style.display='none'}catch(x){}});
+  traKarte(1,'<div style="font-size:4vmin;letter-spacing:.08em">Trailer wird vorbereitet</div><div id="travor" style="font-size:2.2vmin;opacity:.7;margin-top:1.2em">lädt …</div>');
+}
+var TRAVOR=[[-402,215],[376,-177],[640,-360],[851,-372],[857.3,-398.4],[-486,1983],[0,0]];
+function traVorladen(){
+  var z=TRAVOR[TRA.vor];if(!z){TRA.ph='lauf';TRA.t0=performance.now()-(TRA.abZeit||0)*1000;traKarte(0);
+    try{TRA.aud=new Audio('a/mu_dom.mp3');TRA.aud.volume=0.9;TRA.aud.currentTime=TRA.abZeit||0;TRA.aud.play()}catch(e){}
+    return}
+  if(!TRA.bereit){traOrt(z[0],z[1]);TRA.bereit=performance.now()}
+  var v=document.getElementById('travor');
+  if(v)v.textContent='Ort '+(TRA.vor+1)+' von '+TRAVOR.length;
+  if(performance.now()-TRA.bereit>4200&&traRuhig()){TRA.vor++;TRA.bereit=0}
+}
+function traZeig(i,t){if(!TRA.hilfe)return;var e=document.getElementById('trahilf');
+  if(!e){e=document.createElement('div');e.id='trahilf';
+   e.style.cssText='position:fixed;left:10px;bottom:10px;z-index:99999;color:#F3E6CB;background:rgba(32,27,24,.75);'+
+   'padding:5px 9px;border-radius:3px;font:13px/1.3 ui-monospace,Menlo,monospace;pointer-events:none';document.body.appendChild(e)}
+  var S=TRAS[i],N=TRAS[i+1];
+  e.textContent='Einstellung '+(i+1)+'/'+TRAS.length+'  t='+t.toFixed(1)+'s  ab '+S.ab+'s  Ort '+S.ort.join(' / ')}
+function traLauf(){
+  try{['lbl','sub','bar','pt','tip'].forEach(function(id){var e=document.getElementById(id);if(e&&e.style.display!=='none')e.style.display='none'})}catch(e){}
+  var t=(performance.now()-TRA.t0)/1000;
+  if(t>=TRAENDE){traSchluss();return}
+  var i=0,k;for(k=0;k<TRAS.length;k++)if(t>=TRAS[k].ab)i=k;
+  traZeig(i,t);
+  var S=TRAS[i],bis=(k=TRAS[i+1])?TRAS[i+1].ab:TRAENDE,u=Math.max(0,Math.min(1,(t-S.ab)/(bis-S.ab)));
+  var o=S.ort;
+  if(S.orte){var j=Math.min(S.orte.length-1,Math.floor(u*S.orte.length));o=S.orte[j]}
+  if(Math.abs(me.x-o[0])>0.5||Math.abs(me.z-o[1])>0.5)traOrt(o[0],o[1]);
+  if(S.yaw!=null)me.yaw=S.yaw;
+  var g=hAt(o[0],o[1]);if(g===null||!isFinite(g))g=0;
+  var c=S.kam(u,g);window.__cam=c;
+  /* Abblende am Anfang und am Ende */
+  var ab=t<1.2?(1-t/1.2):(t>TRAENDE-1.6?(t-(TRAENDE-1.6))/1.6:0);
+  if(ab>0.01){traKarte(1,'');TRA.karte.style.background='rgba(10,8,7,'+ab.toFixed(2)+')';TRA.karte.style.transition='none'}
+  else if(t>1.3&&t<TRAENDE-1.7&&TRA.karte&&TRA.karte.style.opacity!=='0'&&TRA.ph==='lauf'&&!TRA.titel)traKarte(0);
+  if(t>=57.4&&!TRA.titel){TRA.titel=1;TRA.karte.style.transition='opacity .9s';
+    traKarte(1,'<div style="font-size:6.2vmin;letter-spacing:.04em">Der Besucher</div>'+
+      '<div style="font-size:2.6vmin;letter-spacing:.34em;margin-top:.5em;opacity:.85">PADERBORN · 1933</div>'+
+      '<div style="width:16vmin;height:1px;background:#A51F18;margin:2.2em auto 1.6em"></div>'+
+      '<div style="font-size:2.4vmin;opacity:.9">Beta-Tester gesucht</div>');
+    TRA.karte.style.background='rgba(32,27,24,.0)';
+    setTimeout(function(){if(TRA.karte)TRA.karte.style.background='rgba(32,27,24,.55)'},50)}
+}
+function traSchluss(){TRA.ph='ende';window.__cam=null;
+  try{if(TRA.aud){var a=TRA.aud,v=a.volume;var f=setInterval(function(){v-=0.06;if(v<=0){a.pause();clearInterval(f)}else a.volume=v},70)}}catch(e){}}
+try{window.__tra={T:TRA,S:TRAS,ort:traOrt,ruhig:traRuhig,lauf:traLauf,start:traStart}}catch(e){}
+function traTick(){if(!TRA.an)return;
+  if(TRA.ph==='vorladen')traVorladen();else if(TRA.ph==='lauf')traLauf()}
+try{if(/[?&]trailer=1/.test(location.search)){
+  setTimeout(function(){try{OP.done=true;var g=$('go');if(g)g.click();setTimeout(traStart,1200)}catch(e){}},900)}}catch(e){}
+
 /* ===== Speicherwaechter =====
    Safari auf dem iPhone beendet den Tab ohne Vorwarnung, wenn der Speicher knapp wird — eine
    Abfrage dafuer gibt es dort nicht. Deshalb zwei Dinge:
@@ -2292,7 +2392,7 @@ function tiefFrei(o){if(!o)return;try{o.traverse(function(q){
    var ms=q.material?(Array.isArray(q.material)?q.material:[q.material]):[];
    ms.forEach(function(m){if(!m)return;TXK.forEach(function(k){if(m[k]){try{texZu(m[k].image)}catch(e){}try{m[k].dispose()}catch(e){}}});try{m.dispose()}catch(e){}})});
   if(o.parent)o.parent.remove(o)}catch(e){}}
-function sonderTick(){var d;
+function sonderTick(){if(TRA.an)return;var d;
   try{if(BHF.o){d=Math.hypot(me.x-BHF.cx,me.z-BHF.cz);
     if(d>sparD(900)){tiefFrei(BHF.o);BHF.o=null;BHF.on=0;BHF.y=0}}}catch(e){}
   try{d=Math.hypot(me.x-DOMC[0],me.z-DOMC[1]);
@@ -3586,7 +3686,7 @@ function natTick(){var n=performance.now(),i,j,k;if(n-NAT.t<320)return;NAT.t=n;
   for(k in NAT.K)if(!halt[k])natWegK(k);
   natStamm();natBaeume()}
 
-function atTick(){try{atGruss();missStep();atRuf()}catch(e){}try{schauTick()}catch(e){}try{reqTick()}catch(e){}try{natTick()}catch(e){}try{wachtTick()}catch(e){}try{sonderTick()}catch(e){}if(!window.__SPAR){try{sybTick(0.33)}catch(e){}try{landTick()}catch(e){}try{assTick()}catch(e){}try{flpTick()}catch(e){}try{hsTick()}catch(e){}}try{rossTick()}catch(e){}if(!RUHE.kino&&performance.now()-RUHE.t>24000&&ruheOk()){RUHE.kino=1;RUHE.ein=0;RUHE.w=Math.atan2(camera.position.x-hero.o.position.x,camera.position.z-hero.o.position.z);RUHE.r=Math.hypot(camera.position.x-hero.o.position.x,camera.position.z-hero.o.position.z);document.body.classList.add('kinoruhe')}if(!RUHE.an&&started&&performance.now()-RUHE.t>5000&&!AT.box&&!CH.open&&!kam){RUHE.an=1;document.body.classList.add('ruhe')}atHud();atPosten();try{atKasten()}catch(e){}if(!AT.on&&AT.tag===1&&OP.done&&!OP.on&&!KS.on&&!CH.open&&!AT.hi){AT.ht=(AT.ht||0)+1;if(AT.ht>240){AT.hi=1;var _n=0;try{_n=+localStorage.getItem('ab32-ath')||0;localStorage.setItem('ab32-ath',_n+1)}catch(e){}if(_n<2)sub('Das Volksblatt sucht einen Bildberichter.','Menü → „Arbeitstag 1 beginnen“ · Rosenstraße 13–15',10)}}if(!AT.on||AT.box||CH.open)return;if(AT.ph==='konf'&&!AT.kf&&VB.in&&VB.v>3.4&&VB.v<4.2){var w=vbW(5.05,4.25);if(Math.hypot(me.x-w[0],me.z-w[1])<3.4)atKonfStart()}
+function atTick(){try{atGruss();missStep();atRuf()}catch(e){}try{schauTick()}catch(e){}try{reqTick()}catch(e){}try{traTick()}catch(e){}try{natTick()}catch(e){}try{wachtTick()}catch(e){}try{sonderTick()}catch(e){}if(!window.__SPAR){try{sybTick(0.33)}catch(e){}try{landTick()}catch(e){}try{assTick()}catch(e){}try{flpTick()}catch(e){}try{hsTick()}catch(e){}}try{rossTick()}catch(e){}if(!RUHE.kino&&performance.now()-RUHE.t>24000&&ruheOk()){RUHE.kino=1;RUHE.ein=0;RUHE.w=Math.atan2(camera.position.x-hero.o.position.x,camera.position.z-hero.o.position.z);RUHE.r=Math.hypot(camera.position.x-hero.o.position.x,camera.position.z-hero.o.position.z);document.body.classList.add('kinoruhe')}if(!RUHE.an&&started&&performance.now()-RUHE.t>5000&&!AT.box&&!CH.open&&!kam){RUHE.an=1;document.body.classList.add('ruhe')}atHud();atPosten();try{atKasten()}catch(e){}if(!AT.on&&AT.tag===1&&OP.done&&!OP.on&&!KS.on&&!CH.open&&!AT.hi){AT.ht=(AT.ht||0)+1;if(AT.ht>240){AT.hi=1;var _n=0;try{_n=+localStorage.getItem('ab32-ath')||0;localStorage.setItem('ab32-ath',_n+1)}catch(e){}if(_n<2)sub('Das Volksblatt sucht einen Bildberichter.','Menü → „Arbeitstag 1 beginnen“ · Rosenstraße 13–15',10)}}if(!AT.on||AT.box||CH.open)return;if(AT.ph==='konf'&&!AT.kf&&VB.in&&VB.v>3.4&&VB.v<4.2){var w=vbW(5.05,4.25);if(Math.hypot(me.x-w[0],me.z-w[1])<3.4)atKonfStart()}
   if(AT.ph==='stadt'&&AT.F.length>=1&&VB.in&&VB.v>3.4&&!AT.hin){AT.hin=1;sub('Mit '+AT.F.length+(AT.F.length===1?' Aufnahme':' Aufnahmen')+' zurück?','Am Schreibtisch Platz nehmen und die Abzüge sichten.',6)}}
 function wegTick(){ZIEL=ziel();if(ZIEL){if(!KEG){KEG=new THREE.Group();KEG.add(kegel(18,1.1,2.4,0.34));KEG.add(kegel(5,1.25,1.5,0.3));KEG.r=scheibe(1.5,0.75);KEG.add(KEG.r);scene.add(KEG)}KEG.position.set(ZIEL.x,hAt(ZIEL.x,ZIEL.z)+0.06,ZIEL.z);KEG.visible=Math.hypot(ZIEL.x-me.x,ZIEL.z-me.z)>3.5}else if(KEG)KEG.visible=false;
   if(ZT)ZT.spuren.forEach(function(p){if(p.id==='sg-boykott')return;var d=Math.hypot(me.x-p.anker[0],me.z+p.anker[1]);if(p.mx===undefined&&d<170){var f=frei(p.anker[0],-p.anker[1]);if(f){p.mx=f[0];p.mz=f[1]}}
