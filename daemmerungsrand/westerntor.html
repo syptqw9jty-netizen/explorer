@@ -2209,6 +2209,15 @@ function wachtTick(){var n=performance.now();if(n-SPAR.t<2500)return;SPAR.t=n;
   var i=renderer.info.memory;
   if(i.textures>SPAR.gT*1.25||i.geometries>SPAR.gF*1.25)sparSetz(2,'sehr voll');
   else if(i.textures>SPAR.gT||i.geometries>SPAR.gF)sparSetz(1,'voll')}
+/* Eine auf dem Hausbildschirm abgelegte App bekommt unter iOS spuerbar weniger Speicher als ein
+   Safari-Tab - sie wird frueher beendet. Nils' schwarzer Bildschirm trat nur dort auf, in Safari
+   lief dieselbe Fassung. Deshalb startet die App von vornherein eine Stufe sparsamer und mit
+   etwas geringerer Bildaufloesung. In Safari aendert sich nichts. (Vermutung, noch nicht am
+   Geraet belegt - die Brotkrumenspur wird zeigen, ob es daran lag.) */
+try{if((window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches)||navigator.standalone){
+  PRMAX=Math.min(PRMAX,1.4);PR=Math.min(PR,PRMAX);
+  try{renderer.setPixelRatio(PR)}catch(e){}
+  sparSetz(1,'App-Modus')}}catch(e){}
 /* Absturzmerker: ueberlebt den Tab-Tod, nicht aber das Schliessen des Tabs */
 try{(function(){var K='ab32-krach',n=+sessionStorage.getItem(K)||0;
   if(n>=1)sparSetz(Math.min(2,n),'Neustart nach Abbruch');
