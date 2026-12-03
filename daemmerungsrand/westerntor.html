@@ -3264,7 +3264,7 @@ try{if(/[?&]diag=1/.test(location.search)){window.__DIAG={f:0,err:[],t0:Date.now
     setInterval(function(){
       var D=window.__DIAG,n=D.f,dt=(Date.now()-D.t0)/1000;fps=n-letzte;letzte=n;
       var z=[];
-      z.push('v13-95  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
+      z.push('v13-96  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
       try{var E=window.__ex?window.__ex():null;
         if(!E){z.push('__ex fehlt — Skript nicht fertig')}
         else{
@@ -4079,7 +4079,7 @@ function graTick(){if(!started)return;stgLaden();if(!UM.H||!UM.str.length||!UM.a
   for(a=0;a<=2*R/sp&&n<GRA.max;a++)for(b=0;b<=2*R/sp&&n<GRA.max;b++){var gx=x0+a*sp,gz=z0+b*sp,hx=umHash(Math.round(gx/sp),Math.round(gz/sp)),x=gx+(hx-0.5)*sp*0.9,z=gz+(umHash(Math.round(gz/sp)+77,Math.round(gx/sp))-0.5)*sp*0.9,d=Math.hypot(x-me.x,z-me.z);
     if(d>R)continue;if(d<R*0.7&&n<GRA.max){var bl=umRausch(x+300,z-200,13);if(bl>0.64&&hx>0.62&&(umIn(x,z)?umFeldArt(x,z)>=2||umWald(x,z)>0.45:stgIn(x,z)))FL.push([x,z,hx]);}
     if(!umIn(x,z)){if(!stgIn(x,z)||hx<0.25)continue;var dk=umRausch(x,z,9);var hs=(0.28+dk*0.5)*(0.8+hx*0.4);E.set(0,hx*6.28,0);Q.setFromEuler(E);S.set(hs*1.6,hs,hs*1.6);M.compose(V.set(x,hAt(x,z)-0.03,z),Q,S);GRA.o.setMatrixAt(n,M);C.setRGB(0.8+dk*0.2,0.86+dk*0.15,0.72);GRA.o.setColorAt(n,C);n++;continue}var st=umStrNah(x,z,7.5),rd=st?st.d:99;if(rd<4.1)continue;if((rd>4.3&&rd<5.8&&hx<0.16)||hx<0.012)ST.push([x,z,hx]);
-    var dicht=umRausch(x,z,22)*0.7+umRausch(x,z,6)*0.3,wald=umWald(x,z);var art=umFeldArt(x,z);if(wald<=0.55&&art===0&&rd>7&&hx<0.85)continue;if(rd>7&&dicht<0.3&&hx<0.5)continue;if(d>R*0.7&&hx<(d/R-0.7)*2.6)continue;
+    var dicht=umRausch(x,z,22)*0.7+umRausch(x,z,6)*0.3,wald=umWald(x,z);var art=umFeldArt(x,z);if(wald<=0.55&&art===0&&rd>7&&hx<0.85)continue;if(wald>0.58&&rd>7&&hx<0.6)continue;/* Wald: Laub statt Wiese, nur einzelne Buesche */if(rd>7&&dicht<0.3&&hx<0.5)continue;if(d>R*0.7&&hx<(d/R-0.7)*2.6)continue;
     if(PAD.L){var pn=padNah(x,z,9);if(pn&&pn.d<pn.W+0.9)continue}if(!umFrei(x,z))continue;
     var h=(0.5+dicht*0.95)*(rd<7?1.2:1)*(wald>0.55?0.6:1)*(art===1?0.55:1)*(0.75+hx*0.5)*(1-0.6*padSS(R*0.75,R,d));E.set(0,hx*6.28,(umHash(a,b)-0.5)*0.2);Q.setFromEuler(E);S.set(h*(1.5+hx*0.6),h,h*(1.5+hx*0.6));M.compose(V.set(x,hAt(x,z)-0.04,z),Q,S);GRA.o.setMatrixAt(n,M);
     var tr=umRausch(x+900,z,35);C.setRGB(0.85+tr*0.25,0.83+tr*0.2,0.75+tr*0.1);GRA.o.setColorAt(n,C);n++}
@@ -4191,7 +4191,7 @@ function dunTick(){if(!started||!UM.H||!UM.an)return;var rand=umNaheStadt();if(r
 function dunFrame(){if(!DUN.o||!DUN.o.count)return;var M=new THREE.Matrix4(),P=new V3(),Q=new THREE.Quaternion(),S=new V3(),t=performance.now()/1000;for(var i=0;i<DUN.o.count;i++){DUN.o.getMatrixAt(i,M);M.decompose(P,Q,S);var ya=Math.atan2(camera.position.x-P.x,camera.position.z-P.z);Q.setFromAxisAngle(new V3(0,1,0),ya);P.x+=Math.sin(t*0.05+i)*0.004;M.compose(P,Q,S);DUN.o.setMatrixAt(i,M)}DUN.o.instanceMatrix.needsUpdate=true}
 function umTick(){if(!UM.an||!UM.H||!UM.str.length)return;try{umOrte()}catch(e){}if(!started)return;var n=performance.now();if(n-UM.t<500)return;UM.t=n;
   var rand=umNaheStadt(),aktiv=rand>-(MOB?600:900)||TRA.an;
-  if(!aktiv){if(Object.keys(UM.ch).length){Object.keys(UM.ch).forEach(umFeldWeg);umTafelnBauen();umNahBauen(true);[60,59,58].forEach(function(nr){(UMA.o[nr]||[]).forEach(function(o){scene.remove(o);o.dispose()});UMA.o[nr]=[]});UMA.pos=null;Object.keys(UMA.M).forEach(function(nr){var e=UMA.M[nr];if(e.T){teileFrei(e.T);delete UMA.M[nr]}});if(GRA.o&&GRA.o.count){GRA.o.count=0;GRA.pos=null}if(WR.o.length){WR.o.forEach(function(o){scene.remove(o);o.dispose()});WR.o=[];WR.pos=null}Object.keys(UM.hof).forEach(function(k){if(UM.hof[k].o)scene.remove(UM.hof[k].o);delete UM.hof[k]})}return}
+  if(!aktiv){if(Object.keys(UM.ch).length){Object.keys(UM.ch).forEach(umFeldWeg);umTafelnBauen();umNahBauen(true);wsLeer();[60,59,58].forEach(function(nr){(UMA.o[nr]||[]).forEach(function(o){scene.remove(o);o.dispose()});UMA.o[nr]=[]});UMA.pos=null;Object.keys(UMA.M).forEach(function(nr){var e=UMA.M[nr];if(e.T){teileFrei(e.T);delete UMA.M[nr]}});if(GRA.o&&GRA.o.count){GRA.o.count=0;GRA.pos=null}if(WR.o.length){WR.o.forEach(function(o){scene.remove(o);o.dispose()});WR.o=[];WR.pos=null}Object.keys(UM.hof).forEach(function(k){if(UM.hof[k].o)scene.remove(UM.hof[k].o);delete UM.hof[k]})}return}
   umTexturen();var C=UM.C,R=sparD(UM.R),gel=LND.on,neu=0,weg=0,i,j;
   var i0=Math.floor((me.x-R-UM.X0)/C),i1=Math.floor((me.x+R-UM.X0)/C),j0=Math.floor((me.z-R-UM.Z0)/C),j1=Math.floor((me.z+R-UM.Z0)/C);
   /* nicht mehr gebrauchte Felder */
@@ -4202,7 +4202,7 @@ function umTick(){if(!UM.an||!UM.H||!UM.str.length)return;try{umOrte()}catch(e){
     var k=i+'_'+j,fein=d<sparD(UM.RN),c=UM.ch[k];if(c&&c.fein===fein)continue;if(neu>=(MOB?1:2))continue;
     if(c)umFeldWeg(k);var o=umFeld(i,j,fein),st=umStrFeld(i,j);c=UM.ch[k]={o:o,s:st,fein:fein,cx:cx,cz:cz,inGel:inGel,b:umBaeume(i,j),hof:umHoefe(i,j),i:i,j:j};
     if(o){o.updateMatrix();scene.add(o)}if(st){st.updateMatrix();scene.add(st)}neu++}
-  if(neu||weg)umTafelnBauen();umNahBauen(false);umHoefeTick();umAusTick()}
+  if(neu||weg)umTafelnBauen();umNahBauen(false);umHoefeTick();umAusTick();wsTick()}
 /* alle fernen Baeume: zwei Instanzennetze (Laub, Fichte) fuer das ganze Umland */
 function umTafelnBauen(){var A=[[],[],[]];Object.keys(UM.ch).forEach(function(k){UM.ch[k].b.forEach(function(b){A[b[2]].push(b)})});
   [0,1,2].forEach(function(t){var key=t===2?'tg':t?'tn':'tf',old=UM[key];if(old){scene.remove(old);old.dispose();UM[key]=null}if(!A[t].length)return;
@@ -4242,6 +4242,24 @@ function umNahBauen(leer){var N=UM.nah;if(!N)N=UM.nah={o:[],n:0,hid:[],sig:null}
       m.instanceMatrix.needsUpdate=true;m.castShadow=!MOB&&k!=='hasel'&&k!=='schlehe';m.receiveShadow=true;m.frustumCulled=false;m.name='um:nah:'+k;N.o.push(m);scene.add(m)});
     A.forEach(function(b){var t=b[2],m=UM[t===2?'tg':t?'tn':'tf'];if(m&&b[5]!==undefined){m.instanceMatrix.array.set(Z,b[5]*16);ber[t]=m;N.hid.push(b)}})});
   Object.keys(ber).forEach(function(t){ber[t].instanceMatrix.needsUpdate=true});N.n=L.length}
+/* Waldboden (Landfahrten 045/046/047/048/049): Buchenlaub, Bruchaeste, Moossteine, Stubben, liegendes Totholz.
+   Festes 7-m-Raster (immer gleiche Stellen), nur im Wald und nur nah, als Instanzen je Sorte */
+var WS={pos:null,o:[],K:['buchenlaub','bruchast','moosstein','stubben','totholz'],P:[0.4,0.62,0.77,0.87,1],cap:{buchenlaub:[120,50],bruchast:[60,25],moosstein:[40,15],stubben:[12,5],totholz:[10,4]}};
+function wsLeer(){WS.o.forEach(function(o){scene.remove(o);o.dispose()});WS.o=[];WS.pos=null}
+function wsTick(){var R=MOB?45:80,c=7;if(WS.pos&&Math.hypot(WS.pos[0]-me.x,WS.pos[1]-me.z)<12)return;
+  var fehlt=0;WS.K.forEach(function(k){if(!BM.g[k]){bmLaden(k);fehlt++}});if(fehlt)return;WS.pos=[me.x,me.z];
+  var G={},D=WS.d=[0,0,0,0],s=LND.stadt,i0=Math.floor((me.x-R)/c),i1=Math.floor((me.x+R)/c),j0=Math.floor((me.z-R)/c),j1=Math.floor((me.z+R)/c),i,j;
+  for(i=i0;i<=i1;i++)for(j=j0;j<=j1;j++){var h=umHash(i*7+3,j*5+11);var x=(i+umHash(i,j+77))*c,z=(j+umHash(i+31,j))*c;if(Math.hypot(x-me.x,z-me.z)>R)continue;D[0]++;
+    if(x>s[0]-20&&x<s[1]+20&&z>s[2]-20&&z<s[3]+20)continue;var w=umWald(x,z);if(w<0.53||h>(w>0.6?0.6:0.3))continue;D[1]++;
+    if(ringD(x,z)>-12||umStrNah(x,z,7)||(PAD.L&&padNah(x,z,14)))continue;D[2]++;
+    var r=umHash(i+5,j+9),k=0;while(r>WS.P[k])k++;var kk=WS.K[k],dd=Math.hypot(x-me.x,z-me.z);if((kk==='totholz'||kk==='stubben')&&dd>(MOB?28:50))kk='bruchast';(G[kk]=G[kk]||[]).push([x,z,umHash(i+2,j+3),dd])}
+  Object.keys(G).forEach(function(k){var cap=WS.cap[k][MOB?1:0];if(G[k].length>cap){G[k].sort(function(a,b){return a[3]-b[3]});G[k].length=cap}});
+  WS.o.forEach(function(o){scene.remove(o);o.dispose()});WS.o=[];
+  var M=new THREE.Matrix4(),Q=new THREE.Quaternion(),E=new THREE.Euler(),V=new V3(),S=new V3();
+  Object.keys(G).forEach(function(k){var A=G[k],md=BM.g[k];md.T.forEach(function(x){var m=new THREE.InstancedMesh(x[0],x[1],A.length);
+    A.forEach(function(b,n){var sc=0.8+b[2]*0.45;E.set((b[2]-0.5)*0.12,b[2]*40%6.28,(b[2]*7%1-0.5)*0.12);Q.setFromEuler(E);M.compose(V.set(b[0],umH(b[0],b[1])-md.y0*sc-0.06,b[1]),Q,S.set(sc,sc,sc));m.setMatrixAt(n,M)});
+    m.instanceMatrix.needsUpdate=true;m.castShadow=!MOB&&(k==='totholz'||k==='stubben');m.receiveShadow=true;m.frustumCulled=false;m.name='um:ws:'+k;WS.o.push(m);scene.add(m)})})}
+window.__ws=WS;window.__umWald=function(x,z){return umWald(x,z)};window.__bm=BM;
 /* Hoefe: Querdielenscheune und Hofgiebel aus den Landfahrten-Assets, nur in der Naehe */
 function umHofModell(nr,cb){var c=UM.lad[nr];if(c&&c.g){cb(c.g);return}if(c){c.q.push(cb);return}c=UM.lad[nr]={g:null,q:[cb]};
   LD.load('v/a/'+('00'+nr).slice(-3)+'.glb?v=1',function(g){c.g=g.scene;c.q.forEach(function(f){f(c.g)});c.q=[]})}
