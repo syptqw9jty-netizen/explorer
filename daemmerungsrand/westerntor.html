@@ -3264,7 +3264,7 @@ try{if(/[?&]diag=1/.test(location.search)){window.__DIAG={f:0,err:[],t0:Date.now
     setInterval(function(){
       var D=window.__DIAG,n=D.f,dt=(Date.now()-D.t0)/1000;fps=n-letzte;letzte=n;
       var z=[];
-      z.push('v13-87  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
+      z.push('v13-88  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
       try{var E=window.__ex?window.__ex():null;
         if(!E){z.push('__ex fehlt — Skript nicht fertig')}
         else{
@@ -3666,7 +3666,7 @@ function umRoh(x,z){var g=umGel(x,z);if(g!==null)return g;
   if(e===null)return p;var w=Math.min(1,d/900);w=w*w*(3-2*w);return e*(1-w)+p*w}
 function umBoden0(x,z){var r=landRampe(x,z);return Math.max(0.3,(UM.G?UM.G.dy:2.44)*r+umRoh(x,z)*r)+ringHuegel(x,z)}
 /* Gelaende mit eingeschnittenem Paderbett: unter dem Flussband liegt das Raster immer etwas tiefer als das Band */
-function umBoden(x,z){var h=umBoden0(x,z);if(PAD.L){var n=padNah(x,z,45);if(n&&n.reg){var p=padProf(n.d,n.yw,n.W,h,45);h=Math.min(h,p-0.6*(1-padSS(30,45,n.d))-0.03)}}return h}
+function umBoden(x,z){var h=umBoden0(x,z);if(PAD.L){var n=padNah(x,z,45);if(n&&n.reg){/* innen tief unter den Wasserspiegel: das Raster (20–25 m) darf ueber den Fluss hinweg nie hoeher interpolieren als das Wasser */if(n.d<34)h=Math.min(h,n.yw-0.8);else{var p=padProf(n.d,n.yw,n.W,h,45);h=Math.min(h,p-0.8*(1-padSS(34,45,n.d))-0.03)}}}return h}
 function umIn(x,z){if(!UM.H)return false;var s=LND.stadt;if(x>s[0]&&x<s[1]&&z>s[2]&&z<s[3])return false;return Math.hypot(x-300,z+200)<9500}
 /* Fahrbahn: in der Naehe einer Chaussee gilt deren Hoehe (Autos fahren auf der Strasse, nicht im Gelaenderaster) */
 function umH(x,z){var r=umStrNah(x,z,4.2);return r?r.y:umBoden(x,z)}
@@ -3937,7 +3937,8 @@ function padBau(g){var L=PAD.L,a=PAD.gs[g][0],b=PAD.gs[g][1],M=padMat(),reg=PAD.
   if(PAD.br&&a<=PAD.br.k&&PAD.br.k<b){var B=PAD.br,bm=PAD.wehrM||(PAD.wehrM=padStein('v/quader_d.jpg',null,0xa39a8a)),bg=new THREE.Group();[[0,-0.28,0,B.hw*2,0.62,B.hl*2],[-B.hw+0.2,0.48,0,0.4,0.9,B.hl*2],[B.hw-0.2,0.48,0,0.4,0.9,B.hl*2]].forEach(function(q){var o=new THREE.Mesh(new THREE.BoxGeometry(q[3],q[4],q[5]),bm);o.position.set(B.x+q[0],q[1],B.z+q[2]);o.updateMatrix();o.receiveShadow=true;o.castShadow=!MOB;bg.add(o)});var dk=new THREE.Mesh(new THREE.PlaneGeometry(B.hw*2-0.8,B.hl*2).rotateX(-Math.PI/2),bm);dk.position.set(B.x,0.035,B.z);dk.updateMatrix();bg.add(dk);bg.children.forEach(function(o){o.matrixAutoUpdate=false});G.add(bg)}
   if(a<=PAD.wehr&&PAD.wehr<b){var pw=L[PAD.wehr],wb=pw.Wl+pw.Wr+2.4,wm=PAD.wehrM||(PAD.wehrM=padStein('v/quader_d.jpg',null,0xa39a8a)),wo=new THREE.Mesh(new THREE.BoxGeometry(wb,0.7,1.3),wm);wo.position.set(pw.x+pw.nx*(pw.Wr-pw.Wl)/2,pw.yw-0.32,pw.z+pw.nz*(pw.Wr-pw.Wl)/2);wo.rotation.y=Math.atan2(-pw.nz,pw.nx);wo.updateMatrix();wo.receiveShadow=true;G.add(wo)}
   var gu=new THREE.BufferGeometry();gu.setAttribute('position',new THREE.Float32BufferAttribute(P,3));gu.setAttribute('color',new THREE.Float32BufferAttribute(C,3));gu.setAttribute('uv',new THREE.Float32BufferAttribute(U,2));gu.setIndex(I);gu.computeVertexNormals();
-  var mu=new THREE.Mesh(gu,reg?UM.mat:M.u);mu.receiveShadow=true;G.add(mu);
+  if(reg&&!PAD.lm){/* Flussband zieht sich vor das Gelaende (am Rand fast gleich hoch: sonst Flimmern) */PAD.lm=UM.mat.clone();PAD.lm.onBeforeCompile=UM.mat.onBeforeCompile;PAD.lm.customProgramCacheKey=UM.mat.customProgramCacheKey;PAD.lm.polygonOffset=true;PAD.lm.polygonOffsetFactor=-1;PAD.lm.polygonOffsetUnits=-3}
+  var mu=new THREE.Mesh(gu,reg?PAD.lm:M.u);mu.receiveShadow=true;G.add(mu);
   var gw=new THREE.BufferGeometry();gw.setAttribute('position',new THREE.Float32BufferAttribute(WP,3));gw.setAttribute('aFl',new THREE.Float32BufferAttribute(WF,3));gw.setIndex(WI);gw.computeVertexNormals();var mw=new THREE.Mesh(gw,M.w);mw.receiveShadow=false;G.add(mw);
   if(SP.length){var gs=new THREE.BufferGeometry();gs.setAttribute('position',new THREE.Float32BufferAttribute(SP,3));gs.setAttribute('uv',new THREE.Float32BufferAttribute(SU,2));gs.setAttribute('normal',new THREE.Float32BufferAttribute(SN,3));gs.setIndex(SI);G.add(new THREE.Mesh(gs,M.s))}
   G.children.forEach(function(o){o.matrixAutoUpdate=false});return G}
@@ -4008,11 +4009,11 @@ function bootPose(){var M=BOOT.mdl;if(!M||!hero)return;var l=0;BOOT.u.forEach(fu
   Fig.haltung(hero,{s1:[l*0.8],s2:[l*0.4],nk:[-l*0.3]},1);hero.o.updateMatrixWorld(true);
   var gP=new THREE.Vector3(-0.42,0.02,0),gS=new THREE.Vector3(0.42,0.02,0);M.P.localToWorld(gP);M.S.localToWorld(gS);Fig.arm(hero,'R',gP,1);Fig.arm(hero,'L',gS,1)}
 /* Ringe und Tropfen */
-function bootRing(x,z,s){if(!BOOT.rg){BOOT.rg=[];var g=new THREE.RingGeometry(0.42,0.5,28).rotateX(-Math.PI/2);for(var k=0;k<14;k++){var m=new THREE.Mesh(g,new THREE.MeshBasicMaterial({color:0xcfd6d0,transparent:true,opacity:0,depthWrite:false}));m.visible=false;m.renderOrder=2;scene.add(m);BOOT.rg.push({o:m,t:9})}}
+function bootRing(x,z,s){if(!BOOT.rg){BOOT.rg=[];var g=new THREE.RingGeometry(0.46,0.5,32).rotateX(-Math.PI/2);for(var k=0;k<14;k++){var m=new THREE.Mesh(g,new THREE.MeshBasicMaterial({color:0xcfd6d0,transparent:true,opacity:0,depthWrite:false}));m.visible=false;m.renderOrder=2;scene.add(m);BOOT.rg.push({o:m,t:9})}}
   var R=BOOT.rg[(BOOT.rgi=((BOOT.rgi||0)+1)%BOOT.rg.length)];R.t=0;R.s=s;R.o.position.set(x,(BOOT.y0||-1.1)+0.015,z);R.o.visible=true}
 function bootTropfen(x,z,y){if(!BOOT.tp){var n=90,g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(new Float32Array(n*3),3));BOOT.tp={o:new THREE.Points(g,new THREE.PointsMaterial({color:0xdfe6e2,size:0.035,transparent:true,opacity:0.85,depthWrite:false})),v:new Float32Array(n*3),l:new Float32Array(n),i:0,n:n};BOOT.tp.o.frustumCulled=false;scene.add(BOOT.tp.o)}
   var T=BOOT.tp,p=T.o.geometry.attributes.position.array;for(var k=0;k<14;k++){var i=T.i=(T.i+1)%T.n;p[i*3]=x+(Math.random()-0.5)*0.3;p[i*3+1]=y;p[i*3+2]=z+(Math.random()-0.5)*0.3;T.v[i*3]=(Math.random()-0.5)*0.4;T.v[i*3+1]=0.3+Math.random()*0.9;T.v[i*3+2]=(Math.random()-0.5)*0.4;T.l[i]=1.2}}
-function bootFx(dt){if(BOOT.rg)BOOT.rg.forEach(function(R){if(R.t>3)return;R.t+=dt;var k=R.t/3;R.o.scale.setScalar(R.s*(1+k*5));R.o.material.opacity=0.5*(1-k)*(1-k);if(R.t>3)R.o.visible=false});
+function bootFx(dt){if(BOOT.rg)BOOT.rg.forEach(function(R){if(R.t>3)return;R.t+=dt;var k=R.t/3;R.o.scale.setScalar(R.s*(1+k*5));R.o.material.opacity=0.22*(1-k)*(1-k);if(R.t>3)R.o.visible=false});
   if(BOOT.tp){var T=BOOT.tp,p=T.o.geometry.attributes.position.array,y0=(BOOT.y0||-1.1);for(var i=0;i<T.n;i++){if(T.l[i]<=0)continue;T.l[i]-=dt;T.v[i*3+1]-=9.8*dt;p[i*3]+=T.v[i*3]*dt;p[i*3+1]+=T.v[i*3+1]*dt;p[i*3+2]+=T.v[i*3+2]*dt;if(p[i*3+1]<y0){T.l[i]=0;p[i*3+1]=-999;if(Math.random()<0.15)bootRing(p[i*3],p[i*3+2],0.12)}}T.o.geometry.attributes.position.needsUpdate=true}}
 /* Klang: aus Rauschen und Schwingung gebaut */
 function bootTon(k){if(!SND.ok||!AC)return;var t=AC.currentTime,g=AC.createGain(),q;if(!BOOT.nb){var n=AC.sampleRate,b=AC.createBuffer(1,n,n),d=b.getChannelData(0);for(var i=0;i<n;i++)d[i]=Math.random()*2-1;BOOT.nb=b}
