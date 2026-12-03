@@ -83,3 +83,15 @@ Stand 2. Dez. 2026, 15:30, Version v13-66. Status: **erledigt** · **teilweise**
 - erledigt: Pader vor der Stadt bis Neuhaus (4,8 km) mit Boeschung, Aue, Schilf, Kopfweiden/Erlen, eingeschnittenem Bett, stetig fallendem Wasserspiegel; Ortsmenue „An der Pader, vor der Stadt"; Wassergeraeusch am Fluss.
 - offen: Schwimmen; Muehlen/Wehre (P06a/P06b Inselbad, Ottilienquelle); Fliessrichtung je Arm; Gelaender an Mauern entlang der Strassen; Uferlinie draussen unregelmaessiger.
 - Werkzeug: tools/pader_build.py (Quelle t000 Wasser + Fahrweg), Notschalter ?pader=0.
+
+## v13-76 … v13-84 · Nacht 2./3. Dez. 2026
+- v13-76 Pader-Wasser: Strömung je Arm (w/pader/fluss.png: Uferabstand + Fließrichtung), Flowmap, Schaum an Ufern, Grund am Rand, Spiegelung der Stadt (gespiegelte Kamera nur nahe am Wasser; Telefon ¼ Auflösung, jedes 2. Bild).
+- v13-77 Wehr hinter dem Stadtausgang, Straßenbrücke Westerntor-Nord, unregelmäßige Ufer, natürlicheres Schilf.
+- v13-78 Ruderboot (w/boot/ruderboot.glb, CC0): zwei Riemen mit eigenem Schlag, Anrucken/Ausgleiten, Drehen, Strömung, Krängung, Ringe/Tropfen/Bugwelle, Klang; Grenzen Mauer/Brücke/Wehr; Startfahrzeug je Ort im Menü (Boot/Wagen/Rad).
+- v13-79/80 Natur nah nach Nils' RDR2-Referenzen: hohes Altgras im Wind (Instanzen nur im Umkreis), dunkle Erde darunter, Wolkenschatten, Gebüsch an Waldrändern, Wallhecken, Kies-Chausseen mit Spuren, dunkle Rinde, Luftperspektive im Nebel.
+- v13-81 Ringstraße (~8,7 km) als Weltgrenze, Chausseen münden als T ein; außen Felsen/Zaun/Mauer/Holzleitplanken/Höfe, dahinter bewaldete Hügel; Grenze 7 m hinter dem Rand.
+- v13-82 Boot: Kamera weiter weg, Startplatz auf geradem Stück.
+- v13-83 Fix Namenskonflikt RING/ringTick (Rathausplatz-Ring war seit v13-81 überdeckt) + Altfehler doppelte rauchStep.
+- v13-84 Abstandsentladen: Landfahrten-Ausstattung 60 s nach Verlassen freigeben, Umland-Ausstattung/Gras/Ringgrenze beim Verlassen des Umlands freigeben; Telefon: Autos und Figuren in 512.
+- offen: Abstandsentladen Stadt (Straßenausstattung/Laternen/Passanten – Zuordnung der 75/56/51 MB je Modul fehlt noch, braucht Messung je Ladepfad), Gras auf Stadtwiesen, Schwimmen, Gras von oben (Kreuztafeln), Wasser je Arm feiner, Wehre/Mühlen in der Stadt.
+- Prüfregel neu: vor jedem Push doppelte Funktions-/Variablennamen suchen (`grep -o "function [a-zA-Z_$]*(" | sort | uniq -d`).

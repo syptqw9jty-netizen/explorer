@@ -595,7 +595,7 @@ function cpuFrei(o){o.traverse(function(q){var g=q.geometry;if(!g||g._frei)retur
    if(g.index)g.index.onUploadCallback=function(){if(!window.__keep)this.array=null}}catch(e){}})}
 function texAlle(o,lim){o.traverse(function(q){if(!q.material)return;(Array.isArray(q.material)?q.material:[q.material]).forEach(function(m){TXK.forEach(function(k){
   if(m[k])texFit(m[k],Math.max(256,Math.round(lim*(TXLIM[k]||1))))})})})}
-LD.load=function(u,ok,pr,er){return LD0(u,function(g){/* Rathaus nah: die Fassadenfarbe bleibt auch auf dem Telefon in 2K (Relief und Rauheit weiter 1K) */if(u.indexOf('v/m/rh_nah')===0)g.scene.traverse(function(q){if(q.material)(Array.isArray(q.material)?q.material:[q.material]).forEach(function(m){if(m.map){texFit(m.map,2048);m.map.anisotropy=ANI}})});if(u.indexOf('w/t/')!==0){texAlle(g.scene,/^l\/|^v\/(fahrer|fotograf|m\/pesag|m\/rh_|m\/sg_nah|m\/platzring|m\/dom|m\/ph_street|m\/an_|m\/syn_|m\/res35|m\/hbf|m\/bstr)/.test(u)?1024:512);cpuFrei(g.scene)}ok(g)},pr,er)};
+LD.load=function(u,ok,pr,er){return LD0(u,function(g){/* Rathaus nah: die Fassadenfarbe bleibt auch auf dem Telefon in 2K (Relief und Rauheit weiter 1K) */if(u.indexOf('v/m/rh_nah')===0)g.scene.traverse(function(q){if(q.material)(Array.isArray(q.material)?q.material:[q.material]).forEach(function(m){if(m.map){texFit(m.map,2048);m.map.anisotropy=ANI}})});if(u.indexOf('w/t/')!==0){texAlle(g.scene,MOB&&/^l\//.test(u)?512:/^l\/|^v\/(fahrer|fotograf|m\/pesag|m\/rh_|m\/sg_nah|m\/platzring|m\/dom|m\/ph_street|m\/an_|m\/syn_|m\/res35|m\/hbf|m\/bstr)/.test(u)?1024:512);cpuFrei(g.scene)}ok(g)},pr,er)};
 function mat(m){var n=m.name||m.uuid,c=MC[n];if(c){TXK.forEach(function(k){if(m[k]&&m[k]!==c[k]){if(!ZUL.length)setTimeout(zuLeer,0);ZUL.push(m[k].image);m[k].dispose()}});m.dispose();return c}TXK.forEach(function(k){if(m[k])texFit(m[k],Math.max(256,Math.round(512*(TXLIM[k]||1))))});
   if(m.transparent){m.depthWrite=false;m.envMapIntensity=1.3}else m.envMapIntensity=0.55;
   /* Stadtweite Grundflächen liegen deckungsgleich unter dem feineren Pflaster: nach hinten schieben, sonst flimmert der Boden. Dazu Belag aus Weltkoordinaten und einzelne Pfützen. */
@@ -1796,7 +1796,11 @@ function assHol(nr,cb){var k=''+nr,c=ASS.C[k];
       if(M){M.envMapIntensity=0.42;if(M.map)M.map.anisotropy=ANI}
       P.push({g:q.geometry,m:M,w:q.matrixWorld.clone()})});
     c.P=P;c.ok=1;var w=c.q;c.q=[];w.forEach(function(f){f(P)})},undefined,function(){ASS.lad--;c.ok=-1;c.q=[]})}
-function assLeer(){if(!ASS.o)return;var G=ASS.o,i;
+/* Abstandsentladen (v13-84): Teilelisten [{g,m}] oder [[g,m]] samt Bildern freigeben */
+function teileFrei(P){var seen={};(P||[]).forEach(function(e){var g=e.g||e[0],m=e.m||e[1];if(g&&g.dispose)g.dispose();if(m&&!seen[m.uuid]){seen[m.uuid]=1;TXK.forEach(function(k){if(m[k]&&m[k].dispose)m[k].dispose()});m.dispose()}})}
+/* Landfahrten-Ausstattung: Modelle erst 60 s nachdem nichts mehr in der Naehe steht wieder freigeben */
+function assFrei(){if(ASS.o||ASS.lad)return;Object.keys(ASS.C).forEach(function(k){var c=ASS.C[k];if(c.ok===1){teileFrei(c.P);delete ASS.C[k]}})}
+function assLeer(){ASS.leer=performance.now();if(!ASS.o)return;var G=ASS.o,i;
   for(i=G.children.length-1;i>=0;i--){var o=G.children[i];G.remove(o);if(o.dispose)o.dispose()}
   scene.remove(G);ASS.o=null}
 function assBau(L){assLeer();var G=new THREE.Group();scene.add(G);ASS.o=G;
@@ -1811,14 +1815,14 @@ function assBau(L){assLeer();var G=new THREE.Group();scene.add(G);ASS.o=G;
         im.instanceMatrix.needsUpdate=true;im.castShadow=false;im.receiveShadow=true;im.frustumCulled=false;
         G.add(im)})})})}
 function assTick(){var n=performance.now();if(n-ASS.t<700)return;ASS.t=n;
-  if(!ASS.an||!LND.hm){if(ASS.o)assLeer();return}
+  if(!ASS.an||!LND.hm){if(ASS.o)assLeer();if(ASS.leer&&n-ASS.leer>60000){assFrei();ASS.leer=0}return}
   var R=MOB?130:200,i,L=[],e;
   for(i=0;i<ASS.A.length;i++){e=ASS.A[i];if(Math.abs(e[1]-me.x)<R&&Math.abs(e[2]-me.z)<R)L.push(e)}
   for(i=0;i<ASS.L.length;i++){e=ASS.L[i];if(Math.abs(e[1]-me.x)<R&&Math.abs(e[2]-me.z)<R)L.push(e)}
   if(L.length>(MOB?220:460))L=L.slice(0,MOB?220:460);
-  var k=L.length+'_'+(L.length?L[0][1]+':'+L[L.length-1][2]:'');
+  var k=L.length+'_'+(L.length?L[0][1]+':'+L[L.length-1][2]:'');if(!L.length&&ASS.leer&&n-ASS.leer>60000){assFrei();ASS.leer=0}
   if(k===ASS.k)return;ASS.k=k;
-  if(!L.length){assLeer();return}
+  if(!L.length){assLeer();return}ASS.leer=0;
   assBau(L)}
 
 /* ===== Flugplatz Mönkeloh, März 1933 =====
@@ -3257,7 +3261,7 @@ try{if(/[?&]diag=1/.test(location.search)){window.__DIAG={f:0,err:[],t0:Date.now
     setInterval(function(){
       var D=window.__DIAG,n=D.f,dt=(Date.now()-D.t0)/1000;fps=n-letzte;letzte=n;
       var z=[];
-      z.push('v13-83  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
+      z.push('v13-84  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
       try{var E=window.__ex?window.__ex():null;
         if(!E){z.push('__ex fehlt — Skript nicht fertig')}
         else{
@@ -4093,7 +4097,7 @@ function wrTick(){if(!started||!UM.H||!UM.str.length)return;var d=ringD(me.x,me.
   if(A.haus.length)umAusLaden(64,function(TT){if(!WR.pos)return;TT.forEach(function(tp){inst(tp[0],tp[1],A.haus,function(e){E.set(0,e[2],0);Q.setFromEuler(E);S.set(1,1,1);M.compose(V.set(e[0],umH(e[0],e[1])-0.2,e[1]),Q,S)})})})}
 function umTick(){if(!UM.an||!UM.H||!UM.str.length)return;try{umOrte()}catch(e){}if(!started)return;var n=performance.now();if(n-UM.t<500)return;UM.t=n;
   var rand=umNaheStadt(),aktiv=rand>-(MOB?600:900)||TRA.an;
-  if(!aktiv){if(Object.keys(UM.ch).length){Object.keys(UM.ch).forEach(umFeldWeg);umTafelnBauen();umNahBauen(true);[60,59,58].forEach(function(nr){(UMA.o[nr]||[]).forEach(function(o){scene.remove(o);o.dispose()});UMA.o[nr]=[]});UMA.pos=null;Object.keys(UM.hof).forEach(function(k){if(UM.hof[k].o)scene.remove(UM.hof[k].o);delete UM.hof[k]})}return}
+  if(!aktiv){if(Object.keys(UM.ch).length){Object.keys(UM.ch).forEach(umFeldWeg);umTafelnBauen();umNahBauen(true);[60,59,58].forEach(function(nr){(UMA.o[nr]||[]).forEach(function(o){scene.remove(o);o.dispose()});UMA.o[nr]=[]});UMA.pos=null;Object.keys(UMA.M).forEach(function(nr){var e=UMA.M[nr];if(e.T){teileFrei(e.T);delete UMA.M[nr]}});if(GRA.o&&GRA.o.count){GRA.o.count=0;GRA.pos=null}if(WR.o.length){WR.o.forEach(function(o){scene.remove(o);o.dispose()});WR.o=[];WR.pos=null}Object.keys(UM.hof).forEach(function(k){if(UM.hof[k].o)scene.remove(UM.hof[k].o);delete UM.hof[k]})}return}
   umTexturen();var C=UM.C,R=sparD(UM.R),gel=LND.on,neu=0,weg=0,i,j;
   var i0=Math.floor((me.x-R-UM.X0)/C),i1=Math.floor((me.x+R-UM.X0)/C),j0=Math.floor((me.z-R-UM.Z0)/C),j1=Math.floor((me.z+R-UM.Z0)/C);
   /* nicht mehr gebrauchte Felder */
