@@ -535,7 +535,7 @@ var nav=null,obst=[],me={x:-20,z:16,y:0,yaw:0,pitch:0},started=false,tram=null;
 var HG={},chunks=[];
 var OC={},OCN=0;
 function occT(i,j){var k=i+'_'+j,t=OC[k];if(t)return t;t=OC[k]={d:null};var im=new Image();im.onload=function(){var c=document.createElement('canvas');c.width=c.height=500;var g=c.getContext('2d');g.drawImage(im,0,0);var px=g.getImageData(0,0,500,500).data,d=new Uint8Array(250000),q;for(q=0;q<250000;q++)d[q]=px[q*4]>127?1:0;t.d=d;c.width=c.height=1};im.src='w/occ/'+k+'.png';return t}
-function occAt(x,z){if(flpIn(x,z))return flpFrei(x,z)?0:1;if((PAD.M||PAD.L)&&padNass(x,z))return 1;if(landIn(x,z))return 0;if(typeof UM!=='undefined'&&umIn(x,z))return umFrei(x,z)?0:1;if(sybIn(x,z))return sybFrei(x,z)?0:1;if(vbIn(x,z))return vbFrei(x,z)?0:1;if(gbIn(x,z)){var gq=gbUT(x,z);return gbStand(gq[0],gq[1],GB.v,0.05)===null?1:0}var gx=(x+1250)*2,gz=(z+1350)*2;if(gx<0||gz<0||gx>=5500||gz>=4500)return 1;var i=Math.floor(gx/500),j=Math.floor(gz/500),t=occT(i,j);if(!t.d)return 0;return t.d[(Math.floor(gz)-j*500)*500+Math.floor(gx)-i*500]}
+function occAt(x,z){if(BOOT.in&&Math.abs(x-BOOT.x)<4&&Math.abs(z-BOOT.z)<4)return 0;/* im Boot: Platz der Figur gilt als frei, sonst schiebt die Kollision sie jedes Bild ans Ufer (Bild sprang hin und her) */if(flpIn(x,z))return flpFrei(x,z)?0:1;if((PAD.M||PAD.L)&&padNass(x,z))return 1;if(landIn(x,z))return 0;if(typeof UM!=='undefined'&&umIn(x,z))return umFrei(x,z)?0:1;if(sybIn(x,z))return sybFrei(x,z)?0:1;if(vbIn(x,z))return vbFrei(x,z)?0:1;if(gbIn(x,z)){var gq=gbUT(x,z);return gbStand(gq[0],gq[1],GB.v,0.05)===null?1:0}var gx=(x+1250)*2,gz=(z+1350)*2;if(gx<0||gz<0||gx>=5500||gz>=4500)return 1;var i=Math.floor(gx/500),j=Math.floor(gz/500),t=occT(i,j);if(!t.d)return 0;return t.d[(Math.floor(gz)-j*500)*500+Math.floor(gx)-i*500]}
 /* Bodenhöhe aus dem Modell (Gehwege, Rasenkanten, Inseln liegen 10–20 cm über der Fahrbahn), in 0,5-cm-Schritten */
 var HT={};function hoeT(i,j){var k=i+'_'+j,t=HT[k];if(t)return t;t=HT[k]={d:null};var im=new Image();im.onload=function(){var c=document.createElement('canvas');c.width=c.height=500;var g=c.getContext('2d');g.drawImage(im,0,0);var px=g.getImageData(0,0,500,500).data,d=new Uint8Array(250000),q;for(q=0;q<250000;q++)d[q]=px[q*4];t.d=d;c.width=c.height=1};im.src='w/hoe/'+k+'.png';return t}
 
@@ -3264,7 +3264,7 @@ try{if(/[?&]diag=1/.test(location.search)){window.__DIAG={f:0,err:[],t0:Date.now
     setInterval(function(){
       var D=window.__DIAG,n=D.f,dt=(Date.now()-D.t0)/1000;fps=n-letzte;letzte=n;
       var z=[];
-      z.push('v13-88  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
+      z.push('v13-89  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
       try{var E=window.__ex?window.__ex():null;
         if(!E){z.push('__ex fehlt — Skript nicht fertig')}
         else{
