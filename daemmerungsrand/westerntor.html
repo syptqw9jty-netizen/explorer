@@ -3264,7 +3264,7 @@ try{if(/[?&]diag=1/.test(location.search)){window.__DIAG={f:0,err:[],t0:Date.now
     setInterval(function(){
       var D=window.__DIAG,n=D.f,dt=(Date.now()-D.t0)/1000;fps=n-letzte;letzte=n;
       var z=[];
-      z.push('v13-91  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
+      z.push('v13-92  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
       try{var E=window.__ex?window.__ex():null;
         if(!E){z.push('__ex fehlt — Skript nicht fertig')}
         else{
@@ -4053,15 +4053,15 @@ function graMat(){if(GRA.mat)return GRA.mat;var t=umLeinwand(256,256,function(g,
 function graGeo(){var g=new THREE.BufferGeometry(),P=[],U=[],N=[],I=[],k;for(k=0;k<3;k++){var a=k*Math.PI/3,c=Math.cos(a)*0.6,s=Math.sin(a)*0.6,b=P.length/3;P.push(-c,0,-s,c,0,s,c,1,s,-c,1,-s);U.push(0,0,1,0,1,1,0,1);N.push(0,1,0,0,1,0,0,1,0,0,1,0);I.push(b,b+1,b+2,b,b+2,b+3)}
   g.setAttribute('position',new THREE.Float32BufferAttribute(P,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(U,2));g.setAttribute('normal',new THREE.Float32BufferAttribute(N,3));g.setIndex(I);return g}
 /* Gras auch in der Stadt: Gaerten und Wiesen zwischen den Haeusern (w/natur/stadtgras.png, tools/stadtgras.py) */
-function sgLaden(){if(GRA.sg!==undefined)return;GRA.sg=null;fetch('w/natur/stadtgras.json').then(function(r){return r.json()}).then(function(J){var im=new Image();im.onload=function(){var c=document.createElement('canvas');c.width=J.w;c.height=J.h;var g=c.getContext('2d');g.drawImage(im,0,0);var d=g.getImageData(0,0,J.w,J.h).data,a=new Uint8Array(J.w*J.h);for(var i=0;i<a.length;i++)a[i]=d[i*4]>127?1:0;J.a=a;GRA.sg=J;GRA.pos=null};im.src='w/natur/stadtgras.png'}).catch(function(){})}
-function sgIn(x,z){var J=GRA.sg;if(!J)return false;var i=Math.floor((x-J.x0)/J.r),j=Math.floor((z-J.z0)/J.r);return i>=0&&j>=0&&i<J.w&&j<J.h&&J.a[j*J.w+i]===1}
-function sgNah(){var J=GRA.sg;return J&&me.x>J.x0-60&&me.x<J.x0+J.w*J.r+60&&me.z>J.z0-60&&me.z<J.z0+J.h*J.r+60}
-function graTick(){if(!started)return;sgLaden();if(!UM.H||!UM.str.length||!UM.an)return;var rand=umNaheStadt();if(rand<-40&&!BOOT.in&&!sgNah()){if(GRA.o&&GRA.o.count){GRA.o.count=0;GRA.pos=null}return}
+function stgLaden(){if(GRA.sg!==undefined)return;GRA.sg=null;fetch('w/natur/stadtgras.json').then(function(r){return r.json()}).then(function(J){var im=new Image();im.onload=function(){var c=document.createElement('canvas');c.width=J.w;c.height=J.h;var g=c.getContext('2d');g.drawImage(im,0,0);var d=g.getImageData(0,0,J.w,J.h).data,a=new Uint8Array(J.w*J.h);for(var i=0;i<a.length;i++)a[i]=d[i*4]>127?1:0;J.a=a;GRA.sg=J;GRA.pos=null};im.src='w/natur/stadtgras.png'}).catch(function(){})}
+function stgIn(x,z){var J=GRA.sg;if(!J)return false;var i=Math.floor((x-J.x0)/J.r),j=Math.floor((z-J.z0)/J.r);return i>=0&&j>=0&&i<J.w&&j<J.h&&J.a[j*J.w+i]===1}
+function stgNah(){var J=GRA.sg;return J&&me.x>J.x0-60&&me.x<J.x0+J.w*J.r+60&&me.z>J.z0-60&&me.z<J.z0+J.h*J.r+60}
+function graTick(){if(!started)return;stgLaden();if(!UM.H||!UM.str.length||!UM.an)return;var rand=umNaheStadt();if(rand<-40&&!BOOT.in&&!stgNah()){if(GRA.o&&GRA.o.count){GRA.o.count=0;GRA.pos=null}return}
   if(GRA.pos&&Math.hypot(GRA.pos[0]-me.x,GRA.pos[1]-me.z)<12)return;GRA.pos=[me.x,me.z];
   if(!GRA.o){GRA.o=new THREE.InstancedMesh(graGeo(),graMat(),GRA.max);GRA.o.instanceColor=new THREE.InstancedBufferAttribute(new Float32Array(GRA.max*3),3);GRA.o.frustumCulled=false;GRA.o.name='natur:gras';GRA.o.receiveShadow=true;scene.add(GRA.o)}
   var R=MOB?44:72,sp=MOB?1.35:1.05,M=new THREE.Matrix4(),Q=new THREE.Quaternion(),E=new THREE.Euler(),V=new V3(),S=new V3(),C=new THREE.Color(),n=0,x0=Math.floor((me.x-R)/sp)*sp,z0=Math.floor((me.z-R)/sp)*sp,a,b;
   for(a=0;a<=2*R/sp&&n<GRA.max;a++)for(b=0;b<=2*R/sp&&n<GRA.max;b++){var gx=x0+a*sp,gz=z0+b*sp,hx=umHash(Math.round(gx/sp),Math.round(gz/sp)),x=gx+(hx-0.5)*sp*0.9,z=gz+(umHash(Math.round(gz/sp)+77,Math.round(gx/sp))-0.5)*sp*0.9,d=Math.hypot(x-me.x,z-me.z);
-    if(d>R)continue;if(!umIn(x,z)){if(!sgIn(x,z)||hx<0.25)continue;var dk=umRausch(x,z,9);var hs=(0.28+dk*0.5)*(0.8+hx*0.4);E.set(0,hx*6.28,0);Q.setFromEuler(E);S.set(hs*1.6,hs,hs*1.6);M.compose(V.set(x,hAt(x,z)-0.03,z),Q,S);GRA.o.setMatrixAt(n,M);C.setRGB(0.8+dk*0.2,0.86+dk*0.15,0.72);GRA.o.setColorAt(n,C);n++;continue}var st=umStrNah(x,z,7.5),rd=st?st.d:99;if(rd<4.1)continue;
+    if(d>R)continue;if(!umIn(x,z)){if(!stgIn(x,z)||hx<0.25)continue;var dk=umRausch(x,z,9);var hs=(0.28+dk*0.5)*(0.8+hx*0.4);E.set(0,hx*6.28,0);Q.setFromEuler(E);S.set(hs*1.6,hs,hs*1.6);M.compose(V.set(x,hAt(x,z)-0.03,z),Q,S);GRA.o.setMatrixAt(n,M);C.setRGB(0.8+dk*0.2,0.86+dk*0.15,0.72);GRA.o.setColorAt(n,C);n++;continue}var st=umStrNah(x,z,7.5),rd=st?st.d:99;if(rd<4.1)continue;
     var dicht=umRausch(x,z,22)*0.7+umRausch(x,z,6)*0.3,wald=umWald(x,z);var art=umFeldArt(x,z);if(wald<=0.55&&art===0&&rd>7&&hx<0.85)continue;if(rd>7&&dicht<0.3&&hx<0.5)continue;if(d>R*0.7&&hx<(d/R-0.7)*2.6)continue;
     if(PAD.L){var pn=padNah(x,z,9);if(pn&&pn.d<pn.W+0.9)continue}if(!umFrei(x,z))continue;
     var h=(0.5+dicht*0.95)*(rd<7?1.2:1)*(wald>0.55?0.6:1)*(art===1?0.55:1)*(0.75+hx*0.5)*(1-0.6*padSS(R*0.75,R,d));E.set(0,hx*6.28,(umHash(a,b)-0.5)*0.2);Q.setFromEuler(E);S.set(h*(1.5+hx*0.6),h,h*(1.5+hx*0.6));M.compose(V.set(x,hAt(x,z)-0.04,z),Q,S);GRA.o.setMatrixAt(n,M);
