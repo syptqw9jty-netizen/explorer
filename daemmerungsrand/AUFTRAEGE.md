@@ -95,3 +95,6 @@ Stand 2. Dez. 2026, 15:30, Version v13-66. Status: **erledigt** · **teilweise**
 - v13-84 Abstandsentladen: Landfahrten-Ausstattung 60 s nach Verlassen freigeben, Umland-Ausstattung/Gras/Ringgrenze beim Verlassen des Umlands freigeben; Telefon: Autos und Figuren in 512.
 - offen: Abstandsentladen Stadt (Straßenausstattung/Laternen/Passanten – Zuordnung der 75/56/51 MB je Modul fehlt noch, braucht Messung je Ladepfad), Gras auf Stadtwiesen, Schwimmen, Gras von oben (Kreuztafeln), Wasser je Arm feiner, Wehre/Mühlen in der Stadt.
 - Prüfregel neu: vor jedem Push doppelte Funktions-/Variablennamen suchen (`grep -o "function [a-zA-Z_$]*(" | sort | uniq -d`).
+- v13-85 Telefonstufe griff bei TextureLoader-Bildern nicht (Relief/Rauheit Böden, Ufermauern jetzt 512); Messhilfe `__texMem()`.
+- v13-86 Messung Telefon (Route Bahnhof → Westerntor → Rathaus → Dom): Bilder v/m 279 MB, davon 131 MB > 400 m entfernt; größter Posten v/m/bstr.glb 75 MB, rosenstrasse_m 25, Autos (l/) 57 MB davon 50 weit weg. Bahnhofstraße wird jetzt ab 650 m (Telefon) freigegeben und nah neu geladen (getestet: weg am Dom, wieder da am Bahnhof).
+- offen: Rosenstraße (hängt am Dachboden DA – vorsichtig), geparkte Autos weit weg, Passanten-Bilder 1K am Telefon (Held nutzt dieselben Modelle).
