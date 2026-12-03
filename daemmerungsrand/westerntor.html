@@ -3264,7 +3264,7 @@ try{if(/[?&]diag=1/.test(location.search)){window.__DIAG={f:0,err:[],t0:Date.now
     setInterval(function(){
       var D=window.__DIAG,n=D.f,dt=(Date.now()-D.t0)/1000;fps=n-letzte;letzte=n;
       var z=[];
-      z.push('v13-86  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
+      z.push('v13-87  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
       try{var E=window.__ex?window.__ex():null;
         if(!E){z.push('__ex fehlt — Skript nicht fertig')}
         else{
@@ -3691,9 +3691,13 @@ function umStrassen(){var Z={};UM.str=[];UM.sh={};
     S.forEach(function(p,i){var key=Math.floor(p[0]/40)+'_'+Math.floor(p[1]/40);(UM.sh[key]=UM.sh[key]||[]).push([li,i])})})}
 /* Ortsmenue: je Chaussee ein Startpunkt knapp vor der Stadt, Blick hinaus aufs Land */
 function umOrte(){if(!nav||!UM.str.length||umOrte.ok)return;umOrte.ok=1;var s=LND.stadt;
-  UM.str.forEach(function(R){if(R.ring)return;var S=R.S,k;for(k=0;k<S.length-20;k++){var p=S[k];if(!(p[0]>s[0]&&p[0]<s[1]&&p[1]>s[2]&&p[1]<s[3]))break}k=Math.min(S.length-21,k+30);
-    var p=S[k],q=S[k+15],o={name:'Landstraße nach '+R.n,ost:p[0],nord:-p[1],zo:q[0],zn:-q[1],land:1};nav.orte.push(o);
-    var op=document.createElement('option');op.value=nav.orte.length-1;op.textContent=o.name;$('ort').appendChild(op)})}
+  UM.str.forEach(function(R){if(R.ring)return;var S=R.S,k;for(k=0;k<S.length-20;k++){var p=S[k];if(!(p[0]>s[0]&&p[0]<s[1]&&p[1]>s[2]&&p[1]<s[3]))break}k=Math.max(1,Math.min(S.length-21,k+2));
+    var p=S[k],q=S[k+15],e=S[S.length-6],f=S[S.length-1];umOrt({name:'Landstraße nach '+R.n+' · Anfang',ost:p[0],nord:-p[1],zo:q[0],zn:-q[1],land:1});
+    umOrt({name:'Landstraße nach '+R.n+' · Ende',ost:e[0],nord:-e[1],zo:f[0],zn:-f[1],land:1})});
+  /* Rand der Welt in allen Himmelsrichtungen (auf der Ringstrasse, Blick die Strasse entlang) */
+  [['Nord',-90],['Nordost',-45],['Ost',0],['Südost',45],['Süd',90],['Südwest',135],['West',180],['Nordwest',-135]].forEach(function(h){var t=h[1]*Math.PI/180,r=ringR(WR.cx+Math.cos(t)*8700,WR.cz+Math.sin(t)*8700),x=WR.cx+Math.cos(t)*(r-3),z=WR.cz+Math.sin(t)*(r-3),t2=t+0.004;
+    umOrt({name:'Rand der Welt · '+h[0],ost:x,nord:-z,zo:WR.cx+Math.cos(t2)*r,zn:-(WR.cz+Math.sin(t2)*r),land:1})})}
+function umOrt(o){nav.orte.push(o);var op=document.createElement('option');op.value=nav.orte.length-1;op.textContent=o.name;$('ort').appendChild(op)}
 /* begehbar und befahrbar ist das ganze Umland ausser den Hoefen (Scheune und Hofgiebel) */
 function umFrei(x,z){if(ringD(x,z)>7)return false;for(var k in UM.hof){var h=UM.hof[k];if(Math.abs(x-h.x)<20&&Math.abs(z-h.z)<20){var c=Math.cos(h.ya),sn=Math.sin(h.ya),dx=x-h.x,dz=z-h.z,lx=dx*c-dz*sn,lz=dx*sn+dz*c;if((Math.abs(lx)<9&&Math.abs(lz)<6.5)||(Math.abs(lx+17)<5.8&&Math.abs(lz+6)<5.5))return false}}return true}
 /* Stadtkacheln: alles ausserhalb des Stadtrechtecks entfernen (dort liegt jetzt das Umland; sonst schaut die
@@ -3853,8 +3857,8 @@ function padNaheWasser(x,z){if(!PAD.M)return null;var k=Math.round(x/8)+'_'+Math
   if(!PAD.gw){PAD.gw=[];for(j=0;j<M.h;j+=14)for(i=0;i<M.w;i+=14)if(PAD.M[j*M.w+i]>200)PAD.gw.push(M.x0+i*M.r,M.z0+j*M.r)}
   for(i=0;i<PAD.gw.length;i+=2){var d=Math.hypot(PAD.gw[i]-x,PAD.gw[i+1]-z);if(d<bd){bd=d;best=-1.1}}
   if(best===null&&PAD.L){var n=padNah(x,z,170);if(n)best=n.yw}PAD.nv=best;return best}
-function padSpiegel(){PRF.value=0;[MC['Wasser'],PAD.mat.w].forEach(function(m){if(m)m.envMapIntensity=0.6});if(!PAD.an||!started||PAD.aus)return;var c=camera,h=padNaheWasser(c.position.x,c.position.z);if(h===null||c.position.y<h+0.15)return;
-  if(MOB&&(PAD.fr=(PAD.fr||0)+1)%2&&PAD.rt){PRF.value=1;[MC['Wasser'],PAD.mat.w].forEach(function(m){if(m)m.envMapIntensity=0.15});return}
+function padSpiegel(){PRF.value=0;[MC['Wasser'],PAD.mat.w].forEach(function(m){if(m)m.envMapIntensity=0.6});if(!PAD.an||!started||PAD.aus)return;var c=camera,h=padNaheWasser(c.position.x,c.position.z);if(h===null||c.position.y<h+(PAD.spA?0.05:0.3)){PAD.spA=0;return}PAD.spA=1;
+  if(MOB&&!BOOT.in&&(PAD.fr=(PAD.fr||0)+1)%2&&PAD.rt){PRF.value=1;[MC['Wasser'],PAD.mat.w].forEach(function(m){if(m)m.envMapIntensity=0.15});return}
   var r=renderer,v=r.getDrawingBufferSize(new THREE.Vector2()),f=MOB?0.25:0.5,w=Math.max(64,Math.round(v.x*f)),hh=Math.max(64,Math.round(v.y*f));
   if(!PAD.rt||PAD.rt.width!==w||PAD.rt.height!==hh){if(PAD.rt)PAD.rt.dispose();PAD.rt=new THREE.WebGLRenderTarget(w,hh,{minFilter:THREE.LinearFilter,magFilter:THREE.LinearFilter,format:THREE.RGBAFormat});PAD.rt.texture.encoding=r.outputEncoding;PAD.rt.texture.generateMipmaps=false;PRT.value=PAD.rt.texture}
   var V=THREE.Vector3,vc=PAD.vc||(PAD.vc=new THREE.PerspectiveCamera()),cp=new V().setFromMatrixPosition(c.matrixWorld),n=new V(0,1,0),P=new V(cp.x,h,cp.z),rot=new THREE.Matrix4().extractRotation(c.matrixWorld);
@@ -3890,7 +3894,7 @@ function padPrep(){if(PAD.L||!PAD.J||!UM.H)return;var L=PAD.J.linie.map(function
   PAD.gs=[];for(i=0;i<L.length-1;){var a0=i;while(i<L.length-1&&i-a0<50&&L[i+1].reg===L[a0+1>=L.length?a0:a0+1].reg)i++;if(i===a0)i++;PAD.gs.push([a0,i,L[Math.min(i,a0+1)].reg])}
   PAD.sh={};L.forEach(function(p,i){var k=Math.floor(p.x/48)+'_'+Math.floor(p.z/48);(PAD.sh[k]=PAD.sh[k]||[]).push(i)});PAD.L=L;
   /* fertige Umlandfelder am Fluss neu rechnen (Bett einschneiden) */
-  Object.keys(UM.ch).forEach(function(k){var c=UM.ch[k];if(c&&Math.abs(c.cx+1500)<2200)umFeldWeg(k)});
+  Object.keys(UM.ch).forEach(function(k){var c=UM.ch[k];if(!c)return;for(var q=0;q<L.length;q+=6)if(Math.abs(L[q].x-c.cx)<330&&Math.abs(L[q].z-c.cz)<330){umFeldWeg(k);return}});
   if(nav&&!padPrep.ort){padPrep.ort=1;var p=L[90],q=L[100],o={name:'An der Pader, vor der Stadt',ost:p.x+p.nx*14,nord:-(p.z+p.nz*14),zo:q.x,zn:-q.z,land:1};nav.orte.push(o);var op=document.createElement('option');op.value=nav.orte.length-1;op.textContent=o.name;$('ort').appendChild(op)}}
 /* naechster Punkt der Flusslinie (bis max m): Abstand, Wasserspiegel, Breite, Stadt (reg 0) oder Land (reg 1) */
 function padNah(x,z,max){var L=PAD.L;if(!L)return null;var i0=Math.floor(x/48),j0=Math.floor(z/48),best=null,bd=max,a,b,k;
@@ -3934,7 +3938,7 @@ function padBau(g){var L=PAD.L,a=PAD.gs[g][0],b=PAD.gs[g][1],M=padMat(),reg=PAD.
   if(a<=PAD.wehr&&PAD.wehr<b){var pw=L[PAD.wehr],wb=pw.Wl+pw.Wr+2.4,wm=PAD.wehrM||(PAD.wehrM=padStein('v/quader_d.jpg',null,0xa39a8a)),wo=new THREE.Mesh(new THREE.BoxGeometry(wb,0.7,1.3),wm);wo.position.set(pw.x+pw.nx*(pw.Wr-pw.Wl)/2,pw.yw-0.32,pw.z+pw.nz*(pw.Wr-pw.Wl)/2);wo.rotation.y=Math.atan2(-pw.nz,pw.nx);wo.updateMatrix();wo.receiveShadow=true;G.add(wo)}
   var gu=new THREE.BufferGeometry();gu.setAttribute('position',new THREE.Float32BufferAttribute(P,3));gu.setAttribute('color',new THREE.Float32BufferAttribute(C,3));gu.setAttribute('uv',new THREE.Float32BufferAttribute(U,2));gu.setIndex(I);gu.computeVertexNormals();
   var mu=new THREE.Mesh(gu,reg?UM.mat:M.u);mu.receiveShadow=true;G.add(mu);
-  var gw=new THREE.BufferGeometry();gw.setAttribute('position',new THREE.Float32BufferAttribute(WP,3));gw.setAttribute('aFl',new THREE.Float32BufferAttribute(WF,3));gw.setIndex(WI);gw.computeVertexNormals();var mw=new THREE.Mesh(gw,M.w);mw.receiveShadow=true;G.add(mw);
+  var gw=new THREE.BufferGeometry();gw.setAttribute('position',new THREE.Float32BufferAttribute(WP,3));gw.setAttribute('aFl',new THREE.Float32BufferAttribute(WF,3));gw.setIndex(WI);gw.computeVertexNormals();var mw=new THREE.Mesh(gw,M.w);mw.receiveShadow=false;G.add(mw);
   if(SP.length){var gs=new THREE.BufferGeometry();gs.setAttribute('position',new THREE.Float32BufferAttribute(SP,3));gs.setAttribute('uv',new THREE.Float32BufferAttribute(SU,2));gs.setAttribute('normal',new THREE.Float32BufferAttribute(SN,3));gs.setIndex(SI);G.add(new THREE.Mesh(gs,M.s))}
   G.children.forEach(function(o){o.matrixAutoUpdate=false});return G}
 function padTick(){if(!PAD.an||!started)return;padStadtBauen();padPrep();var n=performance.now();if(n-PAD.t<600||!PAD.L)return;PAD.t=n;
@@ -3955,7 +3959,7 @@ function padTick(){if(!PAD.an||!started)return;padStadtBauen();padPrep();var n=p
    links/rechts = einseitig (auf der Stelle: Gegenrudern). Aussteigen am Ufer. */
 var BOOT_RUHE=0.72;
 function bootWasser(x,z){if(PAD.M&&PAD.J){var M=PAD.J.maske,i=Math.floor((x-M.x0)/M.r),j=Math.floor((z-M.z0)/M.r);if(i>=0&&j>=0&&i<M.w&&j<M.h&&PAD.M[j*M.w+i]>235)return -1.1}
-  if(PAD.L){if(padBr(x,z))return null;var n=padNah(x,z,14);if(n&&n.d<n.W-0.45)return n.yw}return null}
+  if(PAD.L){var n=padNah(x,z,14);if(n&&n.d<n.W-0.15)return n.yw}return null}
 function bootStrom(x,z){var F=PAD.J&&PAD.J.fluss;if(PAD.FL&&F){var i=Math.floor((x-F.x0)/F.r),j=Math.floor((z-F.z0)/F.r);if(i>=0&&j>=0&&i<F.w&&j<F.h){var k=(j*F.w+i)*4,d=PAD.FL[k]/255*6;if(d>0.2){var s=0.1+0.22*Math.min(1,d/2.5);return[(PAD.FL[k+1]/127.5-1)*s,(PAD.FL[k+2]/127.5-1)*s]}}}
   if(PAD.L){var n=padNah(x,z,14);if(n&&n.d<n.W){var p=PAD.L[n.i],s=0.2+0.3*(1-n.d/n.W);return[p.nz*s,-p.nx*s]}}return[0,0]}
 function bootLaden(cb){if(BOOT.mdl){cb();return}BOOT.q=BOOT.q||[];BOOT.q.push(cb);if(BOOT.lad)return;BOOT.lad=1;
@@ -3991,7 +3995,7 @@ function bootStep(dt,fx,fz){if(!BOOT.in||!BOOT.mdl)return;dt=Math.min(dt,0.1);va
   var c=bootStrom(BOOT.x,BOOT.z),nx=BOOT.x+(f[0]*BOOT.v+r[0]*BOOT.vl+c[0])*dt,nz=BOOT.z+(f[1]*BOOT.v+r[1]*BOOT.vl+c[1])*dt,ny=BOOT.yaw+BOOT.w*dt;
   /* Rumpf passt? Bug, Heck und beide Bordwaende muessen im Wasser liegen, gleiche Wasserhoehe (kein Wehr) */
   var fn=[Math.sin(ny),Math.cos(ny)],rn=[Math.cos(ny),-Math.sin(ny)],ok=true,y0=bootWasser(BOOT.x,BOOT.z);
-  [[1.75,0],[-1.6,0],[0,0.72],[0,-0.72],[1.0,0.55],[1.0,-0.55],[-1.0,0.6],[-1.0,-0.6]].forEach(function(q){if(!ok)return;var y=bootWasser(nx+fn[0]*q[0]+rn[0]*q[1],nz+fn[1]*q[0]+rn[1]*q[1]);if(y===null||(y0!==null&&Math.abs(y-y0)>0.15))ok=false});
+  [[1.7,0],[-1.55,0],[0,0.62],[0,-0.62],[1.0,0.45],[1.0,-0.45],[-1.0,0.5],[-1.0,-0.5]].forEach(function(q){if(!ok)return;var y=bootWasser(nx+fn[0]*q[0]+rn[0]*q[1],nz+fn[1]*q[0]+rn[1]*q[1]);if(y===null||(y0!==null&&Math.abs(y-y0)>0.15))ok=false});
   if(ok){BOOT.x=nx;BOOT.z=nz;BOOT.yaw=ny}else{var sp=Math.abs(BOOT.v);if(sp>0.35){hap(sp>0.9?2:1);bootTon('rumpel');BOOT.schw=Math.min(0.08,sp*0.05)}BOOT.v*=-0.25;BOOT.w*=-0.3;BOOT.vl*=-0.3}
   BOOT.rlZ=kl(-BOOT.w*BOOT.v*0.18+(kr[1]-kr[0])*0.00012,-0.12,0.12);BOOT.ptZ=kl(-(F/m)*0.035,-0.05,0.05);
   if(Math.abs(BOOT.v)>0.45&&(BOOT.bw=(BOOT.bw||0)-dt)<0){BOOT.bw=0.5/Math.abs(BOOT.v);bootRing(BOOT.x+f[0]*1.8*Math.sign(BOOT.v),BOOT.z+f[1]*1.8*Math.sign(BOOT.v),0.7)}
@@ -4041,7 +4045,7 @@ function graMat(){if(GRA.mat)return GRA.mat;var t=umLeinwand(256,256,function(g,
     for(var i=0;i<170;i++){var x=6+Math.random()*(w-12),hh=h*(0.35+Math.random()*0.62),b=(Math.random()-0.5)*w*0.18,wd=1.6+Math.random()*2.6,r=Math.random(),c=r<0.45?[214+Math.random()*30,190+Math.random()*25,126+Math.random()*20]:r<0.75?[176+Math.random()*30,166+Math.random()*25,98]:[120+Math.random()*30,146+Math.random()*30,70+Math.random()*15];
       var gr=g.createLinearGradient(0,h,0,h-hh);gr.addColorStop(0,'rgba('+(c[0]*0.72|0)+','+(c[1]*0.72|0)+','+(c[2]*0.72|0)+',1)');gr.addColorStop(1,'rgba('+(c[0]|0)+','+(c[1]|0)+','+(c[2]|0)+',1)');g.fillStyle=gr;
       g.beginPath();g.moveTo(x-wd/2,h);g.quadraticCurveTo(x+b*0.3,h-hh*0.55,x+b,h-hh);g.quadraticCurveTo(x+b*0.3+wd*0.2,h-hh*0.5,x+wd/2,h);g.closePath();g.fill();
-      if(Math.random()<0.12){g.fillStyle='rgba(190,170,120,.9)';g.beginPath();g.ellipse(x+b,h-hh+6,2.5,9,b*0.01,0,6.3);g.fill()}}});
+      if(Math.random()<0.12){g.fillStyle='rgba(190,170,120,.75)';g.beginPath();g.ellipse(x+b,h-hh+5,1.3,6,b*0.01,0,6.3);g.fill()}}});
   var m=new THREE.MeshStandardMaterial({map:t,alphaTest:0.42,side:THREE.DoubleSide,roughness:1,metalness:0,envMapIntensity:0.25});m.name='natur:gras';
   m.onBeforeCompile=function(s){s.uniforms.uWT=UWT;s.vertexShader='uniform float uWT;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\n{vec4 gw=modelMatrix*instanceMatrix*vec4(position,1.);float gh=uv.y*uv.y;float wb=sin(uWT*1.6+gw.x*.31+gw.z*.17)*.7+sin(uWT*2.9+gw.x*.9)*.3;transformed.x+=wb*.16*gh;transformed.z+=cos(uWT*1.2+gw.z*.27)*.09*gh;}')};
   GRA.mat=wolkenMat(m,'gras1');return GRA.mat}
