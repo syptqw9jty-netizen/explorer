@@ -3264,7 +3264,7 @@ try{if(/[?&]diag=1/.test(location.search)){window.__DIAG={f:0,err:[],t0:Date.now
     setInterval(function(){
       var D=window.__DIAG,n=D.f,dt=(Date.now()-D.t0)/1000;fps=n-letzte;letzte=n;
       var z=[];
-      z.push('v13-93  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
+      z.push('v13-94  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
       try{var E=window.__ex?window.__ex():null;
         if(!E){z.push('__ex fehlt — Skript nicht fertig')}
         else{
@@ -4191,18 +4191,41 @@ function umTick(){if(!UM.an||!UM.H||!UM.str.length)return;try{umOrte()}catch(e){
 function umTafelnBauen(){var A=[[],[],[]];Object.keys(UM.ch).forEach(function(k){UM.ch[k].b.forEach(function(b){A[b[2]].push(b)})});
   [0,1,2].forEach(function(t){var key=t===2?'tg':t?'tn':'tf',old=UM[key];if(old){scene.remove(old);old.dispose();UM[key]=null}if(!A[t].length)return;
     var m=new THREE.InstancedMesh(umKreuz(t===1?0.5:0),t===2?UM.gmat:UM.bmat,A[t].length),M=new THREE.Matrix4(),Q=new THREE.Quaternion(),E=new THREE.Euler(),V=new V3(),S=new V3();
-    A[t].forEach(function(b,i){var y=umH(b[0],b[1])-0.2;E.set(0,umHash(b[0]|0,b[1]|0)*3.14,0);Q.setFromEuler(E);var h=b[3];var kf=t===2?1.35:t?0.42:0.85;S.set(h*kf,h,h*kf);M.compose(V.set(b[0],y,b[1]),Q,S);m.setMatrixAt(i,M)});
-    m.instanceMatrix.needsUpdate=true;m.castShadow=false;m.receiveShadow=false;m.frustumCulled=false;m.name='um:baeume';UM[key]=m;scene.add(m)})}
-/* nahe Laubbaeume als echtes Modell (kahle Winterbaeume aus dem Stadtbestand, v/gm) */
-function umNahBauen(leer){var N=UM.nah;if(!N){N=UM.nah={o:[],n:0,t:0,geo:null};LD.load('v/gm/079.glb?v=1',function(g){var T=[];g.scene.updateMatrixWorld(true);g.scene.traverse(function(q){if(q.isMesh){/* Rinde im Maerz nass und dunkel, nicht hellbeige */var mm=q.material.clone();if(mm.color)mm.color.multiplyScalar(0.5);T.push([q.geometry.clone().applyMatrix4(q.matrixWorld),mm])}});
-    var b=new THREE.Box3();T.forEach(function(x){x[0].computeBoundingBox();b.union(x[0].boundingBox)});N.h=b.max.y-b.min.y||10;N.y0=b.min.y;N.geo=T})}
-  if(!N.geo)return;var L=[];if(!leer)Object.keys(UM.ch).forEach(function(k){UM.ch[k].b.forEach(function(b){if(b[2]===0){var d=Math.hypot(b[0]-me.x,b[1]-me.z);if(d<(MOB?160:260))L.push([d,b])}})});
-  L.sort(function(a,b){return a[0]-b[0]});L=L.slice(0,MOB?60:160);var sig=L.length?L[0][1][0]+L.length:0;if(sig===N.sig)return;N.sig=sig;
-  N.o.forEach(function(o){scene.remove(o);o.dispose()});N.o=[];N.n=L.length;if(!L.length)return;
-  var M=new THREE.Matrix4(),Q=new THREE.Quaternion(),E=new THREE.Euler(),V=new V3(),S=new V3();
-  N.geo.forEach(function(x){var m=new THREE.InstancedMesh(x[0],x[1],L.length);L.forEach(function(e,i){var b=e[1],k=b[3]/N.h;E.set(0,umHash(b[0]|0,b[1]|0)*6.28,0);Q.setFromEuler(E);M.compose(V.set(b[0],umH(b[0],b[1])-N.y0*k-0.1,b[1]),Q,S.set(k,k,k));m.setMatrixAt(i,M)});
-    m.instanceMatrix.needsUpdate=true;m.castShadow=!MOB;m.frustumCulled=false;m.name='um:nahbaum';N.o.push(m);scene.add(m)})
-  /* Tafeln der nahen Baeume ausblenden waere teuer; die Tafel steht im Modell und ist dort kaum zu sehen */}
+    A[t].forEach(function(b,i){b[5]=i;var y=umH(b[0],b[1])-0.2;E.set(0,umHash(b[0]|0,b[1]|0)*3.14,0);Q.setFromEuler(E);var h=b[3];var kf=t===2?1.35:t?0.42:0.85;S.set(h*kf,h,h*kf);M.compose(V.set(b[0],y,b[1]),Q,S);m.setMatrixAt(i,M)});
+    m.instanceMatrix.needsUpdate=true;m.castShadow=false;m.receiveShadow=false;m.frustumCulled=false;m.name='um:baeume';UM[key]=m;UM['tm'+t]=m.instanceMatrix.array.slice(0);scene.add(m)});if(UM.nah){UM.nah.sig=null;UM.nah.hid=[]}}
+/* nahe Baeume und Straeucher als echte Modelle (v13-94): Landfahrten-Paket (Rotbuche, Stieleiche, Hainbuche mit
+   Winterlaub, Kopfweide, Apfelbaum, Hasel mit Kaetzchen, Schlehe; LOD1) und Maerz-Gehoelze aus »Stadt und Natur«
+   (Linde, Rosskastanie, Spitzahorn, Birke, Erle, Esche, Silberweide, Weissdorn, Holunder), Tanne fuer Nadelbaeume.
+   Art nach Ort: am Fluss Weiden und Erlen, an der Chaussee Alleebaeume, im Wald Buche/Eiche/Hainbuche/Birke/Esche,
+   frei im Feld Eiche, Linde, Apfel. Die gezeichnete Tafel des Baums wird ausgeblendet, solange das Modell steht. */
+var BM={u:'w/natur/b/',g:{},lad:{}};
+function bmArt(b){var x=b[0],z=b[1],h=umHash(Math.round(x*3),Math.round(z*3)),t=b[2];
+  if(t===1)return'tanne';
+  if(t===2)return h<0.35?'hasel':h<0.7?'schlehe':h<0.85?'weissdorn':'holunder';
+  var pn=PAD.L?padNah(x,z,30):null;if(pn)return h<0.45?'kopfweide':h<0.75?'erle':'silberweide';
+  var st=umStrNah(x,z,10);if(st&&st.r&&st.r.allee)return h<0.4?'linde':h<0.65?'kastanie':h<0.85?'ahorn':'esche';
+  if(umWald(x,z)>0.55)return h<0.4?'buche':h<0.58?'eiche':h<0.72?'hainbuche':h<0.86?'birke':'esche';
+  return h<0.35?'eiche':h<0.55?'linde':h<0.72?'apfel':h<0.86?'birke':'hainbuche'}
+function bmLaden(k){if(BM.lad[k])return;BM.lad[k]=1;LD.load(BM.u+k+'.glb?v=1',function(g){var T=[];g.scene.updateMatrixWorld(true);g.scene.traverse(function(q){if(!q.isMesh)return;var m=q.material.clone();
+    if(m.transparent||m.alphaMode==='BLEND'){m.transparent=false;m.alphaTest=0.5;m.depthWrite=true}if(m.map&&!m.transparent)m.alphaTest=Math.max(m.alphaTest||0,m.map.format===THREE.RGBAFormat?0.45:0);
+    m.side=THREE.DoubleSide;m.envMapIntensity=0.35;wolkenMat(m,'bm'+k+T.length);T.push([q.geometry.clone().applyMatrix4(q.matrixWorld),m])});
+  var bb=new THREE.Box3();T.forEach(function(x){x[0].computeBoundingBox();bb.union(x[0].boundingBox)});BM.g[k]={T:T,h:bb.max.y-bb.min.y||5,y0:bb.min.y};if(UM.nah)UM.nah.sig=null})}
+function umNahBauen(leer){var N=UM.nah;if(!N)N=UM.nah={o:[],n:0,hid:[],sig:null};
+  var L=[],RB=MOB?140:240,RS=MOB?45:85;if(!leer)Object.keys(UM.ch).forEach(function(k){UM.ch[k].b.forEach(function(b){var d=Math.hypot(b[0]-me.x,b[1]-me.z);if(d<(b[2]===2?RS:RB))L.push([d,b])})});
+  L.sort(function(a,b){return a[0]-b[0]});
+  /* Obergrenzen je Sorte (Nadelbaeume stehen dicht), die naechsten Laubbaeume am Rechner in voller Feinheit (LOD0) */
+  var cap=MOB?[40,20,25]:[130,70,80],cnt=[0,0,0],n0=0,G={},fehlt=0;
+  L=L.filter(function(e){var t=e[1][2];return cnt[t]++<cap[t]});
+  L.forEach(function(e){var b=e[1],k=b[6]||(b[6]=bmArt(b));if(!MOB&&e[0]<55&&n0<12&&/^(buche|eiche|hainbuche|kopfweide|apfel)$/.test(k)){k=k+'0';n0++}if(!BM.g[k]){bmLaden(k);fehlt++;return}(G[k]=G[k]||[]).push(b)});
+  var sig=L.length+'_'+(L.length?Math.round(L[0][1][0]):0)+'_'+fehlt;if(sig===N.sig)return;N.sig=sig;
+  N.o.forEach(function(o){scene.remove(o);o.dispose()});N.o=[];
+  /* Tafeln: vorher ausgeblendete wieder zeigen, jetzt ersetzte ausblenden */
+  var ber={};N.hid.forEach(function(b){var t=b[2],m=UM[t===2?'tg':t?'tn':'tf'],sv=UM['tm'+t];if(m&&sv&&b[5]!==undefined){m.instanceMatrix.array.set(sv.subarray(b[5]*16,b[5]*16+16),b[5]*16);ber[t]=m}});N.hid=[];
+  var M=new THREE.Matrix4(),Q=new THREE.Quaternion(),E=new THREE.Euler(),V=new V3(),S=new V3(),Z=new Float32Array(16);
+  Object.keys(G).forEach(function(k){var A=G[k],md=BM.g[k];md.T.forEach(function(x){var m=new THREE.InstancedMesh(x[0],x[1],A.length);A.forEach(function(b,i){var hb=b[2]===2?b[3]*0.9:b[3],s=hb/md.h*(0.85+umHash(b[0]|0,b[1]|0)*0.3);E.set(0,umHash(b[0]|0,b[1]|0)*6.28,0);Q.setFromEuler(E);M.compose(V.set(b[0],umH(b[0],b[1])-md.y0*s-0.08,b[1]),Q,S.set(s,s,s));m.setMatrixAt(i,M)});
+      m.instanceMatrix.needsUpdate=true;m.castShadow=!MOB&&k!=='hasel'&&k!=='schlehe';m.receiveShadow=true;m.frustumCulled=false;m.name='um:nah:'+k;N.o.push(m);scene.add(m)});
+    A.forEach(function(b){var t=b[2],m=UM[t===2?'tg':t?'tn':'tf'];if(m&&b[5]!==undefined){m.instanceMatrix.array.set(Z,b[5]*16);ber[t]=m;N.hid.push(b)}})});
+  Object.keys(ber).forEach(function(t){ber[t].instanceMatrix.needsUpdate=true});N.n=L.length}
 /* Hoefe: Querdielenscheune und Hofgiebel aus den Landfahrten-Assets, nur in der Naehe */
 function umHofModell(nr,cb){var c=UM.lad[nr];if(c&&c.g){cb(c.g);return}if(c){c.q.push(cb);return}c=UM.lad[nr]={g:null,q:[cb]};
   LD.load('v/a/'+('00'+nr).slice(-3)+'.glb?v=1',function(g){c.g=g.scene;c.q.forEach(function(f){f(c.g)});c.q=[]})}
