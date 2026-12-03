@@ -3264,7 +3264,7 @@ try{if(/[?&]diag=1/.test(location.search)){window.__DIAG={f:0,err:[],t0:Date.now
     setInterval(function(){
       var D=window.__DIAG,n=D.f,dt=(Date.now()-D.t0)/1000;fps=n-letzte;letzte=n;
       var z=[];
-      z.push('v13-97  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
+      z.push('v13-98  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
       try{var E=window.__ex?window.__ex():null;
         if(!E){z.push('__ex fehlt — Skript nicht fertig')}
         else{
@@ -3726,7 +3726,7 @@ function umTexturen(){if(UM.mat)return;
   UM.smat=new THREE.MeshStandardMaterial({map:str,color:0x857d6e,roughness:1,metalness:0,envMapIntensity:0.25,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2});UM.smat.name='um:chaussee';wolkenMat(UM.smat,'umstr2');(function(m){var t=new THREE.TextureLoader().load('w/natur/m/chaussee.jpg?v=1',function(t){texFit(t,512);t.needsUpdate=true;UBT.ch.value=1});t.wrapS=t.wrapT=THREE.RepeatWrapping;t.encoding=THREE.sRGBEncoding;t.anisotropy=ANI;var alt=m.onBeforeCompile;m.onBeforeCompile=function(sh,r){if(alt)alt(sh,r);sh.uniforms.tCh={value:t};sh.uniforms.uCh=UBT.ch;sh.fragmentShader=sh.fragmentShader.replace('#include <common>','#include <common>\nuniform sampler2D tCh;uniform float uCh;').replace('#include <map_fragment>','#include <map_fragment>\n{vec3 d=texture2D(tCh,vUv*vec2(3.,4.)).rgb/.367;float l=dot(d,vec3(.2126,.7152,.0722));d=mix(vec3(l),d,.5);diffuseColor.rgb*=mix(vec3(1.),d,uCh*(1.-smoothstep(150.,380.,length(vViewPosition))));}')}})(UM.smat);
   /* Baumtafeln: links kahler Laubbaum (Maerz), rechts Fichte */
   var baum=umLeinwand(512,256,function(g,w,h){g.clearRect(0,0,w,h);g.strokeStyle='#3b342c';g.lineCap='round';
-    for(var k=0;k<3;k++){g.globalAlpha=k?0.55:1;umKrumme(g,w*0.25,h,h*0.3,Math.PI/2,9-k*2,6)}g.globalAlpha=1;
+    for(var k=0;k<3;k++){g.globalAlpha=k?0.55:1;umKrumme(g,w*0.25,h,h*0.3,Math.PI/2,9-k*2,6)}g.globalAlpha=1;/* Sommerlaub: Ballen um die Astgabeln, oben und zur Sonne heller, Luecken lassen den Himmel durch */for(var cl=0;cl<46;cl++){var an=Math.random()*6.283,rr=Math.sqrt(Math.random()),ccx=w*0.25+Math.cos(an)*rr*w*0.2,ccy=h*0.36+Math.sin(an)*rr*h*0.27,cr=8+Math.random()*13;for(var lf=0;lf<34;lf++){var la=Math.random()*6.283,lr=Math.random()*cr,lx2=ccx+Math.cos(la)*lr,ly2=ccy+Math.sin(la)*lr*0.8,hel=Math.max(0,Math.min(1,(1-ly2/(h*0.7))*0.6+((lx2-ccx)/cr)*0.25+(ccy-ly2)/cr*0.3));g.globalAlpha=0.92;g.fillStyle='rgb('+(30+hel*44+Math.random()*12|0)+','+(44+hel*52+Math.random()*14|0)+','+(22+hel*20+Math.random()*8|0)+')';g.beginPath();g.ellipse(lx2,ly2,1.6+Math.random()*2.2,1.1+Math.random()*1.4,Math.random()*3,0,6.3);g.fill()}}g.globalAlpha=1;
     var cx=w*0.75;for(var y=6;y<h*0.9;y+=2){var t=y/h,b=(t*0.2*w+3)*(0.75+0.25*Math.sin(y*0.55))*(0.8+Math.random()*0.35);
       for(var q=0;q<3;q++){var dy=Math.random()*3,lx=cx-b*(0.5+Math.random()*0.5),rx=cx+b*(0.5+Math.random()*0.5);g.fillStyle='rgba('+(28+Math.random()*16|0)+','+(42+Math.random()*16|0)+','+(32+Math.random()*12|0)+','+(0.6+Math.random()*0.4)+')';
         g.beginPath();g.moveTo(cx,y-4+dy);g.lineTo(lx,y+3+dy);g.lineTo(rx,y+3+dy);g.closePath();g.fill()}}
@@ -4222,7 +4222,7 @@ function bmArt(b){var x=b[0],z=b[1],h=umHash(Math.round(x*3),Math.round(z*3)),t=
   var st=umStrNah(x,z,10);if(st&&st.r&&st.r.allee)return h<0.4?'linde':h<0.65?'kastanie':h<0.85?'ahorn':'esche';
   if(umWald(x,z)>0.55)return h<0.4?'buche':h<0.58?'eiche':h<0.72?'hainbuche':h<0.86?'birke':'esche';
   return h<0.35?'eiche':h<0.55?'linde':h<0.72?'apfel':h<0.86?'birke':'hainbuche'}
-function bmLaden(k){if(BM.lad[k])return;BM.lad[k]=1;LD.load(BM.u+k+'.glb?v=1',function(g){var T=[];g.scene.updateMatrixWorld(true);g.scene.traverse(function(q){if(!q.isMesh)return;var m=q.material.clone();
+function bmLaden(k){if(BM.lad[k])return;BM.lad[k]=1;LD.load(BM.u+k+'.glb?v=2',function(g){var T=[];g.scene.updateMatrixWorld(true);g.scene.traverse(function(q){if(!q.isMesh)return;var m=q.material.clone();
     if(m.transparent||m.alphaMode==='BLEND'){m.transparent=false;m.alphaTest=0.5;m.depthWrite=true}if(m.map&&!m.transparent)m.alphaTest=Math.max(m.alphaTest||0,m.map.format===THREE.RGBAFormat?0.45:0);
     m.side=THREE.DoubleSide;m.envMapIntensity=0.35;wolkenMat(m,'bm'+k+T.length);T.push([q.geometry.clone().applyMatrix4(q.matrixWorld),m])});
   var bb=new THREE.Box3();T.forEach(function(x){x[0].computeBoundingBox();bb.union(x[0].boundingBox)});BM.g[k]={T:T,h:bb.max.y-bb.min.y||5,y0:bb.min.y};if(UM.nah)UM.nah.sig=null})}
