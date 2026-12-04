@@ -4067,19 +4067,42 @@ function suedBahnHoehe(x,z,schritt){
   var s=LND.stadt,d=Math.hypot(Math.max(s[0]-x,0,x-s[1]),Math.max(s[2]-z,0,z-s[3]));
   return h+.006+.049*Math.min(1,d/9)
 }
-/* Die letzten 100 m des Haxterberger Feldwegs. Längsmaß vom Aussichtspunkt,
-   Quermaß von der vorhandenen Wegachse. Der Verlauf und die befahrbare Höhe
-   stammen weiterhin aus dem ursprünglichen Strecken- und Geländeraster. */
-var HAX_WEG={laenge:100,ende:12,lage:new THREE.Vector4(),knick:new THREE.Vector4(),linie:null};
+/* Stationierung vom Aussichtspunkt zur Einmündung. Zwischen zwei Querprofilen
+   folgen Fahrspur, Grashorste und Feldrain demselben geraden Streckenabschnitt. */
+var HAX_WEG={laenge:{value:0},teile:[],grenze:new THREE.Vector4(),ortGLSL:'',version:0};
 function haxWegAnker(R){
-  var punkte=SUED.d.sections.haxterberg;
-  if(!punkte||punkte.length<3)return;
-  var ende=punkte[punkte.length-1],bogen=punkte[punkte.length-2],weiter=punkte[punkte.length-3];
-  var dx=bogen[0]-ende[0],dz=bogen[1]-ende[1],l=Math.hypot(dx,dz);
-  var ex=weiter[0]-bogen[0],ez=weiter[1]-bogen[1],k=Math.hypot(ex,ez);
-  if(l<1||k<1)return;
-  HAX_WEG.lage.set(ende[0],ende[1],dx/l,dz/l);
-  HAX_WEG.knick.set(ex/k,ez/k,l,1);HAX_WEG.linie=R
+  var punkte=R&&SUED.d.sections.haxterberg||[],teile=[],meter=0;
+  var minX=Infinity,minZ=Infinity,maxX=-Infinity,maxZ=-Infinity;
+  for(var i=punkte.length-1;i>0;i--){
+    var a=punkte[i],b=punkte[i-1],dx=b[0]-a[0],dz=b[1]-a[1],l=Math.hypot(dx,dz);
+    if(l<.01)continue;
+    teile.push({x:a[0],z:a[1],dx:dx/l,dz:dz/l,m:meter,l:l,an:0,ab:0});
+    meter+=l;minX=Math.min(minX,a[0],b[0]);maxX=Math.max(maxX,a[0],b[0]);
+    minZ=Math.min(minZ,a[1],b[1]);maxZ=Math.max(maxZ,a[1],b[1])
+  }
+  // Die Winkelhalbierende schließt gemeinsame Querprofile beidseits der Kurve lückenlos.
+  for(var j=1;j<teile.length;j++){
+    var vorher=teile[j-1],jetzt=teile[j],nx=vorher.dx+jetzt.dx,nz=vorher.dz+jetzt.dz;
+    var nenner=1+vorher.dx*jetzt.dx+vorher.dz*jetzt.dz;
+    vorher.ab=(vorher.dz*nx-vorher.dx*nz)/Math.max(.001,nenner);
+    jetzt.an=-vorher.ab
+  }
+  // Die Strecke biegt durchgehend vorwärts. Diese drei Ebenentests ersetzen eine
+  // Suche über acht Abschnitte im Gelände-Fragmentshader. Außerhalb der Hülle entfällt der Aufruf.
+  function v(x,z){return 'vec2('+x.toFixed(7)+','+z.toFixed(7)+')'}
+  function bereich(lo,hi){
+    if(lo===hi){
+      var s=teile[lo];
+      return 'rel=p-'+v(s.x,s.z)+';dir='+v(s.dx,s.dz)+';station='+v(s.m,s.l)+';schnitt='+v(s.an,s.ab-s.an)+';'
+    }
+    var mitte=Math.ceil((lo+hi)/2),s=teile[mitte],t=teile[mitte-1];
+    return 'if(dot(p-'+v(s.x,s.z)+','+v(s.dx+t.dx,s.dz+t.dz)+')<0.){'+bereich(lo,mitte-1)+'}else{'+bereich(mitte,hi)+'}'
+  }
+  HAX_WEG.teile=teile;HAX_WEG.laenge.value=meter;
+  if(teile.length)HAX_WEG.grenze.set(minX-42,minZ-42,maxX+42,maxZ+42);
+  var ort=teile.length?'vec2 haxOrt(vec2 p){vec2 rel,dir,station,schnitt;'+bereich(0,teile.length-1)+
+    'float q=dot(rel,vec2(-dir.y,dir.x));float t=(dot(rel,dir)-schnitt.x*q)/max(1.,station.y+schnitt.y*q);return vec2(station.x+t*station.y,q);}':'';
+  if(HAX_WEG.ortGLSL!==ort){HAX_WEG.ortGLSL=ort;HAX_WEG.version++;if(UM.mat)UM.mat.needsUpdate=true}
 }
 // CPU und Gelände-Shader lesen denselben gefilterten 64er-Rauschwert für die Märzhorste.
 function haxHalmwert(m,q){
@@ -4092,17 +4115,13 @@ function haxSaumbreite(m,seite){
   return 1.65+.65*Math.sin(m*.109+seite*2.7)+.40*Math.sin(m*.237-seite*1.4)
 }
 var HAX_GLSL=[
-  'uniform vec4 uHaxAchse;uniform vec4 uHaxKnick;',
-  'vec2 haxOrt(vec2 welt){',
-  ' vec2 rel=welt-uHaxAchse.xy;vec2 dir=uHaxAchse.zw;float m=dot(rel,dir);',
-  ' if(m>uHaxKnick.z){rel-=dir*uHaxKnick.z;dir=uHaxKnick.xy;m=uHaxKnick.z+dot(rel,dir);}',
-  ' return vec2(m,dot(rel,vec2(-dir.y,dir.x)));}',
+  'uniform float uHaxLaenge;',
   'float haxBreite(vec2 mq){float seite=sign(mq.y);return 1.65+.65*sin(mq.x*.109+seite*2.7)+.40*sin(mq.x*.237-seite*1.4);}',
   'float haxHalm(vec2 mq){vec2 uv=vec2((mq.x+.32*mq.y)/8.,(mq.y-.17*mq.x)/5.5);',
   ' return smoothstep(.27,.72,texture2D(uPN,(uv+.5)/64.).r);}'
 ].join('\n')+'\n';
 function haxWegForm(m,x,z,nx,nz){
-  var ein=1-padSS(HAX_WEG.laenge,HAX_WEG.laenge+HAX_WEG.ende,m);
+  var ein=padSS(4,22,HAX_WEG.laenge.value-m);
   var links=umRausch(m,31,9),rechts=umRausch(m,97,13);
   var h=suedBahnHoehe(x,z,20),quer=suedBahnHoehe(x+nx,z+nz,20)-suedBahnHoehe(x-nx,z-nz,20);
   var vor=suedBahnHoehe(x-nz*5,z+nx*5,20),zur=suedBahnHoehe(x+nz*5,z-nx*5,20);
@@ -4122,12 +4141,14 @@ function suedBandGeometrie(L,schritt){
     var halb=suedInStadt(p[0],p[1])?3.0:(R.id==='haxterberg'?2.15:R.sued?3.6:4.6);
     return [p[0],p[1],dz/l*halb,-dx/l*halb,R.lauf[k]/12]
   }
-  function reihe(a,b,t,spalten,m){
+  function reihe(a,b,t,spalten,m,hax){
     var i=P.length/3,px=a[0]+(b[0]-a[0])*t,pz=a[1]+(b[1]-a[1])*t;
     var wx=a[2]+(b[2]-a[2])*t,wz=a[3]+(b[3]-a[3])*t,v=a[4]+(b[4]-a[4])*t;
+    // An der Einmündung liegt der Feldweg unter der durchgehenden Chaussee.
+    var senke=hax ? 0.016*(1-padSS(6,14,v*12)) : 0;
     var breite=1,form=null;
     if(spalten===feldweg){breite=Math.hypot(wx,wz)||1;form=haxWegForm(m,px,pz,wx/breite,wz/breite)}
-    if(form&&!profil)profil=new Array(i*3).fill(0);
+    if(form&&!profil&&schritt===20)profil=new Array(i*3).fill(0);
     for(var j=0;j<spalten.length;j++){
       var u=spalten[j],seit=u*breite,hoehe=0,saum=0,feucht=0;
       if(form){
@@ -4140,7 +4161,7 @@ function suedBandGeometrie(L,schritt){
         feucht=Math.max(0,Math.min(1,form.feucht-u*form.quer*3))
       }
       var x=px+wx*seit/breite,z=pz+wz*seit/breite;
-      P.push(x,suedBahnHoehe(x,z,schritt)+hoehe,z);U.push((u+1)*.5,v);
+      P.push(x,suedBahnHoehe(x,z,form?20:schritt)+hoehe-senke,z);U.push((u+1)*.5,v);
       if(profil)profil.push(form?Math.round(255*form.ein):0,Math.round(255*feucht),Math.round(255*saum))
     }
     return i
@@ -4154,8 +4175,15 @@ function suedBandGeometrie(L,schritt){
     var R=L[h][0],k=L[h][1],a=quer(R,k),b=quer(R,k+1);
     if(R.id==='zufahrt'&&!suedPlatzRand(a[0],a[1])&&!suedPlatzRand(b[0],b[1]))continue;
     var rest=R.lauf[R.lauf.length-1]-R.lauf[k],restEnde=rest-(R.lauf[k+1]-R.lauf[k]);
-    var spalten=R.id==='haxterberg'&&restEnde<HAX_WEG.laenge+HAX_WEG.ende?feldweg:standard;
-    if(R!==last||k!==prev+1||letzteSpalten!==spalten)letzteReihe=reihe(a,b,0,spalten,rest);
+    var hax=R.id==='haxterberg',voll=hax&&schritt===20;
+    // Eine gemeinsame Randreihe verbindet Fern- und Nahfelder auch beim LOD-Wechsel.
+    var vor=L[h-1],nach=L[h+1];
+    var startRand=hax&&k>0&&(!vor||vor[0]!==R||vor[1]!==k-1);
+    var endeRand=hax&&k<R.S.length-2&&(!nach||nach[0]!==R||nach[1]!==k+1);
+    var startSpalten=(voll||startRand) ? feldweg : standard;
+    var endeSpalten=(voll||endeRand) ? feldweg : standard;
+    if(R!==last||k!==prev+1||letzteSpalten!==startSpalten)letzteReihe=reihe(a,b,0,startSpalten,rest,hax);
+    letzteSpalten=startSpalten;
     // Auf dem nahen Gelände eine Querkante an allen Dreiecksgrenzen der Radspur.
     var ts=[1];
     if(!suedInStadt(a[0],a[1])&&schritt===20){
@@ -4165,15 +4193,26 @@ function suedBandGeometrie(L,schritt){
     var vorher=0;
     for(var n=0;n<ts.length;n++){
       if(ts[n]-vorher<.0001)continue;
-      var neu=reihe(a,b,ts[n],spalten,rest+(restEnde-rest)*ts[n]);
-      for(var j=1;j<spalten.length;j++){
-        var a0=letzteReihe+j-1,b0=neu+j-1;
-        I.push(a0,b0,a0+1,a0+1,b0,b0+1)
+      var spalten=ts[n]===1?endeSpalten:startSpalten;
+      var neu=reihe(a,b,ts[n],spalten,rest+(restEnde-rest)*ts[n],hax);
+      if(letzteSpalten===spalten){
+        for(var j=1;j<spalten.length;j++){
+          var a0=letzteReihe+j-1,b0=neu+j-1;
+          I.push(a0,b0,a0+1,a0+1,b0,b0+1)
+        }
+      }else{
+        // Verschiedene Stützstellen nach Querkoordinate vernähen.
+        var ia=0,ib=0;
+        while(ia<letzteSpalten.length-1||ib<spalten.length-1){
+          var a0=letzteReihe+ia,b0=neu+ib;
+          if(ib===spalten.length-1||ia<letzteSpalten.length-1&&letzteSpalten[ia+1]<=spalten[ib+1]){I.push(a0,b0,a0+1);ia++}
+          else{I.push(a0,b0,b0+1);ib++}
+        }
       }
-      letzteReihe=neu;
+      letzteReihe=neu;letzteSpalten=spalten;
       vorher=ts[n]
     }
-    last=R;prev=k;letzteSpalten=spalten
+    last=R;prev=k
   }
   if(!I.length)return null;
   var g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(P,3));
@@ -4312,6 +4351,7 @@ var UM_LINIEN=[
   {n:'Elsen · Salzkotten',p:[[-900,-150],[-1260,-170],[-2200,-120],[-3400,40],[-4800,160],[-6400,380],[-8200,500]],allee:1},
   {n:'Benhausen',p:[[1200,-380],[1510,-420],[2400,-560],[3500,-820],[4800,-1050],[6400,-1380],[8200,-1700]],allee:0}];
 function umStrassen(){var Z={};UM.str=[];UM.sh={};
+  if(!suedAktiv()||!SUED.d.sections.haxterberg)haxWegAnker(null);
   if(!UM_LINIEN.ring){UM_LINIEN.forEach(ringAnschluss);UM_LINIEN.push({n:'Ringstraße',p:ringPunkte(),allee:0,ring:1});UM_LINIEN.ring=1}
   var linien=UM_LINIEN.slice();
   if(suedAktiv())Object.keys(SUED.d.sections).forEach(function(id){
@@ -4501,7 +4541,7 @@ function haxFahrmaterial(){
   m.customProgramCacheKey=function(){return 'haxFeldwegFoto1'};
   m.onBeforeCompile=function(sh,r){
     alt(sh,r);
-    sh.uniforms.uHaxAchse={value:HAX_WEG.lage};sh.uniforms.uHaxKnick={value:HAX_WEG.knick};
+    sh.uniforms.uHaxLaenge=HAX_WEG.laenge;
     sh.fragmentShader=sh.fragmentShader.replace('#include <common>','#include <common>\n'+HAX_GLSL);
     if(!umNahprofil())return;
     if(!bild){
@@ -4591,7 +4631,7 @@ function umStrassenMaterial(m){
         '  float tritt=1.-smoothstep(.055,.218,band+.045*saumNoise+.030*mikro.b);',
         '  float gras=1.-smoothstep(.045,.235,u+.11*saumNoise);',
         '  float rand=smoothstep(.57,.98,u+.19*saumNoise+.14*(vWeg.z-.5));',
-        '  vec2 mq=haxOrt(vWo.xz);float nest=haxHalm(mq);',
+        '  vec2 mq=vec2(uHaxLaenge-vUv.y*12.,(vUv.x-.5)*4.3);float nest=haxHalm(mq);',
         '  float grasinsel=smoothstep(.32,.68,.27*vWeg.z+.73*nest+.24*saumNoise);',
         '  float deckung=clamp(gras*grasinsel*.86+rand*(.42+.52*grasinsel),0.,1.);',
         '  vec3 krume=vec3(.164,.120,.081)*(schotterWert*.43+.57)*(1.+mikro.b*.86);',
@@ -4665,22 +4705,24 @@ function umBodenTex(m){var T={},narbe=null,narbeDa={value:0};
   ['acker','wald','stoppel','gras'].forEach(function(n){
     T[n]=umBodenFoto(n,function(){if(++UBT.n===4)UBT.an.value=1});T[n]._src='w/natur/m/'+n
   });
-  UBT.T=T;var alt=m.onBeforeCompile;
+  UBT.T=T;var alt=m.onBeforeCompile,basis=m.customProgramCacheKey;
+  m.customProgramCacheKey=function(){return basis.call(this)+'-feldrain-'+HAX_WEG.version};
   m.onBeforeCompile=function(sh,r){if(alt)alt(sh,r);umDetailShader(sh);
     if(!narbe&&umNahprofil()){
       narbe=new THREE.TextureLoader().load('w/natur/nahboden/grasnarbe-'+(MOB?512:1024)+'.webp',function(){narbeDa.value=1});
       narbe.wrapS=narbe.wrapT=THREE.MirroredRepeatWrapping;
       narbe.anisotropy=Math.min(4,ANI);
     }
-    sh.uniforms.uHaxAchse={value:HAX_WEG.lage};sh.uniforms.uHaxKnick={value:HAX_WEG.knick};sh.uniforms.tNarbe={value:narbe};sh.uniforms.uNarbeDa=narbeDa;sh.uniforms.tAk={value:T.acker};sh.uniforms.tWa={value:T.wald};sh.uniforms.tSt={value:T.stoppel};sh.uniforms.tGr={value:T.gras};sh.uniforms.uBT=UBT.an;
+    sh.uniforms.uHaxGrenze={value:HAX_WEG.grenze};sh.uniforms.uHaxLaenge=HAX_WEG.laenge;
+    sh.uniforms.tNarbe={value:narbe};sh.uniforms.uNarbeDa=narbeDa;sh.uniforms.tAk={value:T.acker};sh.uniforms.tWa={value:T.wald};sh.uniforms.tSt={value:T.stoppel};sh.uniforms.tGr={value:T.gras};sh.uniforms.uBT=UBT.an;
     sh.vertexShader=sh.vertexShader.replace('#include <common>','#include <common>\nattribute vec4 aArt;varying vec4 vArt;varying vec2 vBw;').replace('#include <begin_vertex>','#include <begin_vertex>\nvArt=aArt;vBw=(modelMatrix*vec4(position,1.)).xz;');
-    sh.fragmentShader=sh.fragmentShader.replace('#include <common>','#include <common>\n'+HAX_GLSL+'uniform sampler2D tAk,tWa,tSt,tGr,tNarbe;uniform float uNarbeDa;uniform float uBT;varying vec4 vArt;varying vec2 vBw;\n'+
+    sh.fragmentShader=sh.fragmentShader.replace('#include <common>','#include <common>\n'+HAX_GLSL+(HAX_WEG.ortGLSL||'vec2 haxOrt(vec2 p){return vec2(0.,1000.);}')+'\nuniform vec4 uHaxGrenze;uniform sampler2D tAk,tWa,tSt,tGr,tNarbe;uniform float uNarbeDa;uniform float uBT;varying vec4 vArt;varying vec2 vBw;\n'+
       'vec3 bt(sampler2D t,vec2 p,float mw){vec3 c=texture2D(t,p).rgb'+(MOB?'':';c=mix(c,texture2D(t,p*.23+.37).rgb,.4)')+';return c/mw;}')
     .replace('#include <color_fragment>','#include <color_fragment>\nfloat narbeHoehe=0.;float narbeStaerke=0.;float feldHoehe=0.;{float zBoden=length(vViewPosition);float rowFoot=fwidth(vBw.y+.037*vBw.x);if(uBT>0. && zBoden<420.){vec4 w=vArt;float sw=w.x+w.y+w.z+w.w;if(sw<.01){w=vec4(0.,0.,0.,1.);sw=1.;}w/=sw;vec3 d=vec3(0.);'+
-      // Nur in der Versuchsfläche: die Pflugfurchen enden vor dem Wegrand.
-      'vec2 mq=vec2(0.);float ort=0.,nest=.5,wall=0.,anriss=0.;vec2 rel=vBw-uHaxAchse.xy;'+
-      'if(uHaxKnick.w>.5 && dot(rel,rel)<16000. && zBoden<155.){mq=haxOrt(vBw);'+
-      ' ort=smoothstep(-18.,-3.,mq.x)*(1.-smoothstep(100.,112.,mq.x))*(1.-smoothstep(18.,37.,abs(mq.y)))*(1.-smoothstep(105.,153.,zBoden));'+
+      // Pflugfurchen enden am Feldrain. Erst innerhalb der großzügigen Hülle die exakte Wegseite bestimmen.
+      'vec2 mq=vec2(0.);float ort=0.,nest=.5,wall=0.,anriss=0.;'+
+      'if(uHaxLaenge>0. && zBoden<155. && all(greaterThan(vBw,uHaxGrenze.xy)) && all(lessThan(vBw,uHaxGrenze.zw))){mq=haxOrt(vBw);'+
+      ' ort=smoothstep(-18.,-3.,mq.x)*smoothstep(4.,22.,uHaxLaenge-mq.x)*(1.-smoothstep(18.,37.,abs(mq.y)))*(1.-smoothstep(105.,153.,zBoden));'+
       ' if(ort>.001){nest=haxHalm(mq);float breite=haxBreite(mq);'+
       ' float rand=abs(mq.y)-2.15+.32*(nest-.5);wall=(1.-smoothstep(breite-.42,breite+.50,rand))*ort;'+
       ' anriss=wall*(1.-smoothstep(.08,.95,rand))*(1.-smoothstep(.06,.53,nest));'+
@@ -5415,50 +5457,54 @@ function graNahZeige(){
   o.instanceMatrix.needsUpdate=true;o.instanceColor.needsUpdate=true
 }
 function haxWegGras(n,R,typen,trs,col,steine,nahAn){
-  var w=HAX_WEG.linie,ursprung=HAX_WEG.lage;
-  if(!w||!typen||Math.hypot(me.x-ursprung.x,me.z-ursprung.y)>HAX_WEG.laenge+R+18)return n;
-  var s=w.S,lauf=w.lauf,gesamt=lauf[lauf.length-1],k=s.length-2;
-  for(var m=0;m<112&&n<GRA.max;m+=.72){
-    while(k>0&&gesamt-lauf[k]<m)k--;
-    var dx=s[k][0]-s[k+1][0],dz=s[k][1]-s[k+1][1],laenge=lauf[k+1]-lauf[k];
-    if(laenge<.01)continue;
-    var u=(m-(gesamt-lauf[k+1]))/laenge,cx=s[k+1][0]+dx*u,cz=s[k+1][1]+dz*u;
-    if(Math.hypot(cx-me.x,cz-me.z)>R+5)continue;
-    dx/=laenge;dz/=laenge;
-    for(var seite=-1;seite<=1&&n<GRA.max;seite+=2){
-      var i=Math.round(m/.72),h=umHash(i+719,seite+19),j=umHash(i+11,seite+73);
-      var breite=haxSaumbreite(m,seite),q=seite*(2.45+j*Math.max(.2,breite-.20));
-      var nest=haxHalmwert(m,q),lip=Math.abs(q)-2.15+.32*(nest-.5);
-      var kahl=(1-padSS(.08,.95,lip))*(1-padSS(.06,.53,nest));
-      var dichte=(.39+.51*nest)*(1-.9*kahl)*(1-padSS(100,112,m));
-      if(h>dichte)continue;
-      var x=cx-dz*q+dx*(h-.5)*.55,z=cz+dx*q+dz*(h-.5)*.55;
-      var ab=Math.hypot(x-me.x,z-me.z);
-      if(ab>R||!umFrei(x,z))continue;
-      if(nahAn&&ab<21&&nest>.54&&i%3===0){
-        GRA.nahPunkte.push({x:x,z:z,h:h,f:nest,lager:nest})
+  var teile=HAX_WEG.teile,grenze=HAX_WEG.grenze,Rand=R+6;
+  if(!teile.length||!typen||me.x<grenze.x-R||me.x>grenze.z+R||me.z<grenze.y-R||me.z>grenze.w+R)return n;
+  for(var k=0;k<teile.length;k++){
+    var s=teile[k],dx=s.dx,dz=s.dz,rx=me.x-s.x,rz=me.z-s.z;
+    var entlang=dx*rx+dz*rz,quer=-dz*rx+dx*rz,innen=Rand*Rand-quer*quer;
+    if(innen<0)continue;
+    var halb=Math.sqrt(innen),von=Math.max(0,entlang-halb),bis=Math.min(s.l,entlang+halb);
+    // Feste Stationen verhindern springende Horste beim Nachladen. Jede Ecke gehört nur einem Segment.
+    var anfang=Math.ceil((s.m+von)/.72),ende=Math.min(Math.floor((s.m+bis)/.72),Math.ceil((s.m+s.l)/.72)-1);
+    for(var i=anfang;i<=ende&&n<GRA.max;i++){
+      var m=i*.72,t=m-s.m,cx=s.x+dx*t,cz=s.z+dz*t;
+      var schraeg=s.an+(s.ab-s.an)*t/s.l,ein=padSS(4,22,HAX_WEG.laenge.value-m);
+      if(!ein)continue;
+      for(var seite=-1;seite<=1&&n<GRA.max;seite+=2){
+        var h=umHash(i+719,seite+19),j=umHash(i+11,seite+73);
+        var breite=haxSaumbreite(m,seite),q=seite*(2.45+j*Math.max(.2,breite-.20));
+        var nest=haxHalmwert(m,q),lip=Math.abs(q)-2.15+.32*(nest-.5);
+        var kahl=(1-padSS(.08,.95,lip))*(1-padSS(.06,.53,nest));
+        var dichte=(.39+.51*nest)*(1-.9*kahl)*ein;
+        if(h>dichte)continue;
+        var lp=schraeg*q+(h-.5)*.55,x=cx-dz*q+dx*lp,z=cz+dx*q+dz*lp;
+        var ab=Math.hypot(x-me.x,z-me.z);
+        if(ab>R||!umFrei(x,z))continue;
+        if(nahAn&&ab<21&&nest>.54&&i%3===0){
+          GRA.nahPunkte.push({x:x,z:z,h:h,f:nest,lager:nest})
+        }
+        // Few loose chips collect together on the outside of the compacted track.
+        if(ab<15&&i%7===0&&j<.68){
+          var abstand=.16+.18*j,qs=seite*(2.44+.26*j),px=cx+(dx*schraeg-dz)*qs,pz=cz+(dz*schraeg+dx)*qs;
+          if(umFrei(px,pz)){steine.push([px,pz,h,1]);steine.push([px+dx*abstand,pz+dz*abstand,j,1])}
+        }
+        var rand=padSS(2.40,3.10,Math.abs(q)),hoehe=(.105+.25*nest+.065*h)*(.60+.40*rand);
+        var b=(.34+.44*j)*(.70+.30*rand);
+        trs.position.set(x,padWegBoden(x,z)-.014,z);trs.rotation.set(0,h*6.28,0);
+        trs.scale.set(b,hoehe*(1.-.55*padSS(R*.74,R,ab)),b*(1.08+.3*h));trs.updateMatrix();
+        GRA.o.setMatrixAt(n,trs.matrix);col.setRGB(1.10-.25*nest,.86+.18*nest,.64+.19*nest);
+        GRA.o.setColorAt(n,col);typen.setX(n,nest<.42?(j>.5?1:3):(j>.42?0:2));n++
       }
-      // Few loose chips collect together on the outside of the compacted track.
-      if(ab<15&&i%7===0&&j<.68){
-        var abstand=.16+.18*j,px=cx-dz*seite*(2.44+.26*j),pz=cz+dx*seite*(2.44+.26*j);
-        if(umFrei(px,pz)){steine.push([px,pz,h,1]);steine.push([px+dx*abstand,pz+dz*abstand,j,1])}
-      }
-      var rand=padSS(2.40,3.10,Math.abs(q)),hoehe=(.105+.25*nest+.065*h)*(.60+.40*rand);
-      var b=(.34+.44*j)*(.70+.30*rand);
-      trs.position.set(x,padWegBoden(x,z)-.014,z);trs.rotation.set(0,h*6.28,0);
-      trs.scale.set(b,hoehe*(1.-.55*padSS(R*.74,R,ab)),b*(1.08+.3*h));trs.updateMatrix();
-      GRA.o.setMatrixAt(n,trs.matrix);col.setRGB(1.10-.25*nest,.86+.18*nest,.64+.19*nest);
-      GRA.o.setColorAt(n,col);typen.setX(n,nest<.42?(j>.5?1:3):(j>.42?0:2));n++
-    }
-    // A few scuffed blades on the crown. Each tuft fits between the wheel grooves.
-    var mitte=haxHalmwert(m,0),saat=umHash(i+8,572);
-    if(n<GRA.max&&mitte>.64&&saat>.59&&m>1.5&&m<100){
-      var versatz=(saat-.72)*.66,xx=cx-dz*versatz,zz=cz+dx*versatz,dd=Math.hypot(me.x-xx,me.z-zz);
-      if(dd<R){
-        trs.position.set(xx,suedBahnHoehe(xx,zz,20)+.012,zz);trs.rotation.set(0,saat*6.28,0);
-        var h=.056+.087*mitte,b=.16+.09*saat;
-        trs.scale.set(b,h*(1.-.7*padSS(R*.65,R,dd)),b*1.35);trs.updateMatrix();
-        GRA.o.setMatrixAt(n,trs.matrix);col.setRGB(1.09,.92,.72);GRA.o.setColorAt(n,col);typen.setX(n,3);n++
+      // A few scuffed blades on the crown. Each tuft fits between the wheel grooves.
+      var mitte=haxHalmwert(m,0),saat=umHash(i+8,572);
+      if(n<GRA.max&&mitte>.64&&saat>1.-.41*ein&&m>1.5){
+        var versatz=(saat-.72)*.66,xx=cx-dz*versatz,zz=cz+dx*versatz,dd=Math.hypot(me.x-xx,me.z-zz);
+        if(dd<R){
+          trs.position.set(xx,suedBahnHoehe(xx,zz,20)+.012,zz);trs.rotation.set(0,saat*6.28,0);
+          var h=.056+.087*mitte,b=.16+.09*saat;
+          trs.scale.set(b,h*(1.-.7*padSS(R*.65,R,dd)),b*1.35);trs.updateMatrix();
+          GRA.o.setMatrixAt(n,trs.matrix);col.setRGB(1.09,.92,.72);GRA.o.setColorAt(n,col);typen.setX(n,3);n++
+        }
       }
     }
   }
