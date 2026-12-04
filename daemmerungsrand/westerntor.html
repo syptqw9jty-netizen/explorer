@@ -5195,7 +5195,7 @@ function umBodenTex(m){
   arten.forEach(function(n,i){T[n]=umSchichtFoto(dateien[i],n,function(h){melden(i,h)})});
   T.gras=umNarbeLaden();UBT.T=T;
   var alt=m.onBeforeCompile,basis=m.customProgramCacheKey;
-  m.customProgramCacheKey=function(){return basis.call(this)+'-ackerboden3-'+HAX_WEG.version};
+  m.customProgramCacheKey=function(){return basis.call(this)+'-ackerboden4-'+HAX_WEG.version};
   m.defaultAttributeValues=Object.assign({},m.defaultAttributeValues,{aSchlag:[0,0],aLandrand:[0,0,0,1]});
   m.onBeforeCompile=function(sh,r){
     if(alt)alt(sh,r);umDetailShader(sh);
@@ -5289,7 +5289,12 @@ function umBodenTex(m){
           // Proben in Metern: Ackerkrume 2 m, Blattstreu 2,35 m und Winterstroh 2 m.
           vec3 farbe=vec3(0.);vec3 ersatz=diffuseColor.rgb;
           vec4 krume=vec4(.34,.25,.16,.50),laub=vec4(.44,.36,.24,.50),stroh=vec4(.44,.35,.26,.50);
-          float humus=w.y*smoothstep(.22,.72,.68*fleck+.32*landschaft);
+          // Streu bleibt in zusammenhängenden Inseln liegen. Dazwischen tritt Walderde hervor.
+          float nahsaum=1.-smoothstep(25.,85.,tiefe);
+          float horst=fleck;
+          if(nahsaum>.001)horst=mix(fleck,texture2D(uPN,welt/32.+vec2(.14,.41)).r,nahsaum);
+          float humusDeckung=smoothstep(.24,.74,.36*fleck+.22*landschaft+.42*horst);
+          float humus=w.y*humusDeckung;
           if(w.x+anriss+humus>.006 && uBodenBereit.x>.5){
             krume=umProbe(tAk,mat2(.96,-.28,.28,.96)*welt/2.,fleck);
             krume.a=mix(.5,krume.a,uScanHoehe.x);
@@ -5302,6 +5307,13 @@ function umBodenTex(m){
             stroh=umProbe(tSt,mat2(.6,.8,-.8,.6)*welt/2.,fleck);
             stroh.a=mix(.5,stroh.a,uScanHoehe.z);
           }
+          // Am Übergang greifen Blattkanten, Stoppeln und Erdkrümel in die Nachbarfläche.
+          // Reine Bestände bleiben unverändert. Alle Profile verwenden dieselben vorhandenen Scans.
+          vec4 kante=vec4(krume.a,laub.a,stroh.a,.5);
+          kante+=vec4(-.28,.35,-.18,.27)*(horst-.5);
+          w*=max(vec4(.28),1.+(kante-.5)*2.8*(1.-w)*nahsaum);
+          w/=max(dot(w,vec4(1.)),.0001);
+          humus=w.y*humusDeckung;
           float nah=1.-smoothstep(16.,65.,tiefe),kopf=smoothstep(1.1,4.8,randM);
           float seite=fract(spur/breite+.22*(krume.a-.5));
           float wurf=smoothstep(.015,.29,seite)*(1.-smoothstep(.3,.96,seite));
@@ -5742,7 +5754,7 @@ function padWegNetz(){
   PAD.pfadProfil=null;
   PAD.pfad={ufer:weg,zubringer:anschluss,raster:raster,start:br.k-2,schilder:schilder};
 }
-function padWegProbe(x,z,rand){
+function padWegProbe(x,z,rand,randabstand){
   var netz=PAD.pfad;if(!netz)return null;
   var L=netz.raster[Math.floor(x/24)+'_'+Math.floor(z/24)];if(!L)return null;
   var best=null,bd=Infinity;
@@ -5750,7 +5762,10 @@ function padWegProbe(x,z,rand){
     var a=L[i][0],b=L[i][1],dx=b.x-a.x,dz=b.z-a.z,l=dx*dx+dz*dz;
     if(!l)continue;
     var t=Math.max(0,Math.min(1,((x-a.x)*dx+(z-a.z)*dz)/l)),px=x-a.x-t*dx,pz=z-a.z-t*dz;
-    var w=a.w+(b.w-a.w)*t,dist2=px*px+pz*pz;if(dist2>=bd||dist2>(w+rand)*(w+rand))continue;bd=dist2;
+    var w=a.w+(b.w-a.w)*t,dist2=px*px+pz*pz;
+    if(dist2>(w+rand)*(w+rand))continue;
+    if(randabstand){var saum=Math.sqrt(dist2)-w;if(best===null||saum<best)best=saum;continue}
+    if(dist2>=bd)continue;bd=dist2;
     var seite=Math.max(0,Math.min(1,0.5+(pz*dx-px*dz)/(Math.sqrt(l)*2*w)));
     var yl=a.yl+(b.yl-a.yl)*t,yr=a.yr+(b.yr-a.yr)*t;
     best=yr+(yl-yr)*seite;
@@ -5833,7 +5848,7 @@ function padAuenBoden(m){
   return m
 }
 function padPfadBoden(m){
-  wolkenMat(m,'padPfadSediment2');
+  wolkenMat(m,'padPfadSediment3');
   var alt=m.onBeforeCompile;
   m.onBeforeCompile=function(sh,r){
     alt.call(this,sh,r);uferSedimentShader(sh);
@@ -5851,7 +5866,11 @@ function padPfadBoden(m){
       'float stein=smoothstep(.08,.27,k.r)*kies*uferNah;',
       'float feucht=uUferWetter.y*(.26+.73*smoothstep(.30,.73,gross+.28*(fleck-.5)))*(1.-.63*stein);',
       'float spur=1.-smoothstep(.13,.74,rand+.31*(fleck-.5));',
-      'float saum=smoothstep(.55,.98,rand+.27*(gross-.5)+.22*(fleck-.5));',
+      'float ausfransung=.27*(gross-.5)+.22*(fleck-.5)+uferNah*(.17*(k.b-.43)-.12*k.r);',
+      'float saum=smoothstep(.55,.98,rand+ausfransung);',
+      // Die oberste Wegschicht läuft seitlich in den vorhandenen Uferboden aus.
+      'float kante=rand+ausfransung*.39;',
+      'diffuseColor.a*=1.-smoothstep(.88,1.04,kante);',
       'vec3 staub=mix(vec3(.202,.156,.107),vec3(.251,.207,.146),gross)*(1.+.72*(k.b-.43)*uferNah);',
       'float sandbank=smoothstep(.35,.76,.58*gross+.42*fleck);',
       'diffuseColor.rgb=mix(diffuseColor.rgb,staub,(.12+.32*sandbank)*(.57+.43*spur));',
@@ -6534,16 +6553,16 @@ function graHalmStand(x,z){
     if(!graFlugRasen(x,z))return null;
     return {y:FLP.y,h:.36,w:.82,nest:.63,hang:null,lx:.02,lz:0}
   }
+  var pfad=padWegProbe(x,z,1.8,true);
+  if(pfad!==null){if(pfad<.07)return null;rand=pfad}
   if(stadt){
     stadtArt=stgArt(x,z);if(!stadtArt)return null;
-    if(padWegProbe(x,z,.35)!==null)return null;
-    if(!stgIn(x-.48,z)||!stgIn(x+.48,z)||!stgIn(x,z-.48)||!stgIn(x,z+.48))rand=.32;
+    if(!stgIn(x-.48,z)||!stgIn(x+.48,z)||!stgIn(x,z-.48)||!stgIn(x,z+.48))rand=Math.min(rand,.32);
     art=stadtArt===3?4:1
   }else{
     if(!umFrei(x,z)||suedHofNutzung(x,z)>.52||suedAktiv()&&suedPlatzRand(x,z)<2)return null;
     var weg=umStrNah(x,z,8);
-    if(weg){rand=weg.d-(weg.r.id==='haxterberg'?2.15:weg.r.sued?3.6:4.6);if(rand<.20)return null}
-    if(padWegProbe(x,z,.45)!==null)return null;
+    if(weg){var strRand=weg.d-(weg.r.id==='haxterberg'?2.15:weg.r.sued?3.6:4.6);if(strRand<.20)return null;rand=Math.min(rand,strRand)}
     var wald=umWald(x,z);
     art=umFeldArt(x,z);
     if(wald>.55){
@@ -6561,7 +6580,7 @@ function graHalmStand(x,z){
   var hoch=art===5||art===2||stadtArt===2?0:graWuchsnest(x,z,nest,feld);
   var hoehe=stadtArt===2 ? .35+.46*wuchs : stadtArt===1 ? .34+.49*wuchs+.41*hoch :
     art===5 ? (.48+.39*wuchs)*(.73+.32*licht) : art===2 ? .27+.41*wuchs : .67+.37*nest+1.30*hoch;
-  if(rand<3.2&&!stadt)hoehe*=.50+.50*padSS(.25,2.4,rand);
+  if(rand<3.2&&(!stadt||pfad!==null))hoehe*=.50+.50*padSS(.25,2.4,rand);
   // Kleine Wellen im Altgras laufen mit dem örtlichen Wind; feuchte
   // Nester stehen aufrechter, kurz gemähte Stadtflächen zeigen kaum Neigung.
   var lage=stadtArt?.12:(art===5?.20:.70)*(1.-.56*hoch)*(1.-padSS(.27,.69,nest));
@@ -6703,11 +6722,14 @@ function graTick(){if(!started)return;var rand=umNaheStadt();if(rand<90)stgLaden
     }
     var draussen=umIn(x,z),st=draussen?umStrNah(x,z,8.0):null,rd=st?st.d:99;
     var halb=st&&st.r.id==='haxterberg'?2.15:st&&st.r.sued?3.6:4.6;
-    if(rd<halb+.24||padWegProbe(x,z,.58)!==null||suedAktiv()&&suedPlatzRand(x,z)<2)continue;
-    var bluete=d<R*.7&&hx>.62&&rd>halb+.45&&umRausch(x+300,z-200,13)>.64;
+    if(rd<halb+.24||suedAktiv()&&suedPlatzRand(x,z)<2)continue;
+    var pfadRand=padWegProbe(x,z,1.8,true);
+    if(pfadRand!==null&&pfadRand<.13)continue;
+    var bluete=(pfadRand===null||pfadRand>.55)&&d<R*.7&&hx>.62&&rd>halb+.45&&umRausch(x+300,z-200,13)>.64;
     if(!draussen){var stadtArt=stgArt(x,z);if(!stadtArt||hx<.10)continue;if(bluete)FL.push([x,z,hx]);var dk=umRausch(x,z,9);
     var wild=stadtArt===2?0:graWuchsnest(x,z,umRausch(x,z,6),umRausch(x,z,22));
     var hs=(.28+dk*.5)*(.8+hx*.4);E.set(0,hx*6.28,0);Q.setFromEuler(E);
+    if(pfadRand!==null)hs=Math.min(hs,.83*pfadRand);
     S.set(hs*1.29,nahAn?.075+hs*.25+.13*wild:hs*.50,hs*1.13);
     M.compose(V.set(x,stgBoden(stadtArt,x,z)-.009,z),Q,S);GRA.o.setMatrixAt(n,M);
     C.setRGB(.80+dk*.20,.87+dk*.15,.72);GRA.o.setColorAt(n,C);
@@ -6779,6 +6801,10 @@ function graTick(){if(!started)return;var rand=umNaheStadt();if(rand<90)stgLaden
         var maxBreite=Math.max(.08,(lip-.08)*.85);
         breite=Math.min(breite,maxBreite);laengs=Math.min(laengs,maxBreite);
       }
+    }
+    if(pfadRand!==null){
+      var randWuchs=padSS(.13,1.5,pfadRand);
+      hoehe*=.37+.63*randWuchs;breite=Math.min(breite,pfadRand*.86);laengs=Math.min(laengs,pfadRand*.86)
     }
     E.set(0,richt,rain?(hx-.5)*.06:((typen?hx:umHash(a,b))-.5)*.2);Q.setFromEuler(E);S.set(breite,hoehe,laengs);M.compose(V.set(x,graLandBoden(x,z)-.009,z),Q,S);
     if(windLage>.02){
