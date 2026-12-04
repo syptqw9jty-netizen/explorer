@@ -836,7 +836,26 @@ function fensterUV(g){var ix=g.index,p=g.attributes.position;if(!ix||!p||ix.coun
 function domFrei(o,sg){var g=o.geometry,p=g.attributes.position,ix=g.index,n=ix?ix.count:p.count,k=1,a=p.isInterleavedBufferAttribute?p.data.array:p.array,K=[],i,q,v=[new V3(),new V3(),new V3()],weg=0,M=o.matrixWorld,j;if(!a)return;if(p.normalized)k=1/(a instanceof Int16Array?32767:a instanceof Int8Array?127:a instanceof Uint16Array?65535:255);
   for(i=0;i<n;i+=3){for(q=0;q<3;q++){j=ix?ix.getX(i+q):i+q;v[q].set(p.getX(j)*k,p.getY(j)*k,p.getZ(j)*k).applyMatrix4(M)}var my=Math.max(v[0].y,v[1].y,v[2].y),mx=(v[0].x+v[1].x+v[2].x)/3,mz=(v[0].z+v[1].z+v[2].z)/3;if(sg?(my>0.5&&imSchnitt(mx,mz)):(my>1&&(imDom(mx,mz)||(my>21&&mx>596&&mx<720&&mz>-424&&mz<-346)))){weg++;continue}for(q=0;q<3;q++)K.push(ix?ix.getX(i+q):i+q)}
   if(weg)g.setIndex(K)}
-function domLaden(){DOML=1;LD.load('v/m/dom.glb',function(g){DOM=g.scene;DOM.traverse(function(o){if(o.isMesh){o.castShadow=true;o.receiveShadow=true;o.material.envMapIntensity=0.5;if(o.material.map)o.material.map.anisotropy=ANI}});schmutz(DOM);scene.add(DOM)})}
+function domAbstand(){
+  if(grafikVerloren||ausflugWahl())return Infinity;
+  return Math.hypot(me.x-DOMC[0],me.z-DOMC[1])
+}
+function domTick(){
+  var d=domAbstand();
+  if(DOM){
+    if(d>sparD(900)){tiefFrei(DOM);DOM=null}
+  }else if(!DOML&&d<sparD(700)&&performance.now()>=domWiederAb)domLaden()
+}
+function domLaden(){
+  DOML=1;
+  LD.load('v/m/dom.glb',function(g){
+    DOML=0;
+    if(domAbstand()>sparD(900)){tiefFrei(g.scene);return}
+    DOM=g.scene;
+    DOM.traverse(function(o){if(o.isMesh){o.castShadow=true;o.receiveShadow=true;o.material.envMapIntensity=0.5;if(o.material.map)o.material.map.anisotropy=ANI}});
+    schmutz(DOM);scene.add(DOM)
+  },undefined,function(){DOML=0;domWiederAb=performance.now()+5000})
+}
 function tdist(t){return t.all?(UM&&UM.H&&UM.an?Math.max(-1,umNaheStadt()-300):-1):Math.hypot(t.x-me.x,t.z-me.z)-t.r}
 function pump(){if(!started&&ausflugWahl())return;if((typeof grafikVerloren!=='undefined'&&grafikVerloren)||busy>=2)return;if(!BHF.ok&&!BHF.fail||!BST.ok&&!BST.fail)return;if(GK.an&&!GK.grid)return;/* Kachelschnitt der Gesamtkarte braucht das Register *//* erst wenn die Bahnhofsdaten da sind: Kacheln werden beim Laden zugeschnitten */var best=null,bd=1e9,i,RL=started?R_LOAD:Math.min(R_LOAD,200);/* vor dem Start nur, was der Startbildschirm braucht (ab v13-71): der Rest kommt im Spiel nach */for(i=0;i<TL.length;i++){var t=TL[i];if(t.s!==0)continue;var d=tdist(t);if(d<RL&&d<bd){bd=d;best=t}}if(!best)return;busy++;best.s=1;
   LD.load('w/t/'+best.f,function(g){busy--;
@@ -857,7 +876,7 @@ function status(){var need=0,got=0,i;for(i=0;i<TL.length;i++){var t=TL[i],d=tdis
     if(ok&&!ort){try{if(OP.done){var g=$('goa');g.textContent=AT.on?'Arbeitstag fortsetzen':AT.tag>ATD.length?'Arbeitstage von vorn':'Arbeitstag '+AT.tag+' · '+atT().d.replace(/^[^,]*, /,'');g.style.display='block'}}catch(e){}}
   }else if(!need&&UM&&UM.H&&umIn(me.x,me.z))ok=true;
   var tl=ST&&ST.per?ST.per.toUpperCase():'Paderborn 1933';$('lbl').textContent=ok?tl:tl+' · LÄDT …'}
-function sweep(){if(!started&&!ausflugWahl()&&TL.length&&!DOM&&!DOML)domLaden();
+function sweep(){if(!started&&TL.length)domTick();
   if(stadtAuftraege.length&&started&&stadtlebenNah())stadtAuftraege.splice(0).forEach(function(f){f()});
   for(var i=0;i<TL.length;i++){var t=TL[i],d=tdist(t);if(t.s===2){if(d>R_DROP){scene.remove(t.o);t.o.traverse(function(o){if(o.geometry)o.geometry.dispose()});kachelPaketFrei(t.paket);t.paket=null;t.o=null;t.s=0}else t.o.visible=d<Math.min(650,(scene.fog&&scene.fog.density?2.05/scene.fog.density:650)+20)}}pump();status()}
 fetch('w/t/index.json').then(function(r){return r.json()}).then(function(M){M.forEach(function(m){if(/^T01/.test(m.n)){T01F=m.f;return}TL.push({f:m.f,x:m.x,z:m.z,r:m.r,b:m.b,s:0,o:null,all:m.r>700||/^Boden|^T01/.test(m.n)})});sweep()}).catch(function(){status.kachelFehler=true;status()});
@@ -2635,7 +2654,7 @@ if(SPARM)sparSetz(1,spielAbbruch?'Neustart nach Spielabbruch':'Leichter Grafikmo
    Stadtkacheln liegt bei 650 m), deshalb werden sie dort abgeraeumt und bei Annaeherung neu
    aufgebaut. Laden und Abraeumen liegen weit auseinander, damit an der Grenze nichts flackert.
    Die Synagoge wird nie abgeraeumt, solange man drinnen steht. */
-var DOMC=[658,-384],DOML=0;
+var DOMC=[658,-384],DOML=0,domWiederAb=0;
 function tiefFrei(o){if(!o)return;try{o.traverse(function(q){
    if(q.geometry)q.geometry.dispose();
    var ms=q.material?(Array.isArray(q.material)?q.material:[q.material]):[];
@@ -2644,13 +2663,11 @@ function tiefFrei(o){if(!o)return;try{o.traverse(function(q){
 function sonderTick(){if(TRA.an)return;var d;
   try{if(BHF.o){d=Math.hypot(me.x-BHF.cx,me.z-BHF.cz);
     if(d>sparD(900)){tiefFrei(BHF.o);BHF.o=null;BHF.on=0;BHF.y=0}}}catch(e){}
-  try{d=Math.hypot(me.x-DOMC[0],me.z-DOMC[1]);
-    if(DOM&&d>sparD(900)){tiefFrei(DOM);DOM=null;DOML=0}
-    else if(!DOM&&!DOML&&d<700)domLaden()}catch(e){}
+  domTick();
   try{if(SYB.o&&!SYB.drin){d=Math.hypot(me.x-SYB.cx,me.z-SYB.cz);
     if(d>sparD(900)){tiefFrei(SYB.o);SYB.o=null;SYB.on=0;SYB.inn=null;SYB.mv=null;SYB.ms=null;SYB.tf=[];SYB.t=0;SYB.tz=0;SYB.auf=0}}}catch(e){}}
 function bhfTick(){if(!BHF.ok)return;var d=Math.hypot(me.x-BHF.cx,me.z-BHF.cz);if(!BHF.oc&&d<480)bhfOcc();
-  if(!BHF.on&&d<(MOB?300:420)){BHF.on=1;LD.load('v/m/hbf.glb',function(g){var o=g.scene;o.traverse(function(q){if(q.isMesh){var gl=q.material.transparent;q.castShadow=!gl&&!/Gleise/.test(q.name);q.receiveShadow=true;q.material.envMapIntensity=0.45;if(q.material.map)q.material.map.anisotropy=ANI}});try{var LL=o.getObjectByName('Lok_38_3050');if(LL)lokErgaenz(LL)}catch(e){}o.position.set(BHF.x,(BHF.g||0)/200,BHF.z);o.rotation.y=BHF.ya;try{schmutz(o)}catch(e){}scene.add(o);BHF.o=o;shC.x=1e9},undefined,function(){BHF.on=0;BHF.err=1})}
+  if(!BHF.on&&d<Math.min(MOB?300:420,sparD(700))){BHF.on=1;LD.load('v/m/hbf.glb',function(g){var o=g.scene;o.traverse(function(q){if(q.isMesh){var gl=q.material.transparent;q.castShadow=!gl&&!/Gleise/.test(q.name);q.receiveShadow=true;q.material.envMapIntensity=0.45;if(q.material.map)q.material.map.anisotropy=ANI}});try{var LL=o.getObjectByName('Lok_38_3050');if(LL)lokErgaenz(LL)}catch(e){}o.position.set(BHF.x,(BHF.g||0)/200,BHF.z);o.rotation.y=BHF.ya;try{schmutz(o)}catch(e){}scene.add(o);BHF.o=o;shC.x=1e9},undefined,function(){BHF.on=0;BHF.err=1})}
   if(BHF.o){BHF.o.visible=d<(MOB?380:600);if(BHF.g!==undefined&&!BHF.y){BHF.y=1;BHF.o.position.y=BHF.g/200}}}
 /* Gleise der Stadtkarte unter dem neuen Bahnhof entfernen (sonst doppelte Schienen) */
 function bhfGleisFrei(o){var g=o.geometry,p=g.attributes.position,ix=g.index,n=ix?ix.count:p.count,a=p.isInterleavedBufferAttribute?p.data.array:p.array,k=1,K=[],i,q,j,v=new V3(),M=o.matrixWorld,mx,mz,weg=0;if(!a)return;if(p.normalized)k=1/(a instanceof Int16Array?32767:a instanceof Int8Array?127:a instanceof Uint16Array?65535:255);
@@ -4568,7 +4585,7 @@ function umStrassenMaterial(m){
         '}',
         // Verschiedene Korngrößen und Oberflächen auf derselben befahrbaren Wegkrone.
         '#ifdef HAX_WEG',
-        'float fotoh=0.;float wasserfilm=0.;float pilot=vWeg.x*(1.-smoothstep(66.,100.,roadDepth));',
+        'float fotoh=0.;float wasserfilm=0.;float feuchteErde=0.;float pilot=vWeg.x*(1.-smoothstep(66.,100.,roadDepth));',
         'if(pilot>.001){',
         '  float u=abs(vUv.x-.5)*2.;float band=abs(u-.36);',
         '  float tritt=1.-smoothstep(.055,.218,band+.045*saumNoise+.030*mikro.b);',
@@ -4582,18 +4599,31 @@ function umStrassenMaterial(m){
         '  float locker=clamp(.19+.54*(1.-tritt)+.16*(kiesTon-.5)+.22*saumNoise,0.,1.);',
         '  vec3 fahr=mix(krume,splitt,locker)*(1.-.17*tritt);',
         '  vec3 narbe=mix(vec3(.168,.153,.080),vec3(.105,.142,.065),grasinsel)*(1.+.82*mikro.r+.26*saumNoise);',
-        '  wasserfilm=uFahrwetter.y*tritt*smoothstep(.25,.68,vWeg.y+.42*saumNoise+.19*mikro.b)*pilot;',
+        // Die Mulden bleiben auch ohne Fotomaterial aus Quergefälle und Bodenkorn ablesbar.
+        '  float kornhoehe=.5+.46*kiesNah*(kiesTon-.5)+.30*mikro.b;',
         '  vec3 oberflaeche=mix(fahr,narbe,deckung);',
         '#ifdef HAX_FOTO',
         '  if(uFeldFotoDa>.5){',
-        '    vec2 pf=vec2(vUv.x,vUv.y*1.5+.21*sin(vUv.y*1.13)+.11*saumNoise);',
-        '    vec4 scan=texture2D(uFeldFoto,pf);',
+        // Eine Abtastung für beide Spuren. Das Längsmaß bleibt stetig und die Spurweite unverändert.
+        '    float phase=vUv.y*1.5+.34*sin(vUv.y*.79)+.10*sin(vUv.y*1.91);',
+        '    phase+=(vUv.x-.5)*.24*nest+.065*saumNoise;',
+        '    vec4 scan=texture2D(uFeldFoto,vec2(vUv.x,phase));',
         '    vec3 foto=scan.rgb*scan.rgb;float ton=dot(foto,vec3(.2126,.7152,.0722));',
         '    foto=mix(vec3(ton),foto,.74)*mix(vec3(1.04,1.,.94),vec3(.90,1.04,.87),deckung);',
-        '    oberflaeche=mix(oberflaeche,foto*(1.+.62*mikro.g*(1.-tritt)+.46*mikro.b*tritt),.76);',
-        '    fotoh=(scan.a-.5)*.021*pilot*(1.-.65*tritt)*(1.-wasserfilm);',
+        '    float losesKorn=smoothstep(-.16,.33,saumNoise+.32*(vWeg.z-.5));',
+        '    float fotoAnteil=mix(.84,.38,losesKorn*(1.-.32*tritt));',
+        '    oberflaeche=mix(oberflaeche,foto*(1.+.62*mikro.g*(1.-tritt)+.46*mikro.b*tritt),fotoAnteil);',
+        '    kornhoehe=mix(kornhoehe,scan.a,fotoAnteil);',
+        '    fotoh=(scan.a-.5)*.026*pilot*fotoAnteil*(1.-.46*tritt);',
         '  }',
         '#endif',
+        // Film bildet sich zuerst in den tiefen Poren der eingedrückten Spur. Höheres Korn ragt heraus.
+        '  float regen=uFahrwetter.y*(1.-uFahrwetter.x);',
+        '  float rueckhalt=clamp(vWeg.y+.42*saumNoise,0.,1.);',
+        '  float saettigung=regen*(.32+.68*rueckhalt);',
+        '  feuchteErde=saettigung*(.30+.70*tritt)*(1.-.77*deckung);',
+        '  float wasserstand=.25+.38*saettigung;',
+        '  wasserfilm=tritt*smoothstep(.19,.67,saettigung)*(1.-smoothstep(wasserstand-.05,wasserstand+.06,kornhoehe));',
         '  float broesel=smoothstep(.56,.94,u)*(.14+.76*grasinsel);',
         '  float bodenKorn=1.+.56*mikro.r+.23*(kiesTon-.5);',
         '  vec3 wurzel=mix(vec3(.157,.129,.082),vec3(.157,.169,.087),nest)*bodenKorn;',
@@ -4603,23 +4633,26 @@ function umStrassenMaterial(m){
         '    float luecke=(.016+.068*nest+.073*saumNoise+.055*(kiesTon-.5))*(1.-smoothstep(24.,42.,roadDepth))*pilot;',
         '    if(across<luecke)discard;',
         '  }',
-        '  diffuseColor.rgb=mix(diffuseColor.rgb,oberflaeche*(1.-.40*wasserfilm),pilot);',
+        '  diffuseColor.rgb=mix(diffuseColor.rgb,oberflaeche*(1.-.27*feuchteErde-.20*wasserfilm),pilot);',
         '}',
         '#endif'
       ].join('\n')).replace('#include <roughnessmap_fragment>',
-        '#include <roughnessmap_fragment>\nroughnessFactor=clamp(mix(roughnessFactor,mix(.59,.31,worn),wetRoad)+mikroKies*.12,.12,1.);\n#ifdef HAX_WEG\nroughnessFactor=mix(roughnessFactor,.21,wasserfilm);\n#endif')
+        '#include <roughnessmap_fragment>\nfloat trockenerBoden=roughnessFactor;\nroughnessFactor=clamp(mix(trockenerBoden,mix(.59,.31,worn),wetRoad)+mikroKies*.12,.12,1.);\n#ifdef HAX_WEG\nfloat feldRauheit=mix(trockenerBoden+mikroKies*.12,.64,feuchteErde);\nroughnessFactor=mix(roughnessFactor,clamp(mix(feldRauheit,.19,wasserfilm),.12,1.),pilot);\n#endif')
       .replace('#include <normal_fragment_maps>',[
         '#include <normal_fragment_maps>',
         'if(kiesNah>.001){',
         '  vec3 hang=viewMatrix[0].xyz*kiesHang.x+viewMatrix[2].xyz*kiesHang.y;',
         '  float form=kiesNah*(.22+.84*kornFrei)*(1.-.53*wetRoad)*(1.-.88*uFahrwetter.x);',
+        '#ifdef HAX_WEG',
+        '  form*=1.-.85*pilot*wasserfilm;',
+        '#endif',
         '  normal=normalize(normal+form*(hang-normal*dot(normal,hang)));',
         '}',
         '#ifdef HAX_FOTO',
         'vec3 hx=dFdx(-vViewPosition),hy=dFdy(-vViewPosition);vec2 dh=vec2(dFdx(fotoh),dFdy(fotoh));',
         'if(pilot>.001){vec3 rx=cross(hy,normal),ry=cross(normal,hx);float ar=dot(hx,rx);',
         ' vec3 grad=(dh.x*rx+dh.y*ry)*sign(ar)/max(abs(ar),.0000001);',
-        ' normal=normalize(normal-grad/max(1.,length(grad)/.48));}',
+        ' normal=normalize(normal-grad*(1.-.85*wasserfilm)/max(1.,length(grad)/.48));}',
         '#endif'
       ].join('\n'));
     if(!kies){
