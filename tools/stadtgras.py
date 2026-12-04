@@ -5,6 +5,7 @@ Die Zeilen sind Lauflängen mit exklusivem Endpixel (12 Bit) und Höhenklasse
 """
 import json
 import struct
+import math
 from pathlib import Path
 
 import numpy as np
@@ -25,11 +26,33 @@ def poly(draw, coordinates, value):
     draw.polygon([((x - X0) * SS, (z - Z0) * SS) for x, z in coordinates], fill=value)
 
 
+def kante(daten, punkte):
+    """Kreuzt eine harte Dreieckskante die Weltzelle auch nur knapp?"""
+    for (x0, z0), (x1, z1) in zip(punkte, punkte[1:] + punkte[:1]):
+        if z0 > z1:
+            x0, x1, z0, z1 = x1, x0, z1, z0
+        von, bis = max(0, math.floor(z0)), min(H-1, math.floor(z1))
+        if von > bis:
+            continue
+        schritt = (x1-x0)/(z1-z0) if z1 > z0 else 0.
+        for j in range(von, bis+1):
+            a = x0+schritt*(max(z0, j)-z0) if z1 > z0 else x0
+            b = x0+schritt*(min(z1, j+1)-z0) if z1 > z0 else x1
+            i = max(0, math.floor(min(a, b)))
+            ende = min(W-1, math.floor(max(a, b)))
+            if i <= ende:
+                daten[j, i:ende+1] = True
+
+
 def build(root, target):
     size = (W * SS, H * SS)
     land = Image.new("L", size, 1)
     cover = Image.new("1", size)
     grass, solid = ImageDraw.Draw(land), ImageDraw.Draw(cover)
+    rand = np.zeros((H, W), dtype=bool)
+    def sperren(coords):
+        poly(solid, coords, 1)
+        kante(rand, [(float(x-X0), float(z-Z0)) for x, z in coords])
     plots = []
 
     for tile in json.loads((root / "w/t/index.json").read_text()):
@@ -51,7 +74,7 @@ def build(root, target):
             mask = (np.abs(normals[:, 1]) > .5 * np.linalg.norm(normals, axis=1))
             mask &= tri[:, :, 1].max(axis=1) < 3
             for t in tri[mask]:
-                poly(solid, t[:, [0, 2]], 1)
+                sperren(t[:, [0, 2]])
     for _, coords, code in sorted(plots, key=lambda a: a[0]):
         poly(grass, coords, code)
 
@@ -59,10 +82,10 @@ def build(root, target):
     for border in nav["blockers"]:
         if len(border) >= 3:
             # Nav-Paare sind Ost/Nord, die GLBs verwenden Ost/Süd.
-            poly(solid, [(east, -north) for east, north in border], 1)
+            sperren([(east, -north) for east, north in border])
     hbf = json.loads((root / "w/hbf.json").read_text())
     for border in [hbf["fp"], *hbf["cut"], *json.loads((root / "w/bstr.json").read_text())["cut"]]:
-        poly(solid, border, 1)
+        sperren(border)
     # Der Hauptbahnhof und die Bahnhofstraße werden beim Spielen versetzt.
     # Auch nicht begehbare Flächen unter dem Dach und zwischen den Gleisen
     # gehören zum Bahnhof und überdecken dort den durchgehenden grünen Boden.
@@ -77,17 +100,18 @@ def build(root, target):
                 xz = tri[:, [0, 2]]
                 if model != "rosenstrasse_m":
                     xz = xz @ np.array([[hbf["c"], -hbf["s"]], [hbf["s"], hbf["c"]]]) + [hbf["x"], hbf["z"]]
-                poly(solid, xz, 1)
+                sperren(xz)
     for e in json.loads((root / "w/gk/reg.json").read_text()):
         if e["a"] != "m":
             continue
         b, m = e["b"], e["m"]
         corners = [(b[0], b[1]), (b[0], b[3]), (b[2], b[3]), (b[2], b[1])]
-        poly(solid, [(m[0]*x + m[2]*z + m[3], m[8]*x + m[10]*z + m[11]) for x, z in corners], 1)
+        sperren([(m[0]*x + m[2]*z + m[3], m[8]*x + m[10]*z + m[11]) for x, z in corners])
 
     data = np.asarray(land)[1::2, 1::2].copy()
     blocked = np.asarray(cover)
     data[blocked.reshape(H, SS, W, SS).any(axis=(1, 3))] = 0
+    data[rand] = 0
     for tile in (root / "w/occ").glob("*.png"):
         i, j = map(int, tile.stem.split("_"))
         occ = np.asarray(Image.open(tile).convert("L"))
