@@ -276,6 +276,8 @@ body:has(#ui[style*="flex"]) #st{display:block!important}
 #lt{left:42%!important;background:linear-gradient(90deg,rgba(14,8,6,0) 0,rgba(14,8,6,.72) 26%,rgba(14,8,6,.9) 100%)!important;border-left:0!important}
 #logo{width:min(100%,430px)!important;height:auto!important;filter:drop-shadow(0 3px 14px rgba(0,0,0,.6))!important}
 #cap{display:none}
+#startorte:not([hidden]){display:flex;align-items:center;gap:.7em;margin:4px 0 8px;color:#f3e6cb;font:500 16px/1.2 var(--schrift)}
+#startort{min-width:0;max-width:100%;min-height:44px;background:var(--flaeche-fest);color:var(--text);border:1px solid var(--linie);padding:4px 8px;font:inherit}
 </style></head><body>
 <canvas id="cv"></canvas><div id="glanz"></div><div id="vig"></div><div id="korn"></div>
 <a class="g" id="back" href="./">Menü</a>
@@ -289,7 +291,7 @@ body:has(#ui[style*="flex"]) #st{display:block!important}
 <div id="tonp"><b>Ton</b><label>Musik<input type="range" id="mxm" min="0" max="100"></label><label>Stimmen<input type="range" id="mxs" min="0" max="100"></label><label>Stadt<input type="range" id="mxc" min="0" max="100"></label><div><button class="g" id="mxa">Ton aus</button><button class="g" id="mxz">Fertig</button></div></div><div id="wahl"></div><button class="g" id="stx">Weiter</button><div id="bl"></div><div id="kino1"></div><div id="kino2"></div><button class="g" id="opx">Überspringen</button><div id="sub"></div><div id="titel"><span>Paderborn, 17. März 1933</span></div><div id="sz"></div>
 <div id="map"><canvas id="mapc"></canvas><button class="g" id="mapx">Zurück</button><button class="g" id="mapz" style="display:none">Zeitspuren · aus</button><div id="card"></div><div id="mapi">Ziehen · Zoomen · Ort antippen zum Hinspringen</div></div>
 <div id="film"><video id="fv" playsinline preload="none"></video><div id="fsub"></div><button class="g" id="fskip">Überspringen</button><div id="fwahl"><button class="g" id="fw1">Weiter · Bahnhofsvorplatz</button><button class="g" id="fw2">Am Westerntor beginnen</button><div class="n">Filmszene: Figuren und Dialog sind erfunden. Auch die Begegnung auf dem Vorplatz und die Fahrt sind Spielszene; belegte Angaben sind als solche gekennzeichnet.</div></div></div>
-<div id="dreh"><img src="icon-192.png" alt=""><i></i>Bitte das Gerät quer halten</div><div id="lp"><div id="sl"></div><div id="tt">Tippen für Ton</div><div id="lt"><img id="logo" src="s/logo.svg" alt="Der Besucher"><div id="cap">&nbsp;</div><div id="bar"><i></i></div><div id="lr"><div class="k" id="pt">Lade Stadt …</div><button id="goa">Arbeitstag</button><button id="go">Betreten</button></div>
+<div id="dreh"><img src="icon-192.png" alt=""><i></i>Bitte das Gerät quer halten</div><div id="lp"><div id="sl"></div><div id="tt">Tippen für Ton</div><div id="lt"><img id="logo" src="s/logo.svg" alt="Der Besucher"><div id="cap">&nbsp;</div><div id="bar"><i></i></div><label id="startorte" hidden>Orte <select id="startort"><option value="">Regulärer Spielstart</option></select></label><div id="lr"><div class="k" id="pt">Lade Stadt …</div><button id="goa">Arbeitstag</button><button id="go">Betreten</button></div>
 <div id="hint">Links ziehen: gehen · rechts ziehen: umsehen · am Rechner W A S D und Maus ziehen, Umschalt für schnelles Gehen</div></div></div>
 <script src="three.min.js"></script><script src="GLTFLoader.js"></script><script src="SkeletonUtils.js"></script><script src="figuren.js?v=10"></script>
 <script>
@@ -743,7 +745,7 @@ function pump(){if(busy>=2)return;if(!BHF.ok&&!BHF.fail||!BST.ok&&!BST.fail)retu
       for(var an in o.geometry.attributes)o.geometry.attributes[an].onUploadCallback=function(){if(!window.__keep)this.array=null};if(o.geometry.index)o.geometry.index.onUploadCallback=function(){if(!window.__keep)this.array=null};bsph(o.geometry)});
     scene.add(g.scene);if(tdist(best)<260)shC.x=1e9;status();pump()},undefined,function(e){window.__err=(window.__err||[]);window.__err.push(best.f+': '+(e&&e.message||e));busy--;best.s=0;best.err=(best.err||0)+1;if(best.err>3)best.s=9;setTimeout(pump,1500)});pump()}
 function status(){var need=0,got=0,i;for(i=0;i<TL.length;i++){var t=TL[i],d=tdist(t);if(d<160){need+=t.b;if(t.s===2)got+=t.b}}var ok=need>0&&got>=need;
-  if(!started){$('bar').firstChild.style.width=(need?Math.min(100,got/need*100):0)+'%';if(ok&&!status._m){status._m=1;window.__weit('Stadt bereit')}$('pt').textContent=ok?'Bereit':'Lade Stadt … '+Math.round(got/1048576)+' von '+Math.round(need/1048576)+' MB';if(ok){ready=true;$('go').style.display='block';try{if(OP.done){var _g=$('goa');_g.textContent=AT.on?'Arbeitstag fortsetzen':AT.tag>ATD.length?'Arbeitstage von vorn':'Arbeitstag '+AT.tag+' · '+atT().d.replace(/^[^,]*, /,'');_g.style.display='block'}}catch(e){}}}
+  if(!started){$('bar').firstChild.style.width=(need?Math.min(100,got/need*100):0)+'%';if(ok&&!status._m){status._m=1;window.__weit('Stadt bereit')}$('pt').textContent=ok?'Bereit':'Lade Stadt … '+Math.round(got/1048576)+' von '+Math.round(need/1048576)+' MB';if(ok){ready=true;$('go').style.display='block';$('startorte').hidden=!(typeof UM!=='undefined'&&UM&&UM.an);try{if(OP.done){var _g=$('goa');_g.textContent=AT.on?'Arbeitstag fortsetzen':AT.tag>ATD.length?'Arbeitstage von vorn':'Arbeitstag '+AT.tag+' · '+atT().d.replace(/^[^,]*, /,'');_g.style.display='block'}}catch(e){}}}
   var tl=ST&&ST.per?ST.per.toUpperCase():'Paderborn 1933';$('lbl').textContent=ok?tl:tl+' · LÄDT …'}
 function sweep(){for(var i=0;i<TL.length;i++){var t=TL[i],d=tdist(t);if(t.s===2){if(d>R_DROP&&!t.all){scene.remove(t.o);t.o.traverse(function(o){if(o.geometry)o.geometry.dispose()});t.o=null;t.s=0}else t.o.visible=d<Math.min(650,(scene.fog&&scene.fog.density?2.05/scene.fog.density:650)+20)}}pump();status()}
 fetch('w/t/index.json').then(function(r){return r.json()}).then(function(M){domLaden();M.forEach(function(m){if(/^T01/.test(m.n)){T01F=m.f;return}TL.push({f:m.f,x:m.x,z:m.z,r:m.r,b:m.b,s:0,o:null,all:m.r>700||/^Boden|^T01/.test(m.n)})});sweep();setInterval(sweep,700)}).catch(function(){$('pt').textContent='Laden fehlgeschlagen. Bitte Seite neu laden.'});
@@ -764,6 +766,10 @@ var AUSFLUEGE={
   haxterberg:'Haxterberg · Aussicht',haxtergrund:'Haxtergrund · Gasthof Weyher',
   moenkeloh:'Flugplatz Mönkeloh · Werftzufahrt',pader:'Paderaue · Uferweg'
 };
+var startort=$('startort');
+Object.keys(AUSFLUEGE).forEach(function(key){startort.add(new Option(AUSFLUEGE[key],key))});
+var startZiel=new URLSearchParams(location.search).get('ausflug');
+if(Object.prototype.hasOwnProperty.call(AUSFLUEGE,startZiel))startort.value=startZiel;
 var offenerAusflug=null;
 function ausflugAbbrechen(){
   offenerAusflug=null;$('ort').removeEventListener('change',ausflugAbbrechen)
@@ -789,7 +795,7 @@ function ausflugPruefen(){
   },0)
 }
 function ausflugStart(){
-  var key=new URLSearchParams(location.search).get('ausflug');
+  var key=startort.value;
   if(!Object.prototype.hasOwnProperty.call(AUSFLUEGE,key)||!UM.an)return false;
   spielStart();offenerAusflug={key:key,ziel:AUSFLUEGE[key]};$('ort').addEventListener('change',ausflugAbbrechen);
   if(nav&&UM.H&&UM.str.length)umOrte();
