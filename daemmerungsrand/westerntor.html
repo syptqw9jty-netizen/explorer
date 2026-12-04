@@ -572,7 +572,7 @@ function gbIn(x,z){return GB.ok&&x>520&&x<562&&z>-180&&z<-140&&imP(SGP,x,z)}
 function hAt(x,z){if(SWIM.in&&Math.abs(x-me.x)<2.5&&Math.abs(z-me.z)<2.5)return SWIM.y+0.15;if(flpIn(x,z))return flpH(x,z);if(PAD.L){var _pd=padH(x,z);if(_pd!==null)return _pd}if(landIn(x,z)){var _lh=landH(x,z);if(_lh!==null)return _lh}if(typeof UM!=='undefined'&&umIn(x,z))return umH(x,z);if(sybIn(x,z)){var _sh=sybH(x,z);if(_sh!==null)return _sh}if(DA.auf&&daNah(x,z)){var dh=daH(x,z);if(dh>2.5)return dh}if(vbIn(x,z)){var _v=vbL(x,z),vh=vbH(_v[0],_v[1],VB.v);return VB.y+(vh===null?Math.round(VB.v/3.8)*3.8:vh)}if(gbIn(x,z)){var gq=gbUT(x,z),gh=gbStand(gq[0],gq[1],GB.v,0);if(gh!==null)return GB.y+gh}if(KIN&&KIN.oc&&x>KIN.bb[0]&&x<KIN.bb[1]&&z>KIN.bb[2]&&z<KIN.bb[3]){var kd=x-KIN.x,ke=z-KIN.z,ka=kd*KIN.c-ke*KIN.s,kb=kd*KIN.s+ke*KIN.c;if(kb<-12.094&&kb>-45&&ka>-12&&ka<12)return KIN.g/200+KINDY+kinH(kb)}var gx=(x+1250)*2,gz=(z+1350)*2;if(gx<0||gz<0||gx>=5500||gz>=4500)return 0;var i=Math.floor(gx/500),j=Math.floor(gz/500),t=hoeT(i,j);if(!t.d)return 0;return Math.min(0.7,t.d[(Math.floor(gz)-j*500)*500+Math.floor(gx)-i*500]/200)}
 /* begehbar ist alles, was im Modell nicht höher als etwa 0,7 m ist: Straßen, Plätze, Höfe, Rasen */
 function canWalk(x,z){if(DA.auf&&daNah(x,z))return daFrei(x,z);var m=0.3;return !(occAt(x,z)||occAt(x+m,z)||occAt(x-m,z)||occAt(x,z+m)||occAt(x,z-m))}
-function place(p){setTimeout(function(){if(started)startFz(p)},400);me.x=p.ost;me.z=-p.nord;me.yaw=Math.atan2(-(p.zo-p.ost),(p.zn-p.nord));me.pitch=-0.2;hyaw=me.yaw+Math.PI;vel.x=vel.z=0;if(hero)hero.yaw=hyaw;if(!canWalk(me.x,me.z)){for(var a=0;a<60;a++){var r=1+a*0.5,t=a*2.4;if(canWalk(me.x+Math.cos(t)*r,me.z+Math.sin(t)*r)){me.x+=Math.cos(t)*r;me.z+=Math.sin(t)*r;break}}}shC.x=1e9;
+function place(p){setTimeout(function(){if(started)startFz(p)},400);me.x=p.ost;me.z=-p.nord;me.yaw=Math.atan2(-(p.zo-p.ost),(p.zn-p.nord));me.pitch=p.aussicht?-.075:-0.2;hyaw=me.yaw+Math.PI;vel.x=vel.z=0;if(hero)hero.yaw=hyaw;if(!canWalk(me.x,me.z)){for(var a=0;a<60;a++){var r=1+a*0.5,t=a*2.4;if(canWalk(me.x+Math.cos(t)*r,me.z+Math.sin(t)*r)){me.x+=Math.cos(t)*r;me.z+=Math.sin(t)*r;break}}}if(HAXB)HAXB.halt=p.aussicht?{x:me.x,z:me.z,yaw:me.yaw,pitch:me.pitch,view:view}:null;shC.x=1e9;
   if(started&&p.land&&typeof ST!=='undefined'&&ST)ST.platz=1;
   if(started&&typeof UM!=='undefined'&&UM.an&&UM.H&&umIn(me.x,me.z)){UM.t=-1000;umTick()}}
 fetch('w/stadt_nav.json').then(function(r){return r.json()}).then(function(n){delete n.blockers;
@@ -781,7 +781,11 @@ function ausflugPruefen(){
   // Erst nach dem Aufbau des Ortsmenüs versetzen, damit die Zellenverwaltung nicht erneut eintritt.
   setTimeout(function(){
     if(offenerAusflug!==w)return;
-    ausflugAbbrechen();$('ort').value=index;place(nav.orte[index]);sub(w.ziel,'',3)
+    ausflugAbbrechen();
+    if(new URLSearchParams(location.search).get('licht')==='abendlicht'){
+      var stimmung=$('mwet');if(stimmung){stimmung.value='gold';stimmung.dispatchEvent(new Event('change'))}
+    }
+    $('ort').value=index;place(nav.orte[index]);sub(w.ziel,'',3)
   },0)
 }
 function ausflugStart(){
@@ -1560,7 +1564,10 @@ var LND={an:1,on:0,o:null,b:null,w:null,t:0,hm:null,
    das Land steigt nach Süden wirklich an (Paderborn 120 m, Mönkeloh 164 m ü. NHN). Ohne diesen Übergang
    stünde am Rand eine Stufe von mehreren Metern. Die Rampe ist 170 m breit und Zutat des Spiels. */
 function landRampe(x,z){var s=LND.stadt,dx=Math.max(s[0]-x,0,x-s[1]),dz=Math.max(s[2]-z,0,z-s[3]),
-  d=Math.hypot(dx,dz),w=LND.ramp;if(d>=w)return 1;var t=d/w;return t*t*(3-2*t)}
+  d=Math.hypot(dx,dz),w=LND.ramp;if(d>=w)return 1;
+  // Ein ganzes 25-m-Rasterdreieck kann in die ebene Stadt ragen (Diagonale 35,36 m).
+  // Beide LODs treffen hier auf Stadtbodenniveau. Die Rampe erreicht weiter in 170 m volle Höhe.
+  if(suedAktiv())d=Math.max(0,(d-36)*w/(w-36));var t=d/w;return t*t*(3-2*t)}
 function landGitter(o){var g=o.geometry,p=g.attributes.position,i,n=p.count,
   x0=1e9,x1=-1e9,z0=1e9,z1=-1e9,k=p.normalized?1/32767:1;
   for(i=0;i<n;i++){var x=p.getX(i)*k,z=p.getZ(i)*k;
@@ -2034,34 +2041,68 @@ function flpFrei(x,z){var q=flpLok(x,z),i;
 function flpH(x,z){var q=flpLok(x,z),b=FLP.hb,h=0;
   if(q[0]>b[0]&&q[0]<b[1]&&q[1]>b[2]&&q[1]<b[3])h=b[4];
   return FLP.y+h}
+/* Platz und Fluggeräte werden je Besuch aus eigenen GLBs geladen. Der Korb teilt
+   seine Textur mit allen Ballons, die Schmutzmaske gehört dem gesamten Spiel. */
+function flpModellFrei(o){
+  if(!o||o===BAL.o&&BAL.in)return;
+  if(o.parent)o.parent.remove(o);
+  var G=new Set(),M=new Set(),T=new Set();
+  o.traverse(function(q){
+    if(q.geometry)G.add(q.geometry);
+    if(q.material)(Array.isArray(q.material)?q.material:[q.material]).forEach(function(m){M.add(m)})
+  });
+  G.forEach(function(g){g.dispose()});
+  M.forEach(function(m){
+    TXK.forEach(function(k){var t=m[k];if(t&&t._src&&t._src.indexOf('v/f/')===0)T.add(t)});
+    m.dispose()
+  });
+  T.forEach(function(t){
+    var im=t.image;
+    if(im&&im!==TX1){
+      if(t._f&&t.onUpdate&&TXR.has(im)){TXR.set(im,Math.max(0,TXR.get(im)-1));t.onUpdate=null}
+      if(!(TXR.get(im)>0))texZu(im);
+      t.image=TX1
+    }
+    t.dispose()
+  });
+  if(o===BAL.o)BAL.o=null
+}
 function flpFg(an){var i;
-  if(!an){for(i in FLP.G){if(FLP.G[i]&&FLP.G[i].parent)FLP.G[i].parent.remove(FLP.G[i])}FLP.G={};return}
+  if(!an){for(i in FLP.G)flpModellFrei(FLP.G[i]);FLP.G={};return}
   if(!FLP.o)return;
-  FLP.F.forEach(function(f){var id=f[0];if(FLP.G[id])return;FLP.G[id]=null;
-    LD.load('v/f/fg'+id+'.glb?v=1',function(g){if(!FLP.o||!FLP.fg)return;var o=g.scene;
+  var platz=FLP.o,gruppe=FLP.G;
+  FLP.F.forEach(function(f){var id=f[0];if(Object.prototype.hasOwnProperty.call(gruppe,id))return;
+    if(id===BAL.id&&BAL.o){gruppe[id]=BAL.o;return}gruppe[id]=null;
+    LD.load('v/f/fg'+id+'.glb?v=1',function(g){var o=g.scene;
+      if(FLP.o!==platz||FLP.G!==gruppe||!FLP.fg){flpModellFrei(o);return}
       o.traverse(function(q){if(!q.isMesh)return;q.castShadow=true;q.receiveShadow=true;
         var M=Array.isArray(q.material)?q.material:[q.material];
         M.forEach(function(m){if(m){m.envMapIntensity=0.45;if(m.map)m.map.anisotropy=ANI}})});
       o.position.set(f[1],0,f[2]);o.rotation.y=f[3]*Math.PI/180;
-      FLP.o.add(o);FLP.G[id]=o;if(id===BAL.id){try{balKorb(o)}catch(e){}}},undefined,function(){delete FLP.G[id]})})}
-function flpBau(){if(FLP.on)return;FLP.on=1;
-  LD.load('v/f/platz.glb?v=1',function(g){var o=g.scene;var _lh=null;try{_lh=suedAktiv()?umBoden0(FLP.x,FLP.z):landH(FLP.x,FLP.z)}catch(e){}FLP.y=_lh===null?0:_lh;
+      platz.add(o);gruppe[id]=o;if(id===BAL.id){try{balKorb(o)}catch(e){}}},undefined,function(){delete gruppe[id]})})}
+function flpBau(){if(FLP.on)return;FLP.on=1;var anfrage={};FLP.lad=anfrage;
+  LD.load('v/f/platz.glb?v=1',function(g){var o=g.scene;
+    if(FLP.lad!==anfrage){flpModellFrei(o);return}
+    FLP.lad=null;
+    if(!FLP.an||Math.hypot(me.x-FLP.x,me.z-FLP.z)>(MOB?420:620)){FLP.on=0;flpModellFrei(o);return}
+    var _lh=null;try{_lh=suedAktiv()?umBoden0(FLP.x,FLP.z):landH(FLP.x,FLP.z)}catch(e){}FLP.y=_lh===null?0:_lh;
     o.traverse(function(q){if(!q.isMesh)return;var gl=q.material&&q.material.transparent;
       q.castShadow=!gl;q.receiveShadow=true;
       var M=Array.isArray(q.material)?q.material:[q.material];
       M.forEach(function(m){if(m){m.envMapIntensity=0.45;if(m.map)m.map.anisotropy=ANI}})});
     o.position.set(FLP.x,FLP.y,FLP.z);o.rotation.y=FLP.ya;
     try{schmutz(o)}catch(e){}
-    scene.add(o);FLP.o=o;shC.x=1e9;if(FLP.fg)flpFg(1)},undefined,function(){FLP.on=0;FLP.err=1})}
-function flpWeg(){if(!FLP.o)return;flpFg(0);scene.remove(FLP.o);FLP.o=null;FLP.on=0}
+    scene.add(o);FLP.o=o;shC.x=1e9;if(FLP.fg)flpFg(1)},undefined,function(){if(FLP.lad===anfrage){FLP.lad=null;FLP.on=0;FLP.err=1}})}
+function flpWeg(){FLP.lad=null;flpFg(0);flpModellFrei(FLP.o);FLP.o=null;FLP.on=0}
 function flpTick(){var n=performance.now();if(n-FLP.t<420)return;FLP.t=n;
-  if(!FLP.an){if(FLP.o)flpWeg();return}
+  if(BAL.o&&!BAL.in&&FLP.G[BAL.id]!==BAL.o&&(!FLP.fg||Math.hypot(me.x-BAL.x,me.z-BAL.z)>(MOB?420:620)))flpModellFrei(BAL.o);
+  if(!FLP.an){if(FLP.on)flpWeg();return}
   var d=Math.hypot(me.x-FLP.x,me.z-FLP.z);
   if(!FLP.oc&&d<420)flpOcc();
   if(!FLP.on&&d<(MOB?220:320))flpBau();
+  if(FLP.on&&d>(MOB?420:620)){flpWeg();return}
   if(!FLP.o)return;
   FLP.o.visible=d<(MOB?300:460);
-  if(d>(MOB?420:620)){flpWeg();return}
   if(FLP.fg&&!Object.keys(FLP.G).length)flpFg(1);
   if(!FLP.fg&&!FLP.hin&&d<45){FLP.hin=1;
     sub('Der Platz liegt leer.','Zahnrad → Zum Prüfen → „Fluggeräte in Mönkeloh" stellt sechs Fluggeräte auf. Am Schaustellerballon lässt sich dann einsteigen.',10)}}
@@ -3276,10 +3317,54 @@ function wetBau(){var N=MOB?650:1500,i,p=new Float32Array(N*3),c=document.create
   WET.sn=new THREE.Points(ge,new THREE.PointsMaterial({size:0.13,map:radTex([[0,255,255,255,1],[0.5,255,255,255,0.75],[1,255,255,255,0]]),transparent:true,opacity:0.9,depthWrite:false,color:0xf4f6fa}));WET.sn.frustumCulled=false;WET.sn.visible=false;scene.add(WET.sn);
   var M=MOB?800:1800,q=new Float32Array(M*6);for(i=0;i<M*6;i+=6){q[i]=(Math.random()-0.5)*40;q[i+1]=Math.random()*18;q[i+2]=(Math.random()-0.5)*40;q[i+3]=q[i]+0.04;q[i+4]=q[i+1]+0.85;q[i+5]=q[i+2]}var gl=new THREE.BufferGeometry();gl.setAttribute('position',new THREE.BufferAttribute(q,3));
   WET.rg=new THREE.LineSegments(gl,new THREE.LineBasicMaterial({color:0xc4ccd6,transparent:true,opacity:0.4,depthWrite:false}));WET.rg.frustumCulled=false;WET.rg.visible=false;scene.add(WET.rg)}
+/* Haxterberg. Der Standpunkt liegt im Hoehenraster etwa 124 m ueber der Stadtebene.
+   Das Fernbild vereinigt die gemessenen Huegel und projizierte Haeuser des Stadtmodells
+   in einem Dreieckspaar. Stadtturm, Vordergrund und Blickrichtung teilen die Weltkoordinaten. */
+var HAXB={o:null,geladen:false,n:0,dir:new V3(),dunst:{value:null}};
+function haxBild(){
+  HAXB.geladen=true;
+  new THREE.TextureLoader().load('w/natur/aussicht/haxterberg'+(MOB?'-m':'')+'.webp',function(tex){
+    tex.encoding=THREE.sRGBEncoding;
+    var D=Math.hypot(1299,3449),rx=3449/D,rz=-1299/D;
+    var ge=new THREE.PlaneGeometry(7168,448),m=new THREE.MeshBasicMaterial({
+      map:tex,transparent:true,opacity:0,depthWrite:false,fog:false
+    });
+    HAXB.dunst.value=scene.fog.color;
+    m.customProgramCacheKey=function(){return 'haxterberg1'};
+    m.onBeforeCompile=function(sh){
+      sh.uniforms.uFernsichtFarbe=HAXB.dunst;
+      sh.fragmentShader='uniform vec3 uFernsichtFarbe;\n'+sh.fragmentShader.replace('#include <map_fragment>',
+        '#include <map_fragment>\ndiffuseColor.rgb=mix(uFernsichtFarbe,diffuseColor.rgb,.78);');
+      // Keep the true angular size even beyond the scene camera's 1400 m far plane.
+      // All opaque terrain and buildings occlude the panorama at their normal depth.
+      sh.vertexShader=sh.vertexShader.replace('#include <project_vertex>',
+        '#include <project_vertex>\ngl_Position.z=gl_Position.w*.999998;')
+    };
+    var o=new THREE.Mesh(ge,m);o.name='haxterberg:stadtblick';
+    o.rotation.y=Math.atan2(-rz,rx);o.position.set(655,-32,-381);
+    o.frustumCulled=false;o.visible=false;o.renderOrder=-5;scene.add(o);HAXB.o=o
+  },undefined,function(){/* Der reale Hang bleibt auch ohne Fernbild begehbar. */})
+}
+function haxLuft(dt,Z,art){
+  if(HAXB.halt)haxSchauen();
+  var dx=me.x-1954,dz=me.z-3068,d2=dx*dx+dz*dz,o=HAXB.o;
+  if(d2>=450*450||!UM||!UM.an){if(o)o.visible=false;HAXB.n=0;return}
+  var ort=1-padSS(140,450,Math.sqrt(d2));
+  var klar=art?0:WET.man==='dunst'?0.23:(1-.94*ABD.v);
+  if(!HAXB.geladen&&klar>.08)haxBild();
+  HAXB.n+=(klar-HAXB.n)*(1-Math.exp(-dt*1.05));
+  var sicht=ort*HAXB.n;
+  Z[3]+=(.00155-Z[3])*sicht;
+  if(!o)return;
+  camera.getWorldDirection(HAXB.dir);
+  var zumDom=HAXB.dir.x*(655-me.x)+HAXB.dir.z*(-381-me.z);
+  o.visible=sicht>.012&&zumDom>-.52*Math.hypot(655-me.x,-381-me.z);
+  o.material.opacity=sicht*(.72+.12*ABD.g)
+}
 function wetStep(dt){var WA=['schnee','schnee','regen','grau'],M=WET.man||'',art=M?(M==='schnee'||M==='schneeabend'?'schnee':M==='regen'?'regen':''):AT.on?(WA[AT.tag-1]||''):ABD.fe?(WA[AT.tag-2]||''):'',Z=art==='schnee'?[0.60,0.62,0.66,0.0072,0.64]:art==='regen'?[0.33,0.35,0.37,0.0078,0.6]:art==='grau'?[0.40,0.41,0.43,0.0062,0.62]:[0.47,0.45,0.42,0.0052,0.68],f=scene.fog,k=Math.min(1,dt*0.5);abdStep(dt,Z);
   var cover=art==='regen'?0.94:art==='schnee'?0.84:art==='grau'?0.70:0;
   SU.uCover.value+=(cover-SU.uCover.value)*k;
-  f.color.r+=(Z[0]-f.color.r)*k;f.color.g+=(Z[1]-f.color.g)*k;f.color.b+=(Z[2]-f.color.b)*k;f.density+=(Z[3]-f.density)*k;WET.e=Z[4];if(!(KIN.film&&KIN.saal))renderer.toneMappingExposure+=(Z[4]-renderer.toneMappingExposure)*k;
+  haxLuft(dt,Z,art);f.color.r+=(Z[0]-f.color.r)*k;f.color.g+=(Z[1]-f.color.g)*k;f.color.b+=(Z[2]-f.color.b)*k;f.density+=(Z[3]-f.density)*k;WET.e=Z[4];if(!(KIN.film&&KIN.saal))renderer.toneMappingExposure+=(Z[4]-renderer.toneMappingExposure)*k;
   var zs=art==='schnee'?1:0,zn=art==='regen'?1:0;if(!WET.i0){WET.i0=1;WXU[0]=zs*0.8;WXU[1]=zn*0.8}WXU[0]+=(zs-WXU[0])*Math.min(1,dt/(zs?50:25));WXU[1]+=(zn-WXU[1])*Math.min(1,dt/(zn?10:90));/* Sicherung fürs Handy: bricht die Bildrate mit Schneedecke oder Nässe zweimal hintereinander ein, werden die Flächeneffekte abgeschaltet (Flocken und Regen bleiben) */var pn=performance.now();WET.pf=(WET.pf||0)+1;if(!WET.pt)WET.pt=pn;if(pn-WET.pt>5000){var fps=WET.pf*1000/(pn-WET.pt);WET.pt=pn;WET.pf=0;if(MOB&&!window.__nr&&!document.hidden&&(WXU[0]>0.1||WXU[1]>0.1)&&fps<21){WET.lang=(WET.lang||0)+1;if(WET.lang>=2)WET.spar=1}else WET.lang=0}if(WET.spar){WXU[0]=0;WXU[1]=0}WXU[3]=zn&&WXU[1]>0.05?(performance.now()/1000)%600:0;if(WXU[0]<0.002)WXU[0]=0;if(WXU[1]<0.002)WXU[1]=0;
   if(!art&&!WET.sn)return;if(!WET.sn)wetBau();var drin=VB.in||SYN.in||KIN.in||gbIn(me.x,me.z),cx=camera.position.x,cy=camera.position.y,cz=camera.position.z,i,a,n,t=performance.now()/1000;WET.art=art;
   WET.sn.visible=art==='schnee'&&!drin;WET.rg.visible=art==='regen'&&!drin;
@@ -3498,7 +3583,13 @@ function atKarte(a,b){var k=$('atk');if(!k){k=document.createElement('div');k.id
 function atKonfStart(){AT.kf=1;ksEl();AT.cine={t:0,x:me.x,z:me.z};document.body.classList.add('kino');KS.el.className='an';$('ksx').style.display='none';camera.fov=42;camera.updateProjectionMatrix();var T=atT();ksText(T.d+' · Schriftleitung');setTimeout(function(){ksText('')},2300)}
 var RUHE={t:0};['touchstart','touchmove','mousedown','mousemove','keydown','wheel'].forEach(function(n){window.addEventListener(n,function(){RUHE.t=performance.now();if(RUHE.kino){RUHE.kino=0;document.body.classList.remove('kinoruhe')}if(RUHE.an){RUHE.an=0;document.body.classList.remove('ruhe')}},{passive:true,capture:true})});
 /* Ruhekamera: steht die Spielfigur länger still, löst sich die Kamera und umkreist sie langsam; jede Eingabe gibt sie zurück */
-function ruheOk(){return started&&hero&&hero.o&&hero.o.visible&&!ride&&!kam&&!AT.box&&!AT.cine&&!CH.open&&!KS.on&&!AN.on&&!OP.on&&!VB.in&&!SYN.in&&!KIN.in&&!DA.kl&&!(hero.seq)}
+function haxSchauen(){
+  var start=HAXB&&HAXB.halt;if(!start)return false;
+  if(Math.abs(me.x-start.x)>.015||Math.abs(me.z-start.z)>.015||Math.abs(wk(me.yaw-start.yaw))>.001||
+     Math.abs(me.pitch-start.pitch)>.001||view!==start.view||ride||kam){HAXB.halt=null;return false}
+  return true
+}
+function ruheOk(){return !haxSchauen()&&started&&hero&&hero.o&&hero.o.visible&&!ride&&!kam&&!AT.box&&!AT.cine&&!CH.open&&!KS.on&&!AN.on&&!OP.on&&!VB.in&&!SYN.in&&!KIN.in&&!DA.kl&&!(hero.seq)}
 function ruheKam(dt){if(!ruheOk()){RUHE.kino=0;document.body.classList.remove('kinoruhe');return}var h=hero.o.position,a=RUHE.w+=dt*0.075,r,px,pz,ok=0;for(r=5.4+Math.sin(a*0.7)*0.9;r>=1.5;r-=0.6){px=h.x+Math.sin(a)*r;pz=h.z+Math.cos(a)*r;if(canWalk(px,pz)){ok=1;break}}if(!ok)return;RUHE.r+=(r-RUHE.r)*Math.min(1,dt*1.5);px=h.x+Math.sin(a)*RUHE.r;pz=h.z+Math.cos(a)*RUHE.r;var k=RUHE.ein=Math.min(1,(RUHE.ein||0)+dt*0.5),ty=h.y+1.5+Math.sin(a*0.5)*0.3;camera.position.set(camera.position.x+(px-camera.position.x)*k,camera.position.y+(ty-camera.position.y)*k,camera.position.z+(pz-camera.position.z)*k);camera.lookAt(h.x,h.y+1.3,h.z)}
 /* ---------- Requisiten (Lieferung „Paderborn 1933 · 100 Requisiten“): zehn kleine Szenen an passenden Orten statt Auslagen.
    Jede Szene steht dort, wo die Dinge hingehören (an der Hauswand, auf dem Markt, am Wasser, im Verlagshaus); manche Stücke kommen
@@ -3775,7 +3866,7 @@ function suedBahnHoehe(x,z,schritt){
   if(fx+fz<=1)h=suedRaster(i,j,schritt)*(1-fx-fz)+b*fx+c*fz;
   else h=suedRaster(i+1,j+1,schritt)*(fx+fz-1)+b*(1-fz)+c*(1-fx);
   var s=LND.stadt,d=Math.hypot(Math.max(s[0]-x,0,x-s[1]),Math.max(s[2]-z,0,z-s[3]));
-  return .006+(h+.055-.006)*Math.min(1,d/9)
+  return h+.006+.049*Math.min(1,d/9)
 }
 function suedBandGeometrie(L,schritt){
   if(!L||!L.length)return null;
@@ -3940,7 +4031,7 @@ function umProz(x,z){/* Hochflaeche im Osten, Senne im Nordwesten, dazu zwei Wel
 function umRoh(x,z){var g=umGel(x,z);if(g!==null)return g;
   var cx=Math.max(UM.X0+1,Math.min(UM.X1-21,x)),cz=Math.max(UM.Z0+1,Math.min(UM.Z1-21,z)),e=umGel(cx,cz),d=Math.hypot(x-cx,z-cz),p=umProz(x,z);
   if(e===null)return p;var w=Math.min(1,d/900);w=w*w*(3-2*w);return e*(1-w)+p*w}
-function umBoden0(x,z){var r=landRampe(x,z);return Math.max(0.3,(UM.G?UM.G.dy:2.44)*r+umRoh(x,z)*r)+ringHuegel(x,z)}
+function umBoden0(x,z){var r=landRampe(x,z);return Math.max(suedAktiv() ? .3*r : .3,(UM.G?UM.G.dy:2.44)*r+umRoh(x,z)*r)+ringHuegel(x,z)}
 /* Gelaende mit eingeschnittenem Paderbett: unter dem Flussband liegt das Raster immer etwas tiefer als das Band */
 function umBoden(x,z){var h=umBoden0(x,z);if(suedAktiv()&&FLP.an)h=suedPlatzHoehe(x,z,h);if(PAD.L){var n=padNah(x,z,45);if(n&&n.reg){/* innen tief unter den Wasserspiegel: das Raster (20–25 m) darf ueber den Fluss hinweg nie hoeher interpolieren als das Wasser */if(n.d<34)h=Math.min(h,n.yw-0.8);else{var p=padProf(n.d,n.yw,n.W,h,45);h=Math.min(h,p-0.8*(1-padSS(34,45,n.d))-0.03)}}}return h}
 function umIn(x,z){if(!UM.H)return false;var s=LND.stadt;if(x>s[0]&&x<s[1]&&z>s[2]&&z<s[3])return false;return Math.hypot(x-300,z+200)<9500}
@@ -3997,7 +4088,7 @@ function umOrte(){if(!nav||!UM.str.length||umOrte.ok)return;umOrte.ok=1;var s=LN
     ['Flugplatz Mönkeloh · Werftzufahrt','zufahrt',true]
   ].forEach(function(o){
     var a=SUED.d.sections[o[1]],i=o[2]?a.length-1:0,j=o[2]?i-1:1;
-    var p=a[i],q=a[j];umOrt({name:o[0],ost:p[0],nord:-p[1],zo:q[0],zn:-q[1],land:1})
+    var p=a[i],aussicht=o[1]==='haxterberg',q=aussicht?[260,-240]:a[j];umOrt({name:o[0],ost:p[0],nord:-p[1]+(aussicht?8:0),zo:q[0],zn:-q[1],land:1,aussicht:aussicht})
   });
   /* Rand der Welt in allen Himmelsrichtungen (auf der Ringstrasse, Blick die Strasse entlang) */
   [['Nord',-90],['Nordost',-45],['Ost',0],['Südost',45],['Süd',90],['Südwest',135],['West',180],['Nordwest',-135]].forEach(function(h){var t=h[1]*Math.PI/180,r=ringR(WR.cx+Math.cos(t)*8700,WR.cz+Math.sin(t)*8700),x=WR.cx+Math.cos(t)*(r-3),z=WR.cz+Math.sin(t)*(r-3),t2=t+0.004;
@@ -4657,7 +4748,11 @@ function startFz(p){try{var x=me.x,z=me.z,i,k;
   for(i=0;i<VEH.length;i++){var c=VEH[i];if(c.car===2&&c.mode==='park'&&Math.hypot(c.x-x,c.z-z)<30)return}
   if(STFZ.v&&STFZ.v!==ride){scene.remove(STFZ.v.o);var j=VEH.indexOf(STFZ.v);if(j>=0)VEH.splice(j,1);STFZ.v=null}
   var m=p&&p.land?'forda':(umHash(Math.round(x),Math.round(z))<0.5?'tourenrad':'forda');
-  vehModel(m,function(o){var v=vehObj(o,m,{mode:'park'}),ok=false;for(k=0;k<40&&!ok;k++){var an=k*2.39,r=3.5+k*0.35,cx=me.x+Math.sin(an)*r,cz=me.z+Math.cos(an)*r,cy=me.yaw+Math.PI+(k%2?0.4:-0.4);v.yaw=cy;v.dx=Math.sin(cy);v.dz=Math.cos(cy);if(vehFrei(v,cx,cz,cy)&&canWalk(cx,cz)){v.x=cx;v.z=cz;ok=true}}
+  vehModel(m,function(o){var v=vehObj(o,m,{mode:'park'}),ok=false;for(k=0;k<40&&!ok;k++){var blick=p&&p.aussicht&&Math.hypot(me.x-p.ost,me.z+p.nord)<28;
+      var an=k*2.39,r=3.5+k*.35;
+      var cx=blick?p.ost+15+Math.sin(an)*k*.28:me.x+Math.sin(an)*r;
+      var cz=blick?-p.nord+11+Math.cos(an)*k*.28:me.z+Math.cos(an)*r;
+      var cy=blick?1.39:me.yaw+Math.PI+(k%2?0.4:-.4);v.yaw=cy;v.dx=Math.sin(cy);v.dz=Math.cos(cy);if(vehFrei(v,cx,cz,cy)&&canWalk(cx,cz)){v.x=cx;v.z=cz;ok=true}}
     if(!ok){o.traverse(function(q){if(q.geometry)q.geometry.dispose()});return}vehSet(v,0);scene.add(o);VEH.push(v);STFZ.v=v})}catch(e){}}
 /* ===== Natur nah (v13-79): hohes Gras im Wind, Wolkenschatten, Gebuesch und Hecken =====
    Vorbild: Nils' Referenzbilder (dichtes, hohes, gemischtes Gras; Wege, deren Raender ins Gras ausfransen;
