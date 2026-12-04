@@ -46,12 +46,21 @@ function hat32(root,k,key){var fem=key&&key[0]==='f';root.updateMatrixWorld(true
   h.traverse(function(o){o.castShadow=true});scene.add(h);h.updateMatrixWorld(true);hb.attach(h)}
 var texL=new THREE.TextureLoader(),gl=new THREE.GLTFLoader(),AV=MOB?['m1','f1']:['m1','m2','f1','f2'],CL=['idle_neutral','walk_neutral','run_neutral','idle_look_around','sit'];
 function ptex(u,srgb){var t=texL.load(u);t.flipY=false;if(srgb)t.encoding=THREE.sRGBEncoding;t.anisotropy=4;return t}
-function load(done){var n=AV.length+CL.length*2,fin=function(){if(--n===0)done()};
-  AV.forEach(function(k){gl.load('v/p_'+k+'.glb',function(g){var b=new THREE.MeshStandardMaterial({map:ptex('v/p_'+k+'_body_color'+(MOB?'':'_2k')+'.webp',true),normalMap:ptex('v/p_'+k+'_body_normal.webp'),roughness:0.82,metalness:0,skinning:true,envMapIntensity:0.55,color:0x5a4c42}),
+function load(done){
+  var jobs=[],aktiv=0,max=MOB?2:6;
+  function lade(url,lesen){jobs.push(function(){
+    function ende(){aktiv--;pump()}
+    gl.load(url,function(g){try{lesen(g)}finally{ende()}},undefined,ende)
+  })}
+  function pump(){
+    while(aktiv<max&&jobs.length){aktiv++;jobs.shift()()}
+    if(!aktiv&&!jobs.length&&done){var fertig=done;done=null;fertig()}
+  }
+  AV.forEach(function(k){lade('v/p_'+k+'.glb',function(g){var b=new THREE.MeshStandardMaterial({map:ptex('v/p_'+k+'_body_color'+(MOB?'':'_2k')+'.webp',true),normalMap:ptex('v/p_'+k+'_body_normal.webp'),roughness:0.82,metalness:0,skinning:true,envMapIntensity:0.55,color:0x5a4c42}),
       h=new THREE.MeshStandardMaterial({map:ptex('v/p_'+k+'_head_color'+(MOB?'':'_2k')+'.webp',true),normalMap:ptex('v/p_'+k+'_head_normal.webp'),roughness:0.62,metalness:0,skinning:true,envMapIntensity:0.55}),
       o=new THREE.MeshStandardMaterial({map:ptex('v/p_'+k+'_opacity_color.webp',true),roughness:0.7,metalness:0,skinning:true,transparent:false,alphaTest:0.45,side:THREE.DoubleSide,envMapIntensity:0.4});
-    g.scene.traverse(function(m){if(m.isMesh){var nm=m.material.name||'';m.material=/opacity/.test(nm)?o:/head/.test(nm)?h:b;m.castShadow=true;m.frustumCulled=false}});loaded.av[k]=g.scene;fin()},undefined,fin)});
-  ['m','f'].forEach(function(sx){CL.forEach(function(c){gl.load('v/a_'+sx+'_'+c+'.glb',function(g){if(g.animations[0])loaded.cl[sx][c]=g.animations[0];fin()},undefined,fin)})})}
+    g.scene.traverse(function(m){if(m.isMesh){var nm=m.material.name||'';m.material=/opacity/.test(nm)?o:/head/.test(nm)?h:b;m.castShadow=true;m.frustumCulled=false}});loaded.av[k]=g.scene})});
+  ['m','f'].forEach(function(sx){CL.forEach(function(c){lade('v/a_'+sx+'_'+c+'.glb',function(g){if(g.animations[0])loaded.cl[sx][c]=g.animations[0]})})});pump()}
 /* Gesten: weitere aufgenommene Bewegungen (Reden, Zuhören, Nicken, Schulterzucken, Warten, ans Gesicht fassen) werden bei Bedarf nachgeladen und über das Stehen geblendet */
 var GES={};function gesLade(sx,c,cb){var k=sx+c;if(loaded.cl[sx][c]){cb();return}if(GES[k]){GES[k].push(cb);return}GES[k]=[cb];gl.load('v/a_'+sx+'_'+c+'.glb',function(g){if(g.animations[0])loaded.cl[sx][c]=g.animations[0];var w=GES[k];GES[k]=null;w.forEach(function(f){f()})},undefined,function(){GES[k]=null})}
 function geste(p,c,einmal){if(!p||!p.add||!p.mx)return;var sx=p.sx==='f'?'f':'m';if(p.gesN===c&&p.A.ges){p.gesZ=1;if(einmal){p.A.ges.reset();p.A.ges.play();p.A.ges.setEffectiveWeight(0);p.gesT=0}return}p.gesN=c;gesLade(sx,c,function(){if(p.gesN!==c||!loaded.cl[sx][c])return;try{var old=p.A.ges,GA=p.GA||(p.GA={}),a=GA[c];if(!a){p.A.ges=null;p.add('ges',c);a=p.A.ges;if(a)GA[c]=a}if(!a){p.A.ges=old;return}if(old&&old!==a){old.setEffectiveWeight(0);old.stop();p.gesW=(p.gesW||0)*0.25}p.A.ges=a;a.reset();a.setLoop(einmal?THREE.LoopOnce:THREE.LoopRepeat,Infinity);a.clampWhenFinished=true;a.play();a.setEffectiveWeight(0);p.gesZ=1;p.gesE=einmal?a.getClip().duration:0;p.gesT=0}catch(e){}})}
