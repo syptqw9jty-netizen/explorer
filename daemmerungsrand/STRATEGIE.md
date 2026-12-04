@@ -60,3 +60,9 @@ Stand 4. Dezember 2026. Vom Bahnhof bis zum Feldrand soll man aus Augenhöhe erk
 **Variieren und verankern.** Wiederkehrende Büschel, Rosetten, Zweige und Kiesgruppen bekommen feste Weltpositionen. Höhe, Neigung und Farbe benachbarter Exemplare folgen derselben Stelle im Bestand. Beim Einbau eines weiteren Kleinteils den Standort in `streuStandort` und den Bodenkontakt mit `umZellenBoden` beziehungsweise dem modellierten Ufer abfragen.
 
 **Aus Spielhöhe prüfen.** Einmal aus beiden Richtungen auf einen Materialwechsel zulaufen. Grashalme sollen am Hang aufsetzen, an Fahrspuren ausdünnen und beim Nachladen am selben Ort bleiben. Nach einer Fahrt vom Haxterberg in die Westernstraße dieselben Stellen im normalen und im leichten Grafikmodus ansehen. Den tatsächlichen Gerätebetrieb getrennt von Browser-Simulationen bewerten.
+
+## Fassaden der Westernstraße
+
+Der Pilot setzt auf die 32 modellierten Fensteröffnungen von sechs Straßenfronten. Die Achsen und Fenstergrößen stammen aus der Stadtkachel. Rahmenprofil, Oberlichtsprosse, Sohlbank und Deckleiste sind kombinierbare Typenrekonstruktionen. Das vorhandene Ladenschaufenster verwendet seine modellierte Auslage und seinen Bronzerahmen. Die Glasdurchsicht reagiert auf den Blickwinkel.
+
+Eine weitere Straßenfront braucht einen Punkt auf der Wand, einen Punkt auf der Straßenseite und die Wahl des Profils. Für einen anderen Straßenabschnitt ist zusätzlich seine Quellkachel anzugeben und in die Nahbereichsladung aufzunehmen. Nach Veränderungen an der Kachel aus dem Repository `python tools/fassaden.py` ausführen und die erzeugte `daemmerungsrand/w/westernstrasse-profile.json` mit ausliefern. Der Generator prüft die Lage jeder Scheibe zur Wand. Maßgeblich für eine historische Zuordnung bleiben zeitnahe Fotos und Pläne. Rücksprünge von Türen und Geschäftsschriftzüge brauchen eigene Belege.

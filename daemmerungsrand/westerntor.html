@@ -750,13 +750,46 @@ function mat(m){var n=m.name||m.uuid,c=MC[n];if(c)return c;
   if(/^Sommerlaub|^Laub/.test(n)){m.map=null;m.side=THREE.DoubleSide;m.color.setRGB(0.15,0.125,0.11);m.roughness=1;m.metalness=0;m.userData.flat=1;m.userData.kahl=1;m.customProgramCacheKey=function(){return'zweig2'};m.onBeforeCompile=function(sh){sh.uniforms.uNP=UNP;sh.fragmentShader='uniform vec4 uNP;\n'+sh.fragmentShader;sh.vertexShader='varying vec3 vZw;\n'+sh.vertexShader.replace('#include <project_vertex>','#include <project_vertex>\nvZw=(modelMatrix*vec4(transformed,1.)).xyz;');sh.fragmentShader='varying vec3 vZw;\n'+sh.fragmentShader.replace('#include <color_fragment>','#include <color_fragment>\nvec3 zq=vZw+0.42*sin(vZw.yzx*1.3)+0.2*sin(vZw.zxy*3.7);float za=abs(fract(dot(zq,vec3(1.7,0.5,0.4)))-.5),zb=abs(fract(dot(zq,vec3(-0.5,1.5,1.0)))-.5),zc=abs(fract(dot(zq,vec3(0.6,-0.8,1.6)))-.5),zd=abs(fract(dot(zq,vec3(3.1,2.2,-2.7)))-.5);float zw=0.028+0.0021*vViewPosition.z;if(min(min(za,zb),min(zc,zd*1.6))>zw)discard;float znp=length(vZw.xz-uNP.xy);if(znp<uNP.z+uNP.w*fract(dot(floor(zq*2.7),vec3(0.31,0.73,0.11))))discard;diffuseColor.rgb*=0.8+0.4*fract(dot(floor(zq*2.),vec3(0.37,0.71,0.13)));')}}
   if(n==='Wasser'){m.map=null;padWasser(m,-1.14)}
   if(/^Glas dunkel|^Scheibe/.test(n)){m.color.setRGB(0.085,0.10,0.115);m.roughness=0.25;m.envMapIntensity=0.6}
+  if(n==='Schaufensterglas - Transparent'){
+    m.customProgramCacheKey=function(){return 'schaufenster-blickwinkel1'};
+    m.onBeforeCompile=function(sh){
+      sh.fragmentShader=sh.fragmentShader.replace('#include <emissivemap_fragment>',
+        '#include <emissivemap_fragment>\nfloat streif=pow(1.-clamp(abs(dot(normal,normalize(vViewPosition))),0.,1.),4.);diffuseColor.a=mix(diffuseColor.a,.43,streif);')
+    }
+  }
   if(n==='Fenster'){/* Fenster der einfachen Häuser: Rahmen, Kreuzstock, Schatten des Sturzes, Gardinen hinter manchen Scheiben, vereinzelt Licht – gezeichnet auf der Scheibenfläche, je Fenster verschieden */
-    m.roughness=0.28;m.metalness=0;m.envMapIntensity=0.6;m.color.setRGB(0.07,0.08,0.10);m.customProgramCacheKey=function(){return'fenst2'};m.onBeforeCompile=function(sh){
+    m.roughness=0.28;m.metalness=0;m.envMapIntensity=0.6;m.color.setRGB(0.07,0.08,0.10);m.customProgramCacheKey=function(){return'fenst3'};m.onBeforeCompile=function(sh){
       sh.vertexShader='attribute vec2 fwz;varying vec2 vFu;varying vec2 vFw;\n'+sh.vertexShader.replace('#include <project_vertex>','#include <project_vertex>\nvFu=uv;vFw=fwz;');
       sh.fragmentShader='varying vec2 vFu;varying vec2 vFw;float fHolz;float fTuch;\n'+sh.fragmentShader
-        .replace('#include <color_fragment>','#include <color_fragment>\nvec2 f=vFu;float rah=max(max(step(f.x,.075),step(.925,f.x)),max(step(f.y,.06),step(.945,f.y)));float spr=max(step(abs(f.x-.5),.024),step(abs(f.y-.67),.02)*step(.3,vFw.x));fHolz=max(rah,spr);float fal=sin(f.x*38.+vFw.y*20.)*.5+.5;fTuch=(1.-fHolz)*step(.42,vFw.y)*max(step(.34+.05*sin(f.y*11.+vFw.x*30.),abs(f.x-.5))*step(vFw.x,.7),step(.74-.12*vFw.x,f.y)*step(.7,vFw.x));vec3 hz=vFw.x<.55?vec3(.66,.63,.56):(vFw.x<.8?vec3(.20,.24,.20):vec3(.27,.19,.13));diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.60,.57,.50)*(.72+.28*fal),fTuch);diffuseColor.rgb=mix(diffuseColor.rgb,hz,fHolz);float sch=(1.-rah)*max(smoothstep(.80,.93,f.y)*.6,smoothstep(.16,.075,f.x)*.35);diffuseColor.rgb*=1.-sch;')
+        .replace('#include <color_fragment>',`#include <color_fragment>
+vec2 f=vFu;
+float rand=max(max(step(f.x,.06),step(.94,f.x)),max(step(f.y,.045),step(.955,f.y)));
+float sprosse=max(step(abs(f.x-.5),.014),step(abs(f.y-.67),.012)*step(.30,vFw.x));
+fHolz=max(rand,sprosse);
+vec3 dpX=dFdx(-vViewPosition),dpY=dFdy(-vViewPosition),blick=normalize(vViewPosition);
+vec2 du=dFdx(f),dv=dFdy(f);
+float det=du.x*dv.y-du.y*dv.x;
+vec2 innen=f;
+if(abs(det)>.00000001){
+  vec3 rechts=(dpX*dv.y-dpY*du.y)/det,oben=(dpY*du.x-dpX*dv.x)/det;
+  float nz=max(.25,abs(dot(normalize(cross(rechts,oben)),blick)));
+  vec2 versatz=vec2(dot(rechts,blick)/max(.01,dot(rechts,rechts)),dot(oben,blick)/max(.01,dot(oben,oben)));
+  innen-=clamp(.19*versatz/nz,vec2(-.42),vec2(.42))*(1.-smoothstep(24.,65.,length(vViewPosition)));
+}
+float falten=.5+.5*cos(innen.x*84.+sin(innen.y*4.+vFw.y*6.)*.56);
+float saum=.32+.035*cos(innen.y*5.2+vFw.x*6.);
+float seiten=smoothstep(saum-.015,saum+.015,abs(innen.x-.5))*(1.-step(.7,vFw.x));
+float oben=smoothstep(.72-.12*vFw.x,.74-.12*vFw.x,innen.y)*step(.7,vFw.x);
+fTuch=(1.-fHolz)*step(.42,vFw.y)*max(seiten,oben);
+vec3 gewebe=vec3(.39,.366,.314)*(.66+.34*falten)*(.68+.32*clamp(innen.y,0.,1.));
+vec3 holz=vFw.x<.55?vec3(.36,.34,.28):(vFw.x<.8?vec3(.13,.16,.13):vec3(.19,.132,.093));
+diffuseColor.rgb=mix(diffuseColor.rgb,gewebe,fTuch);
+diffuseColor.rgb=mix(diffuseColor.rgb,holz,fHolz);
+float sturz=smoothstep(.80,.95,f.y)*.32+(1.-smoothstep(.06,.18,f.x))*.13;
+diffuseColor.rgb*=1.-(1.-rand)*sturz;
+`)
         .replace('#include <roughnessmap_fragment>','#include <roughnessmap_fragment>\nroughnessFactor=mix(roughnessFactor,.9,max(fHolz,fTuch));')
-        .replace('#include <emissivemap_fragment>','#include <emissivemap_fragment>\ntotalEmissiveRadiance+=vec3(1.,.62,.28)*step(.87-uWx.z*.5,fract(vFw.x*7.31+vFw.y*3.17))*(1.-fHolz)*(.30+.35*fTuch+.25*vFu.y)*(1.+uWx.z*3.5);')};m.needsUpdate=true}
+        .replace('#include <emissivemap_fragment>','#include <emissivemap_fragment>\ntotalEmissiveRadiance+=vec3(1.,.62,.28)*step(.87-uWx.z*.5,fract(vFw.x*7.31+vFw.y*3.17))*(1.-fHolz)*(.30+.35*fTuch+.25*vFu.y)*(.09+uWx.z*3.5);')};m.needsUpdate=true}
   else if(/^Wiese|^Ufergrün/.test(n)){m.vertexColors=false;ground(m,'v/rasen_d.jpg',null,0.33,0xc9d1b3,0.5,{sc:0.498,t2:gtex('v/erde.jpg',false),pm:1,art:n==='Ufergrün'?'ufergras':'rasen'})}
   else if(!m.map&&!m.transparent&&/^Werkstein|^Kalkstein|^Sockel|^Muschelkalk/.test(n))wand(m,3)
   else if(!m.map&&!m.transparent&&/^Putz|^Ferne|^Sonderbau|^Reparierter|^Gesims|^Fensterlaibung/.test(n))wand(m,0)
@@ -1051,7 +1084,9 @@ function wandAttr(o,H){eigenEcken(o.geometry);var g=o.geometry,p=g.attributes.po
 function fensterUV(g){var ix=g.index,p=g.attributes.position;if(!ix||!p||ix.count%6)return;var n=p.count,uv=new Float32Array(n*2),fw=new Float32Array(n*2),t,k,i,j;
   for(t=0;t<ix.count;t+=6){var ids=[],a;for(k=0;k<6;k++){a=ix.getX(t+k);if(ids.indexOf(a)<0)ids.push(a)}if(ids.length!==4)continue;var y0=1e9,y1=-1e9,bd=-1,A=ids[0],B=ids[0];for(i=0;i<4;i++){var y=p.getY(ids[i]);if(y<y0)y0=y;if(y>y1)y1=y}
     for(i=0;i<4;i++)for(j=i+1;j<4;j++){var dx=p.getX(ids[i])-p.getX(ids[j]),dz=p.getZ(ids[i])-p.getZ(ids[j]),d=dx*dx+dz*dz;if(d>bd){bd=d;A=ids[i];B=ids[j]}}
-    var ax=p.getX(B)-p.getX(A),az=p.getZ(B)-p.getZ(A),r1=Math.random(),r2=Math.random();for(i=0;i<4;i++){var h=(p.getX(ids[i])-p.getX(A))*ax+(p.getZ(ids[i])-p.getZ(A))*az;uv[ids[i]*2]=h>bd*0.5?1:0;uv[ids[i]*2+1]=p.getY(ids[i])>(y0+y1)/2?1:0;fw[ids[i]*2]=r1;fw[ids[i]*2+1]=r2}}
+    var ax=p.getX(B)-p.getX(A),az=p.getZ(B)-p.getZ(A);
+    // Gardinen und Rahmen behalten beim erneuten Laden derselben Kachel ihren Zustand.
+    var r1=umHash(A+17,t+31),r2=umHash(t+101,B+53);for(i=0;i<4;i++){var h=(p.getX(ids[i])-p.getX(A))*ax+(p.getZ(ids[i])-p.getZ(A))*az;uv[ids[i]*2]=h>bd*0.5?1:0;uv[ids[i]*2+1]=p.getY(ids[i])>(y0+y1)/2?1:0;fw[ids[i]*2]=r1;fw[ids[i]*2+1]=r2}}
   g.setAttribute('uv',new THREE.BufferAttribute(uv,2));g.setAttribute('fwz',new THREE.BufferAttribute(fw,2))}
 function domFrei(o,sg){var g=o.geometry,p=g.attributes.position,ix=g.index,n=ix?ix.count:p.count,k=1,a=p.isInterleavedBufferAttribute?p.data.array:p.array,K=[],i,q,v=[new V3(),new V3(),new V3()],weg=0,M=o.matrixWorld,j;if(!a)return;if(p.normalized)k=1/(a instanceof Int16Array?32767:a instanceof Int8Array?127:a instanceof Uint16Array?65535:255);
   for(i=0;i<n;i+=3){for(q=0;q<3;q++){j=ix?ix.getX(i+q):i+q;v[q].set(p.getX(j)*k,p.getY(j)*k,p.getZ(j)*k).applyMatrix4(M)}var my=Math.max(v[0].y,v[1].y,v[2].y),mx=(v[0].x+v[1].x+v[2].x)/3,mz=(v[0].z+v[1].z+v[2].z)/3;if(sg?(my>0.5&&imSchnitt(mx,mz)):(my>1&&(imDom(mx,mz)||(my>21&&mx>596&&mx<720&&mz>-424&&mz<-346)))){weg++;continue}for(q=0;q<3;q++)K.push(ix?ix.getX(i+q):i+q)}
@@ -1097,7 +1132,68 @@ function status(){var need=0,got=0,i;for(i=0;i<TL.length;i++){var t=TL[i],d=tdis
     if(ok&&!ort){try{if(OP.done){var g=$('goa');g.textContent=AT.on?'Arbeitstag fortsetzen':AT.tag>ATD.length?'Arbeitstage von vorn':'Arbeitstag '+AT.tag+' · '+atT().d.replace(/^[^,]*, /,'');g.style.display='block'}}catch(e){}}
   }else if(!need&&UM&&UM.H&&umIn(me.x,me.z))ok=true;
   var tl=ST&&ST.per?ST.per.toUpperCase():'Paderborn 1933';$('lbl').textContent=ok?tl:tl+' · LÄDT …'}
-function sweep(){if(!started&&TL.length)domTick();
+/* Straßenfassaden: gemessene Öffnungen aus der Bestandskachel. Profilformen und
+   Farben sind typologisch rekonstruiert. Maße in Metern, Normalen zeigen zur Straße. */
+var WESTPROFIL={daten:null,laedt:false,wiederAb:0,mesh:null,kachel:null};
+function westernProfileBauen(daten){
+  var teile=[],obj=new THREE.Object3D(),farbe=new THREE.Color();
+  // Holzfalze, Sprossen und Tropfkante teilen sich einen Quader und ein Material.
+  var holz=[0x636155,0x535950,0x635749,0x746e60,0x57534a,0x60645a];
+  daten.fassaden.forEach(function(front,i){
+    var nx=front.normal[0],nz=front.normal[1],winkel=Math.atan2(nx,nz);
+    front.fenster.forEach(function(f){
+      var x=f[0],y=f[1],z=f[2],w=f[3],h=f[4],wand=-f[5];
+      function profil(seit,hoch,tief,breite,hoehe,staerke,ton){
+        obj.position.set(x+nz*seit+nx*tief,y+hoch,z-nx*seit+nz*tief);
+        obj.rotation.y=winkel;obj.scale.set(breite,hoehe,staerke);obj.updateMatrix();
+        teile.push([obj.matrix.clone(),ton])
+      }
+      var schmal=front.profil==='schmal',mitLeiste=front.profil==='deckleiste';
+      var k=schmal?.046:.064,stirn=schmal?.032:.047,steg=schmal?.023:.030;
+      // Die seitliche Verkleidung reicht vom Putz über die vorgesetzte Bestandsverglasung.
+      var tiefe=stirn-wand;
+      [-1,1].forEach(function(s){
+        profil(s*(w-k)/2,0,(stirn+wand)/2,k,h,tiefe,holz[i%holz.length])
+      });
+      profil(0,(h-k)/2,(stirn+wand)/2,w-2*k,k,tiefe,holz[i%holz.length]);
+      profil(0,-(h-k)/2,stirn/2,w-2*k,k,stirn,holz[i%holz.length]);
+      profil(0,0,.017,steg,h-2*k,.028,holz[i%holz.length]);
+      profil(0,h*.17,.023,w-2*k,steg,.032,holz[i%holz.length]);
+      profil(0,-h/2-.039,(wand+.137)/2,w+.102,.078,.137-wand,0x9b9383);
+      if(!schmal)profil(0,-h/2-.082,.097,w+.072,.014,.041,0x776e60);
+      if(mitLeiste){
+        [-1,1].forEach(function(s){profil(s*(w-.016)/2,0,stirn+.006,.019,h,.014,holz[i%holz.length])});
+        profil(0,h/2-.009,stirn+.010,w+.032,.031,.023,holz[i%holz.length])
+      }
+    })
+  });
+  var material=new THREE.MeshStandardMaterial({roughness:.86});
+  var mesh=new THREE.InstancedMesh(new THREE.BoxGeometry(1,1,1),material,teile.length);
+  teile.forEach(function(t,i){mesh.setMatrixAt(i,t[0]);mesh.setColorAt(i,farbe.setHex(t[1]).convertSRGBToLinear())});
+  mesh.name='Westernstraße · rekonstruierte Fensterprofile';mesh.receiveShadow=true;mesh.castShadow=true;
+  // Die Instanzpositionen sind in Weltmetern. Die Sichtweite wird hausnah geprüft.
+  mesh.frustumCulled=false;return mesh
+}
+function westernProfileTick(){
+  var w=WESTPROFIL;
+  if(!w||!started||grafikVerloren)return;
+  var d=Math.hypot(me.x-198,me.z+92);
+  if(d>110){
+    if(w.mesh){w.mesh.dispose();tiefFrei(w.mesh);w.mesh=null}
+    return
+  }
+  if(!w.kachel)w.kachel=TL.find(function(k){return k.f==='t012.glb'});
+  var zeigen=d<(MOB?65:85)&&w.kachel&&w.kachel.s===2&&w.kachel.o.visible;
+  if(w.mesh){w.mesh.visible=!!zeigen;return}
+  if(!zeigen)return;
+  if(w.daten){w.mesh=westernProfileBauen(w.daten);scene.add(w.mesh);shC.x=1e9;return}
+  if(w.laedt||performance.now()<w.wiederAb)return;
+  w.laedt=true;
+  fetch('w/westernstrasse-profile.json').then(function(r){if(!r.ok)throw Error(r.status);return r.json()})
+    .then(function(daten){w.daten=daten;w.laedt=false;westernProfileTick()})
+    .catch(function(){w.laedt=false;w.wiederAb=performance.now()+8000})
+}
+function sweep(){westernProfileTick();if(!started&&TL.length)domTick();
   if(stadtAuftraege.length&&started&&stadtlebenNah())stadtAuftraege.splice(0).forEach(function(f){f()});
   for(var i=0;i<TL.length;i++){var t=TL[i],d=tdist(t);if(t.s===2){if(d>R_DROP){scene.remove(t.o);t.o.traverse(function(o){if(o.geometry)o.geometry.dispose()});kachelPaketFrei(t.paket);t.paket=null;t.o=null;t.s=0}else t.o.visible=d<Math.min(650,(scene.fog&&scene.fog.density?2.05/scene.fog.density:650)+20)}}pump();status()}
 fetch('w/t/index.json').then(function(r){return r.json()}).then(function(M){M.forEach(function(m){if(/^T01/.test(m.n)){T01F=m.f;return}TL.push({f:m.f,x:m.x,z:m.z,r:m.r,b:m.b,s:0,o:null,all:m.r>700||/^Boden|^T01/.test(m.n)})});sweep()}).catch(function(){status.kachelFehler=true;status()});
@@ -1117,7 +1213,7 @@ function filmStart(){var F=$('film'),v=$('fv'),fin=false;function ende(){if(fin)
    Der Zugprolog bleibt über die Spieladresse jederzeit erreichbar. */
 var AUSFLUEGE={
   haxterberg:'Haxterberg · Aussicht',haxtergrund:'Haxtergrund · Gasthof Weyher',
-  moenkeloh:'Flugplatz Mönkeloh · Werftzufahrt',pader:'Paderaue · Uferweg'
+  westernstrasse:'Westernstraße',moenkeloh:'Flugplatz Mönkeloh · Werftzufahrt',pader:'Paderaue · Uferweg'
 };
 var startort=$('startort');
 Object.keys(AUSFLUEGE).forEach(function(key){startort.add(new Option(AUSFLUEGE[key],key))});
@@ -1127,12 +1223,14 @@ function ausflugWahl(){
   return !started&&startort&&Object.prototype.hasOwnProperty.call(AUSFLUEGE,startort.value)?startort.value:''
 }
 function ausflugIndex(key){
+  if(key==='westernstrasse'&&nav)return nav.orte.findIndex(function(p){return p.name===AUSFLUEGE[key]});
   if(!nav||!UM||!UM.H||!UM.str.length)return -1;
   umOrte();
   if(key==='pader'&&PAD.an&&PAD.J){padPrep();if(PAD.L&&!PAD.pfad)padWegNetz();padWegOrte()}
   return nav.orte.findIndex(function(p){return p.name===AUSFLUEGE[key]})
 }
 function ausflugFehlt(key){
+  if(key==='westernstrasse')return !!nav&&ausflugIndex(key)<0;
   if(!UM)return false;
   if(!UM.an||key==='pader'&&!PAD.an)return true;
   if(!nav||!UM.H||!UM.str.length)return false;
@@ -1147,6 +1245,10 @@ function ausflugStart(){
   var key=ausflugWahl();if(!key)return false;
   var index=ausflugIndex(key);if(index<0){status();return true}
   spielStart(index);
+  if(key==='westernstrasse'&&new URLSearchParams(location.search).get('blick')==='fassade'){
+    me.yaw=Math.atan2(me.x-204.35,me.z+86.95);me.pitch=.035;hyaw=me.yaw+Math.PI;
+    if(hero)hero.yaw=hyaw
+  }
   if(key==='haxterberg'&&new URLSearchParams(location.search).get('blick')==='feldweg'){
     var r=UM.str.find(function(weg){return weg.id==='haxterberg'});
     if(r&&r.S.length>2){
