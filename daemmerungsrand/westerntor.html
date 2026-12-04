@@ -340,7 +340,7 @@ var HAP={an:true,l:null};try{HAP.an=localStorage.getItem('ab32-hap')!=='0'}catch
 var WXU=new Float32Array(4);THREE.ShaderLib.physical.uniforms.uWx={value:WXU};THREE.ShaderLib.standard.uniforms.uWx={value:WXU};
 /* Umgebungsverschattung: eine kleine Höhenkarte der Umgebung, von oben gezeichnet (aoBake). Boden nahe an hohen Wänden und Wandsockel werden dunkler; die Häuser stehen dadurch im Boden. Die Karte wird beim Weitergehen neu gezeichnet. */
 var AOB={S:MOB?256:512,R:MOB?80:130,c:new THREE.Vector3(1e9,0,0),U:new Float32Array(4)};AOB.rt=new THREE.WebGLRenderTarget(AOB.S,AOB.S,{minFilter:THREE.LinearFilter,magFilter:THREE.LinearFilter,format:THREE.RGBAFormat,stencilBuffer:false});AOB.rt.texture.generateMipmaps=false;AOB.rt.texture.clone=function(){return this};THREE.ShaderLib.physical.uniforms.uAo={value:AOB.rt.texture};THREE.ShaderLib.standard.uniforms.uAo={value:AOB.rt.texture};THREE.ShaderLib.physical.uniforms.uAoC={value:AOB.U};THREE.ShaderLib.standard.uniforms.uAoC={value:AOB.U};
-THREE.ShaderChunk.lights_physical_pars_fragment='#ifdef WX\nuniform vec4 uWx;\nuniform sampler2D uAo;uniform vec4 uAoC;\n#define AOH(o) step(aP.y+1.7,texture2D(uAo,aU+o).r*32.)\nfloat wxH(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}\nfloat wxN(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(wxH(i),wxH(i+vec2(1.,0.)),f.x),mix(wxH(i+vec2(0.,1.)),wxH(i+vec2(1.,1.)),f.x),f.y);}\n#endif\n'+THREE.ShaderChunk.lights_physical_pars_fragment;
+THREE.ShaderChunk.lights_physical_pars_fragment='#if defined(WX) || defined(LANDSCHNEE)\nuniform vec4 uWx;\nuniform sampler2D uAo;uniform vec4 uAoC;\n#define AOH(o) step(aP.y+1.7,texture2D(uAo,aU+o).r*32.)\nfloat wxH(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}\nfloat wxN(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(wxH(i),wxH(i+vec2(1.,0.)),f.x),mix(wxH(i+vec2(0.,1.)),wxH(i+vec2(1.,1.)),f.x),f.y);}\n#endif\n'+THREE.ShaderChunk.lights_physical_pars_fragment;
 THREE.ShaderChunk.lights_physical_fragment='#ifdef WX\nif(uAoC.z>0.){vec3 aN=normalize((vec4(normal,0.)*viewMatrix).xyz);vec3 aP=cameraPosition+(vec4(-vViewPosition,0.)*viewMatrix).xyz;vec2 aU=vec2((aP.x-uAoC.x)*uAoC.z+0.5,0.5-(aP.z-uAoC.y)*uAoC.z);float aE=smoothstep(0.5,0.40,max(abs(aU.x-0.5),abs(aU.y-0.5)));float aUp=smoothstep(0.35,0.8,aN.y);float aG=0.;if(aE>0.&&aUp>0.01&&aP.y<3.5){float aR1=1.5*uAoC.z;aG=(AOH(vec2(aR1,0.))+AOH(vec2(-aR1,0.))+AOH(vec2(0.,aR1))+AOH(vec2(0.,-aR1)))*0.25;\n#ifndef WXL\nfloat aR2=3.4*uAoC.z;aG=aG*0.62+(AOH(vec2(aR2,aR2))+AOH(vec2(-aR2,aR2))+AOH(vec2(aR2,-aR2))+AOH(vec2(-aR2,-aR2)))*0.095;\n#endif\naG*=aUp*aE*uAoC.w;}float aW=(1.-aUp)*(1.-smoothstep(0.,1.9,aP.y))*step(-0.6,aP.y)*0.24*uAoC.w;diffuseColor.rgb*=1.-max(aG*0.5,aW);}\n#endif\n#ifdef WX\nif(uWx.x+uWx.y>0.002){vec3 wn=normalize((vec4(normal,0.)*viewMatrix).xyz);vec3 wp=cameraPosition+(vec4(-vViewPosition,0.)*viewMatrix).xyz;float up=smoothstep(0.30,0.72,wn.y);vec2 wq=vec2(wp.x*0.8-wp.z*0.6,wp.x*0.6+wp.z*0.8);float n1=wxN(wp.xz*0.21),n2=wxN(wq*2.3+7.3);\n#ifndef WXL\nn2=n2*0.6+wxN(wq.yx*5.1+1.7)*0.4;\n#endif\nfloat hoch=smoothstep(2.6,5.0,wp.y);float n3=wxN(wq*0.71+3.1);float lo=0.80-uWx.x*0.47;float dk=mix(smoothstep(lo,lo+0.20,n1*0.5+n3*0.32+n2*0.18)*0.93,1.,hoch);float sn=uWx.x*up*dk;diffuseColor.rgb=mix(diffuseColor.rgb,vec3(0.80,0.84,0.91)*(0.84+0.16*n2)*(0.93+0.07*n3),sn);roughnessFactor=mix(roughnessFactor,0.86,sn);float we=uWx.y*up*(1.-sn);float pf=smoothstep(0.50,0.66,n1)*(1.-hoch);diffuseColor.rgb*=mix(1.,0.56,we);roughnessFactor=mix(roughnessFactor,mix(0.34,0.06,pf),we);if(we>0.01&&uWx.w>0.){vec2 rg=wp.xz*1.5;vec2 ri=floor(rg);vec2 rf=fract(rg)-0.5;float rh=wxH(ri);float ph=fract(uWx.w*0.85+rh*7.);vec2 rc=(vec2(wxH(ri+3.1),wxH(ri+5.7))-0.5)*0.5;float rd=length(rf-rc);float ring=smoothstep(0.04,0.0,abs(rd-ph*0.3))*(1.-ph)*step(rh,0.6);diffuseColor.rgb+=vec3(0.13,0.14,0.16)*ring*we;}}\n#endif\n'+THREE.ShaderChunk.lights_physical_fragment;
 /* Technik: viele kleine Netze mit demselben Material zu einem Netz je Material zusammenfassen. Das Bild bleibt gleich, die Zahl der Zeichenaufrufe sinkt stark (Rathausplatz-Ring: rund 600 → rund 35). Nur für unbewegte Pakete, deren Teile später nicht einzeln angesprochen werden. */
 function verschmelz(root){root.updateMatrixWorld(true);var inv=new THREE.Matrix4().copy(root.matrixWorld).invert(),G={},k,n0=0,n1=0,m4=new THREE.Matrix4(),m3=new THREE.Matrix3(),v=new THREE.Vector3();
@@ -764,25 +764,32 @@ var AUSFLUEGE={
   haxterberg:'Haxterberg · Aussicht',haxtergrund:'Haxtergrund · Gasthof Weyher',
   moenkeloh:'Flugplatz Mönkeloh · Werftzufahrt',pader:'Paderaue · Uferweg'
 };
+var offenerAusflug=null;
+function ausflugAbbrechen(){
+  offenerAusflug=null;$('ort').removeEventListener('change',ausflugAbbrechen)
+}
+function ausflugPruefen(){
+  var w=offenerAusflug;if(!w)return;
+  var index=nav?nav.orte.findIndex(function(o){return o.name===w.ziel}):-1;
+  if(index<0){
+    if(!UM.an||(UM.H&&UM.str.length&&!suedAktiv()&&w.key!=='pader')){
+      ausflugAbbrechen();sub('Die Ausflugsroute konnte nicht geladen werden.','Ortswahl im Menü öffnen.',5)
+    }
+    return
+  }
+  if(w.bereit)return;w.bereit=true;
+  // Erst nach dem Aufbau des Ortsmenüs versetzen, damit die Zellenverwaltung nicht erneut eintritt.
+  setTimeout(function(){
+    if(offenerAusflug!==w)return;
+    ausflugAbbrechen();$('ort').value=index;place(nav.orte[index]);sub(w.ziel,'',3)
+  },0)
+}
 function ausflugStart(){
   var key=new URLSearchParams(location.search).get('ausflug');
   if(!Object.prototype.hasOwnProperty.call(AUSFLUEGE,key)||!UM.an)return false;
-  spielStart();
-  var ziel=AUSFLUEGE[key],beginn=performance.now(),auswahl=$('ort'),abgebrochen=false;
-  function abbrechen(){abgebrochen=true}
-  auswahl.addEventListener('change',abbrechen);
-  function ortBereit(){
-    if(abgebrochen){auswahl.removeEventListener('change',abbrechen);return}
-    var index=nav?nav.orte.findIndex(function(o){return o.name===ziel}):-1;
-    if(index>=0){
-      auswahl.removeEventListener('change',abbrechen);auswahl.value=index;place(nav.orte[index]);
-      sub(ziel,'',3);return
-    }
-    if(performance.now()-beginn<15000){setTimeout(ortBereit,180);return}
-    auswahl.removeEventListener('change',abbrechen);
-    sub('Die Ausflugsroute ist noch nicht geladen.','Ortswahl im Menü öffnen.',5)
-  }
-  ortBereit();return true
+  spielStart();offenerAusflug={key:key,ziel:AUSFLUEGE[key]};$('ort').addEventListener('change',ausflugAbbrechen);
+  if(nav&&UM.H&&UM.str.length)umOrte();
+  ausflugPruefen();return true
 }
 $('go').addEventListener('click',function(){window.__weit('Spiel gestartet');if(ausflugStart())return;if(!OP.done){$('go').style.display='none';$('pt').textContent='Der Zug fährt ein …';titelKarte();spielStart(0,true);anStart()}else spielStart()});$('goa').addEventListener('click',function(){spielStart();setTimeout(function(){try{if(!AT.on)atStart();else sub('Der Arbeitstag läuft: '+atT().d,'Der Wegweiser zeigt das nächste Ziel.',6)}catch(e){}},1600)});
 /* Ladebilder: vollflächig, langsam wandernd, überblendend */
@@ -1893,6 +1900,7 @@ function flpSchnitt(x,z){if(typeof FLP==='undefined')return false;var b=FLP.bb;i
   var q=flpLok(x,z),r=FLP.sr,m=FLP.rand;return q[0]>r[0]-m&&q[0]<r[1]+m&&q[1]>r[2]-m&&q[1]<r[3]+m}
 function flpOcc(){if(FLP.oc)return;var b=FLP.bb,i0=Math.floor((b[0]+1250)/250),i1=Math.floor((b[1]+1250)/250),
   j0=Math.floor((b[2]+1350)/250),j1=Math.floor((b[3]+1350)/250),i,j,u,v,x,z,fertig=1;
+  i0=Math.max(0,i0);i1=Math.min(10,i1);j0=Math.max(0,j0);j1=Math.min(8,j1);
   for(i=i0;i<=i1;i++)for(j=j0;j<=j1;j++){var t=occT(i,j),h=hoeT(i,j);
     if(!t.d||!h.d){fertig=0;continue}
     for(v=0;v<500;v++){z=(j*500+v+0.5)/2-1350;if(z<b[2]||z>b[3])continue;
@@ -3915,8 +3923,9 @@ if(UM.an){
   }).then(function(data){
     UM.H=new Int16Array(data[0]);SUED.d=data[1];suedDoerferLesen();
     if(suedAktiv()&&LND.on)landWeg();
+    if(suedAktiv()&&FLP.o){FLP.y=umBoden0(FLP.x,FLP.z);FLP.o.position.y=FLP.y}
     umStrassen()
-  }).catch(function(){UM.an=false})
+  }).catch(function(){UM.an=false;ausflugPruefen()})
 }
 /* ---- Hoehen ---- */
 function umHash(i,j){var h=(i*374761393+j*668265263)|0;h=(h^(h>>>13))*1274126177|0;return((h^(h>>>16))>>>0)/4294967295}
@@ -3993,7 +4002,7 @@ function umOrte(){if(!nav||!UM.str.length||umOrte.ok)return;umOrte.ok=1;var s=LN
   /* Rand der Welt in allen Himmelsrichtungen (auf der Ringstrasse, Blick die Strasse entlang) */
   [['Nord',-90],['Nordost',-45],['Ost',0],['Südost',45],['Süd',90],['Südwest',135],['West',180],['Nordwest',-135]].forEach(function(h){var t=h[1]*Math.PI/180,r=ringR(WR.cx+Math.cos(t)*8700,WR.cz+Math.sin(t)*8700),x=WR.cx+Math.cos(t)*(r-3),z=WR.cz+Math.sin(t)*(r-3),t2=t+0.004;
     umOrt({name:'Rand der Welt · '+h[0],ost:x,nord:-z,zo:WR.cx+Math.cos(t2)*r,zn:-(WR.cz+Math.sin(t2)*r),land:1})})}
-function umOrt(o){nav.orte.push(o);var op=document.createElement('option');op.value=nav.orte.length-1;op.textContent=o.name;$('ort').appendChild(op)}
+function umOrt(o){nav.orte.push(o);var op=document.createElement('option');op.value=nav.orte.length-1;op.textContent=o.name;$('ort').appendChild(op);ausflugPruefen()}
 /* begehbar und befahrbar ist das ganze Umland ausser den Hoefen (Scheune und Hofgiebel) */
 function umFrei(x,z){if(suedDorfNah(x,z,.15)||ringD(x,z)>7)return false;for(var k in UM.hof){var h=UM.hof[k];if(Math.abs(x-h.x)<20&&Math.abs(z-h.z)<20){var c=Math.cos(h.ya),sn=Math.sin(h.ya),dx=x-h.x,dz=z-h.z,lx=dx*c-dz*sn,lz=dx*sn+dz*c;if((Math.abs(lx)<9&&Math.abs(lz)<6.5)||(Math.abs(lx+17)<5.8&&Math.abs(lz+6)<5.5))return false}}return true}
 /* Stadtkacheln: alles ausserhalb des Stadtrechtecks entfernen (dort liegt jetzt das Umland; sonst schaut die
@@ -4037,6 +4046,7 @@ function umTexturen(){if(UM.mat)return;
   str.wrapS=str.wrapT=THREE.RepeatWrapping;
   UM.smat=new THREE.MeshStandardMaterial({map:str,color:0x857d6e,roughness:1,metalness:0,envMapIntensity:0.25,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2});
   UM.smat.name='um:chaussee';umStrassenMaterial(UM.smat);
+  umSchneedecke(UM.mat,false);umSchneedecke(UM.smat,true);
   /* Baumtafeln: links kahler Laubbaum (Maerz), rechts Fichte */
   var baum=umLeinwand(512,256,function(g,w,h){g.clearRect(0,0,w,h);g.strokeStyle='#3b342c';g.lineCap='round';
     for(var k=0;k<3;k++){g.globalAlpha=k?0.55:1;umKrumme(g,w*0.25,h,h*0.3,Math.PI/2,9-k*2,6)}g.globalAlpha=1;/* Sommerlaub: Ballen um die Astgabeln, oben und zur Sonne heller, Luecken lassen den Himmel durch */for(var cl=0;cl<46;cl++){var an=Math.random()*6.283,rr=Math.sqrt(Math.random()),ccx=w*0.25+Math.cos(an)*rr*w*0.2,ccy=h*0.36+Math.sin(an)*rr*h*0.27,cr=8+Math.random()*13;for(var lf=0;lf<34;lf++){var la=Math.random()*6.283,lr=Math.random()*cr,lx2=ccx+Math.cos(la)*lr,ly2=ccy+Math.sin(la)*lr*0.8,hel=Math.max(0,Math.min(1,(1-ly2/(h*0.7))*0.6+((lx2-ccx)/cr)*0.25+(ccy-ly2)/cr*0.3));g.globalAlpha=0.92;g.fillStyle='rgb('+(30+hel*44+Math.random()*12|0)+','+(44+hel*52+Math.random()*14|0)+','+(22+hel*20+Math.random()*8|0)+')';g.beginPath();g.ellipse(lx2,ly2,1.6+Math.random()*2.2,1.1+Math.random()*1.4,Math.random()*3,0,6.3);g.fill()}}g.globalAlpha=1;
@@ -4064,6 +4074,34 @@ function umArtW(x,z,A,o){var w=umWald(x,z),k=umFeldArt(x,z),f=Math.max(0,Math.mi
   var r=1-f;A[o]=k===0?r:0;A[o+1]=f;A[o+2]=k===3||k===2?r*(k===2?0.5:1):0;A[o+3]=k===1||k===4?r:k===2?r*0.5:0}
 /* Fahrbahn und Bankett aus Landfahrten 001/004/005/010/011/025. Die Fotokörnung läuft in realen
    kleinen Kacheln über eine gröbere Spur-/Saumkarte. Beide benutzen die UVs des bestehenden Straßenbands. */
+/* Das Wetter der Stadt läuft auf dem Schotter und im Feld weiter.
+   Die Schneelage bleibt auf Geländehöhe, auch auf der Hochfläche. */
+function umSchneedecke(m,fahrbahn){
+  m.defines=m.defines||{};m.defines.LANDSCHNEE='';
+  var vorher=m.onBeforeCompile;
+  m.onBeforeCompile=function(sh,r){
+    vorher(sh,r);
+    sh.uniforms.uWx={value:WXU};
+    var code=[
+      'if(uWx.x>.002){',
+      '  vec2 wp=vWo.xz;float dist=length(vViewPosition);',
+      '  float makro=wxN(wp*.21),korn=.5,kristall=.5;',
+      '  if(dist<85.){',
+      '    vec2 k=vec2(wp.x*.8-wp.y*.6,wp.x*.6+wp.y*.8);',
+      '    float fern=smoothstep(35.,85.,dist);',
+      '    korn=mix(wxN(k*.71+3.1),.5,fern);',
+      '    kristall=mix(wxN(k*2.3+7.3),.5,fern);',
+      '  }',
+      '  float schwelle=.80-uWx.x*.47;',
+      '  float decke=uWx.x*.93*smoothstep(schwelle,schwelle+.20,makro*.5+korn*.32+kristall*.18);',
+      fahrbahn?'  decke*=1.-.26*(1.-smoothstep(.035,.145,abs(abs(vUv.x-.5)-.18)));':'',
+      '  diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.80,.84,.91)*((.84+.16*kristall)*(.93+.07*korn)),decke);',
+      '  roughnessFactor=mix(roughnessFactor,.86,decke);',
+      '}'
+    ].join('\n');
+    sh.fragmentShader=sh.fragmentShader.replace('#include <lights_physical_fragment>',code+'\n#include <lights_physical_fragment>');
+  }
+}
 function umBodenFoto(name,bereit){
   var loader=new THREE.ImageLoader(),t=new THREE.Texture();
   t.wrapS=t.wrapT=THREE.RepeatWrapping;t.encoding=THREE.sRGBEncoding;t.anisotropy=ANI;
