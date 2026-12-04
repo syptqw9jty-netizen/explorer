@@ -3402,7 +3402,7 @@ try{if(/[?&]diag=1/.test(location.search)){window.__DIAG={f:0,err:[],t0:Date.now
     setInterval(function(){
       var D=window.__DIAG,n=D.f,dt=(Date.now()-D.t0)/1000;fps=n-letzte;letzte=n;
       var z=[];
-      z.push('v13-98 · Landfahrten  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
+      z.push('v13-98 · Landfahrten Boden 2  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf);
       try{var E=window.__ex?window.__ex():null;
         if(!E){z.push('__ex fehlt — Skript nicht fertig')}
         else{
@@ -4210,6 +4210,17 @@ function umRandfarben(g){
   }
   g.setAttribute('aSaum',new THREE.BufferAttribute(farben,3,true));return g
 }
+/* Photographic microdetail shared by road and meadow. RGB stores turf, gravel, mud. */
+var umDetailBild=null,umDetailDa={value:0};
+function umDetailShader(sh){
+  if(!umDetailBild){
+    umDetailBild=new THREE.TextureLoader().load('w/natur/bodendetail-'+(MOB?512:1024)+'.webp',function(){umDetailDa.value=1});
+    umDetailBild.wrapS=umDetailBild.wrapT=THREE.RepeatWrapping;
+    umDetailBild.anisotropy=ANI;
+  }
+  sh.uniforms.uBodenBild={value:umDetailBild};sh.uniforms.uBodenDa=umDetailDa;
+  sh.fragmentShader='uniform sampler2D uBodenBild;uniform float uBodenDa;\n'+sh.fragmentShader;
+}
 function umStrassenMaterial(m){
   wolkenMat(m,'umstr-bankett1');
   m.defaultAttributeValues={aSaum:[0,0,0]};
@@ -4218,7 +4229,7 @@ function umStrassenMaterial(m){
     var vorher=m.map;m.map=t;if(vorher)vorher.dispose()
   });
   m.onBeforeCompile=function(sh,r){
-    alt(sh,r);
+    alt(sh,r);umDetailShader(sh);
     sh.uniforms.tCh={value:fein};sh.uniforms.uCh=UBT.ch;sh.uniforms.uFahrwetter={value:WXU};
     sh.vertexShader=sh.vertexShader.replace('#include <common>',
       '#include <common>\nattribute vec3 aSaum;varying vec3 vSaum;')
@@ -4235,14 +4246,19 @@ function umStrassenMaterial(m){
         '}',
         'float across=min(vUv.x,1.-vUv.x);',
         'float dust=clamp(dot(diffuseColor.rgb,vec3(.2126,.7152,.0722))*8.,.45,1.4);',
-        'float verge=1.-smoothstep(.01,.095,across+.025*(dust-.85));',
+        'float saumNoise=texture2D(uPN,vWo.xz*.19).r-.5;float verge=1.-smoothstep(.006,.13,across+.095*saumNoise+.025*(dust-.85));',
         'if(dot(vSaum,vec3(1.))>.001){',
         '  vec3 soil=mix(vec3(.82,.77,.66),vec3(1.),smoothstep(20.,55.,roadDepth));',
         '  diffuseColor.rgb=mix(diffuseColor.rgb,vSaum*soil*.70*mix(.80,1.12,dust*.71),verge*.92);',
         '}',
         'float worn=1.-smoothstep(.035,.145,abs(abs(vUv.x-.5)-.18));',
         'float wetRoad=uFahrwetter.y*(.42+.58*worn)*(1.-verge);',
-        'diffuseColor.rgb*=1.-.24*wetRoad;'
+        'diffuseColor.rgb*=1.-.24*wetRoad;',
+        'if(uBodenDa>.5 && roadDepth<60.){',
+        ' vec3 relief=texture2D(uBodenBild,vWo.xz*.83).rgb-.5;',
+        ' float detail=mix(mix(relief.g,relief.b,worn*.74),relief.r,verge);',
+        ' diffuseColor.rgb*=1.+detail*(1.-smoothstep(12.,60.,roadDepth))*.85;',
+        '}'
       ].join('\n')).replace('#include <roughnessmap_fragment>',
         '#include <roughnessmap_fragment>\nroughnessFactor=mix(roughnessFactor,.46,wetRoad);');
   }
@@ -4252,12 +4268,12 @@ function umBodenTex(m){var T={};
     T[n]=umBodenFoto(n,function(){if(++UBT.n===4)UBT.an.value=1});T[n]._src='w/natur/m/'+n
   });
   UBT.T=T;var alt=m.onBeforeCompile;
-  m.onBeforeCompile=function(sh,r){if(alt)alt(sh,r);sh.uniforms.tAk={value:T.acker};sh.uniforms.tWa={value:T.wald};sh.uniforms.tSt={value:T.stoppel};sh.uniforms.tGr={value:T.gras};sh.uniforms.uBT=UBT.an;
+  m.onBeforeCompile=function(sh,r){if(alt)alt(sh,r);umDetailShader(sh);sh.uniforms.tAk={value:T.acker};sh.uniforms.tWa={value:T.wald};sh.uniforms.tSt={value:T.stoppel};sh.uniforms.tGr={value:T.gras};sh.uniforms.uBT=UBT.an;
     sh.vertexShader=sh.vertexShader.replace('#include <common>','#include <common>\nattribute vec4 aArt;varying vec4 vArt;varying vec2 vBw;').replace('#include <begin_vertex>','#include <begin_vertex>\nvArt=aArt;vBw=(modelMatrix*vec4(position,1.)).xz;');
     sh.fragmentShader=sh.fragmentShader.replace('#include <common>','#include <common>\nuniform sampler2D tAk,tWa,tSt,tGr;uniform float uBT;varying vec4 vArt;varying vec2 vBw;\n'+
       'vec3 bt(sampler2D t,vec2 p,float mw){vec3 c=texture2D(t,p).rgb'+(MOB?'':';c=mix(c,texture2D(t,p*.23+.37).rgb,.4)')+';return c/mw;}')
     .replace('#include <color_fragment>','#include <color_fragment>\n{float zBoden=length(vViewPosition);if(uBT>0. && zBoden<420.){vec4 w=vArt;float sw=w.x+w.y+w.z+w.w;if(sw<.01){w=vec4(0.,0.,0.,1.);sw=1.;}w/=sw;vec3 d=vec3(0.);'+
-      'if(w.x>.01)d+=w.x*bt(tAk,vBw/5.5,.301);if(w.y>.01)d+=w.y*bt(tWa,vBw/3.2,.518);if(w.z>.01)d+=w.z*bt(tSt,vBw/3.5,.262);if(w.w>.01)d+=w.w*bt(tGr,vBw/3.,.244);'+
+      'if(w.x>.01)d+=w.x*bt(tAk,vBw/5.5,.301);if(w.y>.01)d+=w.y*bt(tWa,vBw/3.2,.518);if(w.z>.01)d+=w.z*bt(tSt,vBw/3.5,.262);if(w.w>.01){float fleck=texture2D(uPN,vBw*.043).r;vec2 rasen=vBw/3.+vec2(fleck*.53,-fleck*.31);d+=w.w*bt(tGr,rasen,.244)*mix(vec3(.94,.92,.84),vec3(1.05,1.08,1.03),smoothstep(.24,.74,fleck));}if(uBodenDa>.5 && zBoden<56.){vec3 relief=texture2D(uBodenBild,mat2(.8,.6,-.6,.8)*vBw*.91).rgb-.5;d*=1.+mix(relief.b,relief.r,w.w)*.82*(1.-smoothstep(10.,56.,zBoden));}'+
       'float dl=dot(d,vec3(.2126,.7152,.0722));d=mix(vec3(dl),d,.55);d=mix(vec3(1.),d,1.-smoothstep(180.,420.,zBoden));diffuseColor.rgb*=clamp(d,0.,2.4);}}')}}
 function umFeldArt(x,z){var u=x+(umRausch(x,z,300)-0.5)*90,v=z+(umRausch(x+700,z,300)-0.5)*90;return Math.floor(umHash(Math.floor(u/140),Math.floor(v/110))*4.999)}
 function umFarbe(x,z){/* Ackerstuecke: verzerrtes 140-m-Raster, je Stueck eine Nutzung */
