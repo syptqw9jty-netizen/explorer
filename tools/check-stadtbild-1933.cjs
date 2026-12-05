@@ -1,0 +1,78 @@
+/* CPU checks using the game's THREE r128, real GLBs and real integration code.
+   Browser rendering and interaction are checked separately in the smoke test. */
+const fs=require('fs'),vm=require('vm'),assert=require('assert'),path=require('path');
+const dir=path.resolve(__dirname,'../daemmerungsrand');
+global.THREE=require(dir+'/three.min.js');global.window={THREE,location:{search:''}};global.self=global;
+global.createImageBitmap=async()=>({width:1,height:1,close(){}});
+global.document={createElement(type){assert.equal(type,'canvas');return{width:0,height:0,getContext(){return new Proxy({},{get:(target,key)=>target[key]||(()=>{}),set:(target,key,value)=>(target[key]=value,true)})}}}};
+require(dir+'/GLTFLoader.js');
+THREE.FileLoader.prototype.load=function(url,ok,progress,fail){fs.readFile(url,(error,b)=>error?fail(error):ok(b.buffer.slice(b.byteOffset,b.byteOffset+b.byteLength)))};
+const nativeFetch=global.fetch;global.fetch=async url=>String(url).startsWith('blob:')?nativeFetch(url):({blob:async()=>new Blob([fs.readFileSync(url)])});
+['stadtbild-1933-daten.js','stadtbild-1933.js'].forEach(f=>vm.runInThisContext(fs.readFileSync(dir+'/'+f,'utf8'),{filename:f}));
+const D=window.Stadtbild1933Daten;
+const html=fs.readFileSync(dir+'/westerntor.html','utf8');
+for(const m of html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g))if(m[1].trim())new vm.Script(m[1]);
+function chronology(){
+ assert.equal(D.resolveDate({node:'07b'}),'1933-04-01');
+ assert.equal(D.resolveDate({node:'08b'}),'1933-04-20');
+ assert.equal(D.resolveDate({node:'07b',workday:1}),'1933-01-02','active workday overrides saved story');
+ assert.equal(D.resolveDate({node:'07b',chronicleActive:true}),'datum-offen','an undated chronicle is not assigned the story date');
+ assert.equal(D.resolveDate({chronicleActive:true,chronicleDate:'1933-03-21'}),'1933-03-21');
+ assert.equal(D.resolveDate({node:'07b'},'adressbuch-1933-34'),'adressbuch-1933-34','book is not an invented calendar day');
+ assert.equal(D.resolveDate({node:'07b'},'1933-99-99'),'1933-04-01','reject unsupported preview');
+ assert.equal(D.resolveDate({node:'06c'}),'nach-1933-03-11','narrative dates are not rounded to exact days');
+ assert.equal(new Set(D.records.map(r=>r.id)).size,D.records.length);
+ D.records.forEach(r=>{r.sources.forEach(k=>assert(D.sources[k]));if(r.props)assert(r.visit&&r.building&&r.interpretation)});
+ console.log('Chronology: competing modes, undated sources and exact event dates OK');
+}
+async function load(file){const b=fs.readFileSync(dir+'/'+file);return(await new Promise((ok,no)=>new THREE.GLTFLoader().parse(b.buffer.slice(b.byteOffset,b.byteOffset+b.byteLength),path.dirname(dir+'/'+file)+'/',ok,no))).scene}
+async function anchors(){
+ const models={rathaus:['v/m/rh_nah.glb'],kaufhaus:['v/m/sg_eg_m.glb','v/m/sg_eg.glb'],'P07/Heiersburg':['w/gk/m/P07/modelle_Heiersburg_LOD0.glb','w/gk/m/P07/modelle_Heiersburg_LOD1.glb'],'P04/HEI32':['w/gk/m/P04/modelle_HEI32_LOD0.glb','w/gk/m/P04/modelle_HEI32_LOD1.glb']};
+ const reg=JSON.parse(fs.readFileSync(dir+'/w/gk/reg.json'));
+ for(const r of D.records.filter(r=>r.props)){
+  if(r.building.startsWith('P'))assert(reg.find(e=>e.k===r.building),'registered building '+r.building);
+  for(const file of models[r.building]){
+   const root=await load(file);root.traverse(o=>{if(o.isMesh)(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>{m.side=THREE.DoubleSide})});root.updateMatrixWorld(true);
+   for(const p of r.props){
+    const normal=new THREE.Vector3(Math.sin(p.yaw),0,Math.cos(p.yaw)),tangent=new THREE.Vector3(Math.cos(p.yaw),0,-Math.sin(p.yaw));
+    const corners=p.type==='flag'?[[0,0]]:[[0,0],[-.47,-.47],[-.47,.47],[.47,-.47],[.47,.47]];
+    for(const [u,v] of corners){
+     const base=new THREE.Vector3().fromArray(p.position).addScaledVector(tangent,u*(p.width||0));base.y+=v*(p.height||0);
+     const ray=new THREE.Raycaster(base.clone().addScaledVector(normal,.08),normal.clone().negate(),0,.14),hits=ray.intersectObject(root,true);
+     assert(hits.length,`${r.id}/${file}: no surface behind ${u},${v}`);
+     assert(Math.abs(hits[0].distance-.08)<.018,`${r.id}/${file}: decal floats or clips ${hits[0].distance}`);
+     if(p.type==='paper')assert(/Scheibe|Glas/.test(hits[0].object.material.name),'poster must attach to actual glazing');
+    }
+   }
+   console.log(r.id+': actual '+path.basename(file)+' surface contact OK');
+  }
+ }
+}
+function lifecycle(){
+ const scene=new THREE.Scene(),me={x:501,z:-201},roots={},context={node:'01a'};
+ const h=window.Stadtbild1933({scene,ui:false,position:()=>me,context:()=>context,building:key=>roots[key]||null});
+ h.update(.4,true);assert.equal(scene.children.length,0);assert.equal(h.inspect().resources.textures,0,'no boot textures');
+ h.setPeriod('1933-03-21');h.update(.4,true);assert.equal(h.inspect().active.length,0,'no floating props before a building loads');
+ roots.rathaus=new THREE.Group();roots.rathaus.position.set(531.185,.27,-201.965);scene.add(roots.rathaus);h.update(.4,true);
+ assert.deepEqual(h.inspect().active,['rathaus']);const prop=scene.getObjectByName('Stadtbild1933:rathaus');assert.equal(prop.matrix.elements[13],.27);
+ const resources=h.inspect().resources;
+ scene.remove(roots.rathaus);h.update(.4,true);assert(!prop.visible,'detached building removes its traces');
+ roots.rathaus=new THREE.Group();roots.rathaus.position.y=-7.4;scene.add(roots.rathaus);h.update(.4,true);assert(prop.visible);assert.equal(prop.matrix.elements[13],-7.4,'replacement root/topography followed');
+ for(let i=0;i<100;i++){h.setPeriod('1933-03-17');h.update(.4,true);assert(!prop.visible);h.setPeriod('1933-03-21');h.update(.4,true);assert(prop.visible)}
+ assert.deepEqual(h.inspect().resources,resources,'repeated date/LOD changes do not allocate');
+ me.x=2000;h.update(.4,true);assert(!prop.visible,'distance culls props');me.x=501;
+ h.setPeriod('auto');context.node='08b';h.update(.4,true);assert(!prop.visible,'April 20 does not keep March 21 flags');
+ h.dispose();h.dispose();assert.equal(scene.children.length,1,'only external building survives disposal');
+ console.log('Lifecycle: no boot work, late buildings, removal/reload, topography, distance, 100 date switches and disposal OK');
+}
+function legacyBoycott(){
+ // Execute the integration's actual last-frame guard, including stale NPCs.
+ const code=html.slice(html.indexOf('function stadtbildPostenSicht(){'),html.indexOf('\nvar BORD='));
+ let date='1933-03-17';const box={STADTBILD:{date:()=>date},SG:{x:542,z:-157,obj:{visible:true}},me:{x:525,z:-156},ST:{F:{sa:{o:{visible:true},x:540,z:-160,p:{x:540,z:-160,bl:{visible:true}}},kundin_tuer:{o:{visible:true},x:539,z:-158}}}};
+ vm.createContext(box);vm.runInContext(code,box);box.stadtbildPostenSicht();assert(!box.SG.obj.visible);assert(!box.ST.F.sa.o.visible);assert(!box.ST.F.sa.p.bl.visible);
+ date='1933-04-01';box.stadtbildPostenSicht();assert(box.SG.obj.visible);
+ box.me.x=900;box.stadtbildPostenSicht();assert(!box.SG.obj.visible,'no distant legacy sign');
+ assert(!html.includes("(AT.on&&AT.tag===4&&AT.ph==='stadt')||SCHAU.an"),'undated test crowd cannot force April boycott');
+ console.log('Integration: legacy signs, late NPCs and shadows follow the date');
+}
+(async()=>{chronology();await anchors();lifecycle();legacyBoycott()})().catch(e=>{console.error(e);process.exit(1)});
