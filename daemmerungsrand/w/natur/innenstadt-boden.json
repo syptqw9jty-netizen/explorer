@@ -58,20 +58,20 @@
     ]
   ],
   "areasM2": {
-    "roads": 261570.407,
-    "walks": 207296.767,
+    "roads": 261625.142,
+    "walks": 207492.723,
     "raw": 301623.998,
     "oldwalk": 7592.461
   },
-  "continuousCurbMetres": 24709.1,
-  "roadWalkOverlapM2": 3e-08,
+  "continuousCurbMetres": 24587.9,
+  "roadWalkOverlapM2": 0.0,
   "triangles": {
-    "Fahrweg": 2710,
-    "Fahrbahn · historisches Kopfsteinformat": 386,
-    "Gehwegplatten": 4202,
-    "Kalkstein": 3424
+    "Fahrweg": 3358,
+    "Fahrbahn · historisches Kopfsteinformat": 435,
+    "Gehwegplatten": 4349,
+    "Kalkstein": 3512
   },
-  "grassCellsCleared": 15098,
+  "grassCellsCleared": 15158,
   "heightTiles": [
     "7_4.png",
     "5_4.png",

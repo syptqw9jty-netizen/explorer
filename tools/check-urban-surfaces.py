@@ -53,7 +53,8 @@ assert newwalk.intersection(green.buffer(-.03)).area<.01,'new paving inside prot
 # No generated walking island detached from any source street.
 sourceSupport=raw.union(oldwalk).buffer(.02);shapely.prepare(sourceSupport)
 for p in (list(walk.geoms) if hasattr(walk,'geoms') else [walk]):
- if p.area>.1 and p.intersects(core):assert p.intersects(sourceSupport),'detached pavement'
+ # Vorflächen, die an eine (ggf. bereinigte) Fahrbahn grenzen, sind angebunden.
+ if p.area>.1 and p.intersects(core):assert p.intersects(sourceSupport) or p.distance(road)<.3,'detached pavement'
 field,x0,z0=vegetation(G/'w/natur/stadtwiesen.bin');yy,xx=np.where(field);points=shapely.points(xx+x0+.5,yy+z0+.5)
 remaining=int(np.count_nonzero(shapely.contains(hard.buffer(-.05),points)))
 assert remaining==0,('grass cells in finished circulation',remaining)

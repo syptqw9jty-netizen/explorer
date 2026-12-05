@@ -126,9 +126,57 @@ def surfaces(source):
     assert roads.intersection(walks).area<1e-5, roads.intersection(walks).area
     assert walks.intersection(protected).intersection(zone).area<1e-5
     roads,walks,aroads,wt=westerntor(roads,walks,detail,oldwalk,houses,water)
+    roads,walks,aroads=aufraeumen(roads,walks,aroads,houses,protected,water,zone)
+    shapely.prepare(roads)
+    support=raw.union(oldwalk).buffer(.02);shapely.prepare(support)
+    walks=walks.buffer(-.06,join_style=2).buffer(.06,join_style=2).intersection(walks)
+    walks=shapely.set_precision(unary_union([p for p in poly_parts(walks) if p.area>.05 and shapely.distance(p,roads)<.05 and shapely.intersects(p,support)]),0)
     assert roads.intersection(walks).area<1e-4, roads.intersection(walks).area
     curb=tidy(roads.boundary.intersection(walks.buffer(.006)))
     return dict(roads=roads,walks=walks,aroads=aroads,wt=wt,heights=heights,houses=houses,water=water,green=green,protected=protected,special=special,zone=zone,raw=raw,oldwalk=oldwalk,curb=curb,parts=parts,basewalk=basewalk,front=front)
+
+def aufraeumen(roads,walks,aroads,houses,protected,water,zone):
+    """Geschlossenes Straßenbild: schmale Gehweg-Splitter mitten in der Fahrbahn werden
+    Fahrbahn, kleine Rasenzwickel zwischen Fahrbahn, Gehweg und Haus werden gepflastert."""
+    # 0) Fugen zwischen Teilstücken schließen (bis 10 cm), Fahrbahn hat Vorrang
+    hard=roads.union(walks).buffer(.05,join_style=2).buffer(-.05,join_style=2)
+    roads=roads.buffer(.05,join_style=2).buffer(-.05,join_style=2).intersection(hard)
+    walks=hard.difference(roads)
+    # 1) Gehweg-Splitter (schmaler als 1,2 m), die überwiegend an Fahrbahn grenzen
+    core_w=walks.buffer(-.6,join_style=2).buffer(.6,join_style=2)
+    thin=walks.difference(core_w.buffer(.01,join_style=2))
+    moved=[]
+    for p in poly_parts(thin):
+        if p.area<.02:continue
+        rb=p.boundary.intersection(roads.buffer(.02)).length
+        if rb>.6*p.boundary.length:moved.append(p)
+    mv=unary_union(moved) if moved else Polygon()
+    walks=walks.difference(mv);roads=roads.union(mv)
+    # 1b) Gehweg-Streifen unter 0,8 m Breite sind kein Gehweg: an der Fahrbahn zur Fahrbahn, sonst weg
+    narrow=walks.difference(walks.buffer(-.4,join_style=2).buffer(.4,join_style=2).buffer(.01,join_style=2))
+    for p in poly_parts(narrow):
+        if p.area<.05:continue
+        walks=walks.difference(p)
+        if p.boundary.intersection(roads.buffer(.02)).length>.35*p.boundary.length:roads=roads.union(p)
+    # 2) Zwickel: kleine unbefestigte Reste im Straßenraum
+    hard=roads.union(walks)
+    closed=hard.buffer(1.6,join_style=2).buffer(-1.6,join_style=2)
+    gaps=closed.difference(hard).difference(houses.buffer(.1)).difference(water.buffer(.3)).difference(protected).intersection(zone)
+    fill=[p for p in poly_parts(gaps) if .05<p.area<60 and p.boundary.intersection(hard.buffer(.02)).length>.5*p.boundary.length]
+    if fill:
+        F=unary_union(fill)
+        # an Fahrbahn grenzende, von Fahrbahn umschlossene Zwickel werden Fahrbahn, sonst Gehweg
+        tor=[];tow=[]
+        for p in poly_parts(F):
+            (tor if p.boundary.intersection(roads.buffer(.02)).length>.8*p.boundary.length else tow).append(p)
+        if tor:roads=roads.union(unary_union(tor))
+        if tow:walks=walks.union(unary_union(tow))
+    walks=walks.difference(protected)
+    walks=shapely.set_precision(unary_union([p for p in poly_parts(walks) if p.area>.05 and p.distance(roads)<.05]),0)
+    roads=unary_union(poly_parts(shapely.set_precision(roads,0).difference(walks)))
+    aroads=unary_union(poly_parts(aroads.intersection(roads)))
+    print('Aufräumen: Splitter→Fahrbahn',len(moved),'Zwickel gefüllt',len(fill))
+    return roads,walks,aroads
 
 # Westerntor im Rundgang (Projektkarte, vom Nutzer als verbindlich festgelegt):
 # Kreisverkehr, fünf Arme, Fahrbahn, Gehwege und Häuser sind dort von Hand
@@ -177,7 +225,9 @@ def westerntor(roads,walks,detail,oldwalk,houses,water):
         if hull.intersection(ahouses).area>4.0:continue
         links.append(hull)
     link=tidy(unary_union(links)) if links else Polygon()
-    aroads=tidy(detail.union(link).difference(water))
+    # Die handgebaute Fahrbahn besteht aus Teilstücken mit bis zu cm-breiten Fugen; schließen,
+    # sonst entstehen Kanten und Rinnen quer über den Kreisverkehr.
+    aroads=tidy(detail.union(link).buffer(.04,join_style=2).buffer(-.04,join_style=2).difference(water))
     # Gehwege: handgebaute Bänder, an Anschlüssen geöffnet (kein Querabschluss).
     awalk=tidy(oldwalk.difference(link.buffer(.02,join_style=2)))
     # Gehweg-Anschluss: Netz-Gehwege am Zonenrand bis an den handgebauten Gehweg führen
@@ -195,7 +245,7 @@ def westerntor(roads,walks,detail,oldwalk,houses,water):
         if link.is_empty or hull.distance(link)>6.0:continue
         wlinks.append(hull)
     wlink=tidy(unary_union(wlinks)).difference(aroads) if wlinks else Polygon()
-    roads_all=tidy(keep_r.union(aroads))
+    roads_all=tidy(keep_r.union(aroads).buffer(.04,join_style=2).buffer(-.04,join_style=2))
     walks_all=tidy(keep_w.union(awalk).union(wlink).difference(roads_all).difference(water))
     walks_all=shapely.set_precision(unary_union([p for p in poly_parts(walks_all) if p.area>.05 and p.distance(roads_all)<.05]),0)
     roads_all=unary_union(poly_parts(shapely.set_precision(roads_all,0).difference(walks_all)))
@@ -208,7 +258,10 @@ def westerntor(roads,walks,detail,oldwalk,houses,water):
     # Durchgehende Gehwege beidseits der Westernstraße (auch am früheren Ende des
     # handgebauten Abschnitts): 3 m Band ab Bordstein bis zur Hausflucht.
     hroad=roads_all.intersection(haupt.buffer(4.0,join_style=2))
-    band=hroad.buffer(3.0,join_style=2).difference(roads_all).difference(houses.buffer(.05)).difference(water)
+    band=hroad.buffer(3.0,join_style=2)
+    # Vorflächen bis an die Fassaden (keine Rasenstreifen vor den Häusern)
+    band=band.union(hroad.buffer(9.0,join_style=2).intersection(houses.buffer(3.2,join_style=2)))
+    band=band.difference(roads_all).difference(houses.buffer(.05)).difference(water)
     band=band.intersection(box(150,-260,350,-60)).buffer(-.08,join_style=2).buffer(.08,join_style=2).difference(roads_all)
     band=unary_union([p for p in poly_parts(band) if p.area>.5])
     walks_all=shapely.set_precision(unary_union([walks_all,band]),0)
@@ -241,7 +294,8 @@ def patch_glb(source,s,destination):
     counts={}
     def add(name,tri,uvscale=.5,uv=None):
         if not len(tri):return
-        normal=np.cross(tri[:,1]-tri[:,0],tri[:,2]-tri[:,0]);size=np.linalg.norm(normal,axis=1);ok=size>1e-8;tri=tri[ok];normal=normal[ok]/size[ok,None];pos=tri.reshape(-1,3);norm=np.repeat(normal[:,None,:],3,1).reshape(-1,3)
+        normal=np.cross(tri[:,1]-tri[:,0],tri[:,2]-tri[:,0]);size=np.linalg.norm(normal,axis=1)
+        edge=np.min(np.linalg.norm(tri-tri[:,[1,2,0]],axis=2),axis=1);ok=(size>1e-8)&(edge>.003);tri=tri[ok];normal=normal[ok]/size[ok,None];pos=tri.reshape(-1,3);norm=np.repeat(normal[:,None,:],3,1).reshape(-1,3)
         if uv is not None:uv=np.asarray(uv)[ok].reshape(-1,2)
         mat=next(i for i,m in enumerate(g['materials']) if m['name']==name)
         if name=='Gehwegplatten':g['materials'][mat]['doubleSided']=False
@@ -274,7 +328,8 @@ def patch_glb(source,s,destination):
         tri=tri[np.cross(tri[:,1]-tri[:,0],tri[:,2]-tri[:,0])[:,1]>2e-4]
         if key=='aroads':
             _,ni=tree.query(tri.mean(1)[:,[0,2]]);uv=np.einsum('tvk,tkc->tvc',np.concatenate([tri[:,:,[0,2]],np.ones((len(tri),3,1))],2),A[ni])
-            tri=np.concatenate([kt,tri]);uv=np.concatenate([ku,uv]);add(name,tri,uv=uv)
+            tri=np.concatenate([kt,tri]);uv=np.concatenate([ku,uv])
+            ok=np.cross(tri[:,1]-tri[:,0],tri[:,2]-tri[:,0])[:,1]>2e-4;add(name,tri[ok],uv=uv[ok])
         elif key=='walks':
             # Gehwegplatten im Maß der handgebauten Platten (ca. 6 m je Bildwiederholung)
             wt,wu=uv_triangles(source,'Gehwegplatten')
@@ -289,6 +344,16 @@ def patch_glb(source,s,destination):
             dist,ni=wtree.query(tri.mean(1)[:,[0,2]])
             P=np.concatenate([tri[:,:,[0,2]],np.ones((len(tri),3,1))],2)
             uv=np.where((dist<4.0)[:,None,None],np.einsum('tvk,tkc->tvc',P,WA[ni]),tri[:,:,[0,2]]*[.16,-.16])
+            # nach dem Dreiecksfilter tatsächlich zusammenhängende Gehwegstücke prüfen:
+            # Stücke ohne Anschluss an Straße oder Quellgehweg entfallen
+            edge=np.min(np.linalg.norm(tri-tri[:,[1,2,0]],axis=2),axis=1)
+            ok=(np.cross(tri[:,1]-tri[:,0],tri[:,2]-tri[:,0])[:,1]>2e-4)&(edge>.003);tri=tri[ok];uv=uv[ok]
+            U=unary_union([Polygon(t[:,[0,2]]) for t in tri])
+            sup=s['raw'].union(s['oldwalk']).buffer(.02);shapely.prepare(sup);rd=s['roads'];shapely.prepare(rd)
+            drop=[q for q in poly_parts(U) if not shapely.intersects(q,sup) and shapely.distance(q,rd)>=.3]
+            if drop:
+                D=unary_union(drop).buffer(.001);c=tri.mean(1)[:,[0,2]];m=~shapely.contains_xy(D,c[:,0],c[:,1]);tri=tri[m];uv=uv[m]
+            print('Gehweg-Inseln ohne Anschluss entfernt:',len(drop))
             add(name,tri,uv=uv)
         else:add(name,tri,.5)
     # Continuous low-cost vertical faces. Near-field individual stones are only
