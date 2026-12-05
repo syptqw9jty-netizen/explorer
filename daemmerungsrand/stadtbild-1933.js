@@ -107,6 +107,7 @@
       if(options.lock)options.lock(true);refresh();if(!panel.open)panel.showModal();panel.querySelector('#sb-schliessen').focus();
     }
     function visit(id){var r=D.records.find(function(r){return r.id===id});if(!r||!r.visit)return false;
+      if(options.canVisit&&!options.canVisit()){if(panel){var status=panel.querySelector('#sb-status');status.textContent='Bitte zuerst aussteigen oder die laufende Szene beenden.';status.scrollIntoView({block:'nearest'})}return false}
       setPeriod(r.period);close();if(options.visit)options.visit(Object.assign({},r.visit,{stadtbild:r.id}));return true;
     }
     function element(tag,text,parent){var e=document.createElement(tag);if(text)e.textContent=text;if(parent)parent.appendChild(e);return e}
@@ -117,7 +118,7 @@
       var intro=element('p','Wie die nationalsozialistische Herrschaft im öffentlichen Raum sichtbar wurde: Geschäftsstellen, Beflaggung und antisemitische Einschüchterung.',panel);intro.className='sb-intro';
       var controls=element('div',null,panel);controls.className='sb-controls';var label=element('label','Zeitansicht',controls);label.htmlFor='sb-zeit';
       var select=element('select',null,controls);select.id='sb-zeit';D.periods.forEach(function(p){var o=element('option',p.label,select);o.value=p.key});select.onchange=function(){setPeriod(this.value)};
-      element('strong','',controls).id='sb-datum';element('p','',controls).id='sb-erklaerung';
+      element('strong','',controls).id='sb-datum';element('p','',controls).id='sb-erklaerung';var status=element('p','',controls);status.id='sb-status';status.setAttribute('role','status');
       var cards=element('div',null,panel);cards.className='sb-cards';
       D.records.forEach(function(r){
         var card=element('article',null,cards);card.dataset.sbCard=r.id;

@@ -18,6 +18,7 @@ function chronology(){
  assert.equal(D.resolveDate({node:'07b',workday:1}),'1933-01-02','active workday overrides saved story');
  assert.equal(D.resolveDate({node:'07b',chronicleActive:true}),'datum-offen','an undated chronicle is not assigned the story date');
  assert.equal(D.resolveDate({chronicleActive:true,chronicleDate:'1933-03-21'}),'1933-03-21');
+ assert.equal(D.resolveDate({chronicleActive:true,chronicleDate:'1932-12-31'}),'1932-12-31','known earlier chronicle date stays known');
  assert.equal(D.resolveDate({node:'07b'},'adressbuch-1933-34'),'adressbuch-1933-34','book is not an invented calendar day');
  assert.equal(D.resolveDate({node:'07b'},'1933-99-99'),'1933-04-01','reject unsupported preview');
  assert.equal(D.resolveDate({node:'06c'}),'nach-1933-03-11','narrative dates are not rounded to exact days');
@@ -48,6 +49,16 @@ async function anchors(){
   }
  }
 }
+async function groundAlignment(){
+ const records=JSON.parse(fs.readFileSync(dir+'/w/gk/reg.json')),e=records.find(e=>e.k==='P07/Heiersburg'),hid=records.indexOf(e);
+ const code=html.match(/function gkBodenKorrektur\(e\)\{[^}]+\}/)[0],context={};vm.createContext(context);vm.runInContext(code,context);
+ assert.equal(e.m[7]+context.gkBodenKorrektur(e),0,'Heiersburg doorway aligned with flat city tile');
+ records.filter(r=>r!==e).forEach(r=>assert.equal(context.gkBodenKorrektur(r),0,'no unrelated building elevation change'));
+ const far=await load('w/gk/fern.glb');let min=Infinity,n=0;
+ far.traverse(o=>{if(!o.isMesh)return;const p=o.geometry.attributes.position,id=o.geometry.attributes._hid;if(!id)return;for(let i=0;i<p.count;i++)if(id.getX(i)===hid){min=Math.min(min,p.getY(i)+context.gkBodenKorrektur(e));n++}});
+ assert(n>0,'far geometry has Heiersburg ID');assert(Math.abs(min)<.02,'corrected far and near bases agree');
+ console.log('Heiersburg: regional offset corrected consistently in near and far geometry; other buildings preserved');
+}
 function lifecycle(){
  const scene=new THREE.Scene(),me={x:501,z:-201},roots={},context={node:'01a'};
  const h=window.Stadtbild1933({scene,ui:false,position:()=>me,context:()=>context,building:key=>roots[key]||null});
@@ -75,4 +86,4 @@ function legacyBoycott(){
  assert(!html.includes("(AT.on&&AT.tag===4&&AT.ph==='stadt')||SCHAU.an"),'undated test crowd cannot force April boycott');
  console.log('Integration: legacy signs, late NPCs and shadows follow the date');
 }
-(async()=>{chronology();await anchors();lifecycle();legacyBoycott()})().catch(e=>{console.error(e);process.exit(1)});
+(async()=>{chronology();await anchors();await groundAlignment();lifecycle();legacyBoycott()})().catch(e=>{console.error(e);process.exit(1)});

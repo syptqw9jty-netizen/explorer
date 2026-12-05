@@ -618,7 +618,7 @@ function hAt(x,z){if(SWIM.in&&Math.abs(x-me.x)<2.5&&Math.abs(z-me.z)<2.5)return 
 /* begehbar ist alles, was im Modell nicht höher als etwa 0,7 m ist: Straßen, Plätze, Höfe, Rasen */
 function canWalk(x,z){if(DA.auf&&daNah(x,z))return daFrei(x,z);var m=0.3;return !(occAt(x,z)||occAt(x+m,z)||occAt(x-m,z)||occAt(x,z+m)||occAt(x,z-m))}
 var HF=null,STADTBILD=null;
-function place(p){if(PLAN&&PLAN.an)planEnde(false);var nr=place.nr=(place.nr||0)+1;
+function place(p){if(p.stadtbild&&(ride||BOOT.in||SWIM.in||BAL.in||KS.on||OP.on||AT.cine)){sub('Bitte zuerst aussteigen oder die laufende Szene beenden.','',4);return}if(PLAN&&PLAN.an)planEnde(false);var nr=place.nr=(place.nr||0)+1;
   setTimeout(function(){if(started&&place.nr===nr)startFz(p,nr)},400);me.x=p.ost;me.z=-p.nord;me.yaw=Math.atan2(-(p.zo-p.ost),(p.zn-p.nord));me.pitch=p.aussicht?-.075:-0.2;hyaw=me.yaw+Math.PI;vel.x=vel.z=0;if(hero)hero.yaw=hyaw;if(!canWalk(me.x,me.z)){for(var a=0;a<60;a++){var r=1+a*0.5,t=a*2.4;if(canWalk(me.x+Math.cos(t)*r,me.z+Math.sin(t)*r)){me.x+=Math.cos(t)*r;me.z+=Math.sin(t)*r;break}}}if(HAXB)HAXB.halt=p.aussicht?{x:me.x,z:me.z,yaw:me.yaw,pitch:me.pitch,view:view}:null;shC.x=1e9;
   if(p.historischeFigur){if(HF)HF.select(p.historischeFigur);view='ich';me.pitch=-.12;lookIdle=0;if(typeof label==='function')label();$('setp').classList.remove('an')}
   if(p.stadtbild&&STADTBILD){var sb=window.Stadtbild1933Daten.records.find(function(r){return r.id===p.stadtbild});if(sb)STADTBILD.setPeriod(sb.period);view='ich';me.pitch=.015;lookIdle=0;label();$('setp').classList.remove('an')}
@@ -8004,9 +8004,12 @@ function gkGeschuetzt(x,z){
   try{if(BHF.ok&&Math.hypot(x-BHF.cx,z-BHF.cz)<110)return 1}catch(e){}
   try{if(BST.ok&&x>BST.bb[0]&&x<BST.bb[1]&&z>BST.bb[2]&&z<BST.bb[3])return 1}catch(e){}
   return 0}
+/* Heiersburg was exported with a regional elevation offset, while this city's
+   road/height tiles place its doorway at zero. Correct all LODs, including fern. */
+function gkBodenKorrektur(e){return e&&e.k==='P07/Heiersburg'?-e.m[7]:0}
 if(GK.an)fetch('w/gk/reg.json').then(function(r){return r.json()}).then(function(a){
   a.forEach(function(e,i){e.hid=i;var g=e.g;e.cx=(g[0]+g[2])/2;e.cz=(g[1]+g[3])/2;e.l=-1;e.o=null;e.s=0;var m=e.m;
-    e.M=new THREE.Matrix4().set(m[0],m[1],m[2],m[3],m[4],m[5],m[6],m[7],m[8],m[9],m[10],m[11],0,0,0,1);
+    e.M=new THREE.Matrix4().set(m[0],m[1],m[2],m[3],m[4],m[5],m[6],m[7],m[8],m[9],m[10],m[11],0,0,0,1);e.M.elements[13]+=gkBodenKorrektur(e);
     /* Grundriss als gedrehtes Rechteck, 0,8 m Zugabe */
     var b=e.b,P=[[b[0]-0.8,b[1]-0.8],[b[2]+0.8,b[1]-0.8],[b[2]+0.8,b[3]+0.8],[b[0]-0.8,b[3]+0.8]];
     e.fp=e.a==='x'?e.w:P.map(function(p){return[m[0]*p[0]+m[2]*p[1]+m[3],m[8]*p[0]+m[10]*p[1]+m[11]]});e.y0=null});
@@ -8037,6 +8040,8 @@ function gkKachel(o){if(!o.isMesh||!GK.an||!GK.grid)return;var n=(o.material&&o.
   if(weg)g.setIndex(K)}
 /* Fernstadt */
 function gkFernLaden(){if(!GK.an)return;LD.load('w/gk/fern.glb',function(g){var o=g.scene,N=GK.alle.length,W=1;while(W<N)W*=2;
+  var hoehen=Object.create(null);GK.alle.forEach(function(e){var dy=gkBodenKorrektur(e);if(dy)hoehen[e.hid]=dy});
+  o.traverse(function(q){if(!q.isMesh)return;var p=q.geometry.attributes.position,ids=q.geometry.attributes._hid;if(!p||!ids)return;var changed=false;for(var i=0;i<p.count;i++){var dy=hoehen[ids.getX(i)];if(dy){p.setY(i,p.getY(i)+dy);changed=true}}if(changed){p.needsUpdate=true;q.geometry.computeBoundingSphere()}});
   var d=new Uint8Array(W*4);GK.hid=d;GK.ht=new THREE.DataTexture(d,W,1,THREE.RGBAFormat);GK.ht.minFilter=GK.ht.magFilter=THREE.NearestFilter;GK.ht.generateMipmaps=false;GK.ht.needsUpdate=true;
   GK.alle.forEach(function(e){if(GK.reg.indexOf(e)<0||e.a==='m'&&e.o)d[e.hid*4]=255});GK.ht.needsUpdate=true;
   var U={gkH:{value:GK.ht},gkW:{value:W}};
@@ -8308,7 +8313,8 @@ STADTBILD=window.Stadtbild1933({scene:scene,
   position:function(){return me},
   context:function(){var c=CH.on&&CH.D&&CH.D[CH.i];return{node:ST.s&&ST.s.node,workday:AT.on?AT.tag:0,chronicleActive:!!CH.on,chronicleDate:c&&c.spieldatum}},
   building:function(key){if(key==='rathaus')return RH.n&&RH.n.visible?RH.n:null;if(key==='kaufhaus')return SG.nahO||null;var list=GK.reg||[],entry=list.find(function(e){return e.k===key});return entry&&entry.o||null},
-  visit:function(p){if(ride){sub('Bitte zuerst aussteigen.','Danach den Ort erneut wählen.',4);return}place(p);sweep()},
+  canVisit:function(){return !(ride||BOOT.in||SWIM.in||BAL.in||KS.on||OP.on||AT.cine)},
+  visit:function(p){place(p);sweep()},
   changed:function(key){document.body.classList.toggle('zeitansicht',key!=='auto');AT.po=0;if(key!=='auto'){stStumm();if(ST.bett)ST.bett.g.gain.setTargetAtTime(0,AC.currentTime,.15)}else if(ST.bett)ST.bett.g.gain.setTargetAtTime(.55,AC.currentTime,.15)},
   lock:function(on){Object.keys(keys).forEach(function(k){keys[k]=0});mv.x=mv.y=vel.x=vel.z=0;drag=null;tL=null;if(on){RUHE.t=performance.now();RUHE.kino=0;document.body.classList.remove('kinoruhe')}}
 });window.__stadtbild1933=STADTBILD;

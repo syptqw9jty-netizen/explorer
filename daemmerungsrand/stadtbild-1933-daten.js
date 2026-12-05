@@ -58,7 +58,7 @@
   function resolve(context,manual){
     context=context||{};
     if(manual&&manual!=='auto'&&periods.some(function(p){return p.key===manual}))return manual;
-    if(context.chronicleActive)return /^1933-\d\d-\d\d$/.test(context.chronicleDate||'')?context.chronicleDate:'datum-offen';
+    if(context.chronicleActive)return /^19\d\d-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/.test(context.chronicleDate||'')?context.chronicleDate:'datum-offen';
     if(context.workday)return ['','1933-01-02','1933-01-31','1933-03-01','1933-04-01'][context.workday]||'datum-offen';
     var node=context.node||'';
     if(/^(07[abcd]|08a)$/.test(node))return '1933-04-01';
