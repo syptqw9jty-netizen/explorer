@@ -3,7 +3,7 @@ const fs=require('fs'),vm=require('vm'),assert=require('assert'),path=require('p
 const base=path.resolve(__dirname,'../daemmerungsrand');global.THREE=require(base+'/three.min.js');global.window={THREE};
 vm.runInThisContext(fs.readFileSync(base+'/bordsteine.js','utf8'));
 const data=JSON.parse(fs.readFileSync(base+'/w/natur/bordsteine.json','utf8')),C=window.BordsteinDetails;
-const stones=C.stones(data);assert(stones.length>3000&&stones.length<5000);
+const stones=C.stones(data);assert(stones.length>data.metres*.5&&stones.length<data.metres*2,'stone count scales with covered street length');
 for(const s of stones){assert(Object.values(s).every(Number.isFinite));assert(Math.abs(Math.hypot(s.nx,s.nz)-1)<1e-5);assert(s.length>.05&&s.length<1.6);assert(s.y===.12)}
 assert.deepEqual(stones,C.stones(data),'repeat visits keep the same stones');
 const g=C.geometry(),p=g.attributes.position,n=g.attributes.normal;assert(p.count<180);let minY=Infinity,maxY=-Infinity;

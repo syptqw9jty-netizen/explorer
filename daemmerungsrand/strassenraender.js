@@ -170,7 +170,7 @@ normal=normalize(normal-eGrad/max(1.,length(eGrad)/.16));
     if(!env.noise){fallback=new T.DataTexture(new Uint8Array([128,128,128,255]),1,1,T.RGBAFormat);fallback.needsUpdate=true}
     var matEnv={noise:env.noise||fallback,weather:env.weather||new Float32Array(4),radius:rad};
     function build(){var g=geometries();Object.keys(caps).forEach(function(k){var m=new T.InstancedMesh(g[k],material(matEnv,k),caps[k]);m.name='Straßenrand · '+k;m.instanceMatrix.setUsage(T.DynamicDrawUsage);m.instanceColor=new T.InstancedBufferAttribute(new Float32Array(caps[k]*3).fill(1),3);m.instanceColor.setUsage(T.DynamicDrawUsage);m.count=0;m.frustumCulled=false;m.receiveShadow=k!=='well';m.castShadow=false;if(env.decorate)env.decorate(m,k);env.scene.add(m);meshes[k]=m})}
-    function load(){pending=true;fetch('w/natur/strassenraender.json?v=4').then(function(r){if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(function(d){
+    function load(){pending=true;fetch('w/natur/strassenraender.json?v=5').then(function(r){if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(function(d){
       if(dead)return;if(d.version!==2||!Array.isArray(d.segments))throw Error('Unsupported road data');data=d;all=d.segments.map(function(s,id){return{x:(s[0]+s[2])*.5,z:(s[1]+s[3])*.5,segment:s,id:id}});cells=index(all);
       function objects(a){return index(a.map(function(v){return{x:v[0],z:v[1],y:v[2],nx:v[3],nz:v[4],id:v[5],roadSlope:v[6]||0,cross:v[7]||0}}))}
       drains=objects(d.inlets);covers=objects(d.covers);build();stats.citySegments=all.length;stats.citySamples=0;stats.metres=d.metres;ready=true;stats.loadError=null;

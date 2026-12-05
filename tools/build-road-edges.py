@@ -57,7 +57,7 @@ def main():
     road=union(roads).difference(union(walks)).buffer(.004,join_style=2).buffer(-.004,join_style=2).simplify(.008)
     water=union(waters).buffer(.7)
     dry=road.difference(water)
-    rs,gs=Surface(roads),Surface(ground)
+    rs,gs,ws=Surface(roads),Surface(ground),Surface(walks)
     nav=json.loads((ROOT/'w/stadt_nav.json').read_text())
     buildings=unary_union([Polygon([(x,-z) for x,z in p]).buffer(.14) for p in nav['blockers'] if len(p)>2])
     # Water edges and house boundaries must not acquire fictitious road furniture.
@@ -76,7 +76,8 @@ def main():
             # Existing raised curb, road-facing normal is the opposite of n.
             if not inside.covers(Point(m-n*.24)):continue
             y0=rs.at(*(a-n*.24),.015);y1=rs.at(*(b-n*.24),y0)
-            segments.append([*a,*b,*n,s[6],s[6],y0,y1,0,s[6],s[6]])
+            w0=ws.at(*(a+n*.08),y0+.11);w1=ws.at(*(b+n*.08),y1+.11)
+            segments.append([*a,*b,*n,w0,w1,y0,y1,0,w0,w1])
     oldlines=unary_union([LineString([s[:2],s[2:4]]) for s in segments]).buffer(.08)
     polys=list(road.geoms) if hasattr(road,'geoms') else [road]
     rejected=0
