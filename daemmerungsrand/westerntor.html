@@ -302,7 +302,7 @@ body.planung #ui>*:not(#mm),body.planung #acth,body.planung #sub,body.planung #a
 <div id="film"><video id="fv" playsinline preload="none"></video><div id="fsub"></div><button class="g" id="fskip">Überspringen</button><div id="fwahl"><button class="g" id="fw1">Weiter · Bahnhofsvorplatz</button><button class="g" id="fw2">Am Westerntor beginnen</button><div class="n">Filmszene: Figuren und Dialog sind erfunden. Auch die Begegnung auf dem Vorplatz und die Fahrt sind Spielszene; belegte Angaben sind als solche gekennzeichnet.</div></div></div>
 <div id="dreh"><img src="icon-192.png" alt=""><i></i>Bitte das Gerät quer halten</div><div id="lp"><div id="sl"></div><div id="tt">Tippen für Ton</div><div id="lt"><img id="logo" src="s/logo.svg" alt="Der Besucher"><div id="cap">&nbsp;</div><div id="bar"><i></i></div><label id="startorte" hidden>Orte <select id="startort"><option value="">Regulärer Spielstart</option></select></label><div id="lr"><div class="k" id="pt">Lade Stadt …</div><button id="goa">Arbeitstag</button><button id="go">Betreten</button></div>
 <div id="hint">Links ziehen: gehen · rechts ziehen: umsehen · am Rechner W A S D und Maus ziehen, Umschalt für schnelles Gehen</div></div></div>
-<link rel="stylesheet" href="historische-figuren.css?v=2"><script src="historische-figuren-daten.js?v=3"></script><script src="three.min.js"></script><script src="GLTFLoader.js"></script><script src="SkeletonUtils.js"></script><script src="figuren.js?v=11"></script><script src="historische-figuren-controller.js?v=1"></script><script src="historische-figuren.js?v=2"></script><script src="bordsteine.js?v=1"></script>
+<link rel="stylesheet" href="historische-figuren.css?v=2"><script src="historische-figuren-daten.js?v=3"></script><script src="three.min.js"></script><script src="GLTFLoader.js"></script><script src="SkeletonUtils.js"></script><script src="figuren.js?v=11"></script><script src="historische-figuren-controller.js?v=1"></script><script src="historische-figuren.js?v=2"></script><script src="strassenraender.js?v=3"></script>
 <script>
 /* Notbremse gegen den stummen schwarzen Bildschirm: Wenn acht Sekunden nach dem Laden weder
    Startknopf noch Bild da sind, steht hier wenigstens, woran es gelegen hat. Ein schwarzer
@@ -618,12 +618,14 @@ var HF=null;
 function place(p){if(PLAN&&PLAN.an)planEnde(false);var nr=place.nr=(place.nr||0)+1;
   setTimeout(function(){if(started&&place.nr===nr)startFz(p,nr)},400);me.x=p.ost;me.z=-p.nord;me.yaw=Math.atan2(-(p.zo-p.ost),(p.zn-p.nord));me.pitch=p.aussicht?-.075:-0.2;hyaw=me.yaw+Math.PI;vel.x=vel.z=0;if(hero)hero.yaw=hyaw;if(!canWalk(me.x,me.z)){for(var a=0;a<60;a++){var r=1+a*0.5,t=a*2.4;if(canWalk(me.x+Math.cos(t)*r,me.z+Math.sin(t)*r)){me.x+=Math.cos(t)*r;me.z+=Math.sin(t)*r;break}}}if(HAXB)HAXB.halt=p.aussicht?{x:me.x,z:me.z,yaw:me.yaw,pitch:me.pitch,view:view}:null;shC.x=1e9;
   if(p.historischeFigur){if(HF)HF.select(p.historischeFigur);view='ich';me.pitch=-.12;lookIdle=0;if(typeof label==='function')label();$('setp').classList.remove('an')}
+  if(p.strassenrand){view='ich';me.pitch=-.36;lookIdle=0;if(typeof label==='function')label();$('setp').classList.remove('an')}
   if(started&&p.land&&typeof ST!=='undefined'&&ST)ST.platz=1;
   if(started&&typeof UM!=='undefined'&&UM.an&&UM.H&&umIn(me.x,me.z)){UM.t=-1000;umTick()}}
 // Spielregister aus w/stadt_nav.json. Die Kollisionsdaten kommen aus den Ortskacheln.
 Promise.resolve().then(function(){var n={"orte":[{"nr":"01","name":"Hauptbahnhof","ost":-402.0,"nord":-230.0,"zo":-407,"zn":-265},{"nr":"02","name":"Westerntor","ost":0.0,"nord":0.0,"zo":-66,"zn":-9},{"nr":"03","name":"Westernstraße","ost":196.0,"nord":95.0,"zo":222,"zn":102},{"nr":"04","name":"Marienplatz","ost":376,"nord":177,"zo":352,"zn":177},{"nr":"05","name":"Rathausplatz","ost":520,"nord":178,"zo":536,"zn":164},{"nr":"06","name":"Markt und Dom","ost":643.0,"nord":322.0,"zo":646,"zn":384},{"nr":"07","name":"Westliches Paderquellgebiet","ost":354.0,"nord":394.2,"zo":338,"zn":411},{"nr":"08","name":"Domdechanei / Amtsgericht","ost":555.3,"nord":499.6,"zo":595,"zn":485},{"nr":"09","name":"Am Ikenberg / Pfalzareal","ost":618.0,"nord":406.0,"zo":646,"zn":423},{"nr":"10","name":"Adam-und-Eva-Haus","ost":594.0,"nord":587.9,"zo":611,"zn":604},{"nr":"11","name":"Liboriberg West","ost":498.0,"nord":-43.0,"zo":626,"zn":-19},{"nr":"12","name":"Liboriberg Ost","ost":811.2,"nord":28.3,"zo":645,"zn":-8},{"nr":"13","name":"Flugplatz Mönkeloh","ost":-486.6,"nord":-1964.5,"zo":-465.3,"zn":-1970.5},{"nr":"14","name":"Synagoge","ost":857.3,"nord":398.4,"zo":851,"zn":375}],"grenze":[-1250,1500,-900,1350]};
 
   window.HistorischeFigurenDaten.forEach(function(f){n.orte.push({name:f.place,ost:f.sx,nord:-f.sz,zo:f.x,zn:-f.z,historischeFigur:f.key})});
+  n.orte.push({name:'Westerntor · Bordsteine und Rinne',ost:26,nord:-20,zo:29.4146,zn:-16.26,strassenrand:true});
   n.orte.forEach(function(p,i){var o=document.createElement('option');o.value=i;o.textContent=p.name;$('ort').appendChild(o)});nav=n;$('ort').value=1;if(!ausflugWahl())place(n.orte[1]);status()
 });
 $('ort').addEventListener('change',function(){if(nav)place(nav.orte[+this.value]);this.blur()});
@@ -1334,7 +1336,7 @@ function filmStart(){var F=$('film'),v=$('fv'),fin=false;function ende(){if(fin)
    Der Zugprolog bleibt über die Spieladresse jederzeit erreichbar. */
 var AUSFLUEGE={
   haxterberg:'Haxterberg · Aussicht',haxtergrund:'Haxtergrund · Gasthof Weyher',
-  westernstrasse:'Westernstraße',moenkeloh:'Flugplatz Mönkeloh · Werftzufahrt',pader:'Paderaue · Uferweg'
+  westernstrasse:'Westernstraße',strassenrand:'Westerntor · Bordsteine und Rinne',moenkeloh:'Flugplatz Mönkeloh · Werftzufahrt',pader:'Paderaue · Uferweg'
 };
 window.HistorischeFigurenDaten.forEach(function(f){AUSFLUEGE[f.key]=f.place});
 var startort=$('startort');
@@ -1345,14 +1347,14 @@ function ausflugWahl(){
   return !started&&startort&&Object.prototype.hasOwnProperty.call(AUSFLUEGE,startort.value)?startort.value:''
 }
 function ausflugIndex(key){
-  if((key==='westernstrasse'||/^(jenny|fritz|paul)$/.test(key))&&nav)return nav.orte.findIndex(function(p){return p.name===AUSFLUEGE[key]});
+  if((key==='westernstrasse'||key==='strassenrand'||/^(jenny|fritz|paul)$/.test(key))&&nav)return nav.orte.findIndex(function(p){return p.name===AUSFLUEGE[key]});
   if(!nav||!UM||!UM.H||!UM.str.length)return -1;
   umOrte();
   if(key==='pader'&&PAD.an&&PAD.J){padPrep();if(PAD.L&&!PAD.pfad)padWegNetz();padWegOrte()}
   return nav.orte.findIndex(function(p){return p.name===AUSFLUEGE[key]})
 }
 function ausflugFehlt(key){
-  if(key==='westernstrasse'||/^(jenny|fritz|paul)$/.test(key))return !!nav&&ausflugIndex(key)<0;
+  if(key==='westernstrasse'||key==='strassenrand'||/^(jenny|fritz|paul)$/.test(key))return !!nav&&ausflugIndex(key)<0;
   if(!UM)return false;
   if(!UM.an||key==='pader'&&!PAD.an)return true;
   if(!nav||!UM.H||!UM.str.length)return false;
@@ -2942,7 +2944,7 @@ function kinFilm(an){var m=KIN.schirm,v=KIN.vid;if(!an){if(v){try{v.pause();v.cu
   var pr=v.play();if(pr&&pr.catch)pr.catch(function(){sub('Der Film ließ sich nicht starten.','',4);kinFilm(0)});m.map=KIN.vt;m.emissiveMap=KIN.vt;m.emissive.setRGB(1,1,1);m.color.setRGB(0.05,0.05,0.05);m.needsUpdate=true;KIN.film=1;if(KIN.kegel)KIN.kegel.visible=true;$('kinf').textContent='Film anhalten';sub('Wochenschau: „Rijwielacrobaat“, Haarlem 1932','Polygoon Hollands Nieuws · eine Aufführung in Paderborn ist nicht belegt.',8)}
 /* Straßeneinläufe (Gully, CC0 grab3d): alle 26 m am Bordstein der Hauptstrecke, beidseitig versetzt; gesetzt erst, wenn das Raster dort geladen ist, sichtbar im Nahbereich */
 var GUL={L:[],m:null,ld:0};
-function gulTick(){if(!LINE)return;if(!GUL.m){if(!GUL.ld){GUL.ld=1;LD.load('v/m/gully.glb',function(g){g.scene.traverse(function(o){if(o.isMesh){o.receiveShadow=true;o.material.envMapIntensity=0.5}});GUL.m=g.scene})}return}
+function gulTick(){if(window.Strassenraender)return;if(!LINE)return;if(!GUL.m){if(!GUL.ld){GUL.ld=1;LD.load('v/m/gully.glb',function(g){g.scene.traverse(function(o){if(o.isMesh){o.receiveShadow=true;o.material.envMapIntensity=0.5}});GUL.m=g.scene})}return}
   if(!GUL.init){GUL.init=1;for(var d=13;d<LINE.len-5;d+=26)GUL.L.push({d:d,s:(Math.round(d/26)%2)?1:-1,st:0})}
   for(var i=0;i<GUL.L.length;i++){var e=GUL.L[i],q;if(e.st===0){q=pAt(LINE,e.d);if(Math.abs(q.x-me.x)>140||Math.abs(q.z-me.z)>140||!geladen(q.x,q.z))continue;var b=bord(LINE,e.d,e.s);if(!b||b<2.2){e.st=2;continue}var w=pAt(LINE,e.d,(b-0.32)*e.s);if(kinWagen(w.x,w.z)||imSchnitt(w.x,w.z)){e.st=2;continue}
       var o=GUL.m.clone(true);o.position.set(w.x,hAt(w.x,w.z)+0.012,w.z);o.rotation.y=Math.atan2(w.dx,w.dz);scene.add(o);e.o=o;e.st=1}
@@ -8281,7 +8283,28 @@ function gpTick(dt){var gs=navigator.getGamepads?navigator.getGamepads():null,g=
   if(B.some&&B.some(function(b){return b&&b.pressed}))EIN.geraet='pad'}
 
 HF=window.HistorischeFiguren({scene:scene,me:me,height:hAt,canWalk:function(x,z){return canWalk(x,z)&&!tramBlock(x,z)}});window.__historischeFiguren=HF;
-var BORD=window.BordsteinDetails({scene:scene,mobile:MOB,noise:NT,weather:WXU,position:function(){return PLAN.an?camera.position:me},light:function(){return SPARM||window.__SPAR},valid:function(x,z){return geladen(x,z)&&!imSchnitt(x,z)}});window.__bordsteine=BORD;
+var BORD=window.Strassenraender({scene:scene,mobile:MOB,noise:NT,weather:WXU,
+  decorate:function(mesh,type){wxAn(mesh);wolkenMat(mesh.material,'strassenrand-3-'+type)},
+  position:function(){return PLAN.an?camera.position:me},light:function(){return SPARM||window.__SPAR},
+  valid:function(x,z,s){
+    // Never draw through replacement buildings, water or pending collision tiles.
+    if(!geladen(x,z)||imSchnitt(x,z)||!canWalk(x,z))return false;
+    if(PAD.L&&padNass(x,z))return false;
+    if(s&&s.kind!==undefined){
+      var half=s.length*.48,tx=-s.nz*half,tz=s.nx*half;
+      if(imSchnitt(x+tx,z+tz)||imSchnitt(x-tx,z-tz))return false;
+    }
+    // A subsequently loaded urban connector owns its surface and soft shoulders.
+    var r=suedAktiv()?umStrNah(x,z,3.8):null;
+    return !r||!suedInStadt(x,z)||r.d>3.2;
+  },
+  roads:function(p,r){
+    var out=[];
+    Object.keys(UM.ch).forEach(function(k){var c=UM.ch[k];if(c.s&&Math.abs(c.cx-p.x)<r+UM.C*.71&&Math.abs(c.cz-p.z)<r+UM.C*.71)out.push(c.s)});
+    Object.keys(SUED.sicht).forEach(function(k){out.push(SUED.sicht[k])});return out;
+  },
+  ruralValid:function(x,z){return !imSchnitt(x,z)&&!(PAD.L&&padNass(x,z))&&!umStrNah(x,z,1.4)}
+});window.__bordsteine=BORD;window.__strassenraender=BORD;
 function frame(now){if(grafikVerloren)return;if(started&&!spielMarkiert)spielMerken(true);requestAnimationFrame(frame);if(window.__DIAG)window.__DIAG.f++;var dt=Math.min(0.1,(now-last)/1000);try{gpTick(dt)}catch(e){}UWT.value=(now/1000)%600;last=now;if(window.__dt)dt=window.__dt;if(MOB&&window.innerHeight>window.innerWidth&&window.innerWidth<900)return; /* hochkant: Spiel steht, Hinweis zum Drehen liegt darüber */
   var cp=Math.cos(me.pitch);fwd.set(-Math.sin(me.yaw)*cp,Math.sin(me.pitch),-Math.cos(me.yaw)*cp);
   if(HF)HF.update(dt,started&&!PLAN.an);
