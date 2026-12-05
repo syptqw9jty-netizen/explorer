@@ -843,7 +843,7 @@ function stadtMaterialArt(n){
 function wand(m,art,echt){
   var q=stadtMaterialBild(art),name=m.name||'';
   var dachArt=/schiefer|Schiefer|Turmhelm/.test(name)?0:/^gk:dach:|Dachziegel/.test(name)?1:2;
-  m.customProgramCacheKey=function(){return 'stadtmaterial3-'+art+'-'+dachArt+'-'+!!echt};
+  m.customProgramCacheKey=function(){return 'stadtmaterial4-'+art+'-'+dachArt+'-'+!!echt};
   m.roughness=Math.max(m.roughness,art===2?.76:.88);m._sm=1;
   m.onBeforeCompile=function(sh){
     sh.uniforms.uPN={value:NT};sh.uniforms.uWT={value:q.bild};sh.uniforms.uWTDa=q.bereit;
@@ -863,14 +863,22 @@ vec2 raster=vec2(mod(fach,2.),floor(fach/2.));
 vec4 masse=`+['vec4(1.,1.,2.,1.8)','vec4(1.,1.,4.,2.)','vec4(3.,3.,4.,2.5)','vec4(1.53,3.,2.,2.)'][art]+`;
 float mass=fach<.5?masse.x:fach<1.5?masse.y:fach<2.5?masse.z:masse.w;
 vec2 probe=fract(vec2(wu.x,-wu.y)/mass+vec2(saat*.731,saat*.213));
-vec4 foto=texture2D(uWT,(raster+vec2(.0078125)+probe*.984375)*.5);
+vec2 atlasUV=(raster+vec2(.0078125)+probe*.984375)*.5;
+vec4 foto;
+#if __VERSION__ >= 300
+vec2 atlasBasis=vec2(wu.x,-wu.y)/mass;
+foto=textureGrad(uWT,atlasUV,dFdx(atlasBasis)*.4921875,dFdy(atlasBasis)*.4921875);
+#else
+foto=texture2D(uWT,atlasUV);
+#endif
 vec3 wt=mix(vec3(.64),foto.rgb,uWTDa);
 float wl=dot(wt,vec3(.333));
-float wm=texture2D(uPN,wu*.052+vec2(saat,.31)).r;
-float patina=texture2D(uPN,wu*vec2(.27,.055)+saat).r;
+float wm=texture2D(uPN,wu*.0042+vec2(saat,.31)).r;
+float patina=texture2D(uPN,wu*vec2(.18,.006)+saat).r;
 float hoehe=max(0.,vWq.y-vM.x);
-float sockel=(1.-smoothstep(.10,.85+wm*.9,hoehe))*smoothstep(.30,.70,wm);
-float fluss=smoothstep(.57,.84,patina)*smoothstep(.28,.65,wm);
+float senkrecht=1.-smoothstep(.35,.75,an.y);
+float sockel=(1.-smoothstep(.10,.85+wm*.9,hoehe))*smoothstep(.30,.70,wm)*senkrecht;
+float fluss=smoothstep(.57,.84,patina)*smoothstep(.28,.65,wm)*senkrecht;
 float pflege=.18+.55*saat;
 vec3 scanTon=wt/max(.16,wl);
 float ober=mix(.72,1.30,clamp((wl-.14)*1.5,0.,1.));
