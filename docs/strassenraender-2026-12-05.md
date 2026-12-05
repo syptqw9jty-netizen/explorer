@@ -57,3 +57,12 @@ Nächster Arbeitsschritt nach den Straßenrändern:
 3. Gesicht im Einzelmodell und im Spiel unter vergleichbarer Kamera/Beleuchtung vergleichen: Texturauflösung und Kompression, Normalen, Material, Tonemapping, Belichtung und Gesichtsausdruck. Qualität im Spiel herstellen.
 
 Diese Figurenkorrekturen sind in diesem Straßen-Commit **noch nicht umgesetzt**.
+
+## Zweiter Durchlauf: Kontinuität
+
+- Die städtischen Anschlussstraßen verwenden jetzt das gleiche Kopfsteinmaterial wie Fahrweg. Das spätere Ersetzen durch das Umland-Schottermaterial wurde entfernt.
+- Nur tatsächlich akzeptierte alte Bordsteinabschnitte sperren neue Kanten. Dadurch 17 zusätzliche Abschnitte / 22 m Rand geschlossen.
+- Städtische Bordsteine werden nicht mehr pauschal in der Nähe einer Umland-Straßenachse ausgeblendet. Keine Schotter-Randauflagen aus dem Landstraßensystem auf städtischen Anschlussstraßen.
+- Einheitlicher Nahbereich für Bord und Rinne: 32 m mobil / 46 m Desktop. Rinnenbudget 240 / 360. Lücken für Gitter werden nur für tatsächlich dargestellte Gitter ausgespart.
+- 141 prozedurale Dekorationen aus Fahrbahn und innerem Gehweg entfernt. Reproduzierbare Flächenregel in `tools/clear-street-furniture.py`; bewusst gestaltete Szenenobjekte bleiben erhalten.
+- Offen: Bäume mit fest eingebauten Kronen benötigen gemeinsame Bearbeitung von Stadtgeometrie und separaten Baumdarstellungen. Nicht als gelöst gemeldet. Vollständige visuelle Stadt-/iPhone-Abnahme weiterhin offen.

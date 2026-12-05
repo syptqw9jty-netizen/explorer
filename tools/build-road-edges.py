@@ -64,7 +64,7 @@ def main():
     forbidden=prep(water.union(buildings))
     inside=prep(road)
     old=json.loads((ROOT/'w/natur/bordsteine.json').read_text())['segments']
-    oldlines=unary_union([LineString([s[:2],s[2:4]]) for s in old]).buffer(.26)
+    oldlines=None
     segments=[]
     for s in old:
         length=math.hypot(s[2]-s[0],s[3]-s[1]);count=max(1,math.ceil(length/3))
@@ -77,6 +77,7 @@ def main():
             if not inside.covers(Point(m-n*.24)):continue
             y0=rs.at(*(a-n*.24),.015);y1=rs.at(*(b-n*.24),y0)
             segments.append([*a,*b,*n,s[6],s[6],y0,y1,0,s[6],s[6]])
+    oldlines=unary_union([LineString([s[:2],s[2:4]]) for s in segments]).buffer(.08)
     polys=list(road.geoms) if hasattr(road,'geoms') else [road]
     rejected=0
     for poly in polys:

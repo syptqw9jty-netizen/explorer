@@ -163,14 +163,14 @@ normal=normalize(normal-eGrad/max(1.,length(eGrad)/.16));
   }
   window.Strassenraender=function(env){
     var dead=false,pending=false,ready=false,clock=0,retry=0,timer=0,lastX=Infinity,lastZ=Infinity,lastLight=null,data=null,cells=null,drains=null,covers=null;
-    var meshes={},all=null,rural=new Map(),matrix=new T.Matrix4(),color=new T.Color(),rad={value:env.mobile?43:62};
-    var caps=env.mobile?{curb:384,gutter:160,grate:8,well:8,cover:5,apron:190,chip:100}:{curb:704,gutter:280,grate:14,well:14,cover:9,apron:320,chip:160};
+    var meshes={},all=null,rural=new Map(),matrix=new T.Matrix4(),color=new T.Color(),rad={value:env.mobile?32:46};
+    var caps=env.mobile?{curb:384,gutter:240,grate:8,well:8,cover:5,apron:190,chip:100}:{curb:704,gutter:360,grate:14,well:14,cover:9,apron:320,chip:160};
     var stats={citySamples:0,ruralSegments:0,metres:0,loadError:null,visited:0};
     var fallback=null;
     if(!env.noise){fallback=new T.DataTexture(new Uint8Array([128,128,128,255]),1,1,T.RGBAFormat);fallback.needsUpdate=true}
     var matEnv={noise:env.noise||fallback,weather:env.weather||new Float32Array(4),radius:rad};
     function build(){var g=geometries();Object.keys(caps).forEach(function(k){var m=new T.InstancedMesh(g[k],material(matEnv,k),caps[k]);m.name='Straßenrand · '+k;m.instanceMatrix.setUsage(T.DynamicDrawUsage);m.instanceColor=new T.InstancedBufferAttribute(new Float32Array(caps[k]*3).fill(1),3);m.instanceColor.setUsage(T.DynamicDrawUsage);m.count=0;m.frustumCulled=false;m.receiveShadow=k!=='well';m.castShadow=false;if(env.decorate)env.decorate(m,k);env.scene.add(m);meshes[k]=m})}
-    function load(){pending=true;fetch('w/natur/strassenraender.json?v=3').then(function(r){if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(function(d){
+    function load(){pending=true;fetch('w/natur/strassenraender.json?v=4').then(function(r){if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(function(d){
       if(dead)return;if(d.version!==2||!Array.isArray(d.segments))throw Error('Unsupported road data');data=d;all=d.segments.map(function(s,id){return{x:(s[0]+s[2])*.5,z:(s[1]+s[3])*.5,segment:s,id:id}});cells=index(all);
       function objects(a){return index(a.map(function(v){return{x:v[0],z:v[1],y:v[2],nx:v[3],nz:v[4],id:v[5],roadSlope:v[6]||0,cross:v[7]||0}}))}
       drains=objects(d.inlets);covers=objects(d.covers);build();stats.citySegments=all.length;stats.citySamples=0;stats.metres=d.metres;ready=true;stats.loadError=null;
@@ -202,7 +202,7 @@ normal=normalize(normal-eGrad/max(1.,length(eGrad)/.16));
       Object.keys(meshes).forEach(function(k){meshes[k].visible=true});
       if(timer<.35)return;var p=env.position(),light=!!env.light(),moved=Math.hypot(p.x-lastX,p.z-lastZ);
       if(timer<1.6&&moved<1.25&&light===lastLight)return;timer=0;lastX=p.x;lastZ=p.z;lastLight=light;
-      var radius=light?27:env.mobile?43:62;rad.value=radius;
+      var radius=light?27:env.mobile?32:46;rad.value=radius;
       Object.keys(meshes).forEach(function(k){meshes[k].count=0});
       var selected=query(cells,p,radius+2),local=samples({segments:selected.map(function(q){return q.s.segment}),ids:selected.map(function(q){return q.s.id})});
       var nearby=local.map(function(s){return{s:s,d:(s.x-p.x)**2+(s.z-p.z)**2}}).filter(function(q){return q.d<radius*radius});
@@ -211,12 +211,12 @@ normal=normalize(normal-eGrad/max(1.,length(eGrad)/.16));
       var inlets=query(drains,p,radius-3).filter(function(q){return valid(q.s)}).sort(function(a,b){return a.d-b.d});
       inlets.slice(0,light?3:caps.grate).forEach(function(q){var s=q.s;put('grate',s.x,s.y,s.z,s.nx,s.nz,1,1,s.roadSlope,s.cross,seed(s.x,s.z));put('well',s.x,s.y,s.z,s.nx,s.nz,1,1,s.roadSlope,s.cross,.1)});
       query(covers,p,radius-4).filter(function(q){return valid(q.s)}).sort(function(a,b){return a.d-b.d}).slice(0,light?2:caps.cover).forEach(function(q){var s=q.s;put('cover',s.x,s.y,s.z,s.nx,s.nz,1,1,s.roadSlope,s.cross,seed(s.x,s.z))});
-      nearby.forEach(function(q){var s=q.s,L=s.length,near=q.d<(light?18:env.mobile?29:42)**2;
+      nearby.forEach(function(q){var s=q.s,L=s.length,near=q.d<(light?24:env.mobile?32:46)**2;
         if(s.kind<2&&meshes.curb.count<(light?150:caps.curb))put('curb',s.x,s.y,s.z,s.nx,s.nz,L,Math.max(.012,s.y-s.road),s.slope,0,s.tone);
         if(s.kind<2&&near&&meshes.gutter.count<(light?64:caps.gutter)){
           var gx=s.x-s.nx*.21,gz=s.z-s.nz*.21;
           var spans=[[-L*.5,L*.5]];
-          inlets.forEach(function(d){
+          inlets.slice(0,light?3:caps.grate).forEach(function(d){
             var dx=d.s.x-s.x,dz=d.s.z-s.z,along=-s.nz*dx+s.nx*dz,across=s.nx*dx+s.nz*dz;
             if(Math.abs(across+.21)>.46||Math.abs(along)>L*.5+.30)return;
             var lo=along-.274,hi=along+.274,next=[];
