@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "sourceCommit": "89fb126b3c58d749f75d52a2760d520da3a308b1",
+  "sourceSha256": "a58625a45e46c94ecbcb0a8a16568286a55490cd3b7c2313a2271cb07660e831",
+  "basis": "Existing street and building geometry; inferred sidewalk widths and frontage paving, not historical survey",
+  "core": [
+    [
+      -220.0,
+      180.0
+    ],
+    [
+      -225.0,
+      -185.0
+    ],
+    [
+      125.0,
+      -300.0
+    ],
+    [
+      205.0,
+      -585.0
+    ],
+    [
+      520.0,
+      -730.0
+    ],
+    [
+      930.0,
+      -685.0
+    ],
+    [
+      1090.0,
+      -460.0
+    ],
+    [
+      1090.0,
+      -110.0
+    ],
+    [
+      865.0,
+      85.0
+    ],
+    [
+      410.0,
+      100.0
+    ],
+    [
+      155.0,
+      55.0
+    ],
+    [
+      -80.0,
+      180.0
+    ],
+    [
+      -220.0,
+      180.0
+    ]
+  ],
+  "areasM2": {
+    "roads": 261237.57,
+    "walks": 239643.456,
+    "raw": 301623.998,
+    "oldwalk": 7592.461
+  },
+  "continuousCurbMetres": 25110.1,
+  "roadWalkOverlapM2": 0.0,
+  "triangles": {
+    "Fahrweg": 2975,
+    "Gehwegplatten": 4479,
+    "Kalkstein": 3114
+  },
+  "grassCellsCleared": 18610,
+  "heightTiles": [
+    "4_6.png",
+    "5_4.png",
+    "8_5.png",
+    "4_4.png",
+    "8_2.png",
+    "6_3.png",
+    "8_3.png",
+    "9_3.png",
+    "4_5.png",
+    "5_3.png",
+    "7_5.png",
+    "6_2.png",
+    "6_5.png",
+    "6_4.png",
+    "7_4.png",
+    "5_5.png",
+    "9_4.png",
+    "7_3.png",
+    "8_4.png",
+    "7_2.png"
+  ]
+}

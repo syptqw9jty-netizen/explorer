@@ -1,0 +1,23 @@
+DER BESUCHER – VEGETATION IM UMLAND
+
+Grasrain (grasrain.webp und grasrain512.webp)
+• „Grass Medium 02“ von Rico Cilliers, Poly Haven. Quelle: https://polyhaven.com/a/grass_medium_02
+  Lizenz: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+  Aus dem vorhandenen Stadt-und-Natur-Paket, Modell 065. Fotografierte Halme und Modellteile wurden ausgeschnitten, neu gruppiert, eingefärbt und für die Echtzeitdarstellung auf transparente Flächen projiziert.
+• „Altgrasbüschel“, Landfahrten-Modell 044, für Der Besucher erstellter Nachbau, CC0 1.0. Aus der Nahgeometrie wurden zusätzliche Grasbüschel mit überständigen Halmen gerendert.
+
+Baumkronen (baumkronen.webp und baumkronen512.webp)
+• Stieleiche, Rotbuche und Apfelbaum: für Der Besucher erstellte Modelle aus „Stadt und Natur“, Nummern 076, 077 und 086. CC0 1.0.
+• „Fir tree“ von evolveduk, https://sketchfab.com/3d-models/fir-tree-3f39aa5485e94477a36b435f7a1a8b54
+  Lizenz: Creative Commons Namensnennung 4.0 International, https://creativecommons.org/licenses/by/4.0/
+  Bearbeitung: Das bereits im Projekt verwendete Modell wurde für die Fernansicht orthografisch gerendert, freigestellt und in einen Texturatlas mit vier Baumformen zusammengesetzt. Die Tannendarstellung beruht auf diesem Modell.
+
+Feldhecken (heckentriebe.webp, heckengehoelze.webp, heckengehoelze512.webp)
+• Die Zweigtexturen kombinieren eigene Triebe mit freigestellten Blattaufnahmen aus „Shrub 03“ und „Shrub 04“ von Rico Cilliers, Poly Haven. Lizenz CC0 1.0.
+  https://polyhaven.com/a/shrub_03
+  https://polyhaven.com/a/shrub_04
+  https://creativecommons.org/publicdomain/zero/1.0/
+• Die beiden Fernansichten je Art wurden aus den im Spiel vorhandenen Strauchmodellen für Hasel, Schlehe, Weißdorn und Holunder mit denselben neuen Zweigtexturen gerendert.
+
+Frühblüher (fruehjahrsblueten.webp)
+• Eigene, in Spielmetern aufgebaute Gruppen aus Blättern, Stängeln und Blüten für Buschwindröschen, Huflattich und Veilchen. Aus derselben Geometrie stammen die zwei Fernansichten je Gruppe.

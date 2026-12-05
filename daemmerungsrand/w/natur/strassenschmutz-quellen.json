@@ -1,0 +1,37 @@
+{
+  "license": "CC0-1.0",
+  "author": "Lennart Demes / ambientCG",
+  "sources": [
+    {
+      "id": "Ground049C",
+      "url": "https://ambientcg.com/view?id=Ground049C",
+      "download": "https://ambientcg.com/get?file=Ground049C_1K-JPG.zip",
+      "archiveSha256": "31d0f42dd8cc1ca1c81d3e0c6cd3df1b2160f871729bdeeaf1b8df99313510f8",
+      "use": "RGB dirt and grit blended into joints and gutters"
+    },
+    {
+      "id": "Leaking009",
+      "url": "https://ambientcg.com/view?id=Leaking009",
+      "download": "https://ambientcg.com/get?file=Leaking009_1K-PNG.zip",
+      "archiveSha256": "13d50d8ef189a2d5297680a80ff49a0f87e550924866227aed83c7f4362d520b",
+      "use": "Opacity only, packed in A as restrained edge runoff; green colour is NOT used"
+    }
+  ],
+  "licenseUrl": "https://docs.ambientcg.com/license/",
+  "channels": {
+    "RGB": "Ground049C sRGB (decode in shader)",
+    "A": "Leaking009 linear opacity mask, not surface transparency"
+  },
+  "outputs": [
+    {
+      "file": "strassenschmutz-512.webp",
+      "bytes": 115370,
+      "sha256": "621cff9a29dfb0a6fba4874eab49b660c2f962efec307d6e5c291114d2b532ed"
+    },
+    {
+      "file": "strassenschmutz-1024.webp",
+      "bytes": 345146,
+      "sha256": "eeb43a640995001f020401a8c042c4864e7e5d23575cb31d16bb3467a830e951"
+    }
+  ]
+}

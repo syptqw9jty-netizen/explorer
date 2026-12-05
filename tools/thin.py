@@ -33,7 +33,7 @@ for m in g.meshes:
     for k,v in atts.items():
       arr=np.ascontiguousarray(v[vs]).astype(np.float32);typ={1:'SCALAR',2:'VEC2',3:'VEC3',4:'VEC4'}[arr.shape[1] if arr.ndim>1 else 1]
       na[k]=add(arr,typ,5126,34962)
-    p.indices=add(ni.astype(np.uint32),'SCALAR',5125,34963)
+    p.indices=add(ni.reshape(-1).astype(np.uint32),'SCALAR',5125,34963)
     for k in na:setattr(p.attributes,k,na[k])
 # Bilder mitnehmen
 for im in g.images:
