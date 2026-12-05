@@ -15,7 +15,7 @@ info=json.loads((G/'w/natur/innenstadt-boden.json').read_text());base=info['sour
 parts=load(G/'w/t/t000.glb')
 def triangles(parts,names):return np.concatenate([p[ix] for n,p,ix in parts if n in names])
 def poly(ts):return unary_union([Polygon(t[:,[0,2]]) for t in ts if Polygon(t[:,[0,2]]).area>1e-7])
-roadtri=triangles(parts,['Fahrweg']);walktri=triangles(parts,['Gehwegplatten']);road=poly(roadtri);walk=poly(walktri);hard=road.union(walk)
+roadtri=triangles(parts,['Fahrweg','Fahrbahn · historisches Kopfsteinformat']);walktri=triangles(parts,['Gehwegplatten']);road=poly(roadtri);walk=poly(walktri);hard=road.union(walk)
 with tempfile.TemporaryDirectory() as d:
  p=Path(d)/'source.glb';p.write_bytes(subprocess.check_output(['git','show',base+':daemmerungsrand/w/t/t000.glb'],cwd=ROOT));old=load(p)
 raw=poly(triangles(old,['Fahrweg']));oldwalk=poly(triangles(old,['Gehwegplatten']));water=poly(triangles(old,['Wasser']))
@@ -26,14 +26,22 @@ assert road.intersection(walk).area<.01,'overlapping exported road and sidewalk'
 assert hard.intersection(water.buffer(-.05)).intersection(core).area<.01,'paving inside water'
 # Original inner traffic corridor must remain open. No new transverse cap.
 newwalk=walk.difference(oldwalk.buffer(.005));inner=raw.buffer(-1.65,join_style=2).intersection(core)
-assert newwalk.intersection(inner).area<.1,'new sidewalk blocks original through corridor'
-widths=[]
-for x in np.arange(60,321,5):
- c=road.intersection(LineString([(x,-x*.45-20),(x,-x*.45+10)]))
- widths.append(c.length);assert c.length>7,'Westernstrasse drive lane pinched at '+str(x)
-# The old cap and grass strip: explicit map locations, both sides of the street.
-for x,z in [(192,-89),(195,-90.5),(210,-97)]:assert road.covers(Point(x,z)),(x,z,'closed drive lane')
-for x,z in [(195,-96),(195,-85),(210,-103),(210,-91.5)]:assert walk.covers(Point(x,z)),(x,z,'frontage gap')
+# Im Westerntor-Ensemble gilt der handgebaute Boden, nicht der versetzte Fahrweg der Quelle.
+detail=poly(triangles(old,['Fahrbahn · historisches Kopfsteinformat']));wtzone=detail.union(oldwalk).buffer(30)
+assert newwalk.intersection(inner.difference(wtzone)).area<.1,'new sidewalk blocks original through corridor'
+assert road.covers(detail.buffer(-.05)),'authored Westerntor carriageway lost'
+# Die Straßenbahn fährt nie über Gehweg: Westerntor bis Marienplatz.
+lb=json.loads((G/'w/leben.json').read_text());tram=LineString([(x,-z) for x,z in lb['linie']])
+widths=[];off=[]
+for d in np.arange(0,tram.length,2.0):
+ q=tram.interpolate(d)
+ if not(-60<q.x<398):continue
+ if not road.buffer(.02).covers(q):off.append((round(q.x,1),round(q.y,1)))
+ if 20<q.x<330:
+  a=tram.interpolate(max(0,d-1));b=tram.interpolate(d+1);t=np.array([b.x-a.x,b.y-a.y]);t/=np.linalg.norm(t);n=np.array([-t[1],t[0]])
+  c=road.intersection(LineString([(q.x-n[0]*9,q.y-n[1]*9),(q.x+n[0]*9,q.y+n[1]*9)]));widths.append(c.length)
+  assert c.length>7,'Westernstrasse drive lane pinched at '+str(round(q.x))
+assert not off,('tram over non-road',off[:20])
 # Existing authored green areas stay green, including patches in streamed tiles.
 greenparts=[triangles(old,['Ufergrün'])]
 for tile in json.loads((G/'w/t/index.json').read_text()):

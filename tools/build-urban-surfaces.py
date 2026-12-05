@@ -125,8 +125,112 @@ def surfaces(source):
     roads=unary_union(poly_parts(shapely.set_precision(roads,0).difference(walks)))
     assert roads.intersection(walks).area<1e-5, roads.intersection(walks).area
     assert walks.intersection(protected).intersection(zone).area<1e-5
+    roads,walks,aroads,wt=westerntor(roads,walks,detail,oldwalk,houses,water)
+    assert roads.intersection(walks).area<1e-4, roads.intersection(walks).area
     curb=tidy(roads.boundary.intersection(walks.buffer(.006)))
-    return dict(roads=roads,walks=walks,heights=heights,houses=houses,water=water,green=green,protected=protected,special=special,zone=zone,raw=raw,oldwalk=oldwalk,curb=curb,parts=parts,basewalk=basewalk,front=front)
+    return dict(roads=roads,walks=walks,aroads=aroads,wt=wt,heights=heights,houses=houses,water=water,green=green,protected=protected,special=special,zone=zone,raw=raw,oldwalk=oldwalk,curb=curb,parts=parts,basewalk=basewalk,front=front)
+
+# Westerntor im Rundgang (Projektkarte, vom Nutzer als verbindlich festgelegt):
+# Kreisverkehr, fünf Arme, Fahrbahn, Gehwege und Häuser sind dort von Hand
+# gebaut. Das grobe Fahrweg-Netz liegt im Ensemble 8–20 m versetzt (es läuft
+# durch die Häuser). Im Ensemble gilt deshalb allein der handgebaute Boden;
+# das Netz wird an seinem Rand mit kurzen Anschlüssen angebunden.
+WT_ZONE=14.0      # Abstand vom handgebauten Boden/Häusern, in dem das grobe Netz entfällt
+WT_LINK=32.0      # weiteste Anschlusslänge zwischen Netzende und handgebauter Fahrbahn
+# Reste des versetzten Netzes, die keinen Anschluss darstellen (Doppelungen hinter Häusern)
+WT_KILL=[]
+# Enden der handgebauten Arme, an denen das Netz weiterläuft (Spielkoordinaten x,z):
+# Westernstraße → Marienplatz, Bahnhofstraße → Bahnhof, Nordarm → Friedrichstraße
+WT_ENDS=[(195,-92),(-205,125),(15,-160)]
+# Eigenständige Straßen des Netzes, die am Westerntor beginnen und keine Doppelung
+# eines handgebauten Arms sind: Franziskanermauer (nördlich des Parks, Karte).
+WT_KEEP=[[(18,-2),(240,-2),(240,-21),(18,-21)]]
+
+def westerntor(roads,walks,detail,oldwalk,houses,water):
+    authored=tidy(detail.union(oldwalk))
+    near=authored.buffer(2.5,join_style=2)
+    ahouses=unary_union([p for p in poly_parts(houses) if p.intersects(near)])
+    core=tidy(authored.union(ahouses))
+    Z=tidy(core.buffer(WT_ZONE,join_style=2))
+    for k in WT_KILL:Z=Z.union(Polygon(k))
+    K=unary_union([Polygon([(x,-z) for x,z in k]) for k in WT_KEEP]) if WT_KEEP else Polygon()
+    K=tidy(K.difference(ahouses.buffer(.5)))
+    Z=tidy(Z.difference(K))
+    keep_r=roads.difference(Z);keep_w=walks.difference(Z)
+    # Anschlüsse: wo das Netz am Zonenrand abgeschnitten wurde, zur nächsten
+    # handgebauten Fahrbahn verbinden (konvexe Hülle aus Schnittkante und Fahrbahnstück).
+    links=[];ring=Z.boundary
+    for part in poly_parts(roads.intersection(Z.buffer(.05)).difference(Z.buffer(-.05))):
+        cut=part.intersection(ring.buffer(.06))
+        if cut.is_empty or cut.area<.3:continue
+        c=cut.centroid
+        if min(math.hypot(c.x-a,c.y-b) for a,b in WT_ENDS)>36:continue
+        target=detail.intersection(c.buffer(WT_LINK))
+        if target.is_empty:continue
+        # nur den nahesten Teil der Fahrbahn nehmen
+        nearest=min(poly_parts(target),key=lambda q:q.distance(c))
+        from shapely.ops import nearest_points
+        p_far=nearest_points(nearest,c)[0]
+        width=max(4.0,min(14.0,cut.minimum_rotated_rectangle.length if hasattr(cut.minimum_rotated_rectangle,'length') else 8))
+        piece=nearest.intersection(p_far.buffer(width*.75))
+        hull=tidy(unary_union([cut,piece]).convex_hull)
+        if hull.intersection(ahouses).area>4.0:continue
+        links.append(hull)
+    link=tidy(unary_union(links)) if links else Polygon()
+    aroads=tidy(detail.union(link).difference(water))
+    # Gehwege: handgebaute Bänder, an Anschlüssen geöffnet (kein Querabschluss).
+    awalk=tidy(oldwalk.difference(link.buffer(.02,join_style=2)))
+    # Gehweg-Anschluss: Netz-Gehwege am Zonenrand bis an den handgebauten Gehweg führen
+    wlinks=[]
+    for part in poly_parts(walks.intersection(Z.buffer(.05)).difference(Z.buffer(-.05))):
+        cut=part.intersection(ring.buffer(.06))
+        if cut.is_empty or cut.area<.15:continue
+        c=cut.centroid;t=oldwalk.intersection(c.buffer(WT_LINK))
+        if t.is_empty:continue
+        nearest=min(poly_parts(t),key=lambda q:q.distance(c))
+        from shapely.ops import nearest_points
+        p_far=nearest_points(nearest,c)[0]
+        hull=tidy(unary_union([cut,nearest.intersection(p_far.buffer(3.0))]).convex_hull)
+        if hull.intersection(ahouses).area>2.0:continue
+        if link.is_empty or hull.distance(link)>6.0:continue
+        wlinks.append(hull)
+    wlink=tidy(unary_union(wlinks)).difference(aroads) if wlinks else Polygon()
+    roads_all=tidy(keep_r.union(aroads))
+    walks_all=tidy(keep_w.union(awalk).union(wlink).difference(roads_all).difference(water))
+    walks_all=shapely.set_precision(unary_union([p for p in poly_parts(walks_all) if p.area>.05 and p.distance(roads_all)<.05]),0)
+    roads_all=unary_union(poly_parts(shapely.set_precision(roads_all,0).difference(walks_all)))
+    # Straßenbahnstraßen (Bahnhofstraße, Westernstraße bis vor den Marienplatz) bekommen
+    # durchgehend das regelmäßige Großpflaster des Westerntors, Nebenstraßen bleiben Kopfstein.
+    lb=json.loads((ROOT/'w/leben.json').read_text())
+    tram=LineString([(x,-z) for x,z in lb['linie']])
+    haupt=tram.intersection(box(150,-400,345,400)).buffer(8.0,cap_style=2,join_style=2)
+    aroads=aroads.union(roads_all.intersection(haupt.buffer(4.0,join_style=2)))
+    # Durchgehende Gehwege beidseits der Westernstraße (auch am früheren Ende des
+    # handgebauten Abschnitts): 3 m Band ab Bordstein bis zur Hausflucht.
+    hroad=roads_all.intersection(haupt.buffer(4.0,join_style=2))
+    band=hroad.buffer(3.0,join_style=2).difference(roads_all).difference(houses.buffer(.05)).difference(water)
+    band=band.intersection(box(150,-260,350,-60)).buffer(-.08,join_style=2).buffer(.08,join_style=2).difference(roads_all)
+    band=unary_union([p for p in poly_parts(band) if p.area>.5])
+    walks_all=shapely.set_precision(unary_union([walks_all,band]),0)
+    aroads=unary_union(poly_parts(shapely.set_precision(aroads,0).intersection(roads_all).difference(walks_all)))
+    print('Westerntor: Anschlüsse Fahrbahn',len(links),'Gehweg',len(wlinks),'Zone m²',round(Z.area))
+    return roads_all,walks_all,aroads,dict(Z=Z,links=link,wlinks=wlink,ahouses=ahouses)
+
+def uv_triangles(source,material):
+    raw=Path(source).read_bytes();jl=struct.unpack_from('<I',raw,12)[0];g=json.loads(raw[20:20+jl]);bn=raw[28+jl:]
+    def acc(k):
+        a=g['accessors'][k];bv=g['bufferViews'][a['bufferView']];nc={'SCALAR':1,'VEC2':2,'VEC3':3}[a['type']]
+        ct={5126:'<f4',5123:'<u2',5125:'<u4'}[a['componentType']];st=bv.get('byteStride',0);o=bv.get('byteOffset',0)+a.get('byteOffset',0)
+        sz=np.dtype(ct).itemsize*nc
+        if st and st!=sz:return np.array([np.frombuffer(bn,ct,nc,o+i*st) for i in range(a['count'])])
+        return np.frombuffer(bn,ct,a['count']*nc,o).reshape(-1,nc)
+    T=[];U=[]
+    for p in g['meshes'][0]['primitives']:
+        if g['materials'][p['material']]['name']!=material:continue
+        P=acc(p['attributes']['POSITION']).astype('f8');UV=acc(p['attributes']['TEXCOORD_0']).astype('f8')
+        I=acc(p['indices']).reshape(-1,3) if 'indices' in p else np.arange(len(P)).reshape(-1,3)
+        T.append(P[I]);U.append(UV[I])
+    return np.concatenate(T),np.concatenate(U)
 
 def patch_glb(source,s,destination):
     raw=Path(source).read_bytes();jlen=struct.unpack_from('<I',raw,12)[0];g=json.loads(raw[20:20+jlen]);blen=struct.unpack_from('<I',raw,20+jlen)[0];binary=bytearray(raw[28+jlen:28+jlen+blen])
@@ -135,17 +239,58 @@ def patch_glb(source,s,destination):
     def accessor(a,kind):
         a=np.asarray(a,dtype='<f4');binary.extend(b'\0'*((-len(binary))%4));off=len(binary);binary.extend(a.tobytes());bv=len(g['bufferViews']);g['bufferViews'].append({'buffer':0,'byteOffset':off,'byteLength':a.nbytes,'target':34962});idx=len(g['accessors']);g['accessors'].append({'bufferView':bv,'componentType':5126,'count':len(a),'type':kind,'min':a.min(0).tolist(),'max':a.max(0).tolist()});return idx
     counts={}
-    def add(name,tri,uvscale=.5):
+    def add(name,tri,uvscale=.5,uv=None):
         if not len(tri):return
         normal=np.cross(tri[:,1]-tri[:,0],tri[:,2]-tri[:,0]);size=np.linalg.norm(normal,axis=1);ok=size>1e-8;tri=tri[ok];normal=normal[ok]/size[ok,None];pos=tri.reshape(-1,3);norm=np.repeat(normal[:,None,:],3,1).reshape(-1,3)
+        if uv is not None:uv=np.asarray(uv)[ok].reshape(-1,2)
         mat=next(i for i,m in enumerate(g['materials']) if m['name']==name)
         if name=='Gehwegplatten':g['materials'][mat]['doubleSided']=False
-        g['meshes'][0]['primitives'].append({'attributes':{'POSITION':accessor(pos,'VEC3'),'NORMAL':accessor(norm,'VEC3'),'TEXCOORD_0':accessor(pos[:,[0,2]]*[uvscale,-uvscale],'VEC2')},'material':mat,'mode':4});counts[name]=len(tri)
-    for name,key,offset in [('Fahrweg','roads',0),('Gehwegplatten','walks',.11)]:
-        xz=triangulate(s[key]);tri=np.empty((len(xz),3,3));tri[:,:,[0,2]]=xz
+        g['meshes'][0]['primitives'].append({'attributes':{'POSITION':accessor(pos,'VEC3'),'NORMAL':accessor(norm,'VEC3'),'TEXCOORD_0':accessor(pos[:,[0,2]]*[uvscale,-uvscale] if uv is None else uv,'VEC2')},'material':mat,'mode':4});counts[name]=len(tri)
+    geoms={'roads':unary_union(poly_parts(s['roads'].difference(s['aroads'].buffer(.0005,join_style=2)))),'aroads':s['aroads'],'walks':s['walks']}
+    # Handgebaute Fahrbahn: Originaldreiecke mit ihrer Pflasterrichtung (UV) behalten,
+    # Anschlüsse/Verlängerungen setzen die Abbildung des nächsten Originaldreiecks fort.
+    otri,ouv=uv_triangles(source,'Fahrbahn · historisches Kopfsteinformat')
+    cen=otri.mean(1)[:,[0,2]];ar=s['aroads'].buffer(.02);shapely.prepare(ar)
+    nrm=np.cross(otri[:,1]-otri[:,0],otri[:,2]-otri[:,0]);up=np.abs(nrm[:,1])>.7*np.linalg.norm(nrm,axis=1)+1e-9
+    keep=shapely.contains_xy(ar,cen[:,0],cen[:,1])&up
+    kept=unary_union([Polygon(t[:,[0,2]]) for t in otri[keep] if Polygon(t[:,[0,2]]).area>1e-7])
+    flipo=np.cross(otri[keep][:,1]-otri[keep][:,0],otri[keep][:,2]-otri[keep][:,0])[:,1]<0
+    kt=otri[keep].copy();ku=ouv[keep].copy();kt[flipo]=kt[flipo][:,[0,2,1]];ku[flipo]=ku[flipo][:,[0,2,1]]
+    geoms['aroads']=unary_union(poly_parts(s['aroads'].difference(kept.buffer(.0005,join_style=2))))
+    geoms['walks']=unary_union(poly_parts(s['walks'].difference(kept.buffer(.001,join_style=2))))
+    geoms['roads']=unary_union(poly_parts(geoms['roads'].difference(kept.buffer(.0005,join_style=2))))
+    from scipy.spatial import cKDTree
+    tree=cKDTree(cen[keep]);A=[]
+    for t,u in zip(otri[keep],ouv[keep]):
+        M=np.c_[t[:,[0,2]],np.ones(3)]
+        try:A.append(np.linalg.solve(M,u))
+        except np.linalg.LinAlgError:A.append(np.zeros((3,2)))
+    A=np.asarray(A)
+    for name,key,offset in [('Fahrweg','roads',0),('Fahrbahn · historisches Kopfsteinformat','aroads',0),('Gehwegplatten','walks',.11)]:
+        xz=triangulate(geoms[key]);tri=np.empty((len(xz),3,3));tri[:,:,[0,2]]=xz
         tri[:,:,1]=np.asarray([[s['heights'].at(*q)+offset for q in t] for t in xz])
         # Up-facing orientation regardless of planar triangulator winding.
-        flip=np.cross(tri[:,1]-tri[:,0],tri[:,2]-tri[:,0])[:,1]<0;tri[flip]=tri[flip][:,[0,2,1]];add(name,tri,.5 if key=='roads' else .5)
+        flip=np.cross(tri[:,1]-tri[:,0],tri[:,2]-tri[:,0])[:,1]<0;tri[flip]=tri[flip][:,[0,2,1]]
+        tri=tri[np.cross(tri[:,1]-tri[:,0],tri[:,2]-tri[:,0])[:,1]>2e-4]
+        if key=='aroads':
+            _,ni=tree.query(tri.mean(1)[:,[0,2]]);uv=np.einsum('tvk,tkc->tvc',np.concatenate([tri[:,:,[0,2]],np.ones((len(tri),3,1))],2),A[ni])
+            tri=np.concatenate([kt,tri]);uv=np.concatenate([ku,uv]);add(name,tri,uv=uv)
+        elif key=='walks':
+            # Gehwegplatten im Maß der handgebauten Platten (ca. 6 m je Bildwiederholung)
+            wt,wu=uv_triangles(source,'Gehwegplatten')
+            if not hasattr(patch_glb,'_w'):
+                wc=wt.mean(1)[:,[0,2]];wn=np.cross(wt[:,1]-wt[:,0],wt[:,2]-wt[:,0]);wup=np.abs(wn[:,1])>.7*np.linalg.norm(wn,axis=1)+1e-9
+                WA=[]
+                for t,u in zip(wt[wup],wu[wup]):
+                    try:WA.append(np.linalg.solve(np.c_[t[:,[0,2]],np.ones(3)],u))
+                    except np.linalg.LinAlgError:WA.append(np.zeros((3,2)))
+                patch_glb._w=(cKDTree(wc[wup]),np.asarray(WA))
+            wtree,WA=patch_glb._w
+            dist,ni=wtree.query(tri.mean(1)[:,[0,2]])
+            P=np.concatenate([tri[:,:,[0,2]],np.ones((len(tri),3,1))],2)
+            uv=np.where((dist<4.0)[:,None,None],np.einsum('tvk,tkc->tvc',P,WA[ni]),tri[:,:,[0,2]]*[.16,-.16])
+            add(name,tri,uv=uv)
+        else:add(name,tri,.5)
     # Continuous low-cost vertical faces. Near-field individual stones are only
     # decoration: the kerb must never disappear when the detail budget is full.
     sides=[]

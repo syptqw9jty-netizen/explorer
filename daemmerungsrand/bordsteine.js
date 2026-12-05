@@ -79,7 +79,7 @@ normal=normalize(normal-curbGrad/max(1.,length(curbGrad)/.18));
   window.BordsteinDetails=function(env){
     var all=null,mesh=null,pending=false,dead=false,lastX=Infinity,lastZ=Infinity,elapsed=0,retryAt=0,clock=0;
     var max=env.mobile?384:768,matrix=new THREE.Matrix4(),color=new THREE.Color();
-    function load(){pending=true;fetch('w/natur/bordsteine.json').then(function(r){if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(function(data){
+    function load(){pending=true;fetch('w/natur/bordsteine.json?v=2').then(function(r){if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(function(data){
       if(dead)return;var prepared=stones(data);mesh=new THREE.InstancedMesh(geometry(),material(env),max);mesh.name='Bordsteine · Nahdetails';mesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage);mesh.count=0;mesh.frustumCulled=false;mesh.receiveShadow=true;mesh.castShadow=false;env.scene.add(mesh);all=prepared;
     }).catch(function(e){retryAt=clock+30;console.warn('Bordsteine:',e.message)}).finally(function(){pending=false})}
     return {
