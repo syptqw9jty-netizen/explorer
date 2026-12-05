@@ -32,10 +32,11 @@ async def run():
                     except Exception as error:
                         report['diagnostic_error'] = str(error)
                     raise
-            page.on('pageerror', lambda e: report['page_errors'].append(str(e)))
+            page.on('pageerror', lambda e: report['page_errors'].append({'message':str(e),'stack':e.stack}))
             page.on('console', lambda m: report['console_errors'].append(m.text) if m.type == 'error' else None)
             await page.goto(base+'westerntor.html?ausflug=ns-rathaus&grafik=leicht', wait_until='domcontentloaded', timeout=120000)
             await wait("window.__stadtbild1933 && document.getElementById('go').style.display==='block'", timeout=120000)
+            await page.evaluate('''()=>{var t=__g().THREE,r=__g().renderer||__g().r;window.__sbDisposed=[];var d=t.BufferGeometry.prototype.dispose;t.BufferGeometry.prototype.dispose=function(){var a=this.attributes.position;__sbDisposed.push({id:this.id,name:this.name,count:a&&a.count,stack:new Error().stack});if(__sbDisposed.length>40)__sbDisposed.shift();return d.apply(this,arguments)};window.addEventListener('error',function(e){if(window.__sbFailure)return;var bad=[];__g().scene.traverse(function(o){if(o.geometry&&o.visible){var a=o.geometry.attributes.position;if(a&&!a.array)bad.push({name:o.name,id:o.geometry.id,count:a.count,parent:o.parent&&o.parent.name})}});window.__sbFailure={message:e.message,stack:e.error&&e.error.stack,disposed:__sbDisposed.slice(),nullArrays:bad}})}''')
             await page.locator('#go').click()
             await wait("__ex().started() && __stadtbild1933.inspect().active.includes('rathaus')", timeout=180000)
             before = await page.evaluate("localStorage.getItem('ab32-story')")
@@ -46,6 +47,9 @@ async def run():
                 state = await page.evaluate("({feature:__stadtbild1933.inspect(),position:{x:__me.x,y:__me.y,z:__me.z},render:__w.info(),sign:__SG.obj&&__SG.obj.visible})")
                 report['screens'].append({'name': name, **state})
                 print(name, json.dumps(state, ensure_ascii=False), flush=True)
+                if report['page_errors']:
+                    report['render_failure'] = await page.evaluate('window.__sbFailure||null')
+                    raise AssertionError('Browser render failed; see report.json for stack and disposal history')
             await snapshot('01-rathaus-spiel')
             await page.locator('#stadtbild-badge').click()
             await wait("document.getElementById('stadtbild-panel').open")
@@ -87,7 +91,7 @@ async def run():
             # iPhone-sized landscape UI, independent of desktop memory/state.
             context = await browser.new_context(viewport={'width': 844, 'height': 390}, is_mobile=True, has_touch=True, device_scale_factor=1)
             page = await context.new_page()
-            page.on('pageerror', lambda e: report['page_errors'].append(str(e)))
+            page.on('pageerror', lambda e: report['page_errors'].append({'message':str(e),'stack':e.stack}))
             await page.goto(base+'westerntor.html?ausflug=ns-kaufhaus&grafik=leicht', wait_until='domcontentloaded', timeout=120000)
             await wait("window.__stadtbild1933 && document.getElementById('go').style.display==='block'", timeout=120000)
             await page.locator('#go').tap()
