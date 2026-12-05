@@ -127,6 +127,13 @@ def surfaces(source):
     assert walks.intersection(protected).intersection(zone).area<1e-5
     roads,walks,aroads,wt=westerntor(roads,walks,detail,oldwalk,houses,water)
     roads,walks,aroads=aufraeumen(roads,walks,aroads,houses,protected,water,zone)
+    # Gleiszone: wo die Straßenbahn fährt, ist immer Fahrbahn (kein Gehweg unter dem Wagen).
+    lb=json.loads((ROOT/'w/leben.json').read_text());tram=LineString([(x,-z) for x,z in lb['linie']])
+    gz=tram.buffer(1.7,cap_style=2,join_style=2).difference(houses.buffer(.05))
+    gw=walks.intersection(gz)
+    if gw.area>.01:
+        roads=unary_union(poly_parts(shapely.set_precision(roads.union(gw),0)));walks=unary_union(poly_parts(shapely.set_precision(walks.difference(gz),0)))
+    print('Gleiszone: Gehweg zu Fahrbahn m²',round(gw.area,1))
     shapely.prepare(roads)
     support=raw.union(oldwalk).buffer(.02);shapely.prepare(support)
     walks=walks.buffer(-.06,join_style=2).buffer(.06,join_style=2).intersection(walks)
@@ -190,6 +197,14 @@ WT_KILL=[]
 # Enden der handgebauten Arme, an denen das Netz weiterläuft (Spielkoordinaten x,z):
 # Westernstraße → Marienplatz, Bahnhofstraße → Bahnhof, Nordarm → Friedrichstraße
 WT_ENDS=[(195,-92),(-205,125),(15,-160)]
+# Von Hand geführte Anschlüsse (Spielkoordinaten x,z): Die Südliche Promenade endet im
+# handgebauten Teil vor einer Häuserzeile; das Netz läuft 8 m nördlich davon weiter.
+# Die Fahrbahn schwenkt vor den Häusern nach Norden, Gehweg auf der Nordseite.
+# Südliche Promenade: Der handgebaute Arm endet bei x≈206 zwischen Mauer (Nordseite) und
+# Häuserzeile (Osten); das Netz läuft 8 m nördlich hinter der Mauer weiter. Ein Anschluss
+# ginge nur durch Bauten – bewusst offen gelassen (Projektkarte vs. Stadtkarte klären).
+WT_MANUAL_ROADS=[]
+WT_MANUAL_WALKS=[]
 # Eigenständige Straßen des Netzes, die am Westerntor beginnen und keine Doppelung
 # eines handgebauten Arms sind: Franziskanermauer (nördlich des Parks, Karte).
 WT_KEEP=[[(18,-2),(240,-2),(240,-21),(18,-21)]]
@@ -224,6 +239,7 @@ def westerntor(roads,walks,detail,oldwalk,houses,water):
         hull=tidy(unary_union([cut,piece]).convex_hull)
         if hull.intersection(ahouses).area>4.0:continue
         links.append(hull)
+    for q in WT_MANUAL_ROADS:links.append(Polygon(q).difference(ahouses.buffer(.3)))
     link=tidy(unary_union(links)) if links else Polygon()
     # Die handgebaute Fahrbahn besteht aus Teilstücken mit bis zu cm-breiten Fugen; schließen,
     # sonst entstehen Kanten und Rinnen quer über den Kreisverkehr.
@@ -244,6 +260,7 @@ def westerntor(roads,walks,detail,oldwalk,houses,water):
         if hull.intersection(ahouses).area>2.0:continue
         if link.is_empty or hull.distance(link)>6.0:continue
         wlinks.append(hull)
+    for q in WT_MANUAL_WALKS:wlinks.append(Polygon(q).difference(ahouses.buffer(.05)))
     wlink=tidy(unary_union(wlinks)).difference(aroads) if wlinks else Polygon()
     roads_all=tidy(keep_r.union(aroads).buffer(.04,join_style=2).buffer(-.04,join_style=2))
     walks_all=tidy(keep_w.union(awalk).union(wlink).difference(roads_all).difference(water))

@@ -1,15 +1,15 @@
 {
   "sourceCommit": "89fb126b3c58d749f75d52a2760d520da3a308b1",
-  "removedCrownCentres": 24,
+  "removedCrownCentres": 22,
   "method": "Merged crown fragments assigned to nearest original crown centre",
   "tiles": {
     "t000.glb": {
-      "crownTrianglesRemoved": 38,
-      "bytes": 2852604
+      "crownTrianglesRemoved": 0,
+      "bytes": 2854236
     },
     "t001.glb": {
-      "crownTrianglesRemoved": 1998,
-      "bytes": 6577552
+      "crownTrianglesRemoved": 1584,
+      "bytes": 6582520
     }
   }
 }

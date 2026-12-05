@@ -35,8 +35,8 @@ lb=json.loads((G/'w/leben.json').read_text());tram=LineString([(x,-z) for x,z in
 widths=[];off=[]
 for d in np.arange(0,tram.length,2.0):
  q=tram.interpolate(d)
- if not(-60<q.x<398):continue
  if not road.buffer(.02).covers(q):off.append((round(q.x,1),round(q.y,1)))
+ if not(-60<q.x<398):continue
  if 20<q.x<330:
   a=tram.interpolate(max(0,d-1));b=tram.interpolate(d+1);t=np.array([b.x-a.x,b.y-a.y]);t/=np.linalg.norm(t);n=np.array([-t[1],t[0]])
   c=road.intersection(LineString([(q.x-n[0]*9,q.y-n[1]*9),(q.x+n[0]*9,q.y+n[1]*9)]));widths.append(c.length)
