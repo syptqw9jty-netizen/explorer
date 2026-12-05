@@ -302,7 +302,7 @@ body.planung #ui>*:not(#mm),body.planung #acth,body.planung #sub,body.planung #a
 <div id="film"><video id="fv" playsinline preload="none"></video><div id="fsub"></div><button class="g" id="fskip">Überspringen</button><div id="fwahl"><button class="g" id="fw1">Weiter · Bahnhofsvorplatz</button><button class="g" id="fw2">Am Westerntor beginnen</button><div class="n">Filmszene: Figuren und Dialog sind erfunden. Auch die Begegnung auf dem Vorplatz und die Fahrt sind Spielszene; belegte Angaben sind als solche gekennzeichnet.</div></div></div>
 <div id="dreh"><img src="icon-192.png" alt=""><i></i>Bitte das Gerät quer halten</div><div id="lp"><div id="sl"></div><div id="tt">Tippen für Ton</div><div id="lt"><img id="logo" src="s/logo.svg" alt="Der Besucher"><div id="cap">&nbsp;</div><div id="bar"><i></i></div><label id="startorte" hidden>Orte <select id="startort"><option value="">Regulärer Spielstart</option></select></label><div id="lr"><div class="k" id="pt">Lade Stadt …</div><button id="goa">Arbeitstag</button><button id="go">Betreten</button></div>
 <div id="hint">Links ziehen: gehen · rechts ziehen: umsehen · am Rechner W A S D und Maus ziehen, Umschalt für schnelles Gehen</div></div></div>
-<script src="three.min.js"></script><script src="GLTFLoader.js"></script><script src="SkeletonUtils.js"></script><script src="figuren.js?v=11"></script>
+<link rel="stylesheet" href="historische-figuren.css?v=2"><script src="historische-figuren-daten.js?v=2"></script><script src="three.min.js"></script><script src="GLTFLoader.js"></script><script src="SkeletonUtils.js"></script><script src="figuren.js?v=11"></script><script src="historische-figuren-controller.js?v=1"></script><script src="historische-figuren.js?v=2"></script>
 <script>
 /* Notbremse gegen den stummen schwarzen Bildschirm: Wenn acht Sekunden nach dem Laden weder
    Startknopf noch Bild da sind, steht hier wenigstens, woran es gelegen hat. Ein schwarzer
@@ -614,13 +614,16 @@ function gbIn(x,z){return GB.ok&&x>520&&x<562&&z>-180&&z<-140&&imP(SGP,x,z)}
 function hAt(x,z){if(SWIM.in&&Math.abs(x-me.x)<2.5&&Math.abs(z-me.z)<2.5)return SWIM.y+0.15;if(flpIn(x,z))return flpH(x,z);if(PAD.L){var _pd=padH(x,z);if(_pd!==null)return _pd}if(landIn(x,z)){var _lh=landH(x,z);if(_lh!==null)return _lh}if(typeof UM!=='undefined'&&umIn(x,z))return umH(x,z);if(sybIn(x,z)){var _sh=sybH(x,z);if(_sh!==null)return _sh}if(DA.auf&&daNah(x,z)){var dh=daH(x,z);if(dh>2.5)return dh}if(vbIn(x,z)){var _v=vbL(x,z),vh=vbH(_v[0],_v[1],VB.v);return VB.y+(vh===null?Math.round(VB.v/3.8)*3.8:vh)}if(gbIn(x,z)){var gq=gbUT(x,z),gh=gbStand(gq[0],gq[1],GB.v,0);if(gh!==null)return GB.y+gh}if(KIN&&KIN.oc&&x>KIN.bb[0]&&x<KIN.bb[1]&&z>KIN.bb[2]&&z<KIN.bb[3]){var kd=x-KIN.x,ke=z-KIN.z,ka=kd*KIN.c-ke*KIN.s,kb=kd*KIN.s+ke*KIN.c;if(kb<-12.094&&kb>-45&&ka>-12&&ka<12)return KIN.g/200+KINDY+kinH(kb)}var gx=(x+1250)*2,gz=(z+1350)*2;if(gx<0||gz<0||gx>=5500||gz>=4500)return 0;var i=Math.floor(gx/500),j=Math.floor(gz/500),t=hoeT(i,j);if(!t.d)return 0;return Math.min(0.7,t.d[(Math.floor(gz)-j*500)*500+Math.floor(gx)-i*500]/200)}
 /* begehbar ist alles, was im Modell nicht höher als etwa 0,7 m ist: Straßen, Plätze, Höfe, Rasen */
 function canWalk(x,z){if(DA.auf&&daNah(x,z))return daFrei(x,z);var m=0.3;return !(occAt(x,z)||occAt(x+m,z)||occAt(x-m,z)||occAt(x,z+m)||occAt(x,z-m))}
+var HF=null;
 function place(p){if(PLAN&&PLAN.an)planEnde(false);var nr=place.nr=(place.nr||0)+1;
   setTimeout(function(){if(started&&place.nr===nr)startFz(p,nr)},400);me.x=p.ost;me.z=-p.nord;me.yaw=Math.atan2(-(p.zo-p.ost),(p.zn-p.nord));me.pitch=p.aussicht?-.075:-0.2;hyaw=me.yaw+Math.PI;vel.x=vel.z=0;if(hero)hero.yaw=hyaw;if(!canWalk(me.x,me.z)){for(var a=0;a<60;a++){var r=1+a*0.5,t=a*2.4;if(canWalk(me.x+Math.cos(t)*r,me.z+Math.sin(t)*r)){me.x+=Math.cos(t)*r;me.z+=Math.sin(t)*r;break}}}if(HAXB)HAXB.halt=p.aussicht?{x:me.x,z:me.z,yaw:me.yaw,pitch:me.pitch,view:view}:null;shC.x=1e9;
+  if(p.historischeFigur){if(HF)HF.select(p.historischeFigur);view='ich';me.pitch=-.12;lookIdle=0;if(typeof label==='function')label();$('setp').classList.remove('an')}
   if(started&&p.land&&typeof ST!=='undefined'&&ST)ST.platz=1;
   if(started&&typeof UM!=='undefined'&&UM.an&&UM.H&&umIn(me.x,me.z)){UM.t=-1000;umTick()}}
 // Spielregister aus w/stadt_nav.json. Die Kollisionsdaten kommen aus den Ortskacheln.
 Promise.resolve().then(function(){var n={"orte":[{"nr":"01","name":"Hauptbahnhof","ost":-402.0,"nord":-230.0,"zo":-407,"zn":-265},{"nr":"02","name":"Westerntor","ost":0.0,"nord":0.0,"zo":-66,"zn":-9},{"nr":"03","name":"Westernstraße","ost":196.0,"nord":95.0,"zo":222,"zn":102},{"nr":"04","name":"Marienplatz","ost":376,"nord":177,"zo":352,"zn":177},{"nr":"05","name":"Rathausplatz","ost":520,"nord":178,"zo":536,"zn":164},{"nr":"06","name":"Markt und Dom","ost":643.0,"nord":322.0,"zo":646,"zn":384},{"nr":"07","name":"Westliches Paderquellgebiet","ost":354.0,"nord":394.2,"zo":338,"zn":411},{"nr":"08","name":"Domdechanei / Amtsgericht","ost":555.3,"nord":499.6,"zo":595,"zn":485},{"nr":"09","name":"Am Ikenberg / Pfalzareal","ost":618.0,"nord":406.0,"zo":646,"zn":423},{"nr":"10","name":"Adam-und-Eva-Haus","ost":594.0,"nord":587.9,"zo":611,"zn":604},{"nr":"11","name":"Liboriberg West","ost":498.0,"nord":-43.0,"zo":626,"zn":-19},{"nr":"12","name":"Liboriberg Ost","ost":811.2,"nord":28.3,"zo":645,"zn":-8},{"nr":"13","name":"Flugplatz Mönkeloh","ost":-486.6,"nord":-1964.5,"zo":-465.3,"zn":-1970.5},{"nr":"14","name":"Synagoge","ost":857.3,"nord":398.4,"zo":851,"zn":375}],"grenze":[-1250,1500,-900,1350]};
 
+  window.HistorischeFigurenDaten.forEach(function(f){n.orte.push({name:f.place,ost:f.sx,nord:-f.sz,zo:f.x,zn:-f.z,historischeFigur:f.key})});
   n.orte.forEach(function(p,i){var o=document.createElement('option');o.value=i;o.textContent=p.name;$('ort').appendChild(o)});nav=n;$('ort').value=1;if(!ausflugWahl())place(n.orte[1]);status()
 });
 $('ort').addEventListener('change',function(){if(nav)place(nav.orte[+this.value]);this.blur()});
@@ -1333,6 +1336,7 @@ var AUSFLUEGE={
   haxterberg:'Haxterberg · Aussicht',haxtergrund:'Haxtergrund · Gasthof Weyher',
   westernstrasse:'Westernstraße',moenkeloh:'Flugplatz Mönkeloh · Werftzufahrt',pader:'Paderaue · Uferweg'
 };
+window.HistorischeFigurenDaten.forEach(function(f){AUSFLUEGE[f.key]=f.place});
 var startort=$('startort');
 Object.keys(AUSFLUEGE).forEach(function(key){startort.add(new Option(AUSFLUEGE[key],key))});
 var startZiel=new URLSearchParams(location.search).get('ausflug');
@@ -1341,14 +1345,14 @@ function ausflugWahl(){
   return !started&&startort&&Object.prototype.hasOwnProperty.call(AUSFLUEGE,startort.value)?startort.value:''
 }
 function ausflugIndex(key){
-  if(key==='westernstrasse'&&nav)return nav.orte.findIndex(function(p){return p.name===AUSFLUEGE[key]});
+  if((key==='westernstrasse'||/^(jenny|fritz|paul)$/.test(key))&&nav)return nav.orte.findIndex(function(p){return p.name===AUSFLUEGE[key]});
   if(!nav||!UM||!UM.H||!UM.str.length)return -1;
   umOrte();
   if(key==='pader'&&PAD.an&&PAD.J){padPrep();if(PAD.L&&!PAD.pfad)padWegNetz();padWegOrte()}
   return nav.orte.findIndex(function(p){return p.name===AUSFLUEGE[key]})
 }
 function ausflugFehlt(key){
-  if(key==='westernstrasse')return !!nav&&ausflugIndex(key)<0;
+  if(key==='westernstrasse'||/^(jenny|fritz|paul)$/.test(key))return !!nav&&ausflugIndex(key)<0;
   if(!UM)return false;
   if(!UM.an||key==='pader'&&!PAD.an)return true;
   if(!nav||!UM.H||!UM.str.length)return false;
@@ -3306,7 +3310,7 @@ function actBtn(){var b=$('act'),tx='';near=null;var _bt=SWIM.in?(swimUfer()?'Pa
 function actIc(t){if(/Hält an/.test(t))return'warte';if(/Aussteigen/.test(t))return'raus';if(/Einsteigen|Fahren/.test(t))return'auto';if(/Eintreten|Hinausgehen|Betreten/.test(t))return'tuer';if(/Hinsetzen|Aufstehen/.test(t))return'sitz';if(/Ansprechen|Fragen|Reden/.test(t))return'rede';return'lesen'}
 function tramBlock(x,z){for(var i=0;i<TR.length;i++){var t=TR[i],ax=x-t.x,az=z-t.z;if(Math.abs(ax*t.dx+az*t.dz)<t.half+0.25&&Math.abs(-ax*t.dz+az*t.dx)<t.wid+0.25)return true}return false}
 function vehBlock(x,z){for(var i=0;i<VEH.length;i++){var t=VEH[i],ax=x-t.x,az=z-t.z;if(Math.abs(ax*t.dx+az*t.dz)<t.half+0.2&&Math.abs(-ax*t.dz+az*t.dx)<t.wid+0.2)return true}return false}
-function ok(x,z){return canWalk(x,z)&&!tramBlock(x,z)&&!vehBlock(x,z)}
+function ok(x,z){return canWalk(x,z)&&!tramBlock(x,z)&&!vehBlock(x,z)&&!(HF&&HF.collides(x,z))}
 /* ---------- Erste Spielszene: Fahrt im Wagen vom Bahnhof zum Westerntor ---------- */
 var FA=null,subT=0;
 function sub(t,klein,dauer){if(t&&t.indexOf('„')>=0)musikRede((dauer||5)*0.6+2.5,/leise/.test(t)?-10:-9);var e=$('sub');e.innerHTML=t?esc(t)+(klein?'<small>'+esc(klein)+'</small>':''):'';e.style.opacity=t?'1':'0';subT=t?(dauer||5):0}
@@ -8276,8 +8280,10 @@ function gpTick(dt){var gs=navigator.getGamepads?navigator.getGamepads():null,g=
   for(i=0;i<B.length;i++)EIN.alt[i]=B[i]&&B[i].pressed;
   if(B.some&&B.some(function(b){return b&&b.pressed}))EIN.geraet='pad'}
 
+HF=window.HistorischeFiguren({scene:scene,me:me,height:hAt,canWalk:function(x,z){return canWalk(x,z)&&!tramBlock(x,z)}});window.__historischeFiguren=HF;
 function frame(now){if(grafikVerloren)return;if(started&&!spielMarkiert)spielMerken(true);requestAnimationFrame(frame);if(window.__DIAG)window.__DIAG.f++;var dt=Math.min(0.1,(now-last)/1000);try{gpTick(dt)}catch(e){}UWT.value=(now/1000)%600;last=now;if(window.__dt)dt=window.__dt;if(MOB&&window.innerHeight>window.innerWidth&&window.innerWidth<900)return; /* hochkant: Spiel steht, Hinweis zum Drehen liegt darüber */
   var cp=Math.cos(me.pitch);fwd.set(-Math.sin(me.yaw)*cp,Math.sin(me.pitch),-Math.cos(me.yaw)*cp);
+  if(HF)HF.update(dt,started&&!PLAN.an);
   if(!started)musikStep(dt);
   if(started&&PLAN.an)planStep(dt);
   if(started&&!PLAN.an){var fx=(keys.d||keys.arrowright?1:0)-(keys.a||keys.arrowleft?1:0)+mv.x,fz=(keys.s||keys.arrowdown?1:0)-(keys.w||keys.arrowup?1:0)+mv.y,l,moved=0,i;if(OP.on||ANS.auf||SYN.in||VB.sitz||DA.kl||DA.st||AT.box||AT.cine||CH.open||KIN.sitz||hero&&hero.seq)fx=fz=0;var _bz=fz;if(BAL.in){vel.x=vel.z=0;}if(BOOT.in){BOOT.fx=fx;BOOT.fz=fz;fx=fz=0;vel.x=vel.z=0}if(SWIM.in){SWIM.fx=fx;SWIM.fz=fz;fx=fz=0;vel.x=vel.z=0}l=Math.hypot(fx,fz);

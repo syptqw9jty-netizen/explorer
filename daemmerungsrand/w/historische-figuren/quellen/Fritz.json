@@ -1,0 +1,78 @@
+{
+  "id": "fritz_gruenebaum_1913",
+  "name": "Fritz (Walter Fritz) Grünebaum",
+  "later_name": "Walter F. Gray",
+  "birth_date": "1913-09-12",
+  "age_march_1933": 19,
+  "historical_status": "REKONSTRUIERT; Originaltreue noch nicht freigegeben",
+  "portrait_sources": [
+    {
+      "date": "1930",
+      "inventory": "2018/6/236",
+      "url": "https://objekte.jmberlin.de/gobject/jmb-obj-482456",
+      "role": "Hauptreferenz Gesicht, Haar und offener Hemdkragen"
+    },
+    {
+      "date": "1936",
+      "inventory": "2018/6/251",
+      "url": "https://objekte.jmberlin.de/gobject/jmb-obj-482447",
+      "role": "Vergleich Gesicht; Brille nur für 1936 belegt"
+    }
+  ],
+  "evidence": {
+    "education": "Abiturzeugnis Theodorianum, datiert 25.02.1933–02.01.1935, JMB 2018/6/240–241",
+    "march_presence": "JMB nennt Aufenthalt in Harwich im März 1933. Paderborner Anwesenheit am Spieltag ungeklärt. Kein automatisch gesetzter Spawn.",
+    "physique": "Reisepass beschreibt schlanke Gestalt und ovales Gesicht.",
+    "hair_eyes": "Handschrift vorläufig gelesen: Augen dunkelbraun, Haare rötlich blond. Vor finaler Texturfreigabe zweite Transkription nötig."
+  },
+  "reconstructed": [
+    "Körperhöhe vorläufig 1.75 m, nicht historisch belegt",
+    "Körperproportionen unterhalb des fotografierten Oberkörpers",
+    "Hose, Schuhe, Rückseite der Kleidung",
+    "Materialfarben, Hautfarbe, räumliche Tiefe des Gesichts",
+    "Zwischenalter 19 zwischen Porträts 1930 und 1936",
+    "Bewegungen sind neutrale Animation, keine dokumentierte Gestik"
+  ],
+  "narrative": {
+    "knowledge_mode": "Nur belegte Biografie mit Quellen und Unsicherheiten; keine erfundenen inneren Gedanken als Fakten.",
+    "mission_seed": "Reisepass und Abiturzeugnis verbinden Paderborn mit Auslandsreisen. Eine Begegnung bleibt fiktiver Entwurf, bis Datum geprüft.",
+    "dialogue_status": "Noch keine historischen Zitate oder persönlich zugeschriebenen Dialoge angelegt."
+  },
+  "release_gates": [
+    "Vergleich Originalporträt gegen gerendertes Gesicht",
+    "Augen- und Haarfarbe prüfen",
+    "Finger, Gelenke und Fußkontakte im Walk prüfen",
+    "Browser-Leistung im eigentlichen Spiel prüfen",
+    "Spieltag und Anwesenheit klären"
+  ],
+  "source_rights": "Museum kennzeichnet die hier verwendeten Dokumentabbildungen im IIIF-Manifest als PD – Public Domain; Jüdisches Museum Berlin, Schenkung von Steve Gray.",
+  "prototype_date": "2026-12-04",
+  "delivered_model": {
+    "master": "../Modelle/Fritz.blend",
+    "detail": "../Modelle/Fritz.glb",
+    "mobile": "../Modelle/Fritz_Mobil.glb",
+    "height_m_approx": 1.74,
+    "axes": "Y up / +Z forward",
+    "face_blendshapes": [
+      "Blinzeln",
+      "JawOpen",
+      "MouthRound",
+      "MouthWide"
+    ],
+    "animations": [
+      "Idle",
+      "Casual_Walk_inplace"
+    ],
+    "additional_generation_credits_this_revision": 0,
+    "revision_date": "2026-12-05"
+  },
+  "previous_asset_snapshot": {
+    "master": "Fritz_Gruenebaum_Animiert.glb",
+    "browser": "Fritz_Gruenebaum_Browser.glb",
+    "height_m": 1.75,
+    "axes": "Y up / +Z forward",
+    "face_blendshapes": false,
+    "animation": "Casual_Walk_inplace",
+    "credits_estimate_3d_only": 42
+  }
+}

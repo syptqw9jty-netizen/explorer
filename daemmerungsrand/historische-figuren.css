@@ -1,0 +1,6 @@
+#historische-figur{position:fixed;z-index:28;right:max(14px,env(safe-area-inset-right));top:max(62px,env(safe-area-inset-top));width:min(360px,calc(100vw - 28px));max-height:58vh;overflow:auto;padding:14px;background:rgba(31,27,23,.94);color:#f4eedf;border:1px solid #9c8b70;border-radius:4px;font:15px/1.45 Georgia,serif;pointer-events:auto}
+#historische-figur[hidden],#hf-text[hidden]{display:none!important}#historische-figur strong{font-size:19px}#hf-status{margin:5px 0 10px;font-size:12px;color:#d4c6ac}.hf-buttons{display:flex;flex-wrap:wrap;gap:6px}.hf-buttons .g{font-size:12px;padding:8px}#hf-text p{margin:12px 0}.hf-note{font-size:12px;color:#d4c6ac}body.planung #historische-figur{display:none!important}
+@media(max-height:500px){#historische-figur{top:12px;right:60px;width:280px;max-height:70vh}}
+#historische-figur .hf-buttons .g{position:static;min-height:44px;letter-spacing:0;border-radius:2px;touch-action:manipulation}
+#historische-figur .g:disabled{opacity:.45;cursor:wait}
+#historische-figur .g:focus-visible{outline:2px solid #f4eedf;outline-offset:3px}
