@@ -2793,7 +2793,7 @@ function sybTuer(dt){if(!SYB.tf.length)return;var q=sybLok(me.x,me.z),
   for(i=0;i<SYB.tf.length;i++){var f=SYB.tf[i];f.o.rotation.y=f.w*e}
   if(ziel!==SYB.auf&&Math.abs(SYB.ty-ziel)<0.02){SYB.auf=ziel;try{spiel('tuer',0.45,0.8)}catch(x){}}}
 function sybBau(){if(SYB.on)return;SYB.on=1;
-  LD.load('v/m/syb.glb?v=1',function(g){var o=g.scene;SYB.y=hAt(SYB.cx,SYB.cz);
+  LD.load('v/m/syb.glb?v=2',function(g){var o=g.scene;SYB.y=hAt(SYB.cx,SYB.cz);
     o.traverse(function(q){if(!q.isMesh)return;var gl=q.material&&q.material.transparent;
       q.castShadow=!gl;q.receiveShadow=true;
       (Array.isArray(q.material)?q.material:[q.material]).forEach(function(m){if(!m)return;m.envMapIntensity=0.45;if(m.map)m.map.anisotropy=ANI;
