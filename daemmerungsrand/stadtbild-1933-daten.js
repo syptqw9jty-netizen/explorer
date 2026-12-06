@@ -15,7 +15,6 @@
     pius:{title:'Fotoüberlieferung: Pius-Haus, An der Wasserkunst',url:'https://www.umbruch-bildarchiv.de/bildarchiv/pdf/mein_blick_auf_paderborn.pdf'}
   };
   var periods=[
-    {key:'alle',label:'Gesamtschau · alles gleichzeitig',note:'Prüfansicht: Alle datierten Ergänzungen, Szenen und historischen Figuren stehen gleichzeitig. Das ist kein Tagesstand, sondern ein Überblick über den gesamten Inhalt; die Erzählung läuft weiter.'},
     {key:'auto',label:'Der Erzählung folgen',note:'Die datierten Ergänzungen folgen der aktiven Szene, Chronik oder dem Arbeitstag.'},
     {key:'1933-03-17',label:'17. März 1933 · Vergleich',note:'Vergleichsansicht ohne die späteren Ereignisaufbauten. Andere, bereits vorhandene Spielkulissen sind keine tagesgenaue Rekonstruktion.'},
     {key:'1933-03-21',label:'21. März 1933 · Beflaggung',note:'Schwarz-weiß-rote und Hakenkreuzfahnen sind für diesen Tag in der Stadt beschrieben. Die Montage am Rathaus ist eine räumliche Interpretation.'},

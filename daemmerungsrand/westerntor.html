@@ -621,8 +621,6 @@ function hAt(x,z){if(SWIM.in&&Math.abs(x-me.x)<2.5&&Math.abs(z-me.z)<2.5)return 
 /* begehbar ist alles, was im Modell nicht höher als etwa 0,7 m ist: Straßen, Plätze, Höfe, Rasen */
 function canWalk(x,z){if(DA.auf&&daNah(x,z))return daFrei(x,z);var m=0.3;return !(occAt(x,z)||occAt(x+m,z)||occAt(x-m,z)||occAt(x,z+m)||occAt(x,z-m))}
 var HF=null,STADTBILD=null;
-/* Gesamtschau (v13-110): eine datierte Ergänzung gilt, wenn ihr Tag gewählt ist oder alles gezeigt wird. */
-function sbTag(tag){var d=STADTBILD&&STADTBILD.date();return d===tag||d==='alle'}
 function place(p){if(p.stadtbild&&(ride||BOOT.in||SWIM.in||BAL.in||KS.on||OP.on||AT.cine)){sub('Bitte zuerst aussteigen oder die laufende Szene beenden.','',4);return}if(PLAN&&PLAN.an)planEnde(false);var nr=place.nr=(place.nr||0)+1;
   setTimeout(function(){if(started&&place.nr===nr)startFz(p,nr)},400);me.x=p.ost;me.z=-p.nord;me.yaw=Math.atan2(-(p.zo-p.ost),(p.zn-p.nord));me.pitch=p.aussicht?-.075:-0.2;hyaw=me.yaw+Math.PI;vel.x=vel.z=0;if(hero)hero.yaw=hyaw;if(!canWalk(me.x,me.z)){for(var a=0;a<60;a++){var r=1+a*0.5,t=a*2.4;if(canWalk(me.x+Math.cos(t)*r,me.z+Math.sin(t)*r)){me.x+=Math.cos(t)*r;me.z+=Math.sin(t)*r;break}}}if(HAXB)HAXB.halt=p.aussicht?{x:me.x,z:me.z,yaw:me.yaw,pitch:me.pitch,view:view}:null;shC.x=1e9;
   if(p.historischeFigur){if(HF)HF.select(p.historischeFigur);view='ich';me.pitch=-.12;lookIdle=0;if(typeof label==='function')label();$('setp').classList.remove('an')}
@@ -1906,7 +1904,7 @@ var BES={L:{},frei:null,n:0,t:0,
 BES.ERS={Drucker:'Schulvater',Marktgaertner:'Zeitungsbote',Reisender:'Gemeindemitglied_Buch',Lehrkraft:'Angestellte_Gruenebaum'};
 /* Figuren aus den Tripo-Originalen: eine Datei mit dichtem Netz für die Nähe (LOD0) und leichtem Netz für die Ferne (LOD1), gemeinsame Texturen */
 BES.T={SA_Anwaerter:1,SA_Gruppenmann:1,SA_Mitlaeufer:1,SA_Streifenmann:1,Angestellte_Gruenebaum:1,Gemeindemitglied_Buch:1,Gemeindemitglied_Etui:1,Kind_Markt:1,Marktfrau:1,Polizeiwachtmeister:1,SA_Posten:1,Schulkind_Griffel:1,Schulkind_Tafel:1,Schulvater:1,Zeitungsbote:1};BES.hell=1.3;
-function besURL(n){n=BES.ERS[n]||n;return BES.T[n]?'v/b/'+n+'_t.glb?v=2':'v/b/'+n+(MOB?'_m':'_d')+'.glb?v=9'}
+function besURL(n){n=BES.ERS[n]||n;return BES.T[n]?'v/b/'+n+'_t.glb?v=1':'v/b/'+n+(MOB?'_m':'_d')+'.glb?v=9'}
 function besLade(n,cb){n=BES.ERS[n]||n;var e=BES.L[n];if(e&&e.g){cb(e.g);return}if(e){e.w.push(cb);return}e=BES.L[n]={g:null,w:[cb]};LD.load(besURL(n),function(g){e.g=g;var hl=BES.T[n]?BES.hell:0,gm=[];g.scene.traverse(function(o){if(o.isMesh){if(hl&&o.material&&gm.indexOf(o.material)<0){gm.push(o.material);o.material.color.setScalar(hl);o.material.metalness=0;if(o.material.normalScale)o.material.normalScale.set(0.8,0.8)}o.castShadow=true;o.receiveShadow=true;if(/^Requisite_/.test(o.parent&&o.parent.name||'')||/^Requisite_/.test(o.name))o.castShadow=false}});var w=e.w;e.w=[];w.forEach(function(f){f(g)})},undefined,function(){e.err=1})}
 function besSetz(p,n,cb){besLade(n,function(g){if(p.neu||p.besWeg)return;try{if(!p.rest||!p.restOk){Fig.rest(p);p.restOk=1}var c=THREE.SkeletonUtils.clone(g.scene);Fig.ersatz(p,c);if(p.neu)p.neu.aim=1;p.bes=n;if(BES.L[n])BES.L[n].t=0;if(cb)cb(p)}catch(e){console.warn('Besetzung',n,e)}})}
 function besWeg(p){if(!p.neu)return;p.leer=0;try{p.neu.o.traverse(function(o){if(o.isSkinnedMesh&&o.skeleton&&o.skeleton.dispose)o.skeleton.dispose()})}catch(e){}var _bn=BES.ERS[p.bes]||p.bes;if(_bn&&BES.L[_bn])BES.L[_bn].t=performance.now();scene.remove(p.neu.o);p.neu=null;p.o.traverse(function(o){if(o.isMesh)o.visible=true});BES.frei=null;p.bes=null}
@@ -2793,7 +2791,7 @@ function sybTuer(dt){if(!SYB.tf.length)return;var q=sybLok(me.x,me.z),
   for(i=0;i<SYB.tf.length;i++){var f=SYB.tf[i];f.o.rotation.y=f.w*e}
   if(ziel!==SYB.auf&&Math.abs(SYB.ty-ziel)<0.02){SYB.auf=ziel;try{spiel('tuer',0.45,0.8)}catch(x){}}}
 function sybBau(){if(SYB.on)return;SYB.on=1;
-  LD.load('v/m/syb.glb?v=2',function(g){var o=g.scene;SYB.y=hAt(SYB.cx,SYB.cz);
+  LD.load('v/m/syb.glb?v=1',function(g){var o=g.scene;SYB.y=hAt(SYB.cx,SYB.cz);
     o.traverse(function(q){if(!q.isMesh)return;var gl=q.material&&q.material.transparent;
       q.castShadow=!gl;q.receiveShadow=true;
       (Array.isArray(q.material)?q.material:[q.material]).forEach(function(m){if(!m)return;m.envMapIntensity=0.45;if(m.map)m.map.anisotropy=ANI;
@@ -4024,7 +4022,7 @@ function qualmStep(dt){var i,v,q,kalt=WXU[0]>0.25?1:0,an=0;
   QLM.o.visible=an>0||QLM.akt;QLM.akt=an>0;if(!an)return;var G=QLM.o.geometry.attributes;G.position.needsUpdate=G.aS.needsUpdate=G.aA.needsUpdate=G.aC.needsUpdate=true;QLM.o.material.uniforms.uH.value=renderer.domElement.height*0.5;QLM.o.material.uniforms.uL.value=1-0.55*(WXU[2]||0)}
 /* ---------- Figurenvergleich (Entwicklungsansicht, Lieferung „NPCs für Paderborn 1933"): Marktfrau als Formreferenz und die vier Nahproben auf demselben Boden, im Licht und mit der Kamera des Spiels. Abstand 1 / 2 / 2,5 / 3 m, Blick von vorn, seitlich, hinten. Am Handy werden nur die Referenz und die gewählte Figur geladen (Speicher). ---------- */
 var VGL={on:0,i:1,d:2.5,w:'alle',pp:0,F:[],
-  L:[{id:'Marktfrau',n:'Marktfrau · Formreferenz',u:'v/n/Marktfrau',ref:1},{id:'Kontorist_Anzug',n:'Kontorist · Nahprobe',u:'v/n/Kontorist_Anzug'},{id:'Lagerist_Strick',n:'Lagerarbeiter · Nahprobe',u:'v/n/Lagerist_Strick'},{id:'Buchhalterin_Kostuem',n:'Buchhalterin · Nahprobe',u:'v/n/Buchhalterin_Kostuem'},{id:'Besucherin_Langrock',n:'Besucherin · Nahprobe',u:'v/n/Besucherin_Langrock'},{id:'Marktfrau',n:'Marktfrau · wie im Spiel',u:'v/b/Marktfrau_t.glb?v=2',spiel:1}]};
+  L:[{id:'Marktfrau',n:'Marktfrau · Formreferenz',u:'v/n/Marktfrau',ref:1},{id:'Kontorist_Anzug',n:'Kontorist · Nahprobe',u:'v/n/Kontorist_Anzug'},{id:'Lagerist_Strick',n:'Lagerarbeiter · Nahprobe',u:'v/n/Lagerist_Strick'},{id:'Buchhalterin_Kostuem',n:'Buchhalterin · Nahprobe',u:'v/n/Buchhalterin_Kostuem'},{id:'Besucherin_Langrock',n:'Besucherin · Nahprobe',u:'v/n/Besucherin_Langrock'},{id:'Marktfrau',n:'Marktfrau · wie im Spiel',u:'v/b/Marktfrau_t.glb?v=1',spiel:1}]};
 function vglPos(i){var k=i-(VGL.L.length-1)/2;return[VGL.bx+VGL.rx*k*1.15,VGL.bz+VGL.rz*k*1.15]}
 function vglWeg(i){var f=VGL.F[i];if(!f||!f.o)return;scene.remove(f.o);f.o.traverse(function(o){if(o.isMesh){o.geometry.dispose();var ms=Array.isArray(o.material)?o.material:[o.material];ms.forEach(function(m){for(var k in m)if(m[k]&&m[k].isTexture)m[k].dispose();m.dispose()})}});VGL.F[i]=null}
 function vglLade(i){if(VGL.F[i])return;var e=VGL.L[i],f=VGL.F[i]={o:null,h:1.7};LD.load(e.spiel?e.u:e.u+(MOB?'_m':'_d')+'.glb?v=1',function(g){if(VGL.F[i]!==f||!VGL.on){return}var o=g.scene,P=vglPos(i),gm=[];o.traverse(function(m){if(m.isMesh){m.castShadow=true;m.receiveShadow=true;m.frustumCulled=false;var ms=Array.isArray(m.material)?m.material:[m.material];ms.forEach(function(q){if(gm.indexOf(q)>=0)return;gm.push(q);q.envMapIntensity=0.55;if(q.map)q.map.anisotropy=8;if(e.spiel){q.color.setScalar(BES.hell);q.metalness=0;if(q.normalScale)q.normalScale.set(0.8,0.8)}})}});
@@ -4340,14 +4338,14 @@ function schauListe(){var L=[],da={},z={},k,i,r,N,m,hat={};if(!ST.D||!ST.D.szene
   Object.keys(ST.D.szenen).forEach(function(k){N=ST.D.szenen[k];var an=ST.NEU[k]||N.anker,ids=(N.z||[]).concat.apply(N.z||[],(N.a||[]).map(function(x){return x.z||[]}).concat((N.bz||[]).map(function(c){return c[1]||[]})));ids.forEach(function(id){var T=ST.D.text[id];if(!T)return;r=T[0];if(da[r]||r==='guide'||r==='fotograf'||(!ST.FIG[r]&&!BES.ROLLE[r]))return;da[r]=1;z[an]=(z[an]||0);L.push({r:r,an:an,i:z[an]++})})});
   for(k in BES.ROLLE)hat[BES.ROLLE[k]]=1;for(m in BES.G){if(hat[m]||m==='Fahrer')continue;r='x_'+m;BES.ROLLE[r]=m;var an2=SCHAU.AN[SCHAU.SZ[m]||3];z[an2]=(z[an2]||0);L.push({r:r,an:an2,i:z[an2]++})}return L}
 function schauTick(){if(!SCHAU.an||VB.in||DA.auf)return;var n=performance.now();if(n-SCHAU.t<700)return;SCHAU.t=n;if(!SCHAU.L){SCHAU.L=schauListe();if(!SCHAU.L)return}var i,e,o,d,ring,cx,cz,f;
-  for(i=0;i<SCHAU.L.length;i++){e=SCHAU.L[i];if((e.r==='sa'||e.r==='kundin_tuer')&&STADTBILD&&!sbTag('1933-04-01'))continue;o=schauOrt(e.an);if(!o)continue;d=Math.hypot(o.x-me.x,o.z-me.z);f=ST.F[e.r];
+  for(i=0;i<SCHAU.L.length;i++){e=SCHAU.L[i];if((e.r==='sa'||e.r==='kundin_tuer')&&STADTBILD&&STADTBILD.date()!=='1933-04-01')continue;o=schauOrt(e.an);if(!o)continue;d=Math.hypot(o.x-me.x,o.z-me.z);f=ST.F[e.r];
     if(e.da&&d>140&&f&&f.p&&!(ST.s&&ST.on)){try{besWeg(f.p)}catch(x){}f.p.o.visible=false;f.p.schauAus=1;e.da=0;continue}
     if(e.da||d>85)continue;ring=Math.floor(e.i/6);cx=o.x+Math.cos(ring*2.1)*ring*4.6;cz=o.z+Math.sin(ring*2.1)*ring*4.6;stFigur(e.r,cx,cz,cx+Math.sin(e.i*1.047)*3,cz+Math.cos(e.i*1.047)*3);f=ST.F[e.r];if(f&&f.p&&f.p.schauAus){f.p.schauAus=0;try{besSetz(f.p,BES.ROLLE[e.r])}catch(x){}}e.da=1;return}}
 function atBilanz(){var W=AT.W,t=[];t.push(W.red>=10?'In der Redaktion verlässt man sich auf Sie; der Lokalchef gibt Ihnen die Aufträge inzwischen ohne Erklärung.':W.red>=4?'In der Redaktion gelten Sie als brauchbar. Mehr sagt dort niemand.':'In der Redaktion fragt man sich, ob Sie bleiben.');t.push(W.leute>=4?'Auf der Straße grüßt man Sie, und mancher erzählt Ihnen mehr, als er sollte.':W.leute>=0?'Auf der Straße kennt man Ihr Gesicht und die Kamera.':'Auf der Straße wechseln manche die Seite, wenn Sie die Kamera heben.');if(W.amt>0)t.push('Zweimal ist eine Zeile von Ihnen gestrichen worden, bevor sie jemand außerhalb des Hauses lesen konnte. Ob es dabei bleibt, wissen Sie nicht.'.replace('Zweimal',W.amt>1?'Mehr als einmal':'Einmal'));t.push('Was die Stadt in diesen Wochen wirklich las, steht in der Chronik.');return t.join(' ')}
 var ATG={gut:['„Morgen, Herr Redakteur.“','„Schönes Bild neulich im Blatt.“','„Sie sind doch der von der Zeitung. Tag auch.“','Ein Mann tippt an den Hut.'],kalt:['Jemand sieht weg, als Sie vorbeigehen.','„Der mit der Kamera.“ Jemand dreht sich um.','Eine Frau wechselt die Straßenseite.'],t4:['Eine Frau zieht das Kopftuch tiefer, als sie die Kamera sieht.','Ein Mann bleibt stehen, sieht zum Kaufhaus und geht weiter.','„Heute lieber nicht“, sagt jemand halblaut.']};
 /* Die Stadt kennt den Reporter: je nach Ruf grüßen Passanten oder wenden sich ab (erfundene Sätze, ohne Personenzuordnung) */
 function atGruss(){return;if(!AT.on||AT.ph!=='stadt'||kam||VB.in)return;var n=performance.now();if(n<(AT.grT||0))return;var L=AT.tag===4?ATG.t4:AT.W.leute>=3?ATG.gut:AT.W.leute<=-2?ATG.kalt:null;if(!L)return;for(var i=0;i<ppl.length;i++){var p=ppl[i];if(!p.o||!p.o.visible||p.rolleBes||p.im||p===hero)continue;if(Math.abs(p.x-me.x)<2.6&&Math.abs(p.z-me.z)<2.6){AT.grT=n+24000+Math.random()*16000;AT.zq=[L[Math.floor(Math.random()*L.length)],n+5000];return}}}
-function atPosten(){var soll=STADTBILD?sbTag('1933-04-01'):(AT.on&&AT.tag===4&&AT.ph==='stadt'),ax=SG.ok?SG.sx:SG.x,az=SG.ok?SG.sz:SG.z,ya=SG.ya||0;if(soll){if(!AT.po&&Math.hypot(me.x-ax,me.z-az)<75){try{stFigur('sa',ax,az,ax+Math.sin(ya+2.2)*3,az+Math.cos(ya+2.2)*3);stFigur('kundin_tuer',ax,az,ax+Math.sin(ya-2.0)*3,az+Math.cos(ya-2.0)*3);AT.po=1}catch(e){}}
+function atPosten(){var soll=STADTBILD?STADTBILD.date()==='1933-04-01':(AT.on&&AT.tag===4&&AT.ph==='stadt'),ax=SG.ok?SG.sx:SG.x,az=SG.ok?SG.sz:SG.z,ya=SG.ya||0;if(soll){if(!AT.po&&Math.hypot(me.x-ax,me.z-az)<75){try{stFigur('sa',ax,az,ax+Math.sin(ya+2.2)*3,az+Math.cos(ya+2.2)*3);stFigur('kundin_tuer',ax,az,ax+Math.sin(ya-2.0)*3,az+Math.cos(ya-2.0)*3);AT.po=1}catch(e){}}
     /* Aufsteller und Personen sind nur Teil der datierten Boykottansicht. */
     if(SG.ok&&!SG.obj&&Math.hypot(me.x-ax,me.z-az)<95){var Gs=sgSchild();Gs.position.set(SG.sx+Math.cos(ya)*1.5,hAt(SG.sx,SG.sz),SG.sz-Math.sin(ya)*1.5);Gs.rotation.y=ya;scene.add(Gs);SG.obj=Gs;try{stFigur('verkauf',ax,az,ax+Math.cos(ya)*3,az-Math.sin(ya)*3)}catch(e){}}}
   else if(AT.po){AT.po=0;if(!(ST.s&&/^07[bcd]/.test(ST.s.node||'')))['sa','kundin_tuer'].forEach(function(r){var f=ST.F&&ST.F[r];if(f&&f.o)f.o.visible=false})}}
@@ -8316,19 +8314,19 @@ function gpTick(dt){if(STADTBILD&&STADTBILD.isOpen())return;var gs=navigator.get
   for(i=0;i<B.length;i++)EIN.alt[i]=B[i]&&B[i].pressed;
   if(B.some&&B.some(function(b){return b&&b.pressed}))EIN.geraet='pad'}
 
-HF=window.HistorischeFiguren({scene:scene,me:me,gesamtschau:function(){return !!STADTBILD&&STADTBILD.date()==='alle'},nebenMax:MOB?1:2,height:hAt,canWalk:function(x,z){return canWalk(x,z)&&!tramBlock(x,z)}});window.__historischeFiguren=HF;
-STADTBILD=window.Stadtbild1933({scene:scene,standard:'alle',
+HF=window.HistorischeFiguren({scene:scene,me:me,height:hAt,canWalk:function(x,z){return canWalk(x,z)&&!tramBlock(x,z)}});window.__historischeFiguren=HF;
+STADTBILD=window.Stadtbild1933({scene:scene,
   position:function(){return me},
   context:function(){var c=CH.on&&CH.D&&CH.D[CH.i];return{node:ST.s&&ST.s.node,workday:AT.on?AT.tag:0,chronicleActive:!!CH.on,chronicleDate:c&&c.spieldatum}},
   building:function(key){if(key==='rathaus')return RH.n&&RH.n.visible?RH.n:null;if(key==='kaufhaus')return SG.nahO||null;var list=GK.reg||[],entry=list.find(function(e){return e.k===key});return entry&&entry.o||null},
   canVisit:function(){return !(ride||BOOT.in||SWIM.in||BAL.in||KS.on||OP.on||AT.cine)},
   visit:function(p){place(p);sweep()},
-  changed:function(key){var vorschau=key!=='auto'&&key!=='alle';document.body.classList.toggle('zeitansicht',vorschau);AT.po=0;if(vorschau){stStumm();if(ST.bett)ST.bett.g.gain.setTargetAtTime(0,AC.currentTime,.15)}else if(ST.bett)ST.bett.g.gain.setTargetAtTime(.55,AC.currentTime,.15)},
+  changed:function(key){document.body.classList.toggle('zeitansicht',key!=='auto');AT.po=0;if(key!=='auto'){stStumm();if(ST.bett)ST.bett.g.gain.setTargetAtTime(0,AC.currentTime,.15)}else if(ST.bett)ST.bett.g.gain.setTargetAtTime(.55,AC.currentTime,.15)},
   lock:function(on){Object.keys(keys).forEach(function(k){keys[k]=0});mv.x=mv.y=vel.x=vel.z=0;drag=null;tL=null;if(on){RUHE.t=performance.now();RUHE.kino=0;document.body.classList.remove('kinoruhe')}}
 });window.__stadtbild1933=STADTBILD;
 /* Suppress stale or asynchronously loaded boycott objects after all NPC updates. */
 function stadtbildPostenSicht(){
-  if(!STADTBILD)return;var _d=STADTBILD.date(),aktiv=_d==='1933-04-01'||_d==='alle';
+  if(!STADTBILD)return;var aktiv=STADTBILD.date()==='1933-04-01';
   if(SG.obj)SG.obj.visible=aktiv&&Math.hypot(me.x-SG.x,me.z-SG.z)<100;
   if(!aktiv)['sa','kundin_tuer'].forEach(function(k){var f=ST.F[k];if(!f||!f.o)return;var x=f.p?f.p.x:f.x,z=f.p?f.p.z:f.z;if(Math.hypot(x-SG.x,z-SG.z)<40){f.o.visible=false;if(f.p&&f.p.neu&&f.p.neu.o)f.p.neu.o.visible=false;if(f.p&&f.p.bl)f.p.bl.visible=false}});
 }
