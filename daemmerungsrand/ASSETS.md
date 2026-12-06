@@ -81,3 +81,19 @@ Nichts ist gelöscht: Alles, was nicht im Spiel steht, liegt in den Originalpake
 ## Frühere Lieferungen (Bestand, unverändert im Spiel)
 
 Westerntor-Projektkarte, PESAG-/Higgsfield-Tram, Westerntor-Häuser, Klingenthal, Rathaus + Rathausplatz 7, Platzleben/Kump, Synagoge (begehbar), Residenz-Theater/Kino, Presse/Volksblatt, Dom (1622-Hülle), Fotograf, Fahrer, Tripo-NPCs, Gesamtbesetzung 06, Flugplatz Mönkeloh, Landfahrten, Häuserfronten-Probe, Soundpakete 1933, 6 Suno-Stücke. syn_aussen.glb/syn_innen.glb wurden am 2. Dez. vormittags entfernt (durch die begehbare Synagoge ersetzt, in der Git-Historie erhalten).
+
+
+## Schilder und Plakate 1933 · Lieferung 6. Dez. 2026 (`w/plakate/`)
+
+| Datei | Status | Stelle im Spiel | Offen |
+|---|---|---|---|
+| heidrich_hausrat.webp | im Spiel | alle Litfaßsäulen (litfass_atlas.webp) und Testrequisit v/r/016.glb, je 2× | Jahr; „Mk.“ deutet auf vor 1933 |
+| deutscher_wein.webp | im Spiel | Litfaßsäulen, obere Reihe (2×) | – |
+| deutscher_wein_zeitung.webp | Beleg | – | – |
+| honig_montag.webp | im Spiel | Litfaßsäulen (2×) | später auch Kilianstraße 13 |
+| boykott_hundsfott.webp | im Spiel | Stadtbild 1. April, Scheibe Steinberg & Grünebaum | Archivherkunft |
+| boykott_volksverraeter.webp | im Spiel | Stadtbild 1. April, Scheibe Steinberg & Grünebaum | Wortlaut und Herkunft belegen |
+| litfass_atlas.webp | im Spiel | Bogen für alle Litfaßsäulen (zehn Flächen) | – |
+| paderborn_hbf.webp | im Spiel | Stationstafel im Bahnhofsmodell (v/m/hbf.glb, Bild „station“) | Schrift/Farbe/„Hbf“ mit Fotos 1933 abgleichen |
+| edeka_volksblatt.webp | archiviert | – | Datum (vermutlich Mai 1933); spätere Zeitansicht oder Zeitungsseite |
+| steinberg_gruenebaum_1914.webp | archiviert | – | 1914, kein Aushang von 1933; Story-Objekt oder Ladeninneres |

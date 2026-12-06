@@ -32,7 +32,7 @@
           q.font='48px Georgia,serif';q.fillText('Geschäftsstelle',256,321,445);
         }
       }
-      // Deterministic fibres, dirt and abrasion; no externally sourced artwork.
+      // Deterministic fibres, dirt and abrasion for the drawn designs; delivered originals use imageTexture.
       var seed=1933;
       function random(){seed=(Math.imul(seed,1664525)+1013904223)|0;return(seed>>>0)/4294967296}
       q.globalAlpha=flag ? .065 : .08;
@@ -42,8 +42,10 @@
       q.globalAlpha=1;
       var tx=new T.CanvasTexture(c);tx.encoding=T.sRGBEncoding;tx.anisotropy=2;textures.push(tx);return tx;
     }
-    function printed(design){return material(design,{map:canvasTextureOnce(design),roughness:design.indexOf('office')>=0?.71:1,metalness:design.indexOf('office')>=0?.12:0,side:design==='ns'||design==='reich'?T.DoubleSide:T.FrontSide})}
-    var maps={};function canvasTextureOnce(k){return maps[k]||(maps[k]=canvasTexture(k))}
+    function printed(design){return material(design,{map:canvasTextureOnce(design),color:design.indexOf('bild:')===0?0xe2d8c2:0xffffff,roughness:design.indexOf('office')>=0?.71:1,metalness:design.indexOf('office')>=0?.12:0,side:design==='ns'||design==='reich'?T.DoubleSide:T.FrontSide})}
+    // Gelieferte Originalvorlagen (w/plakate/…): als Bild geladen, Herkunft in quellen.html und ASSETS.md.
+    function imageTexture(design){var tx=new T.TextureLoader().load(design.slice(5));tx.encoding=T.sRGBEncoding;tx.anisotropy=2;textures.push(tx);return tx}
+    var maps={};function canvasTextureOnce(k){return maps[k]||(maps[k]=k.indexOf('bild:')===0?imageTexture(k):canvasTexture(k))}
     var metal=material('metal',{color:0x45473c,roughness:.83,metalness:.65});
     function mesh(g,m,parent,x,y,z){var o=new T.Mesh(g,m);if(x!==undefined)o.position.set(x,y,z);o.receiveShadow=true;parent.add(o);return o}
     function rod(parent,a,b,radius){var av=new T.Vector3().fromArray(a),bv=new T.Vector3().fromArray(b),v=bv.clone().sub(av);

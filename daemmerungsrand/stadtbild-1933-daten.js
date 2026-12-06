@@ -12,6 +12,7 @@
     lwl:{title:'LWL / Edu_Westfalen: Boykott jüdischer Geschäfte, 11. März 1933',url:'https://eduwestfalen.lwl.org/lernressource/boykott-juedischer-geschaefte/'},
     naarmann:{title:'Margit Naarmann: Paderborn, Historisches Handbuch der jüdischen Gemeinschaften',url:'https://www.lwl.org/hiko-download/OA_DT/Paderborn_%28Naarmann%29_573-590.pdf'},
     strassen:{title:'LWL: Nationalsozialistische Straßennamen in Paderborn',url:'https://www.lwl.org/westfaelische-geschichte/nstopo/strnam/Kommune_170.html'},
+    plakate:{title:'Gelieferte Vorlagen: Boykottzettel (Fotografie eines Originals und saubere Fassung), Lieferung 6. Dez. 2026',url:'quellen.html#plakate-1933'},
     pius:{title:'Fotoüberlieferung: Pius-Haus, An der Wasserkunst',url:'https://www.umbruch-bildarchiv.de/bildarchiv/pdf/mein_blick_auf_paderborn.pdf'}
   };
   var periods=[
@@ -29,9 +30,9 @@
       props:[{type:'flag',design:'reich',position:[-15.133,7,-9],yaw:-1.5047},{type:'flag',design:'ns',position:[-13.876,7,10],yaw:-1.5047}]},
     {id:'kaufhaus',title:'Steinberg & Grünebaum · Boykott',address:'Rathausplatz 7',period:'1933-04-01',building:'kaufhaus',
       fact:'Am 1. April 1933 wurde die Kundschaft des jüdischen Kaufhauses bedroht. Für das Haus ist „Wer hier kauft wird photografiert“ überliefert. Die Schilder waren Teil der antisemitischen Verfolgung.',
-      interpretation:'Zwei Papieranschläge liegen auf den vorhandenen Schaufensterscheiben. Typografie, Material und Verteilung sind rekonstruiert. Der vorhandene Aufsteller und die gestellten Personen erscheinen nur in der Aprilansicht.',sources:['boycott','naarmann'],
+      interpretation:'Zwei Papieranschläge liegen auf den vorhandenen Schaufensterscheiben. Typografie, Material und Verteilung sind rekonstruiert. Zwei weitere Zettel zeigen Wortlaute antisemitischer Boykottaufrufe aus gelieferten Vorlagen; dass genau diese Zettel an diesem Haus hingen, ist nicht belegt. Der vorhandene Aufsteller und die gestellten Personen erscheinen nur in der Aprilansicht.',sources:['boycott','naarmann','plakate'],
       visit:{key:'ns-kaufhaus',name:'Stadtbild · Kaufhaus am 1. April',ost:526,nord:156,zo:532,zn:159},
-      props:[{type:'paper',design:'boycott',position:[2.7718,1.50,5.9896],yaw:-1.1571,width:.48,height:.62},{type:'paper',design:'boycott',position:[5.1838,1.63,11.4835],yaw:-1.1571,width:.44,height:.57}]},
+      props:[{type:'paper',design:'boycott',position:[2.7718,1.50,5.9896],yaw:-1.1571,width:.48,height:.62},{type:'paper',design:'boycott',position:[5.1838,1.63,11.4835],yaw:-1.1571,width:.44,height:.57},{type:'paper',design:'bild:w/plakate/boykott_hundsfott.webp',position:[2.9527,1.42,6.4016],yaw:-1.1571,width:.40,height:.55},{type:'paper',design:'bild:w/plakate/boykott_volksverraeter.webp',position:[5.0029,1.56,11.0715],yaw:-1.1571,width:.42,height:.53}]},
     {id:'heiersburg',title:'SS-Geschäftsstelle · Heiersburg',address:'Meinwerkstraße 16',period:'adressbuch-1933-34',building:'P07/Heiersburg',
       fact:'Das Einwohnerbuch nennt ausdrücklich die SS-Geschäftsstelle in der Heiersburg, Meinwerkstraße 16. Sturmiusstraße 12 steht dort als Adresse des Truppführers; sie wird hier nicht zu einer Geschäftsstelle umgedeutet.',
       interpretation:'Das vorhandene Gebäude erhält in der Adressbuchansicht ein kleines rekonstruiertes Geschäftsschild neben der Tür. Belegt ist die Nutzung, nicht dieses Schild und nicht ein Bezug im März 1933.',sources:['adressbuch','berichtigung'],
