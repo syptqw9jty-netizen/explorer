@@ -59,6 +59,28 @@ async function groundAlignment(){
  assert(n>0,'far geometry has Heiersburg ID');assert(Math.abs(min)<.02,'corrected far and near bases agree');
  console.log('Heiersburg: regional offset corrected consistently in near and far geometry; other buildings preserved');
 }
+async function heiersburgProxies(){
+ const records=JSON.parse(fs.readFileSync(dir+'/w/gk/reg.json')),cuts=records.filter(e=>/^P07\/Heiersburg_schnitt_/.test(e.k));
+ assert.equal(cuts.length,3);assert(records.slice(-3).every(e=>cuts.includes(e)),'append cuts without changing existing far-building IDs');
+ const h=records.find(e=>e.k==='P07/Heiersburg'),b=h.b,m=h.m;
+ const house=[[b[0]-.8,b[1]-.8],[b[2]+.8,b[1]-.8],[b[2]+.8,b[3]+.8],[b[0]-.8,b[3]+.8]].map(([x,z])=>[m[0]*x+m[2]*z+m[3],m[8]*x+m[10]*z+m[11]]);
+ const grid={};cuts.forEach(e=>{e.fp=e.w;for(let x=Math.floor(e.g[0]/20);x<=Math.floor(e.g[2]/20);x++)for(let z=Math.floor(e.g[1]/20);z<=Math.floor(e.g[3]/20);z++)(grid[x+'_'+z]||(grid[x+'_'+z]=[])).push(e.fp)});
+ const tiles={};const context={THREE,Int16Array,Uint16Array,Int8Array,Uint8Array,GK:{an:true,grid,reg:cuts},occT(i,j){return tiles[i+'_'+j]||(tiles[i+'_'+j]={d:new Uint8Array(500*500).fill(1)})}};
+ vm.createContext(context);vm.runInContext(html.slice(html.indexOf('function imP('),html.indexOf('\n',html.indexOf('function imP('))),context);
+ context.gkIn=(x,z,onlyHouse)=>onlyHouse?context.imP(house,x,z):cuts.some(e=>context.imP(e.fp,x,z));
+ vm.runInContext(html.slice(html.indexOf('function gkKachel('),html.indexOf('/* Fernstadt */')),context);
+ vm.runInContext(html.slice(html.indexOf('function gkOcc('),html.indexOf('/* aus pump():')),context);
+ const root=await load('w/t/t025.glb');root.updateMatrixWorld(true);let removed=0,preserved=0;
+ root.traverse(o=>{if(!o.isMesh)return;const g=o.geometry,p=g.attributes.position,ix=g.index,indices=Array.from(ix.array),selected=[],v=new THREE.Vector3();
+  const raw=p.isInterleavedBufferAttribute?p.data.array:p.array,scale=p.normalized?1/(raw instanceof Int16Array?32767:raw instanceof Int8Array?127:raw instanceof Uint16Array?65535:255):1;
+  for(let i=0;i<indices.length;i+=3){let x=0,z=0,y=-Infinity;for(let k=0;k<3;k++){const n=indices[i+k];v.set(p.getX(n)*scale,p.getY(n)*scale,p.getZ(n)*scale).applyMatrix4(o.matrixWorld);x+=v.x;z+=v.z;y=Math.max(y,v.y)}if(!(y>.5&&context.gkIn(x/3,z/3)))selected.push(...indices.slice(i,i+3))}
+  context.gkKachel(o);assert.deepEqual(Array.from(g.index.array),selected,'remove only triangles of the three overlapping proxies');removed+=(indices.length-selected.length)/3;preserved+=selected.length/3;
+ });
+ assert(removed>=36&&preserved>1000,'whole proxy shells removed while the rest of the city tile survives');
+ context.gkOcc();function collision(x,z){const i=Math.floor((x+1250)/250),j=Math.floor((z+1350)/250),u=Math.floor((x+1250)*2-i*500),v=Math.floor((z+1350)*2-j*500);return context.occT(i,j).d[v*500+u]}
+ assert.equal(collision(707.3,-832.5),0,'discarded proxy no longer blocks approach');assert.equal(collision(703,-840),1,'Heiersburg remains solid');assert.equal(collision(720,-830),1,'unrelated collision cells are untouched');
+ console.log('Heiersburg proxies: '+removed+' actual tile triangles removed, '+preserved+' preserved; entry collision cleared and building kept solid');
+}
 function lifecycle(){
  const scene=new THREE.Scene(),me={x:501,z:-201},roots={},context={node:'01a'};
  const h=window.Stadtbild1933({scene,ui:false,position:()=>me,context:()=>context,building:key=>roots[key]||null});
@@ -86,4 +108,4 @@ function legacyBoycott(){
  assert(!html.includes("(AT.on&&AT.tag===4&&AT.ph==='stadt')||SCHAU.an"),'undated test crowd cannot force April boycott');
  console.log('Integration: legacy signs, late NPCs and shadows follow the date');
 }
-(async()=>{chronology();await anchors();await groundAlignment();lifecycle();legacyBoycott()})().catch(e=>{console.error(e);process.exit(1)});
+(async()=>{chronology();await anchors();await groundAlignment();await heiersburgProxies();lifecycle();legacyBoycott()})().catch(e=>{console.error(e);process.exit(1)});

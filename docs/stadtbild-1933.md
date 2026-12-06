@@ -53,6 +53,8 @@ Pius-Haus/HJ, Straßenumbenennungen und die ungeklärten März-Ladenfronten blei
 
 Beim vollständigen Browsertest trat außerdem ein Bestandsfehler auf: `besRaeum` prüfte nur Passanten und Story-Rollen. Weitere Figuren aus `ALLF` verwendeten die Geometrie weiter, während ihr Cache bereits entsorgt wurde. Beim nächsten Rendern fehlte dann das zuvor freigegebene CPU-Array (`BYTES_PER_ELEMENT`). Die Bereinigung berücksichtigt jetzt auch diese Figuren und deren Aliasnamen. Nicht mehr verwendete Modelle werden weiterhin entfernt.
 
+Die Sichtkontrolle zeigte außerdem halbe, schwebende Fassaden aus drei generischen Ersatzhäusern über der Heiersburg. Ihre vollständigen Grundrisse wurden aus der bestehenden Kachel `t025.glb` ermittelt und als drei zusätzliche Schnittflächen ans Ende des Registers angefügt. Dadurch bleiben sämtliche bisherigen Gebäude-IDs erhalten. Der vorhandene Kachelzuschnitt entfernt die alten Hüllen vollständig; die vorhandene Kollisionsbereinigung öffnet deren Restflächen außerhalb der tatsächlichen Heiersburg. Diese Schnittflächen sind technische Modellkorrekturen, keine neu behaupteten historischen Baukörper.
+
 ## Prüfung
 
 `node tools/check-stadtbild-1933.cjs` prüft tatsächliche THREE-r128-Modelle: Fassadenkontakt an Mitte und Ecken, Glasuntergrund der Papieranschläge, Quellen-/Zeitregeln, verspätete Gebäudeladung, Geländehöhe, Entladung, 100 Zeitwechsel ohne Ressourcenzuwachs sowie die alten Boykottobjekte. `sh tools/pruefen.sh` prüft doppelte globale Funktions- und Variablennamen.

@@ -6,6 +6,7 @@ on:
     paths:
       - 'daemmerungsrand/stadtbild-*'
       - 'daemmerungsrand/westerntor.html'
+      - 'daemmerungsrand/w/gk/reg.json'
       - 'tools/*stadtbild*'
       - 'tools/check-figure-cache.cjs'
       - '.github/workflows/stadtbild-review.yml'
