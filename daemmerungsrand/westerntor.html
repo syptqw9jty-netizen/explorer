@@ -8325,7 +8325,7 @@ STADTBILD=window.Stadtbild1933({scene:scene,
 function stadtbildPostenSicht(){
   if(!STADTBILD)return;var aktiv=STADTBILD.date()==='1933-04-01';
   if(SG.obj)SG.obj.visible=aktiv&&Math.hypot(me.x-SG.x,me.z-SG.z)<100;
-  if(!aktiv)['sa','kundin_tuer'].forEach(function(k){var f=ST.F[k];if(!f||!f.o)return;var x=f.p?f.p.x:f.x,z=f.p?f.p.z:f.z;if(Math.hypot(x-SG.x,z-SG.z)<40){f.o.visible=false;if(f.p&&f.p.bl)f.p.bl.visible=false}});
+  if(!aktiv)['sa','kundin_tuer'].forEach(function(k){var f=ST.F[k];if(!f||!f.o)return;var x=f.p?f.p.x:f.x,z=f.p?f.p.z:f.z;if(Math.hypot(x-SG.x,z-SG.z)<40){f.o.visible=false;if(f.p&&f.p.neu&&f.p.neu.o)f.p.neu.o.visible=false;if(f.p&&f.p.bl)f.p.bl.visible=false}});
 }
 
 var BORD=window.Strassenraender({scene:scene,mobile:MOB,noise:NT,weather:WXU,

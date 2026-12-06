@@ -81,6 +81,7 @@ async def run():
             await wait("__SG.obj&&__SG.obj.visible", timeout=90000)
             await page.evaluate("__stadtbild1933.setPeriod('1933-03-17')")
             await wait('!__SG.obj.visible')
+            await wait("['sa','kundin_tuer'].every(k=>{var f=__ST.F[k];return !f||!f.p||!f.p.neu||!f.p.neu.o.visible})")
             await page.evaluate("__stadtbild1933.visit('rathaus')")
             await wait("__stadtbild1933.inspect().active.includes('rathaus')", timeout=180000)
             await snapshot('08-rathaus-rueckkehr')

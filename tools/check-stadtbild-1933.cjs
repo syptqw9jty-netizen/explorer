@@ -79,8 +79,8 @@ function lifecycle(){
 function legacyBoycott(){
  // Execute the integration's actual last-frame guard, including stale NPCs.
  const code=html.slice(html.indexOf('function stadtbildPostenSicht(){'),html.indexOf('\nvar BORD='));
- let date='1933-03-17';const box={STADTBILD:{date:()=>date},SG:{x:542,z:-157,obj:{visible:true}},me:{x:525,z:-156},ST:{F:{sa:{o:{visible:true},x:540,z:-160,p:{x:540,z:-160,bl:{visible:true}}},kundin_tuer:{o:{visible:true},x:539,z:-158}}}};
- vm.createContext(box);vm.runInContext(code,box);box.stadtbildPostenSicht();assert(!box.SG.obj.visible);assert(!box.ST.F.sa.o.visible);assert(!box.ST.F.sa.p.bl.visible);
+ let date='1933-03-17';const box={STADTBILD:{date:()=>date},SG:{x:542,z:-157,obj:{visible:true}},me:{x:525,z:-156},ST:{F:{sa:{o:{visible:true},x:540,z:-160,p:{x:540,z:-160,neu:{o:{visible:true}},bl:{visible:true}}},kundin_tuer:{o:{visible:true},x:539,z:-158}}}};
+ vm.createContext(box);vm.runInContext(code,box);box.stadtbildPostenSicht();assert(!box.SG.obj.visible);assert(!box.ST.F.sa.o.visible);assert(!box.ST.F.sa.p.bl.visible);assert(!box.ST.F.sa.p.neu.o.visible,'separate rendered replacement must also be hidden before this frame');
  date='1933-04-01';box.stadtbildPostenSicht();assert(box.SG.obj.visible);
  box.me.x=900;box.stadtbildPostenSicht();assert(!box.SG.obj.visible,'no distant legacy sign');
  assert(!html.includes("(AT.on&&AT.tag===4&&AT.ph==='stadt')||SCHAU.an"),'undated test crowd cannot force April boycott');
