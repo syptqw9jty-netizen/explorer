@@ -90,13 +90,17 @@ async def run():
             report['saved_story_unchanged'] = True
             await page.close()
             # iPhone-sized landscape UI, independent of desktop memory/state.
-            context = await browser.new_context(viewport={'width': 844, 'height': 390}, is_mobile=True, has_touch=True, device_scale_factor=1)
+            context = await browser.new_context(viewport={'width': 844, 'height': 390}, is_mobile=True, has_touch=True, device_scale_factor=1, user_agent=pw.devices['iPhone 13 Pro Max']['user_agent'])
             page = await context.new_page()
+            mobile_models = []
+            page.on('request', lambda request: mobile_models.append(request.url) if '/sg_eg_m.glb' in request.url else None)
             page.on('pageerror', lambda e: report['page_errors'].append({'message':str(e),'stack':e.stack}))
             await page.goto(base+'westerntor.html?ausflug=ns-kaufhaus&grafik=leicht', wait_until='domcontentloaded', timeout=120000)
             await wait("window.__stadtbild1933 && document.getElementById('go').style.display==='block'", timeout=120000)
             await page.locator('#go').tap()
             await wait("__stadtbild1933.inspect().active.includes('kaufhaus')", timeout=180000)
+            assert mobile_models, 'phone test must load the actual mobile shop model'
+            report['mobile_model_loaded'] = True
             await snapshot('06-telefon-kaufhaus')
             await page.locator('#stadtbild-badge').tap()
             await snapshot('07-telefon-dialog')
