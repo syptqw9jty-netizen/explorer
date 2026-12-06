@@ -51,6 +51,8 @@ Pius-Haus/HJ, Straßenumbenennungen und die ungeklärten März-Ladenfronten blei
 - Der bisherige Schaumodus erzwang den Aprilboykott unabhängig von der Szene. Aufsteller, Posten und Kundin am Boykottort werden nun auch nach verspätetem Laden vor dem Rendern zeitlich gefiltert.
 - Die Heiersburg hatte im Bestandsregister einen Geländeoffset von −7,44914 Metern, obwohl die innerstädtische Höhenkachel am Eingang null liefert. Der Offset wird für dieses Gebäude in beiden Nahstufen und anhand der Gebäude-ID auch in der gemeinsamen Ferngeometrie ausgeglichen. Der Quellenanker folgt anschließend der korrigierten Gebäudematrix. Andere Baukörper bleiben unverändert.
 
+Beim vollständigen Browsertest trat außerdem ein Bestandsfehler auf: `besRaeum` prüfte nur Passanten und Story-Rollen. Weitere Figuren aus `ALLF` verwendeten die Geometrie weiter, während ihr Cache bereits entsorgt wurde. Beim nächsten Rendern fehlte dann das zuvor freigegebene CPU-Array (`BYTES_PER_ELEMENT`). Die Bereinigung berücksichtigt jetzt auch diese Figuren und deren Aliasnamen. Nicht mehr verwendete Modelle werden weiterhin entfernt.
+
 ## Prüfung
 
 `node tools/check-stadtbild-1933.cjs` prüft tatsächliche THREE-r128-Modelle: Fassadenkontakt an Mitte und Ecken, Glasuntergrund der Papieranschläge, Quellen-/Zeitregeln, verspätete Gebäudeladung, Geländehöhe, Entladung, 100 Zeitwechsel ohne Ressourcenzuwachs sowie die alten Boykottobjekte. `sh tools/pruefen.sh` prüft doppelte globale Funktions- und Variablennamen.
@@ -58,3 +60,5 @@ Pius-Haus/HJ, Straßenumbenennungen und die ungeklärten März-Ladenfronten blei
 `python tools/stadtbild-smoke.py` ist der Browserdurchlauf für das vollständige Spiel: direkte Einstiege, Desktop- und Telefonansicht, Dialogfokus, gesperrte Weltsteuerung im Dialog, Datumwechsel, unveränderte gespeicherte Erzählung und Bildschirmfotos der tatsächlichen Spielobjekte. `PB_CHROME` bestimmt den Browser, `PB_REVIEW_DIR` das temporäre Ergebnisverzeichnis. Die GitHub-Aktion **Stadtbild 1933 browser review** führt diesen Test auf dem Arbeitsbranch aus und bewahrt die Prüfbilder sieben Tage auf.
 
 Ein erfolgreicher CPU-Test allein ist kein Nachweis einer geprüften Browserdarstellung. Die Ergebnisse des Browserdurchlaufs sind im jeweiligen Actions-Lauf und dessen `report.json` nachvollziehbar.
+
+`node tools/check-figure-cache.cjs` reproduziert diesen Fehler mit der tatsächlichen Schulvater-LOD1-Geometrie (11.432 Vertices) und der Attributverwaltung von THREE r128. Er prüft aktive und ausgeblendete Nutzer, Aliasnamen, Passanten, Story-Rollen und die abschließende Freigabe. Der Browserdurchlauf verwendet anschließend wieder die unveränderte THREE-Datei.

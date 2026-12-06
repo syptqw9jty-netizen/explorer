@@ -7,6 +7,7 @@ on:
       - 'daemmerungsrand/stadtbild-*'
       - 'daemmerungsrand/westerntor.html'
       - 'tools/*stadtbild*'
+      - 'tools/check-figure-cache.cjs'
       - '.github/workflows/stadtbild-review.yml'
 permissions:
   contents: read
@@ -27,7 +28,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install playwright
-      - run: node tools/check-stadtbild-1933.cjs && sh tools/pruefen.sh
+      - run: node tools/check-stadtbild-1933.cjs && node tools/check-figure-cache.cjs && sh tools/pruefen.sh
       - run: python tools/stadtbild-smoke.py
         env:
           PB_CHROME: /usr/bin/google-chrome

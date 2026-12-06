@@ -22,14 +22,6 @@ async def run():
             binary = os.environ.get('PB_CHROME') or shutil.which('google-chrome') or shutil.which('chromium')
             browser = await pw.chromium.launch(executable_path=binary, headless=True, args=['--no-sandbox', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--disable-dev-shm-usage'])
             page = await browser.new_page(viewport={'width': 1280, 'height': 800})
-            # Observe missing upload buffers in this test only; vendor/game files stay unchanged.
-            vendor = (ROOT/'daemmerungsrand/three.min.js').read_text()
-            needle = 'const r=e.array,s=e.usage,a=t.createBuffer();'
-            assert vendor.count(needle) == 1
-            diagnostic = """if(e.array===null&&!window.__sbMissing){var users=[];if(window.__g)__g().scene.traverse(function(o){var g=o.geometry;if(!g)return;Object.keys(g.attributes).concat(['index']).forEach(function(k){var a=k==='index'?g.index:g.attributes[k];if(a===e||a&&a.data===e)users.push({object:o.name,geometry:g.id,channel:k,parent:o.parent&&o.parent.name,material:o.material&&o.material.name})})});window.__sbMissing={users:users,count:e.count,stack:new Error().stack}}"""
-            async def vendor_route(route):
-                await route.fulfill(status=200, content_type='application/javascript', body=vendor.replace(needle, diagnostic+needle))
-            await page.route('**/three.min.js', vendor_route)
             async def wait(expression, **kwargs):
                 try:
                     return await page.wait_for_function(expression, **kwargs)
@@ -44,23 +36,17 @@ async def run():
             page.on('console', lambda m: report['console_errors'].append(m.text) if m.type == 'error' else None)
             await page.goto(base+'westerntor.html?ausflug=ns-rathaus&grafik=leicht', wait_until='domcontentloaded', timeout=120000)
             await wait("window.__stadtbild1933 && document.getElementById('go').style.display==='block'", timeout=120000)
-            await page.evaluate('''()=>{var t=__g().THREE,r=__g().renderer||__g().r;window.__sbDisposed=[];var d=t.BufferGeometry.prototype.dispose;t.BufferGeometry.prototype.dispose=function(){var a=this.attributes.position;__sbDisposed.push({id:this.id,name:this.name,count:a&&a.count,stack:new Error().stack});if(__sbDisposed.length>40)__sbDisposed.shift();return d.apply(this,arguments)};window.addEventListener('error',function(e){if(window.__sbFailure)return;var bad=[];__g().scene.traverse(function(o){if(o.geometry&&o.visible){var a=o.geometry.attributes.position;if(a&&!a.array)bad.push({name:o.name,id:o.geometry.id,count:a.count,parent:o.parent&&o.parent.name})}});window.__sbFailure={message:e.message,stack:e.error&&e.error.stack,disposed:__sbDisposed.slice(),nullArrays:bad}})}''')
             await page.locator('#go').click()
             await wait("__ex().started() && __stadtbild1933.inspect().active.includes('rathaus')", timeout=180000)
             before = await page.evaluate("localStorage.getItem('ab32-story')")
             await page.evaluate("document.getElementById('mwet').value='gold';document.getElementById('mwet').dispatchEvent(new Event('change'))")
             async def snapshot(name):
                 await page.wait_for_timeout(1200)
-                try:
-                    await page.screenshot(path=str(OUT/(name+'.png')), timeout=120000)
-                finally:
-                    report['render_failure'] = await page.evaluate('({missing:window.__sbMissing,first:window.__sbFailure})')
                 state = await page.evaluate("({feature:__stadtbild1933.inspect(),position:{x:__me.x,y:__me.y,z:__me.z},render:__w.info(),sign:__SG.obj&&__SG.obj.visible})")
                 report['screens'].append({'name': name, **state})
                 print(name, json.dumps(state, ensure_ascii=False), flush=True)
-                if report['page_errors']:
-                    report['render_failure'] = await page.evaluate('({missing:window.__sbMissing,first:window.__sbFailure})')
-                    raise AssertionError('Browser render failed; see report.json for stack and disposal history')
+                await page.screenshot(path=str(OUT/(name+'.png')), timeout=120000)
+                assert not report['page_errors'], report['page_errors']
             await snapshot('01-rathaus-spiel')
             await page.locator('#stadtbild-badge').click()
             await wait("document.getElementById('stadtbild-panel').open")
@@ -95,6 +81,9 @@ async def run():
             await wait("__SG.obj&&__SG.obj.visible", timeout=90000)
             await page.evaluate("__stadtbild1933.setPeriod('1933-03-17')")
             await wait('!__SG.obj.visible')
+            await page.evaluate("__stadtbild1933.visit('rathaus')")
+            await wait("__stadtbild1933.inspect().active.includes('rathaus')", timeout=180000)
+            await snapshot('08-rathaus-rueckkehr')
             await page.evaluate("__stadtbild1933.setPeriod('auto')")
             assert not await page.evaluate("document.body.classList.contains('zeitansicht')")
             report['saved_story_unchanged'] = True
