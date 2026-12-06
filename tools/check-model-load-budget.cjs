@@ -1,0 +1,15 @@
+const assert=require('node:assert/strict');
+const queue=require('../daemmerungsrand/modell-ladebudget.js');
+let jobs=[],turns=[],done=[];
+const load=queue(function(url,ok,progress,error){jobs.push({url,ok,error,owner:this})},1,fn=>turns.push(fn));
+const a={load},b={load};
+a.load('rathaus',()=>{done.push('rathaus');b.load('figur',()=>done.push('figur'))});
+b.load('kaufhaus',()=>done.push('kaufhaus'));
+assert.equal(jobs.length,1);assert.equal(jobs[0].owner,a);
+jobs[0].ok({});assert.equal(jobs.length,1,'must yield after preparation');turns.shift()();
+assert.equal(jobs[1].url,'kaufhaus');assert.equal(load.inspect().peak,1);
+jobs[1].error(Error('network'));turns.shift()();assert.equal(jobs[2].url,'figur');
+jobs[2].ok({});turns.shift()();assert.deepEqual(done,['rathaus','figur']);assert.equal(load.inspect().pending,0);assert.equal(load.inspect().active,0);
+let callbackJob;const callbackQueue=queue((u,ok)=>{callbackJob=ok},1,fn=>turns.push(fn));
+callbackQueue('throws',()=>{throw Error('callback')});assert.throws(()=>callbackJob({}),/callback/);assert.equal(callbackQueue.inspect().active,0);
+console.log('load budget: shared loaders, recursive enqueue, error and callback cleanup passed');

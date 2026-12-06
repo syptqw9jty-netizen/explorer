@@ -302,7 +302,7 @@ body.planung #ui>*:not(#mm),body.planung #acth,body.planung #sub,body.planung #a
 <div id="film"><video id="fv" playsinline preload="none"></video><div id="fsub"></div><button class="g" id="fskip">Überspringen</button><div id="fwahl"><button class="g" id="fw1">Weiter · Bahnhofsvorplatz</button><button class="g" id="fw2">Am Westerntor beginnen</button><div class="n">Filmszene: Figuren und Dialog sind erfunden. Auch die Begegnung auf dem Vorplatz und die Fahrt sind Spielszene; belegte Angaben sind als solche gekennzeichnet.</div></div></div>
 <div id="dreh"><img src="icon-192.png" alt=""><i></i>Bitte das Gerät quer halten</div><div id="lp"><div id="sl"></div><div id="tt">Tippen für Ton</div><div id="lt"><img id="logo" src="s/logo.svg" alt="Der Besucher"><div id="cap">&nbsp;</div><div id="bar"><i></i></div><label id="startorte" hidden>Orte <select id="startort"><option value="">Regulärer Spielstart</option></select></label><div id="lr"><div class="k" id="pt">Lade Stadt …</div><button id="goa">Arbeitstag</button><button id="go">Betreten</button></div>
 <div id="hint">Links ziehen: gehen · rechts ziehen: umsehen · am Rechner W A S D und Maus ziehen, Umschalt für schnelles Gehen</div></div></div>
-<link rel="stylesheet" href="historische-figuren.css?v=2"><script src="historische-figuren-daten.js?v=3"></script><script src="three.min.js"></script><script src="GLTFLoader.js"></script><script src="SkeletonUtils.js"></script><script src="figuren.js?v=11"></script><script src="historische-figuren-controller.js?v=1"></script><script src="historische-figuren.js?v=2"></script><script src="strassenraender.js?v=6"></script>
+<link rel="stylesheet" href="historische-figuren.css?v=2"><script src="historische-figuren-daten.js?v=3"></script><script src="three.min.js"></script><script src="GLTFLoader.js"></script><script src="modell-ladebudget.js?v=1"></script><script src="SkeletonUtils.js"></script><script src="figuren.js?v=11"></script><script src="historische-figuren-controller.js?v=1"></script><script src="historische-figuren.js?v=2"></script><script src="strassenraender.js?v=6"></script>
 <link rel="stylesheet" href="stadtbild-1933.css?v=1">
 <script src="stadtbild-1933-daten.js?v=1"></script>
 <script src="stadtbild-1933.js?v=1"></script>
@@ -343,7 +343,8 @@ if(MOB||navigator.maxTouchPoints>0)document.body.classList.add('touch');
 var grafikVerloren=false,spielMarkiert=false,abbruchKey='derbesucher-spiel-aktiv';
 var grafikLeicht=new URLSearchParams(location.search).get('grafik')==='leicht',spielAbbruch=false;
 try{spielAbbruch=sessionStorage.getItem(abbruchKey)==='1'}catch(e){}
-var SPARM=grafikLeicht||spielAbbruch?1:0;
+/* Phone budgets must apply before the first load, not only after a crash. */
+var SPARM=MOB||grafikLeicht||spielAbbruch?1:0;
 function spielMerken(aktiv){
   spielMarkiert=aktiv;
   try{if(aktiv)sessionStorage.setItem(abbruchKey,'1');else sessionStorage.removeItem(abbruchKey)}catch(e){}
@@ -365,6 +366,8 @@ function grafikHinweis(automatisch){
   knopf.onclick=function(){clearTimeout(timer);knopf.disabled=true;grafikNeustart()};
   box.appendChild(info);box.appendChild(knopf);document.body.appendChild(box);knopf.focus()
 }
+/* Mark loading too: iOS can terminate the tab before Betreten. */
+spielMerken(true);
 var renderer;try{renderer=new THREE.WebGLRenderer({canvas:$('cv'),antialias:!SPARM,powerPreference:'high-performance'});window.__weit('Grafik da')}catch(e){window.__weit('Grafik fehlgeschlagen: '+e.message);$('pt').textContent='Die 3D-Grafik konnte nicht gestartet werden.';grafikHinweis(false);return}
 renderer.domElement.addEventListener('webglcontextlost',function(e){
   e.preventDefault();if(grafikVerloren)return;grafikVerloren=true;spielMerken(true);
@@ -662,7 +665,7 @@ function cpuFrei(o){o.traverse(function(q){var g=q.geometry;if(!g||g._frei)retur
    if(g.index)g.index.onUploadCallback=function(){if(!window.__keep)this.array=null}}catch(e){}})}
 function texAlle(o,lim){o.traverse(function(q){if(!q.material)return;(Array.isArray(q.material)?q.material:[q.material]).forEach(function(m){TXK.forEach(function(k){
   if(m[k])texFit(m[k],Math.max(256,Math.round(lim*(TXLIM[k]||1))))})})})}
-LD.load=function(u,ok,pr,er){return LD0(u,function(g){try{g.scene.traverse(function(q){if(q.material)(Array.isArray(q.material)?q.material:[q.material]).forEach(function(m){TXK.forEach(function(k){if(m[k]&&!m[k]._src)m[k]._src=u})})})}catch(e){}/* Rathaus nah: die Fassadenfarbe bleibt auch auf dem Telefon in 2K (Relief und Rauheit weiter 1K) */if(u.indexOf('v/m/rh_nah')===0)g.scene.traverse(function(q){if(q.material)(Array.isArray(q.material)?q.material:[q.material]).forEach(function(m){if(m.map){texFit(m.map,2048);m.map.anisotropy=ANI}})});if(u.indexOf('w/t/')!==0){texAlle(g.scene,MOB&&/^l\//.test(u)?512:/^l\/|^v\/(fahrer|fotograf|m\/pesag|m\/rh_|m\/sg_nah|m\/platzring|m\/dom|m\/ph_street|m\/an_|m\/syn_|m\/res35|m\/hbf|m\/bstr)/.test(u)?1024:512);cpuFrei(g.scene)}ok(g)},pr,er)};
+LD.load=function(u,ok,pr,er){return LD0(u,function(g){try{g.scene.traverse(function(q){if(q.material)(Array.isArray(q.material)?q.material:[q.material]).forEach(function(m){TXK.forEach(function(k){if(m[k]&&!m[k]._src)m[k]._src=u})})})}catch(e){}/* Rathaus nah: die Fassadenfarbe bleibt auch auf dem Telefon in 2K (Relief und Rauheit weiter 1K) */if(u.indexOf('v/m/rh_nah')===0)g.scene.traverse(function(q){if(q.material)(Array.isArray(q.material)?q.material:[q.material]).forEach(function(m){if(m.map){texFit(m.map,MOB?1024:2048);m.map.anisotropy=ANI}})});if(u.indexOf('w/t/')!==0){texAlle(g.scene,MOB&&/^l\//.test(u)?512:/^l\/|^v\/(fahrer|fotograf|m\/pesag|m\/rh_|m\/sg_nah|m\/platzring|m\/dom|m\/ph_street|m\/an_|m\/syn_|m\/res35|m\/hbf|m\/bstr)/.test(u)?1024:512);cpuFrei(g.scene)}ok(g)},pr,er)};
 /* Eine Kachel leiht jedes Stadtmaterial einmal. Texturen können mehrere Materialien
    und glTF-Kanäle gemeinsam benutzen. Spielweite Beläge aus GTX bleiben dort. */
 var kachelMatNutzer=new WeakMap(),kachelTexNutzer=new WeakMap();
@@ -3147,7 +3150,7 @@ try{if((window.matchMedia&&window.matchMedia('(display-mode: standalone)').match
   PRMAX=Math.min(PRMAX,1.4);PR=Math.min(PR,PRMAX);
   try{renderer.setPixelRatio(PR)}catch(e){}
   sparSetz(1,'App-Modus')}}catch(e){}
-if(SPARM)sparSetz(1,spielAbbruch?'Neustart nach Spielabbruch':'Leichter Grafikmodus');
+if(SPARM)sparSetz(1,spielAbbruch?'Neustart nach Spielabbruch':MOB?'Mobiles Speicherbudget':'Leichter Grafikmodus');
 /* ===== Sonderbauten wieder freigeben =====
    Bahnhof, Dom und begehbare Synagoge wurden bisher einmal geladen und blieben bis zum Schluss
    im Speicher - am Dom lagen dadurch 41 von 94 MB Geometrie in Bauten weit hinter dem Spieler.
