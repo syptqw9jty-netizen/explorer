@@ -39,10 +39,10 @@ jobs:
           if (-not $ok -or $m.StatusCode -ne 200) { throw 'Desktop-Programm liefert das Spiel nicht aus' }
           Get-ChildItem dist -File | Format-Table Name, Length
       - name: Veröffentlichen
-        if: startsWith(github.ref, 'refs/tags/')
         env:
           GH_TOKEN: ${{ github.token }}
         shell: pwsh
         run: |
+          $tag = if ($env:GITHUB_REF -like 'refs/tags/*') { $env:GITHUB_REF_NAME } else { 'desktop-v' + (Get-Content desktop/package.json | ConvertFrom-Json).version }
           $dateien = Get-ChildItem desktop/dist -File | Where-Object { $_.Extension -in '.exe', '.zip' } | ForEach-Object { $_.FullName }
-          gh release create $env:GITHUB_REF_NAME $dateien --title "Der Besucher · Desktop $env:GITHUB_REF_NAME" --notes "Windows-Ausgabe, offline spielbar. Installer (.exe) oder Zip zum Entpacken. Windows warnt beim ersten Start (nicht signiert): ‚Weitere Informationen' → ‚Trotzdem ausführen'."
+          gh release create $tag $dateien --target $env:GITHUB_SHA --title "Der Besucher · Desktop $tag" --notes "Windows-Ausgabe, offline spielbar. Installer (.exe) oder Zip zum Entpacken. Windows warnt beim ersten Start (nicht signiert): ‚Weitere Informationen' → ‚Trotzdem ausführen'."
