@@ -1,0 +1,42 @@
+{
+  "name": "der-besucher",
+  "productName": "Der Besucher",
+  "version": "13.109.0",
+  "description": "Der Besucher · Paderborn 1933 · Desktop-Ausgabe (offline)",
+  "author": "Nils Neumann",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win --x64 --publish never"
+  },
+  "devDependencies": {
+    "electron": "45.6.1",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "de.nilsneumann.derbesucher",
+    "productName": "Der Besucher",
+    "artifactName": "Der-Besucher-${version}-${arch}.${ext}",
+    "directories": { "output": "dist", "buildResources": "build" },
+    "files": ["main.js", "preload.js", "build/icon.png", "package.json"],
+    "extraResources": [
+      { "from": "../daemmerungsrand", "to": "spiel", "filter": ["**/*", "!_pruef/**", "!**/*.md", "!**/.DS_Store"] }
+    ],
+    "asar": true,
+    "compression": "store",
+    "win": {
+      "target": [{ "target": "nsis", "arch": ["x64"] }, { "target": "zip", "arch": ["x64"] }],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Der Besucher",
+      "differentialPackage": false
+    }
+  }
+}
