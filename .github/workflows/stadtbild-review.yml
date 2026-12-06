@@ -1,0 +1,42 @@
+name: Stadtbild 1933 browser review
+on:
+  workflow_dispatch:
+  push:
+    branches: [codex/stadtbild-1933]
+    paths:
+      - 'daemmerungsrand/stadtbild-*'
+      - 'daemmerungsrand/westerntor.html'
+      - 'daemmerungsrand/w/gk/reg.json'
+      - 'tools/*stadtbild*'
+      - 'tools/check-figure-cache.cjs'
+      - '.github/workflows/stadtbild-review.yml'
+permissions:
+  contents: read
+concurrency:
+  group: stadtbild-review-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            daemmerungsrand
+            tools
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright
+      - run: node tools/check-stadtbild-1933.cjs && node tools/check-figure-cache.cjs && sh tools/pruefen.sh
+      - run: python tools/stadtbild-smoke.py
+        env:
+          PB_CHROME: /usr/bin/google-chrome
+          PB_REVIEW_DIR: /tmp/stadtbild-review
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stadtbild-review
+          path: /tmp/stadtbild-review
+          retention-days: 7

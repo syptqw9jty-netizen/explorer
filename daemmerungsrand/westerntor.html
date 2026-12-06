@@ -303,6 +303,9 @@ body.planung #ui>*:not(#mm),body.planung #acth,body.planung #sub,body.planung #a
 <div id="dreh"><img src="icon-192.png" alt=""><i></i>Bitte das Gerät quer halten</div><div id="lp"><div id="sl"></div><div id="tt">Tippen für Ton</div><div id="lt"><img id="logo" src="s/logo.svg" alt="Der Besucher"><div id="cap">&nbsp;</div><div id="bar"><i></i></div><label id="startorte" hidden>Orte <select id="startort"><option value="">Regulärer Spielstart</option></select></label><div id="lr"><div class="k" id="pt">Lade Stadt …</div><button id="goa">Arbeitstag</button><button id="go">Betreten</button></div>
 <div id="hint">Links ziehen: gehen · rechts ziehen: umsehen · am Rechner W A S D und Maus ziehen, Umschalt für schnelles Gehen</div></div></div>
 <link rel="stylesheet" href="historische-figuren.css?v=2"><script src="historische-figuren-daten.js?v=3"></script><script src="three.min.js"></script><script src="GLTFLoader.js"></script><script src="SkeletonUtils.js"></script><script src="figuren.js?v=11"></script><script src="historische-figuren-controller.js?v=1"></script><script src="historische-figuren.js?v=2"></script><script src="strassenraender.js?v=6"></script>
+<link rel="stylesheet" href="stadtbild-1933.css?v=1">
+<script src="stadtbild-1933-daten.js?v=1"></script>
+<script src="stadtbild-1933.js?v=1"></script>
 <script>
 /* Notbremse gegen den stummen schwarzen Bildschirm: Wenn acht Sekunden nach dem Laden weder
    Startknopf noch Bild da sind, steht hier wenigstens, woran es gelegen hat. Ein schwarzer
@@ -614,10 +617,11 @@ function gbIn(x,z){return GB.ok&&x>520&&x<562&&z>-180&&z<-140&&imP(SGP,x,z)}
 function hAt(x,z){if(SWIM.in&&Math.abs(x-me.x)<2.5&&Math.abs(z-me.z)<2.5)return SWIM.y+0.15;if(flpIn(x,z))return flpH(x,z);if(PAD.L){var _pd=padH(x,z);if(_pd!==null)return _pd}if(landIn(x,z)){var _lh=landH(x,z);if(_lh!==null)return _lh}if(typeof UM!=='undefined'&&umIn(x,z))return umH(x,z);if(sybIn(x,z)){var _sh=sybH(x,z);if(_sh!==null)return _sh}if(DA.auf&&daNah(x,z)){var dh=daH(x,z);if(dh>2.5)return dh}if(vbIn(x,z)){var _v=vbL(x,z),vh=vbH(_v[0],_v[1],VB.v);return VB.y+(vh===null?Math.round(VB.v/3.8)*3.8:vh)}if(gbIn(x,z)){var gq=gbUT(x,z),gh=gbStand(gq[0],gq[1],GB.v,0);if(gh!==null)return GB.y+gh}if(KIN&&KIN.oc&&x>KIN.bb[0]&&x<KIN.bb[1]&&z>KIN.bb[2]&&z<KIN.bb[3]){var kd=x-KIN.x,ke=z-KIN.z,ka=kd*KIN.c-ke*KIN.s,kb=kd*KIN.s+ke*KIN.c;if(kb<-12.094&&kb>-45&&ka>-12&&ka<12)return KIN.g/200+KINDY+kinH(kb)}var gx=(x+1250)*2,gz=(z+1350)*2;if(gx<0||gz<0||gx>=5500||gz>=4500)return 0;var i=Math.floor(gx/500),j=Math.floor(gz/500),t=hoeT(i,j);if(!t.d)return 0;return Math.min(0.7,t.d[(Math.floor(gz)-j*500)*500+Math.floor(gx)-i*500]/200)}
 /* begehbar ist alles, was im Modell nicht höher als etwa 0,7 m ist: Straßen, Plätze, Höfe, Rasen */
 function canWalk(x,z){if(DA.auf&&daNah(x,z))return daFrei(x,z);var m=0.3;return !(occAt(x,z)||occAt(x+m,z)||occAt(x-m,z)||occAt(x,z+m)||occAt(x,z-m))}
-var HF=null;
-function place(p){if(PLAN&&PLAN.an)planEnde(false);var nr=place.nr=(place.nr||0)+1;
+var HF=null,STADTBILD=null;
+function place(p){if(p.stadtbild&&(ride||BOOT.in||SWIM.in||BAL.in||KS.on||OP.on||AT.cine)){sub('Bitte zuerst aussteigen oder die laufende Szene beenden.','',4);return}if(PLAN&&PLAN.an)planEnde(false);var nr=place.nr=(place.nr||0)+1;
   setTimeout(function(){if(started&&place.nr===nr)startFz(p,nr)},400);me.x=p.ost;me.z=-p.nord;me.yaw=Math.atan2(-(p.zo-p.ost),(p.zn-p.nord));me.pitch=p.aussicht?-.075:-0.2;hyaw=me.yaw+Math.PI;vel.x=vel.z=0;if(hero)hero.yaw=hyaw;if(!canWalk(me.x,me.z)){for(var a=0;a<60;a++){var r=1+a*0.5,t=a*2.4;if(canWalk(me.x+Math.cos(t)*r,me.z+Math.sin(t)*r)){me.x+=Math.cos(t)*r;me.z+=Math.sin(t)*r;break}}}if(HAXB)HAXB.halt=p.aussicht?{x:me.x,z:me.z,yaw:me.yaw,pitch:me.pitch,view:view}:null;shC.x=1e9;
   if(p.historischeFigur){if(HF)HF.select(p.historischeFigur);view='ich';me.pitch=-.12;lookIdle=0;if(typeof label==='function')label();$('setp').classList.remove('an')}
+  if(p.stadtbild&&STADTBILD){var sb=window.Stadtbild1933Daten.records.find(function(r){return r.id===p.stadtbild});if(sb)STADTBILD.setPeriod(sb.period);view='ich';me.pitch=.015;lookIdle=0;label();$('setp').classList.remove('an')}
   if(p.strassenrand){view='ich';me.pitch=-.36;lookIdle=0;if(typeof label==='function')label();$('setp').classList.remove('an')}
   if(started&&p.land&&typeof ST!=='undefined'&&ST)ST.platz=1;
   if(started&&typeof UM!=='undefined'&&UM.an&&UM.H&&umIn(me.x,me.z)){UM.t=-1000;umTick()}}
@@ -625,6 +629,7 @@ function place(p){if(PLAN&&PLAN.an)planEnde(false);var nr=place.nr=(place.nr||0)
 Promise.resolve().then(function(){var n={"orte":[{"nr":"01","name":"Hauptbahnhof","ost":-402.0,"nord":-230.0,"zo":-407,"zn":-265},{"nr":"02","name":"Westerntor","ost":0.0,"nord":0.0,"zo":-66,"zn":-9},{"nr":"03","name":"Westernstraße","ost":196.0,"nord":95.0,"zo":222,"zn":102},{"nr":"04","name":"Marienplatz","ost":376,"nord":177,"zo":352,"zn":177},{"nr":"05","name":"Rathausplatz","ost":520,"nord":178,"zo":536,"zn":164},{"nr":"06","name":"Markt und Dom","ost":643.0,"nord":322.0,"zo":646,"zn":384},{"nr":"07","name":"Westliches Paderquellgebiet","ost":354.0,"nord":394.2,"zo":338,"zn":411},{"nr":"08","name":"Domdechanei / Amtsgericht","ost":555.3,"nord":499.6,"zo":595,"zn":485},{"nr":"09","name":"Am Ikenberg / Pfalzareal","ost":618.0,"nord":406.0,"zo":646,"zn":423},{"nr":"10","name":"Adam-und-Eva-Haus","ost":594.0,"nord":587.9,"zo":611,"zn":604},{"nr":"11","name":"Liboriberg West","ost":498.0,"nord":-43.0,"zo":626,"zn":-19},{"nr":"12","name":"Liboriberg Ost","ost":811.2,"nord":28.3,"zo":645,"zn":-8},{"nr":"13","name":"Flugplatz Mönkeloh","ost":-486.6,"nord":-1964.5,"zo":-465.3,"zn":-1970.5},{"nr":"14","name":"Synagoge","ost":857.3,"nord":398.4,"zo":851,"zn":375}],"grenze":[-1250,1500,-900,1350]};
 
   window.HistorischeFigurenDaten.forEach(function(f){n.orte.push({name:f.place,ost:f.sx,nord:-f.sz,zo:f.x,zn:-f.z,historischeFigur:f.key})});
+  window.Stadtbild1933Daten.records.forEach(function(r){if(r.visit)n.orte.push(Object.assign({},r.visit,{stadtbild:r.id}))});
   n.orte.push({name:'Westerntor · Bordsteine und Rinne',ost:26,nord:-20,zo:29.4146,zn:-16.26,strassenrand:true});
   n.orte.forEach(function(p,i){var o=document.createElement('option');o.value=i;o.textContent=p.name;$('ort').appendChild(o)});nav=n;$('ort').value=1;if(!ausflugWahl())place(n.orte[1]);status()
 });
@@ -1353,6 +1358,7 @@ var AUSFLUEGE={
   westernstrasse:'Westernstraße',strassenrand:'Westerntor · Bordsteine und Rinne',moenkeloh:'Flugplatz Mönkeloh · Werftzufahrt',pader:'Paderaue · Uferweg'
 };
 window.HistorischeFigurenDaten.forEach(function(f){AUSFLUEGE[f.key]=f.place});
+window.Stadtbild1933Daten.records.forEach(function(r){if(r.visit)AUSFLUEGE[r.visit.key]=r.visit.name});
 var startort=$('startort');
 Object.keys(AUSFLUEGE).forEach(function(key){startort.add(new Option(AUSFLUEGE[key],key))});
 var startZiel=new URLSearchParams(location.search).get('ausflug');
@@ -1361,14 +1367,14 @@ function ausflugWahl(){
   return !started&&startort&&Object.prototype.hasOwnProperty.call(AUSFLUEGE,startort.value)?startort.value:''
 }
 function ausflugIndex(key){
-  if((key==='westernstrasse'||key==='strassenrand'||/^(jenny|fritz|paul)$/.test(key))&&nav)return nav.orte.findIndex(function(p){return p.name===AUSFLUEGE[key]});
+  if((key==='westernstrasse'||key==='strassenrand'||/^(jenny|fritz|paul|ns-rathaus|ns-kaufhaus|ns-heiersburg|ns-nsbo)$/.test(key))&&nav)return nav.orte.findIndex(function(p){return p.name===AUSFLUEGE[key]});
   if(!nav||!UM||!UM.H||!UM.str.length)return -1;
   umOrte();
   if(key==='pader'&&PAD.an&&PAD.J){padPrep();if(PAD.L&&!PAD.pfad)padWegNetz();padWegOrte()}
   return nav.orte.findIndex(function(p){return p.name===AUSFLUEGE[key]})
 }
 function ausflugFehlt(key){
-  if(key==='westernstrasse'||key==='strassenrand'||/^(jenny|fritz|paul)$/.test(key))return !!nav&&ausflugIndex(key)<0;
+  if(key==='westernstrasse'||key==='strassenrand'||/^(jenny|fritz|paul|ns-rathaus|ns-kaufhaus|ns-heiersburg|ns-nsbo)$/.test(key))return !!nav&&ausflugIndex(key)<0;
   if(!UM)return false;
   if(!UM.an||key==='pader'&&!PAD.an)return true;
   if(!nav||!UM.H||!UM.str.length)return false;
@@ -1417,7 +1423,7 @@ splashNext();
 /* Eingabe: links gehen, rechts umsehen */
 var keys={},mv={x:0,y:0},tS=null,tL=null,stEl=$('st'),knob=stEl.firstChild,drag=null;stEl.classList.add('ruht');
 window.addEventListener('keydown',function(e){keys[e.key.toLowerCase()]=1});window.addEventListener('keyup',function(e){keys[e.key.toLowerCase()]=0});
-function look(dx,dy){if(OP.on)return;lookIdle=0;var orb=!PLAN.an&&(ride?view==='aussen':view==='schulter');me.yaw-=dx*(orb?0.0040:0.0055);me.pitch=Math.max(PLAN.an?-1.54:orb?-0.55:-1.1,Math.min(PLAN.an?1.54:orb?0.1:1.1,me.pitch-dy*(orb?0.003:0.0042)))}
+function look(dx,dy){if(OP.on||STADTBILD&&STADTBILD.isOpen())return;lookIdle=0;var orb=!PLAN.an&&(ride?view==='aussen':view==='schulter');me.yaw-=dx*(orb?0.0040:0.0055);me.pitch=Math.max(PLAN.an?-1.54:orb?-0.55:-1.1,Math.min(PLAN.an?1.54:orb?0.1:1.1,me.pitch-dy*(orb?0.003:0.0042)))}
 var cv=$('cv');cv.addEventListener('touchstart',function(e){e.preventDefault();for(var i=0;i<e.changedTouches.length;i++){var t=e.changedTouches[i];if(t.clientX<window.innerWidth*0.42&&!tS){var rb=stEl.getBoundingClientRect(),mx=rb.left+rb.width/2,my=rb.top+rb.height/2;if(rb.width&&Math.hypot(t.clientX-mx,t.clientY-my)<rb.width*0.62){tS={id:t.identifier,x:mx,y:my}}else{tS={id:t.identifier,x:t.clientX,y:t.clientY};stEl.style.left=(t.clientX-62)+'px';stEl.style.top=(t.clientY-62)+'px';stEl.style.bottom='auto'}stEl.classList.remove('ruht');stEl.style.display='block'}else if(!tL)tL={id:t.identifier,x:t.clientX,y:t.clientY}}},{passive:false});
 cv.addEventListener('touchmove',function(e){e.preventDefault();for(var i=0;i<e.changedTouches.length;i++){var t=e.changedTouches[i];if(tS&&t.identifier===tS.id){var dx=t.clientX-tS.x,dy=t.clientY-tS.y,l=Math.hypot(dx,dy),m=Math.min(l,50);if(l>0){dx=dx/l*m;dy=dy/l*m}mv.x=dx/50;mv.y=dy/50;knob.style.transform='translate('+dx+'px,'+dy+'px)'}else if(tL&&t.identifier===tL.id){look(t.clientX-tL.x,t.clientY-tL.y);tL.x=t.clientX;tL.y=t.clientY}}},{passive:false});
 function tEnd(e){for(var i=0;i<e.changedTouches.length;i++){var t=e.changedTouches[i];if(tS&&t.identifier===tS.id){tS=null;mv.x=mv.y=0;knob.style.transform='';stEl.style.left=stEl.style.top=stEl.style.bottom='';stEl.classList.add('ruht')}if(tL&&t.identifier===tL.id)tL=null}}cv.addEventListener('touchend',tEnd);cv.addEventListener('touchcancel',tEnd);
@@ -1924,7 +1930,10 @@ function besGesten(dt){if(!Fig||!Fig.geste)return;var m=LE.mit,spr=m&&ST.q&&ST.q
   GST.t-=dt;if(GST.t>0)return;GST.t=1.1;var K=['gesicht','nick','schulter','warten','warten'],n=performance.now();
   for(var i=0;i<ppl.length;i++){var p=ppl[i];if(p===m||p===hero||!p.o||!p.o.visible||p.im||p.kn||p.innen||p.rolleBes||(p.ms&&p.ms.gs)||(p.sp||0)>0.1||!p.add)continue;var d=Math.abs(p.x-me.x)+Math.abs(p.z-me.z);if(d>34)continue;if(!p.gzT)p.gzT=n+4000+Math.random()*16000;if(n>p.gzT){p.gzT=n+15000+Math.random()*22000;if(p.bes!=='SA_Posten'&&p.bes!=='NSDAP_Rufer')Fig.geste(p,K[Math.floor(Math.random()*K.length)],true)}}}
 /* Speicher: geladene Figurenmodelle, die seit zwei Minuten niemand mehr trägt, werden wieder freigegeben (Netz und Texturen); höchstens so viele bleiben im Vorrat, wie gleichzeitig zu sehen sein können */
-function besRaeum(){var n=performance.now(),akt={},L=[],k,i;for(i=0;i<ppl.length;i++)if(ppl[i].bes){akt[ppl[i].bes]=1;akt[BES.ERS[ppl[i].bes]||ppl[i].bes]=1}if(ST.F)for(k in ST.F){var f=ST.F[k];if(f&&f.p&&f.p.bes){akt[f.p.bes]=1;akt[BES.ERS[f.p.bes]||f.p.bes]=1}}
+function besRaeum(){var n=performance.now(),akt={},L=[],k,i;
+  /* Besetzungen außerhalb der Passantenliste (etwa Szenengruppen) teilen ebenfalls
+     die Cache-Geometrie. Unsichtbare, aber noch verwendete LODs bleiben geliehen. */
+  [ALLF,ppl].forEach(function(personen){for(var j=0;j<personen.length;j++){var p=personen[j];if(p.bes){akt[p.bes]=1;akt[BES.ERS[p.bes]||p.bes]=1}}});if(ST.F)for(k in ST.F){var f=ST.F[k];if(f&&f.p&&f.p.bes){akt[f.p.bes]=1;akt[BES.ERS[f.p.bes]||f.p.bes]=1}}
   for(k in BES.L){var e=BES.L[k];if(!e.g||akt[k])continue;if(!e.t)e.t=n;L.push([e.t,k])}L.sort(function(a,b){return a[0]-b[0]});var max=MOB?3:8;
   for(i=0;i<L.length;i++){if(L.length-i<=max&&n-L[i][0]<120000)break;var e2=BES.L[L[i][1]];try{e2.g.scene.traverse(function(o){if(!o.isMesh)return;o.geometry.dispose();if(o.skeleton&&o.skeleton.dispose)o.skeleton.dispose();(Array.isArray(o.material)?o.material:[o.material]).forEach(function(q){['map','normalMap','roughnessMap','metalnessMap','aoMap','emissiveMap'].forEach(function(t){if(q[t]){if(q[t].image&&q[t].image.close)try{q[t].image.close()}catch(e){}q[t].dispose()}});q.dispose()})})}catch(e){}delete BES.L[L[i][1]]}}
 function besMimik(p,dt){var n=p.neu;if(!n||!n.kk)return;n.bt=(n.bt===undefined?1+Math.random()*4:n.bt)-dt;var b=n.bt<0.14&&n.bt>0?1:0;if(n.bt<0)n.bt=2.4+Math.random()*4.2;if(b!==n.bv){n.bv=b;Fig.mimik(p,'Blink_L',b);Fig.mimik(p,'Blink_R',b)}
@@ -3665,7 +3674,7 @@ function stSprich(id){var T=ST.D.text[id]||(LE.D&&LE.D.text[id]),d,url=(/^[QA]_/
   if(SND.ok){if(!ST.an){try{ST.an=AC.createAnalyser();ST.an.fftSize=256;ST.an.connect(SND.bs);ST.ad=new Uint8Array(128)}catch(e){ST.an=null}}if(d)go(d);else stBuf('s_'+id,url,go)}}
 function stStumm(){if(ST.src){try{ST.src.stop()}catch(e){}ST.src=null}ST.akt='';if(hero)Fig.mimik(hero,'JawOpen',0);if(OP.dr)Fig.mimik(OP.dr,'JawOpen',0)}
 function stReihe(L,dann){ST.q=L.slice();ST.qi=0;ST.dann=dann;ST.t=0;stVor(L);if(!L.length){ST.q=[];if(dann)dann();return}$('stx').style.display='block';stSprich(L[0])}
-function stWeiterZeile(){if(!ST.q.length)return;ST.qi++;if(ST.qi<ST.q.length)stSprich(ST.q[ST.qi]);else{var f=ST.dann;ST.q=[];ST.dann=null;stStumm();ST.sp='';$('stx').style.display='none';sub('');if(f)f()}}
+function stWeiterZeile(){if(!ST.q.length||STADTBILD&&STADTBILD.isPreview())return;ST.qi++;if(ST.qi<ST.q.length)stSprich(ST.q[ST.qi]);else{var f=ST.dann;ST.q=[];ST.dann=null;stStumm();ST.sp='';$('stx').style.display='none';sub('');if(f)f()}}
 /* Wahl anzeigen (nur was laut Stand zulässig ist) */
 function stWahl(){var N=ST.D.szenen[ST.s.node],W=$('wahl'),h='',L=N.a.filter(function(a){return stPasst(a.wenn)});ST.ph='wahl';
   if(ST.s.node==='07b'){L=L.filter(function(a){return a.id!=='heben'});h='<i>Du kannst die Kamera heben – oder weitergehen.</i>'}
@@ -3673,7 +3682,7 @@ function stWahl(){var N=ST.D.szenen[ST.s.node],W=$('wahl'),h='',L=N.a.filter(fun
   L.forEach(function(a){h+='<button data-a="'+a.id+'">'+esc(a.t)+'</button>'});W.innerHTML=h;W.style.display=L.length?'flex':'none';if(L.length&&!MOB){var b0=W.querySelector('button');if(b0)try{b0.focus()}catch(e){}}
   Array.prototype.forEach.call(W.querySelectorAll('button'),function(b){b.addEventListener('click',function(){stTat(b.getAttribute('data-a'))})})}
 /* Wahl festschreiben: erst Stand setzen und speichern, dann die Antwortzeilen spielen, dann die nächste Szene */
-function stTat(id,extra){var k=ST.s.node,N=ST.D.szenen[k],a=null,f;N.a.forEach(function(x){if(x.id===id&&stPasst(x.wenn))a=x});if(!a||ST.ph==='tat')return;
+function stTat(id,extra){if(STADTBILD&&STADTBILD.isPreview())return;var k=ST.s.node,N=ST.D.szenen[k],a=null,f;N.a.forEach(function(x){if(x.id===id&&stPasst(x.wenn))a=x});if(!a||ST.ph==='tat')return;
   if(k==='09c'&&id==='auswahl'&&!(extra&&extra.length)){stBilder(true,function(sel){if(sel.length)stTat('auswahl',sel)});return}
   if(k==='09e'&&id==='geben'&&extra===undefined){stBilder(false,function(sel){if(sel.length)stTat('geben',sel[0])});return}
   if((k+'.'+id==='06b.bild'||k+'.'+id==='07c.schild')&&!extra){ST.foto=id;sub('Kamera heben und auslösen','Erst die wirkliche Aufnahme zählt',6);$('wahl').style.display='none';ST.ph='foto';return}
@@ -3762,7 +3771,7 @@ function ksStep(dt){KS.t+=dt;var t=KS.t,P,L,k,e,sa=KS.sa,S=SG.obj,ku=KS.ku;me.x=
   else if(t<24.2){k=sm((t-20.5)/3.7);P=ksV(0.35,0.9+k*1.6,1.5);L=ksV(-0.2,8,1.55);ksText('')}
   else{k=sm((t-24.2)/2.8);var hp=new V3(me.x,(hero?hero.y:GB.y)+1.45,me.z);P=ksV(-0.7+k*0.3,-0.7,1.62);L=hp;ksText('')}
   camera.position.copy(P);camera.lookAt(L);if(t>=KS.D)ksEnde()}
-function stStep(dt){if(!ST.D||!started||OP.on)return;var k=ST.s.node,N,a,d,i,v;if(k==='01a'){if(OP.done||OP.st>=3){ST.s.node='01b';stSave()}else return}
+function stStep(dt){if(!ST.D||!started||OP.on||STADTBILD&&(STADTBILD.isPreview()||STADTBILD.isOpen()))return;var k=ST.s.node,N,a,d,i,v;if(k==='01a'){if(OP.done||OP.st>=3){ST.s.node='01b';stSave()}else return}
   if(!hero||!hero.neu||!nav||!LINE)return;if(KS.on||CH.on||AT.on)return;
   if(!ST.platz){ST.platz=1;if(!OP.st){var pa=stAnker(ST.NEU[k]||'bhf.start',true);if(pa){me.x=pa.x+2.5;me.z=pa.z+2.5;shC.x=1e9;vel.x=vel.z=0}}}
   if(ST.warte>0){ST.warte-=dt;return}k=ST.s.node;N=ST.D.szenen[k];
@@ -3824,7 +3833,7 @@ function fogSave(){if(!fogS)return;fogS=0;try{var b='',i,v;for(i=0;i<FOG.length;
 setInterval(fogSave,6000);
 /* ---------- Wegweiser: Lichtkegel am nächsten Ort der Geschichte (auch auf der Karte); kleine, dezente Lichtpunkte an Orten mit eigener Geschichte (nur im Spiel) ---------- */
 var KEG=null,ZIEL=null,MRK=[];
-function ziel(){if(!nav)return null;if(OP.on)return null;if(AT.on){var _az=atZiel();if(_az)return _az;if(AT.ph)return null}if(CH.on){var cz=chZiel();if(cz||CH.D)return cz}if(ST.D&&ST.s.node!=='01a')return stZiel();if(OP.st===3&&FA&&FA.bereit)return{x:OP.zx,z:OP.zz,n:'Zum Wagen'};var hat=function(id){return PAP.some(function(q){return q.id===id})},sp=function(id){var r=null;if(ZT)ZT.spuren.forEach(function(p){if(p.id===id)r=p});return r},p;
+function ziel(){if(!nav||STADTBILD&&STADTBILD.isPreview())return null;if(OP.on)return null;if(AT.on){var _az=atZiel();if(_az)return _az;if(AT.ph)return null}if(CH.on){var cz=chZiel();if(cz||CH.D)return cz}if(ST.D&&ST.s.node!=='01a')return stZiel();if(OP.st===3&&FA&&FA.bereit)return{x:OP.zx,z:OP.zz,n:'Zum Wagen'};var hat=function(id){return PAP.some(function(q){return q.id===id})},sp=function(id){var r=null;if(ZT)ZT.spuren.forEach(function(p){if(p.id===id)r=p});return r},p;
   if(SG.st===0||SG.st===2||(SG.st===3&&!hat('april1')))return SG.ok?{x:SG.sx,z:SG.sz,n:'Rathausplatz 7 · Steinberg & Grünebaum'}:{x:SG.x,z:SG.z,n:'Rathausplatz 7 · Steinberg & Grünebaum'};
   if(SG.st===1){p=sp('markt');return p?{x:p.mx!==undefined?p.mx:p.anker[0],z:p.mx!==undefined?p.mz:-p.anker[1],n:'Markt'}:null}
   if(SG.st===3&&!hat('rat')){p=sp('rat');return p?{x:p.mx!==undefined?p.mx:p.anker[0],z:p.mx!==undefined?p.mz:-p.anker[1],n:'Historisches Rathaus'}:null}return null}
@@ -3849,7 +3858,7 @@ function chHinweis(s){var a=CHA[s.lichtkegel.anker];return!a?'Leseort: Ort noch 
 function chPos(an){if(CH.P[an])return CH.P[an];var a=CHA[an]||[358,-390,3],f;if(a==='k'){if(SG.ok)return CH.P[an]={x:SG.sx,z:SG.sz};a=[542,-157]}
   f=nav?frei(a[0],a[1]):null;if(f)return CH.P[an]={x:f[0],z:f[1]};return{x:a[0],z:a[1]}}
 function chZiel(){if(!CH.on||!CH.D||CH.i>=CH.D.length)return null;var s=CH.D[CH.i],p=chPos(s.lichtkegel.anker);return p?{x:p.x,z:p.z,n:'Chronik · '+s.datumsanzeige+' · '+s.ort}:null}
-function chPruef(){if(!CH.on||CH.open||VB.sitz||!CH.D||CH.i>=CH.D.length||ride||OP.on||KS.on||AN.on)return;var s=CH.D[CH.i],an=s.lichtkegel.anker,p=chPos(an);if(!p)return;var d=Math.hypot(me.x-p.x,me.z-p.z),r=(s.lichtkegel.radius_m||2.5)+0.4;
+function chPruef(){if(STADTBILD&&(STADTBILD.isPreview()||STADTBILD.isOpen()))return;if(!CH.on||CH.open||VB.sitz||!CH.D||CH.i>=CH.D.length||ride||OP.on||KS.on||AN.on)return;var s=CH.D[CH.i],an=s.lichtkegel.anker,p=chPos(an);if(!p)return;var d=Math.hypot(me.x-p.x,me.z-p.z),r=(s.lichtkegel.radius_m||2.5)+0.4;
   if(d>r+0.4)CH.weg=1;if(d>r||(!CH.weg&&CH.letzt===an))return;chZeigen(CH.i,true)}
 function chEl(){if(CH.el)return CH.el;var d=document.createElement('div');d.id='chp';document.body.appendChild(d);var l=document.createElement('div');l.id='chl';l.innerHTML='<img alt="">';l.addEventListener('click',function(){l.style.display='none'});document.body.appendChild(l);
   var j=document.createElement('div');j.id='chj';document.body.appendChild(j);CH.el=d;var A=CH.A=new Audio();A.preload='none';
@@ -4326,16 +4335,16 @@ function schauListe(){var L=[],da={},z={},k,i,r,N,m,hat={};if(!ST.D||!ST.D.szene
   Object.keys(ST.D.szenen).forEach(function(k){N=ST.D.szenen[k];var an=ST.NEU[k]||N.anker,ids=(N.z||[]).concat.apply(N.z||[],(N.a||[]).map(function(x){return x.z||[]}).concat((N.bz||[]).map(function(c){return c[1]||[]})));ids.forEach(function(id){var T=ST.D.text[id];if(!T)return;r=T[0];if(da[r]||r==='guide'||r==='fotograf'||(!ST.FIG[r]&&!BES.ROLLE[r]))return;da[r]=1;z[an]=(z[an]||0);L.push({r:r,an:an,i:z[an]++})})});
   for(k in BES.ROLLE)hat[BES.ROLLE[k]]=1;for(m in BES.G){if(hat[m]||m==='Fahrer')continue;r='x_'+m;BES.ROLLE[r]=m;var an2=SCHAU.AN[SCHAU.SZ[m]||3];z[an2]=(z[an2]||0);L.push({r:r,an:an2,i:z[an2]++})}return L}
 function schauTick(){if(!SCHAU.an||VB.in||DA.auf)return;var n=performance.now();if(n-SCHAU.t<700)return;SCHAU.t=n;if(!SCHAU.L){SCHAU.L=schauListe();if(!SCHAU.L)return}var i,e,o,d,ring,cx,cz,f;
-  for(i=0;i<SCHAU.L.length;i++){e=SCHAU.L[i];o=schauOrt(e.an);if(!o)continue;d=Math.hypot(o.x-me.x,o.z-me.z);f=ST.F[e.r];
+  for(i=0;i<SCHAU.L.length;i++){e=SCHAU.L[i];if((e.r==='sa'||e.r==='kundin_tuer')&&STADTBILD&&STADTBILD.date()!=='1933-04-01')continue;o=schauOrt(e.an);if(!o)continue;d=Math.hypot(o.x-me.x,o.z-me.z);f=ST.F[e.r];
     if(e.da&&d>140&&f&&f.p&&!(ST.s&&ST.on)){try{besWeg(f.p)}catch(x){}f.p.o.visible=false;f.p.schauAus=1;e.da=0;continue}
     if(e.da||d>85)continue;ring=Math.floor(e.i/6);cx=o.x+Math.cos(ring*2.1)*ring*4.6;cz=o.z+Math.sin(ring*2.1)*ring*4.6;stFigur(e.r,cx,cz,cx+Math.sin(e.i*1.047)*3,cz+Math.cos(e.i*1.047)*3);f=ST.F[e.r];if(f&&f.p&&f.p.schauAus){f.p.schauAus=0;try{besSetz(f.p,BES.ROLLE[e.r])}catch(x){}}e.da=1;return}}
 function atBilanz(){var W=AT.W,t=[];t.push(W.red>=10?'In der Redaktion verlässt man sich auf Sie; der Lokalchef gibt Ihnen die Aufträge inzwischen ohne Erklärung.':W.red>=4?'In der Redaktion gelten Sie als brauchbar. Mehr sagt dort niemand.':'In der Redaktion fragt man sich, ob Sie bleiben.');t.push(W.leute>=4?'Auf der Straße grüßt man Sie, und mancher erzählt Ihnen mehr, als er sollte.':W.leute>=0?'Auf der Straße kennt man Ihr Gesicht und die Kamera.':'Auf der Straße wechseln manche die Seite, wenn Sie die Kamera heben.');if(W.amt>0)t.push('Zweimal ist eine Zeile von Ihnen gestrichen worden, bevor sie jemand außerhalb des Hauses lesen konnte. Ob es dabei bleibt, wissen Sie nicht.'.replace('Zweimal',W.amt>1?'Mehr als einmal':'Einmal'));t.push('Was die Stadt in diesen Wochen wirklich las, steht in der Chronik.');return t.join(' ')}
 var ATG={gut:['„Morgen, Herr Redakteur.“','„Schönes Bild neulich im Blatt.“','„Sie sind doch der von der Zeitung. Tag auch.“','Ein Mann tippt an den Hut.'],kalt:['Jemand sieht weg, als Sie vorbeigehen.','„Der mit der Kamera.“ Jemand dreht sich um.','Eine Frau wechselt die Straßenseite.'],t4:['Eine Frau zieht das Kopftuch tiefer, als sie die Kamera sieht.','Ein Mann bleibt stehen, sieht zum Kaufhaus und geht weiter.','„Heute lieber nicht“, sagt jemand halblaut.']};
 /* Die Stadt kennt den Reporter: je nach Ruf grüßen Passanten oder wenden sich ab (erfundene Sätze, ohne Personenzuordnung) */
 function atGruss(){return;if(!AT.on||AT.ph!=='stadt'||kam||VB.in)return;var n=performance.now();if(n<(AT.grT||0))return;var L=AT.tag===4?ATG.t4:AT.W.leute>=3?ATG.gut:AT.W.leute<=-2?ATG.kalt:null;if(!L)return;for(var i=0;i<ppl.length;i++){var p=ppl[i];if(!p.o||!p.o.visible||p.rolleBes||p.im||p===hero)continue;if(Math.abs(p.x-me.x)<2.6&&Math.abs(p.z-me.z)<2.6){AT.grT=n+24000+Math.random()*16000;AT.zq=[L[Math.floor(Math.random()*L.length)],n+5000];return}}}
-function atPosten(){var soll=(AT.on&&AT.tag===4&&AT.ph==='stadt')||SCHAU.an,ax=SG.ok?SG.sx:SG.x,az=SG.ok?SG.sz:SG.z,ya=SG.ya||0;if(soll){if(!AT.po&&Math.hypot(me.x-ax,me.z-az)<75){try{stFigur('sa',ax,az,ax+Math.sin(ya+2.2)*3,az+Math.cos(ya+2.2)*3);stFigur('kundin_tuer',ax,az,ax+Math.sin(ya-2.0)*3,az+Math.cos(ya-2.0)*3);AT.po=1}catch(e){}}
-    /* Schaumodus: auch das Schild und die Verkäuferin stehen dauernd am Kaufhaus, nicht erst in der Szene vom 1. April */
-    if(SCHAU.an&&SG.ok&&!SG.obj&&Math.hypot(me.x-ax,me.z-az)<95){var Gs=sgSchild();Gs.position.set(SG.sx+Math.cos(ya)*1.5,hAt(SG.sx,SG.sz),SG.sz-Math.sin(ya)*1.5);Gs.rotation.y=ya;scene.add(Gs);SG.obj=Gs;try{stFigur('verkauf',ax,az,ax+Math.cos(ya)*3,az-Math.sin(ya)*3)}catch(e){}}}
+function atPosten(){var soll=STADTBILD?STADTBILD.date()==='1933-04-01':(AT.on&&AT.tag===4&&AT.ph==='stadt'),ax=SG.ok?SG.sx:SG.x,az=SG.ok?SG.sz:SG.z,ya=SG.ya||0;if(soll){if(!AT.po&&Math.hypot(me.x-ax,me.z-az)<75){try{stFigur('sa',ax,az,ax+Math.sin(ya+2.2)*3,az+Math.cos(ya+2.2)*3);stFigur('kundin_tuer',ax,az,ax+Math.sin(ya-2.0)*3,az+Math.cos(ya-2.0)*3);AT.po=1}catch(e){}}
+    /* Aufsteller und Personen sind nur Teil der datierten Boykottansicht. */
+    if(SG.ok&&!SG.obj&&Math.hypot(me.x-ax,me.z-az)<95){var Gs=sgSchild();Gs.position.set(SG.sx+Math.cos(ya)*1.5,hAt(SG.sx,SG.sz),SG.sz-Math.sin(ya)*1.5);Gs.rotation.y=ya;scene.add(Gs);SG.obj=Gs;try{stFigur('verkauf',ax,az,ax+Math.cos(ya)*3,az-Math.sin(ya)*3)}catch(e){}}}
   else if(AT.po){AT.po=0;if(!(ST.s&&/^07[bcd]/.test(ST.s.node||'')))['sa','kundin_tuer'].forEach(function(r){var f=ST.F&&ST.F[r];if(f&&f.o)f.o.visible=false})}}
 function atKasten(){var L=AT.L||(SCHAU.an?{d:'Aushang',t:'Noch keine Seite gedruckt',z:'Nach dem ersten Arbeitstag hängt hier, was im Blatt stand.',x:''}:null);if(!L)return;if(!AT.ka){if(Math.hypot(me.x-VB.fx,me.z-VB.fz)>90)return;var c=document.createElement('canvas');c.width=384;c.height=512;var tx=new THREE.CanvasTexture(c),g=new THREE.Group(),p0=vbW(2.7,-0.22),p1=vbW(2.7,-2),m=new THREE.MeshLambertMaterial({color:0x3a2a1c}),po=new THREE.Mesh(new THREE.BoxGeometry(0.07,1.2,0.07),m),ra=new THREE.Mesh(new THREE.BoxGeometry(0.72,0.94,0.06),m),bl=new THREE.Mesh(new THREE.PlaneGeometry(0.62,0.83),new THREE.MeshLambertMaterial({map:tx}));po.position.y=0.6;ra.position.y=1.55;bl.position.set(0,1.55,0.034);g.add(po);g.add(ra);g.add(bl);g.position.set(p0[0],hAt(p0[0],p0[1]),p0[1]);g.rotation.y=Math.atan2(p1[0]-p0[0],p1[1]-p0[1]);scene.add(g);AT.ka={c:c,tx:tx,k:'',g:g}}
   var k=L.d+L.t+L.z+L.x;if(AT.ka.k===k)return;AT.ka.k=k;var c2=AT.ka.c,q=c2.getContext('2d'),y,um=function(t,x,y0,w,lh){var W=t.split(' '),z='',i;for(i=0;i<W.length;i++){if(q.measureText(z+W[i]).width>w&&z){q.fillText(z,x,y0);y0+=lh;z=''}z+=W[i]+' '}q.fillText(z,x,y0);return y0+lh};
@@ -7998,9 +8007,12 @@ function gkGeschuetzt(x,z){
   try{if(BHF.ok&&Math.hypot(x-BHF.cx,z-BHF.cz)<110)return 1}catch(e){}
   try{if(BST.ok&&x>BST.bb[0]&&x<BST.bb[1]&&z>BST.bb[2]&&z<BST.bb[3])return 1}catch(e){}
   return 0}
+/* Heiersburg was exported with a regional elevation offset, while this city's
+   road/height tiles place its doorway at zero. Correct all LODs, including fern. */
+function gkBodenKorrektur(e){return e&&e.k==='P07/Heiersburg'?-e.m[7]:0}
 if(GK.an)fetch('w/gk/reg.json').then(function(r){return r.json()}).then(function(a){
   a.forEach(function(e,i){e.hid=i;var g=e.g;e.cx=(g[0]+g[2])/2;e.cz=(g[1]+g[3])/2;e.l=-1;e.o=null;e.s=0;var m=e.m;
-    e.M=new THREE.Matrix4().set(m[0],m[1],m[2],m[3],m[4],m[5],m[6],m[7],m[8],m[9],m[10],m[11],0,0,0,1);
+    e.M=new THREE.Matrix4().set(m[0],m[1],m[2],m[3],m[4],m[5],m[6],m[7],m[8],m[9],m[10],m[11],0,0,0,1);e.M.elements[13]+=gkBodenKorrektur(e);
     /* Grundriss als gedrehtes Rechteck, 0,8 m Zugabe */
     var b=e.b,P=[[b[0]-0.8,b[1]-0.8],[b[2]+0.8,b[1]-0.8],[b[2]+0.8,b[3]+0.8],[b[0]-0.8,b[3]+0.8]];
     e.fp=e.a==='x'?e.w:P.map(function(p){return[m[0]*p[0]+m[2]*p[1]+m[3],m[8]*p[0]+m[10]*p[1]+m[11]]});e.y0=null});
@@ -8031,6 +8043,8 @@ function gkKachel(o){if(!o.isMesh||!GK.an||!GK.grid)return;var n=(o.material&&o.
   if(weg)g.setIndex(K)}
 /* Fernstadt */
 function gkFernLaden(){if(!GK.an)return;LD.load('w/gk/fern.glb',function(g){var o=g.scene,N=GK.alle.length,W=1;while(W<N)W*=2;
+  var hoehen=Object.create(null);GK.alle.forEach(function(e){var dy=gkBodenKorrektur(e);if(dy)hoehen[e.hid]=dy});
+  o.traverse(function(q){if(!q.isMesh)return;var p=q.geometry.attributes.position,ids=q.geometry.attributes._hid;if(!p||!ids)return;var changed=false;for(var i=0;i<p.count;i++){var dy=hoehen[ids.getX(i)];if(dy){p.setY(i,p.getY(i)+dy);changed=true}}if(changed){p.needsUpdate=true;q.geometry.computeBoundingSphere()}});
   var d=new Uint8Array(W*4);GK.hid=d;GK.ht=new THREE.DataTexture(d,W,1,THREE.RGBAFormat);GK.ht.minFilter=GK.ht.magFilter=THREE.NearestFilter;GK.ht.generateMipmaps=false;GK.ht.needsUpdate=true;
   GK.alle.forEach(function(e){if(GK.reg.indexOf(e)<0||e.a==='m'&&e.o)d[e.hid*4]=255});GK.ht.needsUpdate=true;
   var U={gkH:{value:GK.ht},gkW:{value:W}};
@@ -8118,7 +8132,7 @@ function okTick(){if(!OKL.L||!SND.ok||!SND.bs||!started)return;var n=performance
   ['Plenum_Dom','Plenum_Marktkirche'].forEach(function(id){var e=null;OKL.L.some(function(q){if(q.i===id){e=q;return true}});var k=id==='Plenum_Dom'?'Dom':'Jesuit';if(e&&!OKL.glk[k])OKL.glk[k]=n+40000+Math.random()*60000;if(!e||!e.b||e.src||ruhe)return;if(n<OKL.glk[k])return;
     var d=Math.hypot(e.x-me.x,e.z-me.z),q=Math.max(0,1-d/e.r);if(q<0.05)return;okSpiel(e,e.p*q*q*0.8,0);OKL.glk[k]=n+360000+Math.random()*180000})}
 
-function atTick(){try{atGruss();missStep();atRuf()}catch(e){}try{schauTick()}catch(e){}try{reqTick()}catch(e){}try{traTick()}catch(e){}try{natTick()}catch(e){}try{wachtTick()}catch(e){}try{sonderTick()}catch(e){}try{gkTick()}catch(e){}try{umTick()}catch(e){}try{graTick()}catch(e){}try{streuTick()}catch(e){}try{dunTick()}catch(e){}try{wrTick()}catch(e){}try{padTick()}catch(e){}try{okTick()}catch(e){}if(!window.__SPAR){try{sybTick(0.33)}catch(e){}try{landTick()}catch(e){}try{assTick()}catch(e){}try{flpTick()}catch(e){}}try{rossTick()}catch(e){}if(!RUHE.kino&&performance.now()-RUHE.t>24000&&ruheOk()){RUHE.kino=1;RUHE.ein=0;RUHE.w=Math.atan2(camera.position.x-hero.o.position.x,camera.position.z-hero.o.position.z);RUHE.r=Math.hypot(camera.position.x-hero.o.position.x,camera.position.z-hero.o.position.z);document.body.classList.add('kinoruhe')}if(!RUHE.an&&started&&performance.now()-RUHE.t>5000&&!AT.box&&!CH.open&&!kam){RUHE.an=1;document.body.classList.add('ruhe')}atHud();atPosten();try{atKasten()}catch(e){}if(!AT.on&&AT.tag===1&&OP.done&&!OP.on&&!KS.on&&!CH.open&&!AT.hi){AT.ht=(AT.ht||0)+1;if(AT.ht>240){AT.hi=1;var _n=0;try{_n=+localStorage.getItem('ab32-ath')||0;localStorage.setItem('ab32-ath',_n+1)}catch(e){}if(_n<2)sub('Das Volksblatt sucht einen Bildberichter.','Menü → „Arbeitstag 1 beginnen“ · Rosenstraße 13–15',10)}}if(!AT.on||AT.box||CH.open)return;if(AT.ph==='konf'&&!AT.kf&&VB.in&&VB.v>3.4&&VB.v<4.2){var w=vbW(5.05,4.25);if(Math.hypot(me.x-w[0],me.z-w[1])<3.4)atKonfStart()}
+function atTick(){try{atGruss();missStep();atRuf()}catch(e){}try{schauTick()}catch(e){}try{reqTick()}catch(e){}try{traTick()}catch(e){}try{natTick()}catch(e){}try{wachtTick()}catch(e){}try{sonderTick()}catch(e){}try{gkTick()}catch(e){}try{umTick()}catch(e){}try{graTick()}catch(e){}try{streuTick()}catch(e){}try{dunTick()}catch(e){}try{wrTick()}catch(e){}try{padTick()}catch(e){}try{okTick()}catch(e){}if(!window.__SPAR){try{sybTick(0.33)}catch(e){}try{landTick()}catch(e){}try{assTick()}catch(e){}try{flpTick()}catch(e){}}try{rossTick()}catch(e){}if(!RUHE.kino&&performance.now()-RUHE.t>24000&&ruheOk()){RUHE.kino=1;RUHE.ein=0;RUHE.w=Math.atan2(camera.position.x-hero.o.position.x,camera.position.z-hero.o.position.z);RUHE.r=Math.hypot(camera.position.x-hero.o.position.x,camera.position.z-hero.o.position.z);document.body.classList.add('kinoruhe')}if(!RUHE.an&&started&&performance.now()-RUHE.t>5000&&!AT.box&&!CH.open&&!kam){RUHE.an=1;document.body.classList.add('ruhe')}atHud();atPosten();try{atKasten()}catch(e){}if(!AT.on&&AT.tag===1&&OP.done&&!OP.on&&!KS.on&&!CH.open&&!AT.hi){AT.ht=(AT.ht||0)+1;if(AT.ht>240){AT.hi=1;var _n=0;try{_n=+localStorage.getItem('ab32-ath')||0;localStorage.setItem('ab32-ath',_n+1)}catch(e){}if(_n<2)sub('Das Volksblatt sucht einen Bildberichter.','Menü → „Arbeitstag 1 beginnen“ · Rosenstraße 13–15',10)}}if(!AT.on||AT.box||CH.open||STADTBILD&&(STADTBILD.isPreview()||STADTBILD.isOpen()))return;if(AT.ph==='konf'&&!AT.kf&&VB.in&&VB.v>3.4&&VB.v<4.2){var w=vbW(5.05,4.25);if(Math.hypot(me.x-w[0],me.z-w[1])<3.4)atKonfStart()}
   if(AT.ph==='stadt'&&AT.F.length>=1&&VB.in&&VB.v>3.4&&!AT.hin){AT.hin=1;sub('Mit '+AT.F.length+(AT.F.length===1?' Aufnahme':' Aufnahmen')+' zurück?','Am Schreibtisch Platz nehmen und die Abzüge sichten.',6)}}
 function wegTick(){ZIEL=ziel();if(ZIEL){if(!KEG){KEG=new THREE.Group();KEG.add(kegel(18,1.1,2.4,0.34));KEG.add(kegel(5,1.25,1.5,0.3));KEG.r=scheibe(1.5,0.75);KEG.add(KEG.r);scene.add(KEG)}KEG.position.set(ZIEL.x,hAt(ZIEL.x,ZIEL.z)+0.06,ZIEL.z);KEG.visible=Math.hypot(ZIEL.x-me.x,ZIEL.z-me.z)>3.5}else if(KEG)KEG.visible=false;
   if(ZT)ZT.spuren.forEach(function(p){if(p.id==='sg-boykott')return;var d=Math.hypot(me.x-p.anker[0],me.z+p.anker[1]);if(p.mx===undefined&&d<170){var f=frei(p.anker[0],-p.anker[1]);if(f){p.mx=f[0];p.mz=f[1]}}
@@ -8283,7 +8297,7 @@ function einZurueck(){if(einKlick('mapx'))return;var p=$('setp');if(p&&p.classLi
     var k=e.key.toLowerCase();EIN.geraet='maus';
     if(k==='e')einKlick('act');else if(k==='q')einZurueck();else if(k==='m'){if(!einKlick('mapx'))einKlick('mm')}
     else if(k==='tab'){e.preventDefault();einKlick('set')}})})();
-function gpTick(dt){var gs=navigator.getGamepads?navigator.getGamepads():null,g=null,i;if(gs)for(i=0;i<gs.length;i++)if(gs[i]&&gs[i].connected){g=gs[i];break}
+function gpTick(dt){if(STADTBILD&&STADTBILD.isOpen())return;var gs=navigator.getGamepads?navigator.getGamepads():null,g=null,i;if(gs)for(i=0;i<gs.length;i++)if(gs[i]&&gs[i].connected){g=gs[i];break}
   if(!g){if(EIN.gp){EIN.gp=0;mv.x=mv.y=0}return}
   var a=g.axes,dz=0.18,f=function(v){return Math.abs(v)>dz?(v-Math.sign(v)*dz)/(1-dz):0};
   var lx=f(a[0]||0),ly=f(a[1]||0),rx=f(a[2]||0),ry=f(a[3]||0);
@@ -8298,6 +8312,22 @@ function gpTick(dt){var gs=navigator.getGamepads?navigator.getGamepads():null,g=
   if(B.some&&B.some(function(b){return b&&b.pressed}))EIN.geraet='pad'}
 
 HF=window.HistorischeFiguren({scene:scene,me:me,height:hAt,canWalk:function(x,z){return canWalk(x,z)&&!tramBlock(x,z)}});window.__historischeFiguren=HF;
+STADTBILD=window.Stadtbild1933({scene:scene,
+  position:function(){return me},
+  context:function(){var c=CH.on&&CH.D&&CH.D[CH.i];return{node:ST.s&&ST.s.node,workday:AT.on?AT.tag:0,chronicleActive:!!CH.on,chronicleDate:c&&c.spieldatum}},
+  building:function(key){if(key==='rathaus')return RH.n&&RH.n.visible?RH.n:null;if(key==='kaufhaus')return SG.nahO||null;var list=GK.reg||[],entry=list.find(function(e){return e.k===key});return entry&&entry.o||null},
+  canVisit:function(){return !(ride||BOOT.in||SWIM.in||BAL.in||KS.on||OP.on||AT.cine)},
+  visit:function(p){place(p);sweep()},
+  changed:function(key){document.body.classList.toggle('zeitansicht',key!=='auto');AT.po=0;if(key!=='auto'){stStumm();if(ST.bett)ST.bett.g.gain.setTargetAtTime(0,AC.currentTime,.15)}else if(ST.bett)ST.bett.g.gain.setTargetAtTime(.55,AC.currentTime,.15)},
+  lock:function(on){Object.keys(keys).forEach(function(k){keys[k]=0});mv.x=mv.y=vel.x=vel.z=0;drag=null;tL=null;if(on){RUHE.t=performance.now();RUHE.kino=0;document.body.classList.remove('kinoruhe')}}
+});window.__stadtbild1933=STADTBILD;
+/* Suppress stale or asynchronously loaded boycott objects after all NPC updates. */
+function stadtbildPostenSicht(){
+  if(!STADTBILD)return;var aktiv=STADTBILD.date()==='1933-04-01';
+  if(SG.obj)SG.obj.visible=aktiv&&Math.hypot(me.x-SG.x,me.z-SG.z)<100;
+  if(!aktiv)['sa','kundin_tuer'].forEach(function(k){var f=ST.F[k];if(!f||!f.o)return;var x=f.p?f.p.x:f.x,z=f.p?f.p.z:f.z;if(Math.hypot(x-SG.x,z-SG.z)<40){f.o.visible=false;if(f.p&&f.p.neu&&f.p.neu.o)f.p.neu.o.visible=false;if(f.p&&f.p.bl)f.p.bl.visible=false}});
+}
+
 var BORD=window.Strassenraender({scene:scene,mobile:MOB,noise:NT,weather:WXU,
   decorate:function(mesh,type){wxAn(mesh);wolkenMat(mesh.material,'strassenrand-3-'+type)},
   position:function(){return PLAN.an?camera.position:me},light:function(){return SPARM||window.__SPAR},
@@ -8325,7 +8355,7 @@ function frame(now){if(grafikVerloren)return;if(started&&!spielMarkiert)spielMer
   if(BORD)BORD.update(dt,started);
   if(!started)musikStep(dt);
   if(started&&PLAN.an)planStep(dt);
-  if(started&&!PLAN.an){var fx=(keys.d||keys.arrowright?1:0)-(keys.a||keys.arrowleft?1:0)+mv.x,fz=(keys.s||keys.arrowdown?1:0)-(keys.w||keys.arrowup?1:0)+mv.y,l,moved=0,i;if(OP.on||ANS.auf||SYN.in||VB.sitz||DA.kl||DA.st||AT.box||AT.cine||CH.open||KIN.sitz||hero&&hero.seq)fx=fz=0;var _bz=fz;if(BAL.in){vel.x=vel.z=0;}if(BOOT.in){BOOT.fx=fx;BOOT.fz=fz;fx=fz=0;vel.x=vel.z=0}if(SWIM.in){SWIM.fx=fx;SWIM.fz=fz;fx=fz=0;vel.x=vel.z=0}l=Math.hypot(fx,fz);
+  if(started&&!PLAN.an){var fx=(keys.d||keys.arrowright?1:0)-(keys.a||keys.arrowleft?1:0)+mv.x,fz=(keys.s||keys.arrowdown?1:0)-(keys.w||keys.arrowup?1:0)+mv.y,l,moved=0,i;if(OP.on||ANS.auf||SYN.in||VB.sitz||DA.kl||DA.st||AT.box||AT.cine||CH.open||KIN.sitz||hero&&hero.seq||STADTBILD&&STADTBILD.isOpen())fx=fz=0;var _bz=fz;if(BAL.in){vel.x=vel.z=0;}if(BOOT.in){BOOT.fx=fx;BOOT.fz=fz;fx=fz=0;vel.x=vel.z=0}if(SWIM.in){SWIM.fx=fx;SWIM.fz=fz;fx=fz=0;vel.x=vel.z=0}l=Math.hypot(fx,fz);
     for(i=0;i<TR.length;i++)tramStep(TR[i],dt,ride===TR[i]?-fz:0);vehStep(dt,fx);if(subT>0){subT-=dt;if(subT<=0)$('sub').style.opacity='0'}
     if(ride){me.x=ride.x;me.z=ride.z}
     else{if(l>1){fx/=l;fz/=l;l=1}
@@ -8360,6 +8390,7 @@ function frame(now){if(grafikVerloren)return;if(started&&!spielMarkiert)spielMer
   else camera.position.set(me.x,me.y+(KIN.sitz?1.2:1.72)+Math.sin(bob)*0.022,me.z);
   camera.rotation.set(me.pitch,me.yaw,0,'YXZ');SU.uT.value=(now*0.001)%4000;if(KEG&&KEG.visible){var kp=0.5+0.5*Math.sin(now/420);KEG.r.scale.setScalar(1+kp*0.25);KEG.r.material.opacity=0.8-kp*0.4}shadowAt(me.x,me.z);aoStep();if(TR.length&&Math.hypot(TR[0].x-me.x,TR[0].z-me.z)<120||ride)renderer.shadowMap.needsUpdate=(fN%3===0)||renderer.shadowMap.needsUpdate;
   if(OP.dr&&OP.ci&&OP.kc>0.004&&view==='schulter'&&!ride&&isFinite(OP.cp.x+OP.cp.z+OP.cl.x+OP.cl.z)&&canWalk(OP.cp.x,OP.cp.z)){var ke=OP.kc*OP.kc*(3-2*OP.kc),qa=camera.quaternion.clone(),pa=camera.position.clone();camera.position.copy(OP.cp);camera.lookAt(OP.cl);var qb=camera.quaternion.clone();camera.position.lerpVectors(pa,OP.cp,ke);camera.quaternion.copy(qa).slerp(qb,ke);var hk=window.innerWidth<window.innerHeight,f0=hk?72:58,f1=hk?46:36;camera.fov=f0+(f1-f0)*ke;camera.updateProjectionMatrix();OP.fov=true;FILL.intensity=0.75*ke;FILL.position.copy(camera.position);FILL.target.position.copy(OP.cl)}else if(OP.fov){OP.fov=false;FILL.intensity=0;resize()}
+  if(STADTBILD){STADTBILD.update(dt,started);stadtbildPostenSicht()}
   if(AN.on)anStep(Math.min(0.05,dt));else if(BHF.o){ztStehen(Math.min(0.05,dt));anDampfStep(Math.min(0.05,dt))}if(KIN.o)kinFrame();if(KS.on)ksStep(Math.min(0.05,dt));if(AT.cine)atCine(Math.min(0.05,dt));try{vglStep(Math.min(0.05,dt))}catch(e){}try{diagStep();figBlob();spurWelt();qualmStep(Math.min(0.05,dt));rauchStep(Math.min(0.05,dt));vogelStep(Math.min(0.05,dt));fahnStep(Math.min(0.05,dt));atemStep(Math.min(0.05,dt))}catch(e){}try{wetStep(Math.min(0.05,dt))}catch(e){}chStep();vbKam();if(RUHE.kino)try{ruheKam(Math.min(0.05,dt))}catch(e){}if(window.__cam){var C=window.__cam;camera.position.set(C[0],C[1],C[2]);camera.lookAt(C[3],C[4],C[5])}if(!window.__nr||!((window.__nf=(window.__nf||0)+1)%window.__nr))if(GTA.sk>0){camera.position.x+=(Math.random()-.5)*GTA.sk*0.25;camera.position.y+=(Math.random()-.5)*GTA.sk*0.2}if(SYN.in&&SYN.sc){synBild();renderer.render(SYN.sc,SYN.cam)}else if(HQ.on&&AN.on)hqRender();else{try{bootFrame(Math.min(0.05,dt))}catch(e){}try{kraTick(Math.min(0.05,dt))}catch(e){}try{padSpiegel()}catch(e){PRF.value=0}renderer.render(scene,camera)}if(snap){snap=false;try{develop()}catch(e){window.__err=(window.__err||[]);window.__err.push('foto: '+e.message)}}}
 /* Ton schon beim Start: erlaubt der Browser es ohne Tippen (z. B. direkt aus dem Menü heraus), beginnt „The Square Opens“ sofort an der Stelle, an der es im Menü lief; sonst mit der ersten Berührung */
 (function(){try{var p0=+(sessionStorage.getItem('ab32-mupos')||0);if(p0>0)MU.pos.platz=p0}catch(e){}try{var t=new Audio('a/still.mp3');t.volume=0.01;var p=t.play();if(p&&p.then)p.then(function(){try{t.pause()}catch(e){}tonInit()}).catch(function(){})}catch(e){}})();
