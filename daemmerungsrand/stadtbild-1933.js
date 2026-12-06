@@ -82,19 +82,19 @@
       inspect:function(){return{textures:textures.length,materials:Object.keys(materials).length,geometries:geometries.length}}};
   }
   function Stadtbild1933(options){
-    var scene=options.scene,manual='auto',date='',pool=null,entries={},elapsed=0,animationElapsed=0,time=0,dead=false,lastUI='',panel=null,button=null,badge=null,menuButton=null,previousFocus=null;
+    var scene=options.scene,manual=options.standard||'auto',date='',pool=null,entries={},elapsed=0,animationElapsed=0,time=0,dead=false,lastUI='',panel=null,button=null,badge=null,menuButton=null,previousFocus=null;
     var manualQuery=new URLSearchParams(root.location?root.location.search:'').get('zeitbild');
     if(D.periods.some(function(p){return p.key===manualQuery}))manual=manualQuery;
     function context(){return options.context?options.context():{}}
     function currentDate(){return D.resolveDate(context(),manual)}
-    function periodLabel(key){var p=D.periods.find(function(p){return p.key===key});return p?p.label:key==='nach-1933-03-11'?'Nach dem 11. März 1933':key==='nach-1933-04-20'?'Nach dem 20. April 1933':key==='datum-offen'?'Datum nicht gesichert':key.split('-').reverse().join('.')}
+    function periodLabel(key){var p=D.periods.find(function(p){return p.key===key});return p?p.label:key==='nach-1933-03-11'?'Nach dem 11. März 1933':key==='nach-1933-04-20'?'Nach dem 20. April 1933':key==='datum-offen'?'Datum nicht gesichert':key==='alle'?'Gesamtschau':key.split('-').reverse().join('.')}
     function refresh(){
       if(!panel)return;
       panel.querySelector('#sb-zeit').value=manual;
       var p=D.periods.find(function(p){return p.key===manual});panel.querySelector('#sb-erklaerung').textContent=p.note;
       panel.querySelector('#sb-datum').textContent=periodLabel(currentDate());
-      badge.textContent=(manual==='auto'?'Zeitspuren · ':'Ansicht · ')+periodLabel(currentDate());
-      panel.querySelectorAll('[data-sb-card]').forEach(function(c){var r=D.records.find(function(r){return r.id===c.dataset.sbCard});c.classList.toggle('sb-aktuell',r.period===currentDate());var tag=c.querySelector('.sb-zustand');tag.textContent=r.visit?(r.period===currentDate()?'In dieser Ansicht':'Eigene Zeitansicht'):'Quellennachweis · noch ohne Platzierung'})
+      badge.textContent=(manual==='auto'||manual==='alle'?'Zeitspuren · ':'Ansicht · ')+periodLabel(currentDate());
+      panel.querySelectorAll('[data-sb-card]').forEach(function(c){var r=D.records.find(function(r){return r.id===c.dataset.sbCard});var jetzt=currentDate()==='alle'||r.period===currentDate();c.classList.toggle('sb-aktuell',jetzt);var tag=c.querySelector('.sb-zustand');tag.textContent=r.visit?(jetzt?'In dieser Ansicht':'Eigene Zeitansicht'):'Quellennachweis · noch ohne Platzierung'})
     }
     function setPeriod(key){
       if(!D.periods.some(function(p){return p.key===key}))return false;
@@ -148,19 +148,19 @@
       if(elapsed<.3)return;elapsed=0;date=now;
       var pos=options.position(),near=false;
       D.records.forEach(function(r){if(!r.building)return;
-        var distance=Math.hypot(pos.x-r.visit.zo,pos.z+r.visit.zn),active=started&&date===r.period&&distance<95;
+        var distance=Math.hypot(pos.x-r.visit.zo,pos.z+r.visit.zn),active=started&&(date==='alle'||date===r.period)&&distance<95;
         var building=active?options.building(r.building):null;
         if(building&&building.parent&&building.visible){
           var entry=entries[r.id];if(!entry){if(!pool)pool=makeMaterials();var obj=pool.visual(r);scene.add(obj);entry=entries[r.id]={object:obj,root:null};obj.matrixAutoUpdate=false}
           building.updateMatrixWorld(true);entry.object.matrix.copy(building.matrixWorld);entry.object.matrixWorldNeedsUpdate=true;entry.object.visible=true;entry.root=building;near=true;
         }else if(entries[r.id]){entries[r.id].object.visible=false;entries[r.id].root=null}
       });
-      if(badge){badge.hidden=!started||(!near&&manual==='auto');var signature=manual+'|'+date;if(signature!==lastUI){lastUI=signature;refresh()}}
+      if(badge){badge.hidden=!started||(!near&&(manual==='auto'||manual==='alle'));var signature=manual+'|'+date;if(signature!==lastUI){lastUI=signature;refresh()}}
     }
     function dispose(){if(dead)return;dead=true;close();Object.keys(entries).forEach(function(k){scene.remove(entries[k].object)});entries={};if(pool)pool.dispose();if(panel)panel.remove();if(badge)badge.remove();if(menuButton)menuButton.remove()}
-    if(manual!=='auto'&&options.changed)options.changed(manual);
+    if(manual!=='auto'&&manual!=='alle'&&options.changed)options.changed(manual);
     return {update:update,dispose:dispose,open:open,close:close,visit:visit,setPeriod:setPeriod,
-      isPreview:function(){return manual!=='auto'},isOpen:function(){return!!(panel&&panel.open)},date:currentDate,
+      isPreview:function(){return manual!=='auto'&&manual!=='alle'},isOpen:function(){return!!(panel&&panel.open)},date:currentDate,
       inspect:function(){return{manual:manual,date:currentDate(),active:Object.keys(entries).filter(function(k){return entries[k].object.visible}),resources:pool?pool.inspect():{textures:0,materials:0,geometries:0}}}
     };
   }

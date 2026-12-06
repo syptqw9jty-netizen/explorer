@@ -95,6 +95,7 @@ function lifecycle(){
  assert.deepEqual(h.inspect().resources,resources,'repeated date/LOD changes do not allocate');
  me.x=2000;h.update(.4,true);assert(!prop.visible,'distance culls props');me.x=501;
  h.setPeriod('auto');context.node='08b';h.update(.4,true);assert(!prop.visible,'April 20 does not keep March 21 flags');
+ h.setPeriod('alle');h.update(.4,true);assert(prop.visible,'Gesamtschau shows March 21 flags');assert(!h.isPreview(),'Gesamtschau does not pause the story');h.setPeriod('auto');h.update(.4,true);
  h.dispose();h.dispose();assert.equal(scene.children.length,1,'only external building survives disposal');
  console.log('Lifecycle: no boot work, late buildings, removal/reload, topography, distance, 100 date switches and disposal OK');
 }
@@ -104,6 +105,7 @@ function legacyBoycott(){
  let date='1933-03-17';const box={STADTBILD:{date:()=>date},SG:{x:542,z:-157,obj:{visible:true}},me:{x:525,z:-156},ST:{F:{sa:{o:{visible:true},x:540,z:-160,p:{x:540,z:-160,neu:{o:{visible:true}},bl:{visible:true}}},kundin_tuer:{o:{visible:true},x:539,z:-158}}}};
  vm.createContext(box);vm.runInContext(code,box);box.stadtbildPostenSicht();assert(!box.SG.obj.visible);assert(!box.ST.F.sa.o.visible);assert(!box.ST.F.sa.p.bl.visible);assert(!box.ST.F.sa.p.neu.o.visible,'separate rendered replacement must also be hidden before this frame');
  date='1933-04-01';box.stadtbildPostenSicht();assert(box.SG.obj.visible);
+ date='alle';box.stadtbildPostenSicht();assert(box.SG.obj.visible,'Gesamtschau shows the boycott post');date='1933-04-01';
  box.me.x=900;box.stadtbildPostenSicht();assert(!box.SG.obj.visible,'no distant legacy sign');
  assert(!html.includes("(AT.on&&AT.tag===4&&AT.ph==='stadt')||SCHAU.an"),'undated test crowd cannot force April boycott');
  console.log('Integration: legacy signs, late NPCs and shadows follow the date');
