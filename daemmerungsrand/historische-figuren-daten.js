@@ -32,6 +32,7 @@ window.HistorischeFigurenDaten=[
   {
     "key": "paul",
     "file": "Paul",
+    "model": "Paul.gltf",
     "place": "Paul Michels · Rathaus",
     "x": 513,
     "z": -190,

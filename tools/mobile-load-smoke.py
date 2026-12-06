@@ -12,7 +12,7 @@ async def run():
  try:
   async with async_playwright() as pw:
    browser=await pw.chromium.launch(executable_path=os.environ.get('PB_CHROME','/usr/bin/google-chrome'),args=['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader','--disable-dev-shm-usage'])
-   for mobile,place in [(True,'ns-rathaus'),(True,''),(False,'ns-rathaus')]:
+   for mobile,place in ([(True,'ns-rathaus')] if os.environ.get('PB_RATHAUS_ONLY') else [(True,'ns-rathaus'),(True,''),(False,'ns-rathaus')]):
     settings={'viewport':{'width':844,'height':390},'is_mobile':True,'has_touch':True,'device_scale_factor':3,'user_agent':pw.devices['iPhone 13 Pro Max']['user_agent']} if mobile else {'viewport':{'width':1280,'height':800}}
     ctx=await browser.new_context(**settings);page=await ctx.new_page();errors=[];lost=[]
     page.on('pageerror',lambda e: errors.append(str(e)));page.on('crash',lambda _:lost.append('page crash'))
@@ -30,6 +30,10 @@ async def run():
     if place:
      await page.wait_for_function("__stadtbild1933.inspect().active.includes('rathaus')",timeout=240000)
     await page.wait_for_timeout(45000)
+    if place:
+     await page.wait_for_function("__ex().scene.getObjectByName('HistorischeFigur:paul')",timeout=120000)
+     record['paul_textures']=await page.evaluate("(()=>{var t=new Set();__ex().scene.getObjectByName('HistorischeFigur:paul').traverse(o=>{if(o.material)(Array.isArray(o.material)?o.material:[o.material]).forEach(m=>Object.values(m).forEach(v=>{if(v&&v.isTexture)t.add(v)}))});return t.size})()")
+     assert record['paul_textures']==2,record
     record['render']=await page.evaluate('__w.info()')
     record['texture_memory']=await page.evaluate('__texMem()')
     record['queue']=await page.evaluate('window.__modellLadebudget?__modellLadebudget():null')
