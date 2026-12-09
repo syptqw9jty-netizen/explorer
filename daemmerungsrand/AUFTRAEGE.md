@@ -98,3 +98,11 @@ Stand 2. Dez. 2026, 15:30, Version v13-66. Status: **erledigt** · **teilweise**
 - v13-85 Telefonstufe griff bei TextureLoader-Bildern nicht (Relief/Rauheit Böden, Ufermauern jetzt 512); Messhilfe `__texMem()`.
 - v13-86 Messung Telefon (Route Bahnhof → Westerntor → Rathaus → Dom): Bilder v/m 279 MB, davon 131 MB > 400 m entfernt; größter Posten v/m/bstr.glb 75 MB, rosenstrasse_m 25, Autos (l/) 57 MB davon 50 weit weg. Bahnhofstraße wird jetzt ab 650 m (Telefon) freigegeben und nah neu geladen (getestet: weg am Dom, wieder da am Bahnhof).
 - offen: Rosenstraße (hängt am Dachboden DA – vorsichtig), geparkte Autos weit weg, Passanten-Bilder 1K am Telefon (Held nutzt dieselben Modelle).
+
+## v13-113 · Hochformat (9. Dez. 2026)
+- erledigt: Spiel und Hauptmenü auch hochkant spielbar (Drehhinweis, Spielpause hochkant und Quer-Sperre entfernt; Manifest „any“).
+- Kamera: Brennweiten bleiben fürs Querformat gesetzt; hochkant rechnet `PerspectiveCamera.updateProjectionMatrix` daraus den senkrechten Winkel (gut die Hälfte des Querformat-Ausschnitts, max. 90°, in Filmszenen 2/3 und max. 96°). Schulterblick hochkant 4,0 m Abstand, Figur näher zur Bildmitte (0,24 m statt 0,42 m seitlich).
+- Sucher hochkant im Format 2:3, Abzüge dann 1000×1500.
+- Oberfläche: eigener Block `@media (orientation:portrait)` am Ende des Stils (Ladebild unten, Untertitel über den Daumen, Antworten als Tafel unten, Dokumente volle Breite).
+- Messung (Swiftshader, gleicher Ort): hochkant weniger Zeichenaufrufe und Dreiecke als quer (z. B. 741/990 Tsd. gegen 786/1,6 Mio.), Bildzeit nicht schlechter.
+- offen: Schulterblick mit Figur hochkant am Gerät prüfen (Figur lädt im Testbrowser nicht).

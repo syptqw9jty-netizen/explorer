@@ -83,7 +83,7 @@ html,body{margin:0;height:100%;overflow:hidden;background:#0c0d0f;color:#e9e4d8;
 #hint{font-size:11px;color:#bdb7a9;line-height:1.5;margin-top:8px;max-width:44em}
 @media(max-height:480px){#lp h1{font-size:30px}#cap{margin:8px 0 10px}#hint{display:none}}
 /* ---------- Querformat: Bedienung an die Daumen. Karte oben rechts, Knopfreihe unten rechts (Fahren: Pedale ganz außen), Handlungsknopf darüber, Untertitel unten in der Mitte ---------- */
-#dreh{display:none;position:fixed;inset:0;z-index:99;background:#0c0d0f;color:#e9e4d8;align-items:center;justify-content:center;flex-direction:column;gap:22px;text-align:center;padding:30px;font-size:12px;letter-spacing:.22em;text-transform:uppercase}#dreh i{width:78px;height:44px;border:2px solid #e9e4d8;border-radius:9px;display:block;animation:dreh 2.6s ease-in-out infinite}@keyframes dreh{0%,20%{transform:rotate(90deg)}55%,100%{transform:rotate(0)}}@media (orientation:portrait) and (max-width:900px){#dreh{display:flex}}
+#dreh{display:none;position:fixed;inset:0;z-index:99;background:#0c0d0f;color:#e9e4d8;align-items:center;justify-content:center;flex-direction:column;gap:22px;text-align:center;padding:30px;font-size:12px;letter-spacing:.22em;text-transform:uppercase}#dreh i{width:78px;height:44px;border:2px solid #e9e4d8;border-radius:9px;display:block;animation:dreh 2.6s ease-in-out infinite}@keyframes dreh{0%,20%{transform:rotate(90deg)}55%,100%{transform:rotate(0)}}
 #ui{flex-direction:row;flex-wrap:nowrap;justify-content:flex-end;align-items:flex-end;gap:8px;bottom:calc(14px + env(safe-area-inset-bottom))}
 #ui button{padding:12px 14px;white-space:nowrap}
 #tonb{order:1}#kamb{order:2}#view{order:3}#ped{order:4}
@@ -287,6 +287,36 @@ body:has(#ui[style*="flex"]) #st{display:block!important}
 .plansteuer>div{display:flex;gap:7px}.plansteuer .g{position:static!important;font:600 13px/1.2 var(--schrift);min-height:44px;padding:10px 12px;touch-action:none}.plansteuer>div .g{flex:1}.plansteuer .g:active,.plansteuer .g:focus-visible{background:#e8e1d3;color:#201d18}
 body.planung #ui>*:not(#mm),body.planung #acth,body.planung #sub,body.planung #ath{visibility:hidden!important}
 @media(max-height:500px){.planleiste{padding:5px 9px;gap:9px;font-size:12px}#planinfo{top:calc(61px + env(safe-area-inset-top));font-size:11px}.plansteuer{gap:4px}.plansteuer .g{min-height:40px;padding:8px}}
+
+/* ---------- Hochformat (Handy hochkant): Bild bleibt die Bühne. Joystick unten links, Knopfraute unten rechts, Karte oben rechts;
+   Untertitel stehen über den Daumen, Antworten kommen als Tafel von unten, Dokumente nehmen die volle Breite. ---------- */
+@media (orientation:portrait){
+#lt{left:0!important;right:0!important;top:auto!important;bottom:0!important;justify-content:flex-end!important;padding:90px calc(20px + env(safe-area-inset-right)) calc(18px + env(safe-area-inset-bottom)) calc(20px + env(safe-area-inset-left))!important;background:linear-gradient(180deg,rgba(14,8,6,0) 0,rgba(14,8,6,.8) 90px,rgba(14,8,6,.94) 100%)!important}
+#sl img{object-position:42% 30%!important}
+#logo{width:min(84%,380px)!important;margin-bottom:10px!important}
+#tt{left:0!important;right:0!important;width:auto!important;top:calc(16px + env(safe-area-inset-top))!important;bottom:auto!important;text-align:center}
+#go{font-size:24px}
+#st{left:calc(16px + env(safe-area-inset-left));bottom:calc(16px + env(safe-area-inset-bottom));width:112px;height:112px}
+#st i{width:48px;height:48px;margin:-24px}
+#ui{right:calc(4px + env(safe-area-inset-right))!important;bottom:calc(8px + env(safe-area-inset-bottom))!important}
+#mm{width:92px!important;height:92px!important}
+#acth{right:calc(14px + env(safe-area-inset-right));left:auto;bottom:calc(196px + env(safe-area-inset-bottom));max-width:64vw}
+#ath{top:calc(110px + env(safe-area-inset-top));max-width:86vw}
+#sub{bottom:calc(196px + env(safe-area-inset-bottom))!important;max-width:88vw!important;font-size:16px!important}
+#wahl{left:calc(10px + env(safe-area-inset-left));right:calc(10px + env(safe-area-inset-right));width:auto;top:auto;bottom:calc(12px + env(safe-area-inset-bottom));transform:none;max-height:58vh;overflow-y:auto}
+#wahl button{font-size:17px;padding:11px 14px 11px 13px}
+#wahl[style*="flex"]~#sub{left:calc(16px + env(safe-area-inset-left))!important;right:calc(16px + env(safe-area-inset-right))!important;top:calc(112px + env(safe-area-inset-top))!important;bottom:auto!important;max-width:none!important;width:auto!important;text-align:center!important}
+#sz{left:0;right:0;max-height:88%;padding-left:18px;padding-right:18px}
+#sz h2,#card h2{font-size:26px}
+#tonp{width:min(330px,88vw)}
+#ks.an .kb{height:9vh}#ksx{top:calc(9vh + 10px)}
+#kst{font-size:16px;padding:0 5vw}
+#kbar{bottom:calc(76px + env(safe-area-inset-bottom))}
+.planleiste{left:calc(10px + env(safe-area-inset-left));right:calc(10px + env(safe-area-inset-right));top:calc(112px + env(safe-area-inset-top))}
+#planinfo{left:16px;right:16px;top:calc(176px + env(safe-area-inset-top))}
+#vbs{max-width:60vw}
+#fsub{left:5%;right:5%;bottom:calc(150px + env(safe-area-inset-bottom));font-size:18px}
+}
 </style></head><body>
 <canvas id="cv"></canvas><div id="glanz"></div><div id="vig"></div><div id="korn"></div>
 <a class="g" id="back" href="./">Menü</a>
@@ -407,9 +437,18 @@ function wxAn(o){o.traverse(function(m){if(!m.isMesh||!m.material)return;(Array.
 renderer.toneMapping=THREE.CustomToneMapping;renderer.toneMappingExposure=0.68;
 renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.shadowMap.autoUpdate=false;
 var UNP={value:new THREE.Vector4(-9e4,-9e4,0,0)};
+/* Hochformat: Alle Brennweiten im Spiel sind fürs Querformat gesetzt (senkrechter Bildwinkel). Hochkant rechnet jede Kamera
+   daraus einen senkrechten Winkel, der gut die Hälfte des waagrechten Querformat-Ausschnitts zeigt (höchstens 90°).
+   So bleiben Schulterblick, Dialoge, Sucher und Spiegelungen ohne Sonderfälle stimmig; der Wert in .fov bleibt unverändert. */
+(function(){var P=THREE.PerspectiveCamera.prototype,U=P.updateProjectionMatrix,D=Math.PI/180;
+P.updateProjectionMatrix=function(){var a=this.aspect,f=this.fov;if(!(a>0&&a<0.98)||this.userData.fovFest)return U.call(this);
+  /* in Filmszenen (Kino-Balken) mehr Breite halten, damit Zwiegespräche zu zweit im Bild bleiben */
+  var ki=document.body.classList.contains('kino'),t=Math.min(1,(1-a)/0.52),v=f*D,hq=2*Math.atan(Math.tan(v/2)*1.9),h=v+(hq*(ki?0.66:0.52)-v)*t,nv=Math.min((ki?96:90)*D,2*Math.atan(Math.tan(h/2)/a));
+  this.fov=Math.max(f,nv/D);U.call(this);this.fov=f}})();
+var HOCH=false;
 var scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(60,1,0.3,1400),SUN=new V3(0.908,0.259,0.330).normalize();   /* Frühjahrsvormittag: Sonne 15° hoch im Ostsüdosten, hinter Dunst */
 scene.fog=new THREE.FogExp2(new THREE.Color(0.47,0.45,0.42),0.0052);
-function resize(){var w=window.innerWidth,h=window.innerHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.fov=kam?(w<h?58:44):(w<h?72:58);camera.updateProjectionMatrix()}
+function resize(){var w=window.innerWidth,h=window.innerHeight;renderer.setSize(w,h,false);camera.aspect=w/h;HOCH=w<h;document.body.classList.toggle('hoch',HOCH);camera.fov=kam?44:58;camera.updateProjectionMatrix()}
 window.addEventListener('resize',resize);resize();
 /* Himmel: Verlauf, Sonne, Dunst, ziehende Wolken; daraus auch das Umgebungslicht */
 var nd=new Uint8Array(64*64*4),k,sr=7;function rnd(){sr=(sr*16807)%2147483647;return sr/2147483647}
@@ -3497,7 +3536,7 @@ function musikStep(dt){if(!MU.ok)return;var t=AC.currentTime,D=MU.d[MU.akt],geht
   /* Stadt tritt beim Sprechen leicht zurück, Stimmen bleiben vorn */
   SND.m.gain.setTargetAtTime(MU.MIX.c/100*Math.pow(10,(rd?-3.5:0)/20),t,0.08)}
 /* Ton so früh wie möglich: beim ersten Tippen oder Tastendruck irgendwo, auch schon auf dem Ladebild (vorher lässt kein Browser Ton zu) */
-(function(){var los=function(){tonInit();try{var so=screen.orientation;if(so&&so.lock)so.lock('landscape').catch(function(){})}catch(e){}try{if(AC&&AC.state==='suspended')AC.resume()}catch(e){}if(SND.ok&&AC.state==='running'){var tt=$('tt');if(tt)tt.style.display='none';['touchend','click','keydown'].forEach(function(n){document.removeEventListener(n,los,true)})}};['touchend','click','keydown'].forEach(function(n){document.addEventListener(n,los,true)})})();
+(function(){var los=function(){tonInit();try{if(AC&&AC.state==='suspended')AC.resume()}catch(e){}if(SND.ok&&AC.state==='running'){var tt=$('tt');if(tt)tt.style.display='none';['touchend','click','keydown'].forEach(function(n){document.removeEventListener(n,los,true)})}};['touchend','click','keydown'].forEach(function(n){document.addEventListener(n,los,true)})})();
 document.addEventListener('visibilitychange',function(){if(!SND.ok)return;try{if(document.hidden||grafikVerloren){AC.suspend();MU.d.forEach(function(d){d.el.pause()})}else{AC.resume();var D=MU.d[MU.akt];if(D&&D.n){var p=D.el.play();if(p&&p.catch)p.catch(function(){})}}}catch(e){}});
 /* Regler: Musik, Stimmen, Stadt getrennt */
 (function(){var P=$('tonp');[['m','mxm'],['s','mxs'],['c','mxc']].forEach(function(e){var i=$(e[1]);i.value=MU.MIX[e[0]];i.parentNode.setAttribute('data-v',i.value+' %');i.addEventListener('input',function(){i.parentNode.setAttribute('data-v',i.value+' %');MU.MIX[e[0]]=+i.value;try{localStorage.setItem('ab32-mix2',JSON.stringify(MU.MIX))}catch(x){}mixSet()})});
@@ -3622,7 +3661,7 @@ function opEnde(){if(OP.st===3||OP.st===4)return;if(OP.src){try{OP.src.stop()}ca
 $('opx').addEventListener('click',opEnde);
 function dre(d,tx,tz,dt,r){var da=Math.atan2(Math.sin(Math.atan2(tx-d.x,tz-d.z)-d.yaw),Math.cos(Math.atan2(tx-d.x,tz-d.z)-d.yaw));d.yaw+=da*Math.min(1,dt*r)}
 function opStep(dt){var d=OP.dr;if(!d||!d.bereit||OP.st===0)return;if(OP.frost)dt=0;if(d.seq||d.im){if(d.im)sitzen(d,d.im.v,d.im.re);d.o.visible=true;Fig.animate(d,dt);Fig.kopf(d,d.yaw,dt);ikAnw(d);Fig.folge(d);return}
-  if(OP.on){OP.t+=dt;mv.x=mv.y=0;if(hero){hero.it=0;hyaw=Math.atan2(d.x-me.x,d.z-me.z)}var hl=Math.hypot(d.x-me.x,d.z-me.z)||1,hx=(d.x-me.x)/hl,hz=(d.z-me.z)/hl,sx=-hz*OP.sd,sz2=hx*OP.sd,q=window.innerWidth<window.innerHeight?1.4:1,eh=me.y+1.62,P=new V3(),K=new V3(),i=OP.li;
+  if(OP.on){OP.t+=dt;mv.x=mv.y=0;if(hero){hero.it=0;hyaw=Math.atan2(d.x-me.x,d.z-me.z)}var hl=Math.hypot(d.x-me.x,d.z-me.z)||1,hx=(d.x-me.x)/hl,hz=(d.z-me.z)/hl,sx=-hz*OP.sd,sz2=hx*OP.sd,q=HOCH?1.15:1,eh=me.y+1.62,P=new V3(),K=new V3(),i=OP.li;
     if(OP.st===1){/* Fahrer kommt vom Wagen herüber und bleibt vor dem Fotografen stehen */var rx=OP.px-d.x,rz=OP.pz-d.z,rl=Math.hypot(rx,rz);d.sp+=((rl>0.25?Math.min(1.6,0.5+rl*1.2):0)-d.sp)*Math.min(1,dt*5);if(rl>0.05){d.x+=rx/rl*d.sp*dt;d.z+=rz/rl*d.sp*dt}if(rl<1.0)dre(d,OP.hx,OP.hz,dt,5);else d.yaw=Math.atan2(rx,rz);if(OP.t>3.2||rl<0.12){d.sp=0;OP.st=2;opZeile(0)}}
     else{OP.lt+=dt;d.sp+=(0-d.sp)*Math.min(1,dt*6);dre(d,OP.hx,OP.hz,dt,4);var L=OL[i],z=function(v,zi,r){return v+(zi-v)*Math.min(1,dt*r)};
       OP.gA=z(OP.gA,i===0&&OP.lt>0.9?1:0,i===0?3.2:4);OP.gB=z(OP.gB,i===1&&OP.lt<1.5?1:0,4);OP.gC=z(OP.gC,i===2&&OP.lt>1.2&&OP.lt<2.5?1:0,5);
@@ -3631,7 +3670,7 @@ function opStep(dt){var d=OP.dr;if(!d||!d.bereit||OP.st===0)return;if(OP.frost)d
     if(OP.st===1||i===0){P.set(me.x-hx*1.25*q+sx*0.62,eh+0.06,me.z-hz*1.25*q+sz2*0.62);K.set(d.x,eh-0.08,d.z)}
     else if(i===1){P.set(d.x+hx*1.15*q+sx*0.66,eh+0.04,d.z+hz*1.15*q+sz2*0.66);K.set(me.x+sx*0.12,eh-0.1,me.z+sz2*0.12)}
     else{P.set(me.x-hx*0.35*q+sx*0.78,eh+0.03,me.z-hz*0.35*q+sz2*0.78);K.set(d.x-sx*0.1,eh+0.03,d.z-sz2*0.1)}
-    var zf=window.innerWidth<window.innerHeight?1.55:1.6;P.x=K.x+(P.x-K.x)*zf;P.z=K.z+(P.z-K.z)*zf;
+    var zf=HOCH?1.55:1.6;P.x=K.x+(P.x-K.x)*zf;P.z=K.z+(P.z-K.z)*zf;
     /* Mund nach der Hüllkurve der Aufnahme, Zuhörer blinzelt; Brauen heben sich leicht beim Sprechen */
     if(OP.st===2&&JAW&&JAW[i]){var sp2=OL[i][0]==='F'?d:hero,zu=OL[i][0]==='F'?hero:d,jv=JAW[i][Math.min(JAW[i].length-1,Math.floor(OP.lt*50))]||0;if(OP.lt>OL[i][2])jv=0;Fig.mimik(sp2,'JawOpen',jv*0.55);Fig.mimik(sp2,'MouthWide',jv*0.18);Fig.mimik(sp2,'BrowUp_L',jv*0.2);Fig.mimik(sp2,'BrowUp_R',jv*0.2);Fig.mimik(zu,'JawOpen',0);Fig.mimik(zu,'MouthWide',0)}
     blk.a-=dt;blk.b-=dt;[[hero,'a'],[d,'b']].forEach(function(e){var v=blk[e[1]]<0.13&&blk[e[1]]>0?1:0;Fig.mimik(e[0],'Blink_L',v);Fig.mimik(e[0],'Blink_R',v);if(blk[e[1]]<0)blk[e[1]]=2.2+Math.random()*3.5});
@@ -8255,9 +8294,9 @@ mapC.addEventListener('wheel',function(e){e.preventDefault();MV.z*=e.deltaY<0?1.
 /* ---------- Kamera: Sucher, Auslöser, Abzug auf Papier, Album ---------- */
 var kam=false,snap=false,kPrev='schulter',ALB=[],AC=null;
 try{ALB=JSON.parse(localStorage.getItem('ab32-album')||'[]')}catch(e){ALB=[]}
-function kRect(){var w=window.innerWidth,h=window.innerHeight,fw=Math.min(w*0.94,(h*0.66)*1.5),fh=fw/1.5;return{x:(w-fw)/2,y:Math.max(54,(h-fh)/2-30),w:fw,h:fh}}
+function kRect(){var w=window.innerWidth,h=window.innerHeight;if(h>w){/* hochkant: Sucher im Hochformat 2:3 */var gh=Math.min(h*0.72,w*0.9*1.5),gw=gh/1.5;return{x:(w-gw)/2,y:Math.max(64,(h-gh)/2-46),w:gw,h:gh}}var fw=Math.min(w*0.94,(h*0.66)*1.5),fh=fw/1.5;return{x:(w-fw)/2,y:Math.max(54,(h-fh)/2-30),w:fw,h:fh}}
 function kLay(){var r=kRect(),f=$('kf').style;f.left=r.x+'px';f.top=r.y+'px';f.width=r.w+'px';f.height=r.h+'px'}
-function kamSet(on){if(on)stKamera();kam=on;$('kam').style.display=on?'block':'none';$('ui').style.display=on?'none':'flex';$('ort').style.display=$('back').style.display=$('lbl').style.display=on?'none':'';if(on){kPrev=view;if(!ride)view='ich';else view='innen';kLay()}else{view=ride?'innen':kPrev;label()}camera.fov=on?(window.innerWidth<window.innerHeight?58:44):(window.innerWidth<window.innerHeight?72:58);camera.updateProjectionMatrix()}
+function kamSet(on){if(on)stKamera();kam=on;$('kam').style.display=on?'block':'none';$('ui').style.display=on?'none':'flex';$('ort').style.display=$('back').style.display=$('lbl').style.display=on?'none':'';if(on){kPrev=view;if(!ride)view='ich';else view='innen';kLay()}else{view=ride?'innen':kPrev;label()}camera.fov=on?44:58;camera.updateProjectionMatrix()}
 /* Ablauf im Schulterblick: Apparat heben – Kamera fährt ans Auge – Sucher; am Ende umgekehrt */
 var kPh='',kT=0,kUp=0;
 $('kamb').addEventListener('click',function(){if(kPh)return;if(!ride&&view==='schulter'&&hero){kPh='up';kT=0;$('ui').style.display='none'}else{kPh='on';kamSet(true)}});
@@ -8266,7 +8305,7 @@ function klick(){hap(2);if(spiel('kamera',0.9,1))return;if(spiel('klick',0.8,0.9
 $('ks').addEventListener('click',function(){snap=true});
 function ortName(){var n='Paderborn',bd=170;if(nav)nav.orte.forEach(function(o){var d=Math.hypot(o.ost-me.x,-o.nord-me.z);if(d<bd){bd=d;n=o.name}});return n}
 /* nach dem Zeichnen des Bildes: Sucherausschnitt übernehmen, in Grauwerte wandeln, auf Papier mit Randvermerk setzen */
-function develop(){var cv=renderer.domElement,r=kRect(),k=cv.width/window.innerWidth,W=1500,H=1000,c=document.createElement('canvas');c.width=W;c.height=H;var g=c.getContext('2d');g.drawImage(cv,r.x*k,r.y*k,r.w*k,r.h*k,0,0,W,H);
+function develop(){var cv=renderer.domElement,r=kRect(),k=cv.width/window.innerWidth,W=r.w>=r.h?1500:1000,H=r.w>=r.h?1000:1500,c=document.createElement('canvas');c.width=W;c.height=H;var g=c.getContext('2d');g.drawImage(cv,r.x*k,r.y*k,r.w*k,r.h*k,0,0,W,H);
   var im=g.getImageData(0,0,W,H),d=im.data,i,v;for(i=0;i<d.length;i+=4){v=(d[i]*0.30+d[i+1]*0.59+d[i+2]*0.11)/255;v=v<0.5?2*v*v:1-2*(1-v)*(1-v);v=0.06+v*0.9;v=v*255+(Math.random()-0.5)*9;d[i]=v*1.0;d[i+1]=v*0.985;d[i+2]=v*0.95}g.putImageData(im,0,0);
   var p=document.createElement('canvas'),M=48,B=92;p.width=W+M*2;p.height=H+M+B;var q=p.getContext('2d');q.fillStyle='#efeae0';q.fillRect(0,0,p.width,p.height);q.drawImage(c,M,M);q.fillStyle='#4a443c';q.font='italic 30px Georgia,"Times New Roman",serif';q.textBaseline='middle';q.fillText('Der Besucher  ·  '+ortName()+'  ·  Spielaufnahme',M,M+H+B/2);
   var full=p.toDataURL('image/jpeg',0.9),t=document.createElement('canvas');t.width=520;t.height=Math.round(520*p.height/p.width);t.getContext('2d').drawImage(p,0,0,t.width,t.height);ALB.unshift({t:t.toDataURL('image/jpeg',0.8),f:full,o:ortName()});albSave();c.width=p.width=1;
@@ -8354,7 +8393,7 @@ var BORD=window.Strassenraender({scene:scene,mobile:MOB,noise:NT,weather:WXU,
   },
   ruralValid:function(x,z){return !imSchnitt(x,z)&&!(PAD.L&&padNass(x,z))&&!umStrNah(x,z,1.4)}
 });window.__bordsteine=BORD;window.__strassenraender=BORD;
-function frame(now){if(grafikVerloren)return;if(started&&!spielMarkiert)spielMerken(true);requestAnimationFrame(frame);if(window.__DIAG)window.__DIAG.f++;var dt=Math.min(0.1,(now-last)/1000);try{gpTick(dt)}catch(e){}UWT.value=(now/1000)%600;last=now;if(window.__dt)dt=window.__dt;if(MOB&&window.innerHeight>window.innerWidth&&window.innerWidth<900)return; /* hochkant: Spiel steht, Hinweis zum Drehen liegt darüber */
+function frame(now){if(grafikVerloren)return;if(started&&!spielMarkiert)spielMerken(true);requestAnimationFrame(frame);if(window.__DIAG)window.__DIAG.f++;var dt=Math.min(0.1,(now-last)/1000);try{gpTick(dt)}catch(e){}UWT.value=(now/1000)%600;last=now;if(window.__dt)dt=window.__dt;
   var cp=Math.cos(me.pitch);fwd.set(-Math.sin(me.yaw)*cp,Math.sin(me.pitch),-Math.cos(me.yaw)*cp);
   if(HF)HF.update(dt,started&&!PLAN.an);
   if(BORD)BORD.update(dt,started);
@@ -8387,14 +8426,14 @@ function frame(now){if(grafikVerloren)return;if(started&&!spielMarkiert)spielMer
   if(PLAN.an)camera.position.set(me.x,PLAN.y,me.z);
   else if(ride&&view==='innen')camera.position.set(ride.x+ride.dx*ride.half*0.45,ride.eye,ride.z+ride.dz*ride.half*0.45);
   else if(ride){var dC=ride.cd||13;if(ride.car)camera.position.set(ride.x-fwd.x*dC,ride.oy+Math.max(1.15,1.55-fwd.y*dC),ride.z-fwd.z*dC);else camera.position.set(ride.x-fwd.x*dC,Math.max(2.2,3.4-fwd.y*dC),ride.z-fwd.z*dC)}
-  else if(view==='schulter'){var rx=Math.cos(me.yaw),rz=-Math.sin(me.yaw),kk=Math.min(1,dt*14),tx=me.x+rx*0.42,tz=me.z+rz*0.42;if(Math.hypot(tx-cT.x,tz-cT.z)>8)cT.set(tx,1.5,tz);cT.x+=(tx-cT.x)*kk;cT.y=1.55+me.y;cT.z+=(tz-cT.z)*kk;
+  else if(view==='schulter'){var rx=Math.cos(me.yaw),rz=-Math.sin(me.yaw),kk=Math.min(1,dt*14),sOf=HOCH?0.24:0.42,tx=me.x+rx*sOf,tz=me.z+rz*sOf;if(Math.hypot(tx-cT.x,tz-cT.z)>8)cT.set(tx,1.5,tz);cT.x+=(tx-cT.x)*kk;cT.y=1.55+me.y;cT.z+=(tz-cT.z)*kk;
     /* Abstand kürzen, wenn ein Haus zwischen Kamera und Figur läge */
-    var CDM=(window.innerWidth<window.innerHeight?5.0:4.2)+Math.min(0.7,Math.hypot(vel.x,vel.z)*0.12),t=CDM;if(VB.in){CDM=Math.min(CDM,2.7);t=CDM}var _vq,q;if(BOOT.in){CDM=6.8;t=CDM}else if(!DA.auf&&!DA.kl)for(q=0.6;q<=CDM;q+=0.35){if(!canWalk(cT.x-fwd.x*q,cT.z-fwd.z*q)){t=Math.max(0.6,q-0.45);break}}if(OP.on)t=Math.min(t,3.4);if(AN.nah){if(Math.hypot(vel.x,vel.z)>0.4||Math.abs(mv.x)+Math.abs(mv.y)>0.1)AN.nah=0;else t=Math.min(t,2.8)}cD+=(t-cD)*Math.min(1,dt*(t<cD?(OP.on?2.5:20):3));
+    var CDM=(HOCH?4.0:4.2)+Math.min(0.7,Math.hypot(vel.x,vel.z)*0.12),t=CDM;if(VB.in){CDM=Math.min(CDM,2.7);t=CDM}var _vq,q;if(BOOT.in){CDM=6.8;t=CDM}else if(!DA.auf&&!DA.kl)for(q=0.6;q<=CDM;q+=0.35){if(!canWalk(cT.x-fwd.x*q,cT.z-fwd.z*q)){t=Math.max(0.6,q-0.45);break}}if(OP.on)t=Math.min(t,3.4);if(AN.nah){if(Math.hypot(vel.x,vel.z)>0.4||Math.abs(mv.x)+Math.abs(mv.y)>0.1)AN.nah=0;else t=Math.min(t,2.8)}cD+=(t-cD)*Math.min(1,dt*(t<cD?(OP.on?2.5:20):3));
     camera.position.set(cT.x-fwd.x*cD,Math.max(me.y+0.3,cT.y-fwd.y*cD),cT.z-fwd.z*cD);if(VB.in)camera.position.y=Math.min(camera.position.y,me.y+3.05);/* Gewicht: die Kamera geht leicht mit dem Schritt mit und atmet im Stand */if(!OP.on&&!window.__cam){var swk=Math.min(1,Math.hypot(vel.x,vel.z)/4.5),swl=Math.sin(bob*0.5)*0.014*swk;camera.position.y+=Math.sin(bob)*0.017*swk+Math.sin(now*0.0011)*0.004;camera.position.x+=rx*swl;camera.position.z+=rz*swl}
     if(kPh==='in'||kPh==='out'){var ke=kPh==='in'?kT:1-kT;ke=Math.max(0,Math.min(1,ke));ke=ke*ke*(3-2*ke);camera.position.x+=(me.x-camera.position.x)*ke;camera.position.y+=(me.y+1.72-camera.position.y)*ke;camera.position.z+=(me.z-camera.position.z)*ke}}
   else camera.position.set(me.x,me.y+(KIN.sitz?1.2:1.72)+Math.sin(bob)*0.022,me.z);
   camera.rotation.set(me.pitch,me.yaw,0,'YXZ');SU.uT.value=(now*0.001)%4000;if(KEG&&KEG.visible){var kp=0.5+0.5*Math.sin(now/420);KEG.r.scale.setScalar(1+kp*0.25);KEG.r.material.opacity=0.8-kp*0.4}shadowAt(me.x,me.z);aoStep();if(TR.length&&Math.hypot(TR[0].x-me.x,TR[0].z-me.z)<120||ride)renderer.shadowMap.needsUpdate=(fN%3===0)||renderer.shadowMap.needsUpdate;
-  if(OP.dr&&OP.ci&&OP.kc>0.004&&view==='schulter'&&!ride&&isFinite(OP.cp.x+OP.cp.z+OP.cl.x+OP.cl.z)&&canWalk(OP.cp.x,OP.cp.z)){var ke=OP.kc*OP.kc*(3-2*OP.kc),qa=camera.quaternion.clone(),pa=camera.position.clone();camera.position.copy(OP.cp);camera.lookAt(OP.cl);var qb=camera.quaternion.clone();camera.position.lerpVectors(pa,OP.cp,ke);camera.quaternion.copy(qa).slerp(qb,ke);var hk=window.innerWidth<window.innerHeight,f0=hk?72:58,f1=hk?46:36;camera.fov=f0+(f1-f0)*ke;camera.updateProjectionMatrix();OP.fov=true;FILL.intensity=0.75*ke;FILL.position.copy(camera.position);FILL.target.position.copy(OP.cl)}else if(OP.fov){OP.fov=false;FILL.intensity=0;resize()}
+  if(OP.dr&&OP.ci&&OP.kc>0.004&&view==='schulter'&&!ride&&isFinite(OP.cp.x+OP.cp.z+OP.cl.x+OP.cl.z)&&canWalk(OP.cp.x,OP.cp.z)){var ke=OP.kc*OP.kc*(3-2*OP.kc),qa=camera.quaternion.clone(),pa=camera.position.clone();camera.position.copy(OP.cp);camera.lookAt(OP.cl);var qb=camera.quaternion.clone();camera.position.lerpVectors(pa,OP.cp,ke);camera.quaternion.copy(qa).slerp(qb,ke);var f0=58,f1=36;camera.fov=f0+(f1-f0)*ke;camera.updateProjectionMatrix();OP.fov=true;FILL.intensity=0.75*ke;FILL.position.copy(camera.position);FILL.target.position.copy(OP.cl)}else if(OP.fov){OP.fov=false;FILL.intensity=0;resize()}
   if(STADTBILD){STADTBILD.update(dt,started);stadtbildPostenSicht()}
   if(AN.on)anStep(Math.min(0.05,dt));else if(BHF.o){ztStehen(Math.min(0.05,dt));anDampfStep(Math.min(0.05,dt))}if(KIN.o)kinFrame();if(KS.on)ksStep(Math.min(0.05,dt));if(AT.cine)atCine(Math.min(0.05,dt));try{vglStep(Math.min(0.05,dt))}catch(e){}try{diagStep();figBlob();spurWelt();qualmStep(Math.min(0.05,dt));rauchStep(Math.min(0.05,dt));vogelStep(Math.min(0.05,dt));fahnStep(Math.min(0.05,dt));atemStep(Math.min(0.05,dt))}catch(e){}try{wetStep(Math.min(0.05,dt))}catch(e){}chStep();vbKam();if(RUHE.kino)try{ruheKam(Math.min(0.05,dt))}catch(e){}if(window.__cam){var C=window.__cam;camera.position.set(C[0],C[1],C[2]);camera.lookAt(C[3],C[4],C[5])}if(!window.__nr||!((window.__nf=(window.__nf||0)+1)%window.__nr))if(GTA.sk>0){camera.position.x+=(Math.random()-.5)*GTA.sk*0.25;camera.position.y+=(Math.random()-.5)*GTA.sk*0.2}if(SYN.in&&SYN.sc){synBild();renderer.render(SYN.sc,SYN.cam)}else if(HQ.on&&AN.on)hqRender();else{try{bootFrame(Math.min(0.05,dt))}catch(e){}try{kraTick(Math.min(0.05,dt))}catch(e){}try{padSpiegel()}catch(e){PRF.value=0}renderer.render(scene,camera)}if(snap){snap=false;try{develop()}catch(e){window.__err=(window.__err||[]);window.__err.push('foto: '+e.message)}}}
 /* Ton schon beim Start: erlaubt der Browser es ohne Tippen (z. B. direkt aus dem Menü heraus), beginnt „The Square Opens“ sofort an der Stelle, an der es im Menü lief; sonst mit der ersten Berührung */

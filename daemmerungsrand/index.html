@@ -24,7 +24,8 @@ html,body{margin:0;height:100%;background:var(--rot);color:var(--text);overflow:
 #dreh{display:none;position:fixed;inset:0;z-index:99;background:var(--flaeche-fest);color:var(--text);align-items:center;justify-content:center;flex-direction:column;gap:20px;text-align:center;padding:30px;font:600 22px/1.2 var(--schrift)}
 #dreh img{width:112px;height:112px;border-radius:22px}
 #dreh i{width:78px;height:44px;border:2px solid var(--text);border-radius:8px;display:block;animation:dreh 2.6s ease-in-out infinite}@keyframes dreh{0%,20%{transform:rotate(90deg)}55%,100%{transform:rotate(0)}}
-@media (orientation:portrait) and (max-width:900px){#dreh{display:flex}}
+@media (orientation:portrait){#bild{right:0;bottom:0;background-position:46% 12%}#blogo{width:min(80%,400px)}
+#tafel{top:auto;left:0;width:auto;height:auto;max-height:52vh;border-left:0;border-top:1px solid var(--linie);justify-content:flex-start;padding:16px calc(10px + env(safe-area-inset-right)) calc(14px + env(safe-area-inset-bottom)) env(safe-area-inset-left)}}
 @media (max-height:360px){.mz{font-size:22px;min-height:44px;padding-top:6px;padding-bottom:6px}}
 </style></head><body>
 <div id="dreh"><img src="icon-192.png" alt=""><i></i>Bitte das Gerät quer halten</div>
@@ -52,7 +53,7 @@ html,body{margin:0;height:100%;background:var(--rot);color:var(--text);overflow:
     <button class="mz" id="neuja" type="button">Verwerfen und neu beginnen</button>
     <button class="mz" id="neunein" type="button">Abbrechen</button>
   </div>
-  <div id="fuss"><span>Im Querformat spielen<span id="tip" style="display:none"> · Tippen für Ton</span></span><span id="ver"></span></div>
+  <div id="fuss"><span>Hochkant oder quer spielen<span id="tip" style="display:none"> · Tippen für Ton</span></span><span id="ver"></span></div>
 </nav>
 <script>
 /* Hauptmenü: eine Menüzeile, ein Fokus. Pfeiltasten/Controller-Steuerkreuz bewegen den Fokus, Eingabe löst aus, Escape geht zurück und stellt die vorherige Zeile wieder her. */
