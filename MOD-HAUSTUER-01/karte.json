@@ -1,0 +1,69 @@
+{
+  "id": "MOD-HAUSTUER-01",
+  "zweck": "Zwei einflügelige Füllungstüren mit Zarge und Beschlägen",
+  "einsatzort": "Rechner · einfache Wohnhäuser der Musterstrecke",
+  "masse_m": [
+    1.232,
+    2.334,
+    0.2
+  ],
+  "pivot": "Mitte am Boden, in Wandebene z = 0",
+  "ausrichtung": "Meter, Y oben, Front +Z",
+  "kachel_m": null,
+  "dateien": {
+    "geschlossen": "fuellung.glb",
+    "mit_oberlicht": "oberlicht.glb"
+  },
+  "quelle": "Eigene Geometrie nach den Maßen der Bedarfsliste. Typologischer Vergleich in BEL-ECKHAUS-01, Material aus MAT-HOLZ-LACK-01.",
+  "lizenz": "CC0",
+  "belegt_oder_vorschlag": "vorschlag",
+  "offen": "Form- und Farbvorschläge. Oberlicht nur an passenden hohen Öffnungen. Blendrahmen vor die Wand setzen und Schwelle am Gehweg kontrollieren. Keine Läden oder Durchfahrten ersetzen.",
+  "regelstand": 2,
+  "modelle": {
+    "fuellung.glb": {
+      "masse_m": [
+        1.232,
+        2.334,
+        0.2
+      ],
+      "dreiecke": 1810,
+      "bytes": 148624,
+      "mittlere_helligkeit_0_255": {
+        "Türholz": 73.4,
+        "Beschlag": 132.6
+      }
+    },
+    "oberlicht.glb": {
+      "masse_m": [
+        1.232,
+        2.681,
+        0.201
+      ],
+      "dreiecke": 1864,
+      "bytes": 156668,
+      "mittlere_helligkeit_0_255": {
+        "Türholz": 70.3,
+        "Türglas": 114.1,
+        "Beschlag": 132.6
+      }
+    }
+  },
+  "messung_helligkeit": "Mittelwert der sRGB-Luma Y′ aus Basiskarte × linearem Materialfaktor vor Vertexfarbe, Licht und Transparenz. Je GLB unter modelle.",
+  "pruefung": "Khronos glTF Validator ohne Fehler oder Warnungen. Gemeinsamer Reimport und Darstellung in Blender Cycles. Spielprüfung ausstehend.",
+  "lichtmass_m": [
+    1.02,
+    2.26
+  ],
+  "hinweis": "Beide Türen mit 1,02 × 2,26 m zwischen den inneren Zargenflächen. Das feste Oberlicht sitzt zusätzlich darüber. Breite über Fußprofile 1,232 m. Die erste Größenangabe gilt für fuellung.glb. Türblatt ohne Animation. Anschlag links bei Blick von vorn.",
+  "materialien": [
+    "Türholz",
+    "Beschlag",
+    "Türglas nur am Oberlicht"
+  ],
+  "sha256": {
+    "fuellung.glb": "3c8cf829016962e100fa264c8a8089ec1238c64a8f54310f7c428c970f8c9be7",
+    "oberlicht.glb": "bab311c1f1746a5745fe6367958e73cd7a8e597f11f45e6dfafd6dc304571a2c",
+    "vorschau.jpg": "bf60c3642b6a5c26b2ef0d76aa3bf0217a96eff46ed3fb36dd4f872736952a11"
+  },
+  "nutzdaten_bytes": 305292
+}

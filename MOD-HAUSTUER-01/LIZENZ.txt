@@ -1,0 +1,10 @@
+MOD-HAUSTUER-01 · CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+
+fuellung.glb und oberlicht.glb · eigene Modelle einschließlich der Materialvarianten und Beschläge · CC0.
+Die drei eingebetteten Holzkarten jeder Tür basieren auf MAT-HOLZ-LACK-01, Fine Grained Wood von Rob Tuytel · Poly Haven · CC0.
+https://polyhaven.com/a/fine_grained_wood
+https://polyhaven.com/license
+vorschau.jpg · eigene Aufstellung in einer neutralen Prüfwand, keine Aufnahme aus dem Spiel.
+
+karte.json und eigene Vorschau · CC0 1.0
