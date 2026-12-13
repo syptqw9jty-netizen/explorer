@@ -1,0 +1,37 @@
+{
+  "id": "MOD-DOM-WEST-01",
+  "masse_m": [
+    18.423,
+    47.409,
+    18.423
+  ],
+  "dreiecke": 24256,
+  "nutzdaten_bytes": 3424796,
+  "materialien": 4,
+  "mittlere_helligkeit_0_255": {
+    "Werkstein": 167.2,
+    "Eiche": 113.0,
+    "Eisen": 39.6,
+    "Bleiglas": 107.9
+  },
+  "zweck": "Nahdetail am bestehenden Westturm. Separat ausblendbar.",
+  "einsatzort": "Domplatz Paderborn, Dom, Westbau",
+  "pivot": [
+    0,
+    0,
+    0
+  ],
+  "ausrichtung": "Weltkoordinaten wie v/m/dom.glb in cd0431d. Y oben, Meter. Keine zusätzliche Rotation oder Verschiebung.",
+  "kachel_m": null,
+  "quelle": [
+    "https://www.paderborn.de/rathaus-service/download/Flyer_Bombenangriff.pdf#page=14",
+    "https://digital.ub.uni-paderborn.de/ihd/download/pdf/343807#page=15",
+    "daemmerungsrand/v/m/dom.glb @ cd0431d"
+  ],
+  "lizenz": "CC0-1.0 GLB",
+  "belegt_oder_vorschlag": "Vorschlag mit Bestandsbezug",
+  "belegt": "Turm und Fensterreihen. Anzahl und Koordinaten aus Spielmodell.",
+  "vorschlag": "Werksteinschnitte, Schalllamellen, Bleirauten, Profile und Farbwerte",
+  "offen": "Historisches Aufmaß, Verglasung 1933, Detail des Turmhelms, Integration, Gerätetest",
+  "lod": "Vorschlag ab 95 m Abstand zum Turm ausblenden, ab 85 m wieder einblenden. Bestand stehen lassen."
+}
