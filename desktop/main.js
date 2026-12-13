@@ -79,7 +79,9 @@ async function start() {
     webPreferences: { preload: path.join(__dirname, 'preload.js'), contextIsolation: true, nodeIntegration: false,
       backgroundThrottling: false, spellcheck: false }
   });
-  fenster.once('ready-to-show', () => { fenster.maximize(); fenster.show(); });
+  // Vollbild ab Start (F11 oder Alt+Enter wechselt); mit --fenster bleibt es ein normales Fenster.
+  const VOLL = !process.argv.includes('--fenster');
+  fenster.once('ready-to-show', () => { fenster.maximize(); if (VOLL) fenster.setFullScreen(true); fenster.show(); });
   // Quellenlinks öffnen im normalen Browser, das Spiel bleibt im Fenster.
   fenster.webContents.setWindowOpenHandler(({ url }) => {
     if (url.startsWith(basis)) return { action: 'allow' };
@@ -92,7 +94,8 @@ async function start() {
     else if (inp.key === 'F5' || (inp.control && inp.key.toLowerCase() === 'r')) { fenster.webContents.reload(); e.preventDefault(); }
     else if (inp.key === 'F12') { fenster.webContents.toggleDevTools(); e.preventDefault(); }
   });
-  fenster.loadURL(basis + 'index.html');
+  // --direkt überspringt das Hauptmenü (für Streaming-Vorführungen): gleich ins Spiel.
+  fenster.loadURL(basis + (process.argv.includes('--direkt') ? 'westerntor.html' : 'index.html'));
 }
 
 if (!app.requestSingleInstanceLock()) app.quit();

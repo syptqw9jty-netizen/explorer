@@ -11,11 +11,15 @@ danach Windows-Build. Handy-Fassung bleibt unverändert (alle Änderungen hinter
 - v13-115 · Tastatur: Gehen als Grundtempo, Umschalt = Laufen; Gamepad: Schultertasten Gas/Bremse
 - v13-115 · Diagnosefeld verdeckt das Zahnrad nicht mehr, Versionsanzeige stimmt
 
+- v13-116 · Fensterlicht auch hinter den schlichten dunklen Scheiben (je Fenster verschieden), wärmerer Abendhimmel
+- v13-116 · Strecke Bahnhof–Marienplatz im Testbrowser abgelaufen (7 Punkte × 4 Richtungen), Handy-Gegenprobe ohne Fehler
+- Desktop 13.116.0 · startet im Vollbild, `--direkt` und `--fenster`, Anleitung in desktop/VAGON.md
+
 ## Offen (Reihenfolge)
-1. Strecke Bahnhof–Marienplatz Bild für Bild prüfen, sichtbare Fehler beheben
-2. Handy-Gegenprobe (tools/mobile-load-smoke.py)
-3. Windows-Build (desktop/package.json Version, Workflow „Desktop Windows“)
-4. Vagon-Anleitung (Build installieren, Streams)
+1. Rückmeldung von Vagon abwarten (Bildrate, Vorladezeit, Auffälligkeiten) und nachbessern
+2. Strecke bis Rathaus, Dom, Synagoge verlängern
+3. Pader mit Boot, Landfahrt und Natur
+4. Texturen packen (KTX2), vorberechnetes Licht – eigener Lauf
 
 ## Prüfen
 - Testbrowser: `python3 shot.py "?ausflug=strassenrand&qs=hoch" name schritte.json` (Software-Grafik, ~10 Bilder/s)
