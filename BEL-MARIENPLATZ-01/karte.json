@@ -1,0 +1,902 @@
+{
+  "id": "BEL-MARIENPLATZ-01",
+  "zweck": "Sparkasse einsetzen und Commerz- und Privatbank mit der Rathausplatzzeile neu ordnen",
+  "einsatzort": "Nordseite von Marienplatz 4 bis Rathausplatz 2",
+  "masse_m": null,
+  "pivot": "MP2, Welt-X/Z 425.31 / −208.063 m",
+  "ausrichtung": "Rotation Y −0.0825 rad. +X nach rechts bei Blick vom Platz, +Z zum Platz. Vier Punkte jeweils Front links, Front rechts, rückwärtig rechts, rückwärtig links.",
+  "kachel_m": null,
+  "dateien": {
+    "tabelle": "platzwand.csv",
+    "belege": "analyse.md",
+    "plan": "vorschau.jpg",
+    "lizenz": "LIZENZ.txt"
+  },
+  "quelle": {
+    "A": "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=35",
+    "B": "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=41",
+    "C": "https://digital.ub.uni-paderborn.de/download/pdf/6219476.pdf#page=29",
+    "D": "https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=21",
+    "E": "https://www.paderborn.de/rathaus-service/download/Flyer_Bombenangriff.pdf#page=7",
+    "F": "https://werkstaetten-bernard-stadler.de/wp-content/uploads/go-x/u/09cf16f0-247c-47cd-86d0-8504fbcb7f99/l0,t0,w805,h520/image.jpg",
+    "G": "https://werkstaetten-bernard-stadler.de/wp-content/uploads/go-x/u/2d18b5ee-985d-4d61-9c40-ec831fac6321/l0,t0,w1637,h1034/image.jpg",
+    "H": "https://werkstaetten-bernard-stadler.de/marienplatz/",
+    "I": "https://github.com/syptqw9jty-netizen/explorer/blob/9c29ff392dd8374e522d509562fa0382ba59ea44/daemmerungsrand/westerntor.html#L1269-L1302",
+    "J": "https://github.com/syptqw9jty-netizen/explorer/blob/9c29ff392dd8374e522d509562fa0382ba59ea44/daemmerungsrand/v/m/platzring.glb",
+    "K": "https://github.com/syptqw9jty-netizen/explorer/blob/9c29ff392dd8374e522d509562fa0382ba59ea44/daemmerungsrand/pruef/r4-marienplatz-zeile.jpg",
+    "L": "https://github.com/syptqw9jty-netizen/explorer/blob/9c29ff392dd8374e522d509562fa0382ba59ea44/daemmerungsrand/westerntor.html#L1324-L1357"
+  },
+  "lizenz": "CC0",
+  "belegt_oder_vorschlag": "belegt",
+  "offen": "Historische Vermessung, Turmgeometrie, Fassaden Nr. 12 bis 2, Wege, Einbau und Kontrolle am Rechner.",
+  "belegt": "Commerz- und Privatbank am Rathausplatz 14, Städtische Sparkasse am Marienplatz 2 und 2a. Eigentümer und Nutzer 1933/34 siehe CSV.",
+  "vorschlag": "Lokale und Weltkoordinaten der angepassten Reihe. Alle Meterangaben sind eine Spielprobe.",
+  "regelstand": 4,
+  "grundrisse": [
+    {
+      "adresse": "Marienplatz 4",
+      "belegt": "Adolf Heinrichsdorff, Kürschnermeister",
+      "beleg": [
+        "A",
+        "F",
+        "G",
+        "H"
+      ],
+      "geschosse": 3,
+      "geschosse_status": "Bildbefund",
+      "grenze": "drei Geschosse im Foto, Gaube extra",
+      "breite_bestand_bzw_modell_m": 8.84,
+      "breite_vorschlag_m": 8.84,
+      "bestand_bzw_modell_xz_lokal": [
+        [
+          -15.13,
+          -0.018
+        ],
+        [
+          -6.29,
+          -0.018
+        ],
+        [
+          -6.29,
+          -11.538
+        ],
+        [
+          -15.13,
+          -11.538
+        ]
+      ],
+      "vorschlag_xz_lokal": [
+        [
+          -15.13,
+          -0.018
+        ],
+        [
+          -6.29,
+          -0.018
+        ],
+        [
+          -6.29,
+          -11.538
+        ],
+        [
+          -15.13,
+          -11.538
+        ]
+      ],
+      "bestand_bzw_modell_xz_welt": [
+        [
+          410.2329,
+          -209.3277
+        ],
+        [
+          419.0429,
+          -208.5993
+        ],
+        [
+          419.9922,
+          -220.0801
+        ],
+        [
+          411.1823,
+          -220.8086
+        ]
+      ],
+      "vorschlag_xz_welt": [
+        [
+          410.2329,
+          -209.3277
+        ],
+        [
+          419.0429,
+          -208.5993
+        ],
+        [
+          419.9922,
+          -220.0801
+        ],
+        [
+          411.1823,
+          -220.8086
+        ]
+      ]
+    },
+    {
+      "adresse": "Marienplatz 2",
+      "belegt": "Städtische Sparkasse und Kaufmann Heising u. a.",
+      "beleg": [
+        "A",
+        "E",
+        "F",
+        "G"
+      ],
+      "geschosse": 3,
+      "geschosse_status": "Bildbefund",
+      "grenze": "drei Hauptgeschosse, gestufter Giebel extra",
+      "breite_bestand_bzw_modell_m": 11.77,
+      "breite_vorschlag_m": 11.77,
+      "bestand_bzw_modell_xz_lokal": [
+        [
+          -5.885,
+          0.0
+        ],
+        [
+          5.885,
+          0.0
+        ],
+        [
+          5.885,
+          -12.4
+        ],
+        [
+          -5.885,
+          -12.4
+        ]
+      ],
+      "vorschlag_xz_lokal": [
+        [
+          -5.885,
+          0.0
+        ],
+        [
+          5.885,
+          0.0
+        ],
+        [
+          5.885,
+          -12.4
+        ],
+        [
+          -5.885,
+          -12.4
+        ]
+      ],
+      "bestand_bzw_modell_xz_welt": [
+        [
+          419.445,
+          -208.548
+        ],
+        [
+          431.175,
+          -207.578
+        ],
+        [
+          432.1968,
+          -219.9359
+        ],
+        [
+          420.4669,
+          -220.9058
+        ]
+      ],
+      "vorschlag_xz_welt": [
+        [
+          419.445,
+          -208.548
+        ],
+        [
+          431.175,
+          -207.578
+        ],
+        [
+          432.1968,
+          -219.9359
+        ],
+        [
+          420.4669,
+          -220.9058
+        ]
+      ]
+    },
+    {
+      "adresse": "Marienplatz 2a",
+      "belegt": "Städtische Sparkasse Paderborn, Hausmeister Luhn",
+      "beleg": [
+        "A",
+        "E",
+        "F",
+        "G"
+      ],
+      "geschosse": 2,
+      "geschosse_status": "Bildbefund",
+      "grenze": "zwei Hauptgeschosse, Fensterzone im Dach extra",
+      "breite_bestand_bzw_modell_m": 10.72,
+      "breite_vorschlag_m": 10.72,
+      "bestand_bzw_modell_xz_lokal": [
+        [
+          6.29,
+          -0.018
+        ],
+        [
+          17.01,
+          -0.018
+        ],
+        [
+          17.01,
+          -11.688
+        ],
+        [
+          6.29,
+          -11.688
+        ]
+      ],
+      "vorschlag_xz_lokal": [
+        [
+          6.29,
+          -0.018
+        ],
+        [
+          17.01,
+          -0.018
+        ],
+        [
+          17.01,
+          -11.688
+        ],
+        [
+          6.29,
+          -11.688
+        ]
+      ],
+      "bestand_bzw_modell_xz_welt": [
+        [
+          431.5801,
+          -207.5626
+        ],
+        [
+          442.2636,
+          -206.6792
+        ],
+        [
+          443.2253,
+          -218.3095
+        ],
+        [
+          432.5418,
+          -219.1929
+        ]
+      ],
+      "vorschlag_xz_welt": [
+        [
+          431.5801,
+          -207.5626
+        ],
+        [
+          442.2636,
+          -206.6792
+        ],
+        [
+          443.2253,
+          -218.3095
+        ],
+        [
+          432.5418,
+          -219.1929
+        ]
+      ]
+    },
+    {
+      "adresse": "Rathausplatz 14",
+      "belegt": "Commerz- und Privatbank, Bankdirektor Werner u. a.",
+      "beleg": [
+        "B",
+        "C",
+        "D",
+        "F",
+        "G"
+      ],
+      "geschosse": 3,
+      "geschosse_status": "Bildbefund Turm",
+      "grenze": "Eckturm mit Haube und drei Hauptebenen sichtbar. Geschosse des ganzen Hauses offen. Bestand hat vier",
+      "breite_bestand_bzw_modell_m": 14.7513,
+      "breite_vorschlag_m": 14.7513,
+      "bestand_bzw_modell_xz_lokal": [
+        [
+          13.36073,
+          7.5878
+        ],
+        [
+          27.44805,
+          3.21203
+        ],
+        [
+          23.89274,
+          -8.23392
+        ],
+        [
+          9.80541,
+          -3.85815
+        ]
+      ],
+      "vorschlag_xz_lokal": [
+        [
+          22.91365,
+          4.63116
+        ],
+        [
+          37.00097,
+          0.25539
+        ],
+        [
+          33.44566,
+          -11.19056
+        ],
+        [
+          19.35833,
+          -6.81479
+        ]
+      ],
+      "bestand_bzw_modell_xz_welt": [
+        [
+          438.0,
+          -199.4
+        ],
+        [
+          452.4,
+          -202.6
+        ],
+        [
+          449.8,
+          -214.3
+        ],
+        [
+          435.4,
+          -211.1
+        ]
+      ],
+      "vorschlag_xz_welt": [
+        [
+          447.7641,
+          -201.5594
+        ],
+        [
+          462.1641,
+          -204.7594
+        ],
+        [
+          459.5641,
+          -216.4594
+        ],
+        [
+          445.1641,
+          -213.2594
+        ]
+      ]
+    },
+    {
+      "adresse": "Rathausplatz 12",
+      "belegt": "Familie Steinheim, Porzellangeschäft",
+      "beleg": [
+        "B",
+        "C",
+        "D"
+      ],
+      "geschosse": 3,
+      "geschosse_status": "Vorschlag",
+      "grenze": "Rundbogenportal und Schaufenster belegt. Geschosszahl aus dem Spiel",
+      "breite_bestand_bzw_modell_m": 13.6125,
+      "breite_vorschlag_m": 11.9458,
+      "bestand_bzw_modell_xz_lokal": [
+        [
+          27.44805,
+          3.21203
+        ],
+        [
+          40.46383,
+          -0.77411
+        ],
+        [
+          36.90028,
+          -12.31972
+        ],
+        [
+          23.89274,
+          -8.23392
+        ]
+      ],
+      "vorschlag_xz_lokal": [
+        [
+          37.00097,
+          0.25539
+        ],
+        [
+          48.4246,
+          -3.23798
+        ],
+        [
+          44.86105,
+          -14.78359
+        ],
+        [
+          33.44566,
+          -11.19056
+        ]
+      ],
+      "bestand_bzw_modell_xz_welt": [
+        [
+          452.4,
+          -202.6
+        ],
+        [
+          465.7,
+          -205.5
+        ],
+        [
+          463.1,
+          -217.3
+        ],
+        [
+          449.8,
+          -214.3
+        ]
+      ],
+      "vorschlag_xz_welt": [
+        [
+          462.1641,
+          -204.7594
+        ],
+        [
+          473.8367,
+          -207.2995
+        ],
+        [
+          471.2367,
+          -219.0995
+        ],
+        [
+          459.5641,
+          -216.4594
+        ]
+      ]
+    },
+    {
+      "adresse": "Rathausplatz 10",
+      "belegt": "Gebr. Wieseler, Zahnarzt und weitere Einträge",
+      "beleg": [
+        "B"
+      ],
+      "geschosse": 4,
+      "geschosse_status": "Vorschlag",
+      "grenze": "Namen siehe Registerscan. Geschosszahl aus dem Spiel",
+      "breite_bestand_bzw_modell_m": 17.0074,
+      "breite_vorschlag_m": 15.3407,
+      "bestand_bzw_modell_xz_lokal": [
+        [
+          40.46383,
+          -0.77411
+        ],
+        [
+          56.70247,
+          -5.82948
+        ],
+        [
+          53.14716,
+          -17.27543
+        ],
+        [
+          36.90028,
+          -12.31972
+        ]
+      ],
+      "vorschlag_xz_lokal": [
+        [
+          48.4246,
+          -3.23798
+        ],
+        [
+          63.07108,
+          -7.80057
+        ],
+        [
+          59.51577,
+          -19.24652
+        ],
+        [
+          44.86105,
+          -14.78359
+        ]
+      ],
+      "bestand_bzw_modell_xz_welt": [
+        [
+          465.7,
+          -205.5
+        ],
+        [
+          482.3,
+          -209.2
+        ],
+        [
+          479.7,
+          -220.9
+        ],
+        [
+          463.1,
+          -217.3
+        ]
+      ],
+      "vorschlag_xz_welt": [
+        [
+          473.8367,
+          -207.2995
+        ],
+        [
+          488.8094,
+          -210.6396
+        ],
+        [
+          486.2094,
+          -222.3396
+        ],
+        [
+          471.2367,
+          -219.0995
+        ]
+      ]
+    },
+    {
+      "adresse": "Rathausplatz 8",
+      "belegt": "S. Hartmann, Witwe, und Kaufmann Ph. Stephan u. a.",
+      "beleg": [
+        "B"
+      ],
+      "geschosse": 4,
+      "geschosse_status": "Vorschlag",
+      "grenze": "Geschosszahl aus dem Spiel",
+      "breite_bestand_bzw_modell_m": 15.8685,
+      "breite_vorschlag_m": 14.2019,
+      "bestand_bzw_modell_xz_lokal": [
+        [
+          56.70247,
+          -5.82948
+        ],
+        [
+          71.86957,
+          -10.49521
+        ],
+        [
+          68.31426,
+          -21.94116
+        ],
+        [
+          53.14716,
+          -17.27543
+        ]
+      ],
+      "vorschlag_xz_lokal": [
+        [
+          63.07108,
+          -7.80057
+        ],
+        [
+          76.64603,
+          -11.97353
+        ],
+        [
+          73.09072,
+          -23.41948
+        ],
+        [
+          59.51577,
+          -19.24652
+        ]
+      ],
+      "bestand_bzw_modell_xz_welt": [
+        [
+          482.3,
+          -209.2
+        ],
+        [
+          497.8,
+          -212.6
+        ],
+        [
+          495.2,
+          -224.3
+        ],
+        [
+          479.7,
+          -220.9
+        ]
+      ],
+      "vorschlag_xz_welt": [
+        [
+          488.8094,
+          -210.6396
+        ],
+        [
+          502.682,
+          -213.6797
+        ],
+        [
+          500.082,
+          -225.3797
+        ],
+        [
+          486.2094,
+          -222.3396
+        ]
+      ]
+    },
+    {
+      "adresse": "Rathausplatz 6",
+      "belegt": "Kaufmann Uhle und Uhrmacher Mühlendiek",
+      "beleg": [
+        "B"
+      ],
+      "geschosse": 4,
+      "geschosse_status": "Vorschlag",
+      "grenze": "Geschosszahl aus dem Spiel",
+      "breite_bestand_bzw_modell_m": 17.0074,
+      "breite_vorschlag_m": 15.3407,
+      "bestand_bzw_modell_xz_lokal": [
+        [
+          71.86957,
+          -10.49521
+        ],
+        [
+          88.10821,
+          -15.55057
+        ],
+        [
+          84.55289,
+          -26.99652
+        ],
+        [
+          68.31426,
+          -21.94116
+        ]
+      ],
+      "vorschlag_xz_lokal": [
+        [
+          76.64603,
+          -11.97353
+        ],
+        [
+          91.29251,
+          -16.53612
+        ],
+        [
+          87.7372,
+          -27.98207
+        ],
+        [
+          73.09072,
+          -23.41948
+        ]
+      ],
+      "bestand_bzw_modell_xz_welt": [
+        [
+          497.8,
+          -212.6
+        ],
+        [
+          514.4,
+          -216.3
+        ],
+        [
+          511.8,
+          -228.0
+        ],
+        [
+          495.2,
+          -224.3
+        ]
+      ],
+      "vorschlag_xz_welt": [
+        [
+          502.682,
+          -213.6797
+        ],
+        [
+          517.6547,
+          -217.0198
+        ],
+        [
+          515.0547,
+          -228.7198
+        ],
+        [
+          500.082,
+          -225.3797
+        ]
+      ]
+    },
+    {
+      "adresse": "Rathausplatz 4",
+      "belegt": "Kaufmann G. Bianchi u. a.",
+      "beleg": [
+        "B"
+      ],
+      "geschosse": 4,
+      "geschosse_status": "Vorschlag",
+      "grenze": "Geschosszahl aus dem Spiel",
+      "breite_bestand_bzw_modell_m": 12.3976,
+      "breite_vorschlag_m": 10.7309,
+      "bestand_bzw_modell_xz_lokal": [
+        [
+          88.10821,
+          -15.55057
+        ],
+        [
+          99.94455,
+          -19.23851
+        ],
+        [
+          96.38924,
+          -30.68446
+        ],
+        [
+          84.55289,
+          -26.99652
+        ]
+      ],
+      "vorschlag_xz_lokal": [
+        [
+          91.29251,
+          -16.53612
+        ],
+        [
+          101.53671,
+          -19.73128
+        ],
+        [
+          97.98139,
+          -31.17723
+        ],
+        [
+          87.7372,
+          -27.98207
+        ]
+      ],
+      "bestand_bzw_modell_xz_welt": [
+        [
+          514.4,
+          -216.3
+        ],
+        [
+          526.5,
+          -219.0
+        ],
+        [
+          523.9,
+          -230.7
+        ],
+        [
+          511.8,
+          -228.0
+        ]
+      ],
+      "vorschlag_xz_welt": [
+        [
+          517.6547,
+          -217.0198
+        ],
+        [
+          528.1273,
+          -219.3599
+        ],
+        [
+          525.5273,
+          -231.0599
+        ],
+        [
+          515.0547,
+          -228.7198
+        ]
+      ]
+    },
+    {
+      "adresse": "Rathausplatz 2",
+      "belegt": "Familie Wiggen, Messerschmiedegeschäft",
+      "beleg": [
+        "B",
+        "D"
+      ],
+      "geschosse": 4,
+      "geschosse_status": "Vorschlag",
+      "grenze": "Geschosszahl aus dem Spiel",
+      "breite_bestand_bzw_modell_m": 15.8685,
+      "breite_vorschlag_m": 14.2019,
+      "bestand_bzw_modell_xz_lokal": [
+        [
+          99.94455,
+          -19.23851
+        ],
+        [
+          115.11165,
+          -23.90425
+        ],
+        [
+          111.55634,
+          -35.35019
+        ],
+        [
+          96.38924,
+          -30.68446
+        ]
+      ],
+      "vorschlag_xz_lokal": [
+        [
+          101.53671,
+          -19.73128
+        ],
+        [
+          115.11165,
+          -23.90425
+        ],
+        [
+          111.55634,
+          -35.35019
+        ],
+        [
+          97.98139,
+          -31.17723
+        ]
+      ],
+      "bestand_bzw_modell_xz_welt": [
+        [
+          526.5,
+          -219.0
+        ],
+        [
+          542.0,
+          -222.4
+        ],
+        [
+          539.4,
+          -234.1
+        ],
+        [
+          523.9,
+          -230.7
+        ]
+      ],
+      "vorschlag_xz_welt": [
+        [
+          528.1273,
+          -219.3599
+        ],
+        [
+          542.0,
+          -222.4
+        ],
+        [
+          539.4,
+          -234.1
+        ],
+        [
+          525.5273,
+          -231.0599
+        ]
+      ]
+    }
+  ],
+  "ueberlappung_sparkasse_bank_m2": [
+    33.438,
+    0.0
+  ],
+  "bank_versatz_welt_xyz_m": [
+    9.7641,
+    0,
+    -2.1594
+  ]
+}
