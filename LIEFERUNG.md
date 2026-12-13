@@ -8,3 +8,4 @@
 | 13.12. 17:47 | MAT-GEHWEG-01 | [MAT-GEHWEG-01/](MAT-GEHWEG-01/) | Graues Kleinpflaster · 2 × 2 m · 2K | CC0 | Vorschlag | geliefert | cobblestone_04 · drei separate JPG, Normal +Y |
 | 13.12. 17:48 | MAT-WERKSTEIN-01 | [MAT-WERKSTEIN-01/](MAT-WERKSTEIN-01/) | Ruhiger Sandstein ohne Fugen · 1.5 × 1.5 m · 2K | CC0 | Vorschlag | geliefert | sandstone_cracks · drei separate JPG, Normal +Y |
 | 13.12. 17:50 | MAT-HOLZ-LACK-01 | [MAT-HOLZ-LACK-01/](MAT-HOLZ-LACK-01/) | Leicht gealterter weißgrauer Holzlack · 1 × 1 m · 2K | CC0 | Vorschlag | geliefert | fine_grained_wood · drei separate JPG, Normal +Y |
+| 13.12. 17:51 | HDR-DAEMMERUNG-01 | [HDR-DAEMMERUNG-01/](HDR-DAEMMERUNG-01/) | Bedeckter Abendhimmel · Radiance 2K | CC0 | Vorschlag | geliefert | Belfast Sunset Pure Sky · hellste Stelle auf −X / West, Höhe ca. 2° |

@@ -1,0 +1,46 @@
+{
+  "id": "HDR-DAEMMERUNG-01",
+  "zweck": "Frühe Dämmerung unter Wolken mit warmem Horizontfenster",
+  "einsatzort": "Rechnerfassung der Strecke, Spiegelungen auf Glas, Lack und Pflaster",
+  "masse_m": [
+    0,
+    0,
+    0
+  ],
+  "pivot": "Umgebungszentrum",
+  "ausrichtung": "Equirektangular, Bildursprung links oben. Helligkeitsmaximum auf Westen (−X) drehen. Zielvektor zur Sonne [−0.9994, 0.0353, 0].",
+  "kachel_m": null,
+  "dateien": {
+    "umgebung": "abend.hdr"
+  },
+  "quelle": "https://polyhaven.com/a/belfast_sunset_puresky",
+  "lizenz": "CC0",
+  "belegt_oder_vorschlag": "vorschlag",
+  "offen": "Farbtemperatur und Intensität im Spiel prüfen. Westausrichtung ist die Zielvorgabe. Standort und Tageslicht sind gestalterische Referenz. Nur für die Abendstimmung.",
+  "messung": {
+    "methode": "Maximum des linearen RGB-Mittelwerts in der oberen Bildhälfte, Pixelindex ab 0",
+    "pixel_xy": [
+      1238,
+      500
+    ],
+    "format_px": [
+      2048,
+      1024
+    ],
+    "hoehe_grad_pixelmitte": 2.02,
+    "u_pixelmitte": 0.60474,
+    "v_von_oben": 0.48877,
+    "rgb_linear": [
+      50,
+      21.75,
+      7.25
+    ]
+  },
+  "vorschlag": "Wenn die Standardabbildung u = atan2(z,x)/(2π)+0,5 gilt, muss Blickrichtung −X die Stelle u=0,60474 lesen. Für die Texturabfrage u um −0,39526 zyklisch verschieben. Nicht doppelt drehen.",
+  "regelstand": 1,
+  "sha256": {
+    "abend.hdr": "273003109ca1cfb798ce6b96e09ac8440f763d0ef0c376bbe77492613540b4a3",
+    "vorschau.jpg": "ffbc7e9a3eeed4909c6a1242dd63a79cbe714542e68307d00310d31ae20b1c22"
+  },
+  "nutzdaten_bytes": 4563204
+}

@@ -1,0 +1,9 @@
+CC0 1.0 Universal · HDR-DAEMMERUNG-01
+abend.hdr · Belfast Sunset (Pure Sky) · Greg Zaal, Dimitrios Savva, Jarod Guest · Poly Haven · CC0
+https://polyhaven.com/a/belfast_sunset_puresky
+https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/belfast_sunset_puresky_2k.hdr
+Original MD5 4bb56d6163ef1c7ec762e4a7ef8ede81
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+vorschau.jpg · eigene Tonwertdarstellung aus abend.hdr · CC0
+karte.json · eigene Messdaten und Vorschlag · CC0
