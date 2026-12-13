@@ -17,6 +17,8 @@ Weg B und C brauchen den Windows-Build von der Release-Seite des Repos.
    Windows warnt beim ersten Start: „Weitere Informationen“ → „Trotzdem ausführen“.
 3. Das Programm startet im Vollbild und lädt alles von der Platte. F11 wechselt Vollbild/Fenster, F5 lädt neu.
 4. Diagnose: im Spiel Zahnrad → Zum Prüfen → „Diagnose ein/aus“.
+   Ab 13.119 schneller: Taste **F3** blendet die Tafel oben in der Mitte ein und aus (Bilder/s, Stufe, Vorladezeit).
+   Vergleich ohne Hausbauteile: Zahnrad → Ansicht → „Hausbauteile: aus“, dann neu starten. Bildeffekte: Zahnrad → Ansicht → „Bildeffekte“.
 
 ## C · Streaming-Link (Vagon Streams)
 Damit spielen andere über einen Link, ohne eigenes Vagon-Konto.
