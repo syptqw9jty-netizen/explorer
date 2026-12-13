@@ -1,0 +1,58 @@
+{
+  "id": "BEL-ECKHAUS-01",
+  "zweck": "Bauteilreferenz für schlichte Wohnhäuser",
+  "einsatzort": "Gelbes Eckhaus und Häuserzeile am Westerntor",
+  "masse_m": [
+    0,
+    0,
+    0
+  ],
+  "pivot": null,
+  "ausrichtung": "Ansicht und Schnitt",
+  "kachel_m": null,
+  "dateien": {
+    "befund": "befund.md"
+  },
+  "quelle": "https://commons.wikimedia.org/wiki/File:1915-Westerntor.jpg · https://www.dortmund.de/dortmund/projekte/rathaus/verwaltung/stadtplanungs-und-bauordnungsamt/downloads/denkmalschutz/werkssiedlung-oberdorstfeld/beilagen-gestaltungsfibel-werkssiedlung-oberdorstfeld_03-2015.pdf",
+  "lizenz": "CC0",
+  "belegt_oder_vorschlag": "vorschlag",
+  "offen": "Objektidentität und alle Maße offen. Westfälischer Vergleich und eigene Testwerte getrennt.",
+  "vorschlag_cm": {
+    "fenster": {
+      "beispiel_b_h": [
+        120,
+        170
+      ],
+      "oberlicht_h": 42,
+      "rahmen_ansicht": 6,
+      "stulp": 7,
+      "kaempfer": 9,
+      "laibung_tiefe": 14,
+      "sohlbank_ueberstand": 5
+    },
+    "tuer": {
+      "beispiel_b_h": [
+        105,
+        230
+      ],
+      "zarge_ansicht": 7,
+      "ruecksprung": 16,
+      "schwelle_h": 3
+    },
+    "sockel": {
+      "hoehe": 45,
+      "vorsprung": 2
+    },
+    "traufe": {
+      "ueberstand_ab_putz": 30,
+      "gesims_hoehe": 12,
+      "gesims_ausladung": 8
+    }
+  },
+  "regelstand": 1,
+  "sha256": {
+    "befund.md": "ce75cf903259047575be19b42d90c46673d7ca0cde1ca96fcb702c2e457b0a94",
+    "vorschau.jpg": "63c61794b883566c3d4b5a5f22da7889b650d36b63f2a60f9d528bfce02b49a6"
+  },
+  "nutzdaten_bytes": 2370
+}
