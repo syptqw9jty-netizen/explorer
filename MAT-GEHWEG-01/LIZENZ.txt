@@ -1,0 +1,18 @@
+MAT-GEHWEG-01 • CC0 1.0 Universal
+https://polyhaven.com/a/cobblestone_04
+Charlotte Baglioni · Poly Haven
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+2K JPG neu kodiert, quadratisches Kleinpflaster mit sandigen Fugen.
+
+farbe.jpg · CC0 · https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cobblestone_04/cobblestone_04_diff_2k.jpg
+Original MD5 b058bdc94fd0f8cfbb17543614255dc5
+
+normal.jpg · CC0 · https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cobblestone_04/cobblestone_04_nor_gl_2k.jpg
+Original MD5 c737f9246b422ca326ec2d20563224d6
+
+rauheit.jpg · CC0 · https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cobblestone_04/cobblestone_04_rough_2k.jpg
+Original MD5 fc1b781cc838aea9b95e87e616fc574c
+
+vorschau.jpg · CC0 · verkleinerte Farbkarte
+karte.json und eigene Bearbeitungen · CC0 1.0

@@ -1,0 +1,38 @@
+{
+  "id": "MAT-GEHWEG-01",
+  "zweck": "Graues Kleinpflaster",
+  "einsatzort": "Gehwege der Strecke, nur Kleinpflasterzonen",
+  "masse_m": [
+    0,
+    0,
+    0
+  ],
+  "pivot": "UV-Ursprung",
+  "ausrichtung": "UV, OpenGL +Y, Farbe sRGB, Normal und Rauheit linear",
+  "kachel_m": [
+    2,
+    2
+  ],
+  "dateien": {
+    "farbe": "farbe.jpg",
+    "normal": "normal.jpg",
+    "rauheit": "rauheit.jpg"
+  },
+  "quelle": "https://polyhaven.com/a/cobblestone_04",
+  "lizenz": "CC0",
+  "belegt_oder_vorschlag": "vorschlag",
+  "offen": "Etwa 20 Reihen pro 2 m. Belagstyp je Abschnitt abgleichen. Ränder über die Gehweggeometrie schneiden. Keine Bestandsplatten global austauschen.",
+  "quelle_kachel_m": [
+    2.02,
+    2.02
+  ],
+  "bearbeitung": "2K JPG neu kodiert, quadratisches Kleinpflaster mit sandigen Fugen.",
+  "regelstand": 1,
+  "sha256": {
+    "normal.jpg": "725898382f3563d4c6124d02f3c10a78e954be6ce3ea2e08f6318a8d6ea23e1c",
+    "rauheit.jpg": "a890e84cb80061dca1b3dc8a42c876ef600ffec810c12ee2682c722b546e43f9",
+    "farbe.jpg": "76d9619eb26f0946ae57ea2e6e73e5d6b1148ae54bbb060661b63a10537c31c7",
+    "vorschau.jpg": "78e4dfbd54d05a54304b189a7a1d7a56636ccd7972ed1cf1a2f7eec6ec1416dd"
+  },
+  "nutzdaten_bytes": 5150905
+}
