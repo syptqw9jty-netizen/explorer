@@ -1,0 +1,245 @@
+{
+  "id": "MOD-SCHLECHTENDAHL-01",
+  "zweck": "Historische Studie der Straßenfront und rechten Seite. Nur für eine spätere Lageentscheidung.",
+  "einsatzort": "Westernstraße 26 · Rechner-Fassung",
+  "masse_m": [
+    19.12479,
+    15.134,
+    17.481291
+  ],
+  "pivot": "Mitte der Front in der äußeren Wandebene, y = 0 am Sockelfuß. Vorsprünge vor der Wand positiv.",
+  "ausrichtung": "Meter, +Y oben, +Z zur Straße, +X nach rechts bei Blick von vorn",
+  "kachel_m": null,
+  "dateien": {
+    "modell": "schlechtendahl.glb",
+    "vorschau": "vorschau.jpg",
+    "lizenz": "LIZENZ.txt",
+    "belege": "analyse.md"
+  },
+  "quelle": [
+    "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=53",
+    "https://western-kompanie.de/wp-content/uploads/publikationen/Western-Heft-2012.pdf#page=55"
+  ],
+  "lizenz": "CC0",
+  "belegt_oder_vorschlag": "vorschlag",
+  "offen": "Für die Fassade fehlen am Vergleichsbau rund 4,53 m Breite und zwei Fensterachsen. Die Treppe läge auf dem Gehweg. Lage und Aufmaß ungeklärt.",
+  "belegt": "1798 errichtetes Bürgerhaus mit Freitreppe. Im Foto sieben Achsen, mittiger Eingang, zwei Hauptgeschosse, flacher Dreiecksgiebel und zwei straßenseitige Gauben.",
+  "vorschlag": "18,32 × 15,12 m Wandmaß, Mansardwalmdach mit angenäherten Winkeln, fünf Stufen, Portalprofil, Fenstersprossen, Keller, Werkstofftöne. Die verdeckten Seiten sind geschlossen.",
+  "regelstand": 3,
+  "modell_bytes": 1914372,
+  "nutzdaten_bytes": 1914372,
+  "sha256": "37d11794fb1de6bf1eeac871633777e929fd10680b5c6601091fdb7bad8758c8",
+  "dreiecke": 16972,
+  "primitiven": 27,
+  "materialien": 10,
+  "bilder": "11 eingebettete JPEG bis 1024 px. Baustoffe mit Farbe, Tangentennormalen und Rauheit im G-Kanal.",
+  "mittlere_helligkeit_0_255": {
+    "WS26_Kalkputz": 183.3,
+    "WS26_Kalkstein": 120.6,
+    "WS26_Fensterglas": 44.9,
+    "WS26_Fensterlack": 195.0,
+    "WS26_Messing": 153.1,
+    "WS26_Zink": 106.4,
+    "WS26_Scheibe": 44.4,
+    "WS26_Eiche": 70.9,
+    "WS26_Schattenfuge": 19.6,
+    "WS26_Schiefer": 64.7
+  },
+  "helligkeit_methode": "sRGB-Luma 709 der linearen Textur mal Grundfarbfaktor, zurück in sRGB. Ohne Licht, Eckfarben und Emission.",
+  "abendlicht": {
+    "WS26_Scheibe": {
+      "abend_emissive_linear": [
+        1.0,
+        0.51,
+        0.19
+      ],
+      "tag_emissive_linear": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "standort": {
+    "main": "30b09faec8802ebe768e13a3b2191374aa9a2442",
+    "version": "v13-121",
+    "kachel": "daemmerungsrand/w/t/t001.glb",
+    "git_blob": "5d64ec69a8b5c6021aa3d04244edfb761aca1a37",
+    "frontpunkte_xz_m": [
+      [
+        170.6676693,
+        -92.6804026
+      ],
+      [
+        183.6951702,
+        -97.2032393
+      ]
+    ],
+    "bestandsmaterialien_front": [
+      "Dunkles Holz",
+      "Eichenholz",
+      "Fensterlaibung",
+      "Historisches Glas – Mittelgrund",
+      "Holzrahmen",
+      "Kalkstein",
+      "Putz 1"
+    ],
+    "materialien_im_pruefbereich": [
+      "Dunkles Holz",
+      "Eichenholz",
+      "Fenster",
+      "Fensterlaibung",
+      "Historisches Glas – Mittelgrund",
+      "Holzrahmen",
+      "Kalkstein",
+      "Putz 1",
+      "Schiefer.001",
+      "Werkstein"
+    ],
+    "bestand_wand_b_t_h_m": [
+      13.79028,
+      10.06055,
+      6.44883
+    ],
+    "modell_wand_b_t_h_m": [
+      18.32,
+      15.12,
+      8.249
+    ],
+    "breitendifferenz_m": 4.52972,
+    "bestand_fenster_vorne_pro_etage": [
+      4,
+      5
+    ],
+    "bestand_tueren_vorn": 1,
+    "bestand_und_modell_ausrichtung_y_rad": 0.3341568657,
+    "nachbar_grundrisse_schnitt_m2": {
+      "Putz 1 · x = 157.55": 0.846,
+      "Putz 1 · x = 184.63": 17.64
+    },
+    "projektion_weitere_kacheln_m2": {
+      "t000 · Boden · Haus": 276.998,
+      "t000 · Boden · Vorzone": 36.878,
+      "t000 · Wiese · scanbasiert · Haus": 276.998,
+      "t000 · Wiese · scanbasiert · Vorzone": 36.878,
+      "t000 · Gehwegplatten · Haus": 0.076,
+      "t000 · Gehwegplatten · Vorzone": 35.532
+    },
+    "hintergrund": "Rechteckige Baukörper aus Achsen der t001-Wände. Flächensumme der projizierten Dreiecke aus t000, 007, 012, 013, 022 und 023. Der Streifen vor der Wand hat die ganze Breite und reicht bis zur Vorderkante des jeweiligen Sockelbereichs. Boden und Wiese liegen auch unter Häusern. Kein Laufwegtest.",
+    "vergleichspunkt_xyz_m": [
+      177.18141972,
+      0.12666158,
+      -94.94182097
+    ],
+    "status": "Nur Messvergleich. Keine freigegebene Position. Anderer Öffnungsbestand. Nicht automatisch einsetzen."
+  },
+  "pruefung": {
+    "validator": "2.0.0-dev.3.10",
+    "fehler": 0,
+    "warnungen": 0,
+    "isolierter_browser": {
+      "three": "128",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "files": [
+        [
+          "MOD-SCHLECHTENDAHL-01/schlechtendahl.glb",
+          27,
+          16972,
+          [
+            19.12479,
+            15.134,
+            17.48129
+          ]
+        ]
+      ],
+      "emission": [
+        "WS26_Scheibe"
+      ],
+      "textures": [
+        256,
+        512,
+        256,
+        512,
+        1024,
+        512,
+        1024,
+        512,
+        256,
+        512,
+        1024,
+        512,
+        1024,
+        1024,
+        512,
+        512,
+        1024
+      ],
+      "frames": [
+        {
+          "i": 0,
+          "night": false,
+          "position_target_m": [
+            10.35,
+            2.4,
+            18.1,
+            0,
+            6.53,
+            -1.11
+          ],
+          "tri": 16974,
+          "calls": 28,
+          "error": 0
+        },
+        {
+          "i": 0,
+          "night": true,
+          "position_target_m": [
+            10.35,
+            2.4,
+            18.1,
+            0,
+            6.53,
+            -1.11
+          ],
+          "tri": 16974,
+          "calls": 28,
+          "error": 0
+        },
+        {
+          "i": 1,
+          "night": false,
+          "position_target_m": [
+            -3.01,
+            1.7,
+            6.03,
+            0,
+            2.417,
+            0
+          ],
+          "tri": 16634,
+          "calls": 26,
+          "error": 0
+        },
+        {
+          "i": 1,
+          "night": true,
+          "position_target_m": [
+            -3.01,
+            1.7,
+            6.03,
+            0,
+            2.417,
+            0
+          ],
+          "tri": 16634,
+          "calls": 26,
+          "error": 0
+        }
+      ],
+      "chromium": "131.0.6778.0"
+    },
+    "format": "1152 × 704, 58 Grad vertikal, lokaler Stand. Testboden hat zwei zusätzliche Dreiecke.",
+    "spiel": "Einbau und Bildrate offen."
+  },
+  "ordner_bytes": 2483042
+}
