@@ -1,6 +1,6 @@
 # Zusammenarbeit · Der Besucher (Paderborn 1933)
 
-**Regelstand 4 · 13.12.2026, 21:35** · Bei jeder Änderung steigt der Regelstand. Wer hier arbeitet, liest diese Datei
+**Regelstand 5 · 13.12.2026, 23:35** · Bei jeder Änderung steigt der Regelstand. Wer hier arbeitet, liest diese Datei
 zu Beginn jedes Arbeitsblocks neu und passt seine Arbeitsweise an. Änderungen stehen unten im Protokoll.
 
 Ziel: Die Rechner-Fassung soll aus der Nähe und in Bewegung so glaubwürdig wirken wie ein großes Spiel
@@ -14,6 +14,7 @@ Wir arbeiten zusammen, nicht gegeneinander. Wer eine Lücke beim anderen sieht, 
 | Recherche, Belege, Materialien, Modelle (auch Higgsfield) | meldet Bedarf, prüft, bereitet auf | liefert |
 | Zweig `main` | schreibt allein | liest jederzeit |
 | Zweig `zulieferung` | liest, holt Dateien ab | schreibt allein |
+| Zweig `aufbereitung` (einbaufertige Fassungen, `AUFBEREITUNG.md`) | schreibt allein | liest jederzeit |
 
 ChatGPT ändert nichts auf `main` und nichts am Spielcode. Claude ändert nichts auf `zulieferung`.
 
@@ -88,3 +89,6 @@ IDs: `MAT-…` Material, `HDR-…` Umgebungslicht, `MOD-…` Modell, `BEL-…` B
   bleibt abgeschaltet (Stufen), und eine Lieferung gilt erst als eingebaut, wenn eine feste Kamera sie zeigt.
 - Regelstand 4 · 13.12. 21:35 · Nils: Die Modelle von ChatGPT sind originalgetreu, so soll es sein; der Rest wird angepasst. Abschnitt 9 neu gefasst,
   Abschnitt 10 neu (Vorschau im Spiel-Licht, eingebackene Eckenschatten). Heinrichsdorff steht neben Nr. 2; die Sparkasse wartet auf die Neuordnung der Zeile rechts davon.
+- Regelstand 5 · 13.12. 23:35 · Neuer Zweig `aufbereitung`: Claude legt dort geprüfte, einbaufertige Fassungen der Lieferungen ab
+  (Eckenschatten, flache Türen), damit `main` und die Pages-Seite erst beim Einbau wachsen. Übersicht in `AUFBEREITUNG.md` auf `main`.
+  Eckenschatten kann Claude selbst backen (`tools/zulieferung/aobake.py`); grobe Karten unter 30 Texel je Meter backt Claude neu.

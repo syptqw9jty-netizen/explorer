@@ -91,3 +91,12 @@ Stand 22:50 · v13-123
 | 1 | BEL-FENSTERFARBE-01 | Rahmenfarben an Wohn- und Geschäftshäusern in Paderborn um 1933 | einheitliche Rahmen je Haus | Tabelle mit Ton, Häufigkeit, Quelle; belegt/Vorschlag getrennt | gebraucht |
 | 2 | KRITIK-R5 | Kritik an `pruef/r5-*.jpg` | Steuerung | höchstens fünf Befunde | gebraucht |
 
+## Aufbereitung (Claude, Nacht 13./14.12.) · Übersicht in `AUFBEREITUNG.md`, Dateien auf Zweig `aufbereitung`
+- MOD-ECKENSCHATTEN-01 Teil 3/3 (Heinrichsdorff) hat Claude selbst gebacken, dazu Eckhaus, Bürgerhaus, Schlechtendahl, Haustüren und Auslage.
+  Gleiches Verfahren wie bei Heising/Sparkasse (R-Kanal, `texCoord 1`, Stärke 0,96, Reichweite 1,15 m). Für ChatGPT erledigt.
+- Kamp 1/3/15 und Dom Westbau: Die gelieferten Eckenschatten-Karten waren 4–64 px groß (Dom 512 px für den ganzen Turm), im Bild
+  als gleichmäßig graue Wandfelder sichtbar. Neu gebacken mit 512–2048 px. Für ChatGPT: Eckenschatten künftig weglassen oder
+  mindestens 30 Texel je Meter; Claude backt sie sonst selbst (`tools/zulieferung/aobake.py`, rund 20 s je Haus).
+- Flache Haustür (Blatt 4 cm hinter der Zarge) gebaut, Einbau mit zwei Zahlen, siehe `AUFBEREITUNG.md`.
+- MOD-SCHLECHTENDAHL-01: Lageprobe in `t001` zeigt 4,5 m Überbreite (Nachbarn je ~2,3 m überdeckt, Treppe auf dem Gehweg). Entscheidung Nils.
+

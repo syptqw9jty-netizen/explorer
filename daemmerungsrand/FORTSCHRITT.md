@@ -2,6 +2,16 @@
 
 Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF.md` · Wegweiser: `WEGWEISER.md`
 
+## Aufbereitung der Zulieferung (Nacht 13./14.12., Claude, parallel zu den Runden) · kein Spielcode geändert
+- 19 Dateien einbaufertig auf Zweig `aufbereitung` (`w/zu/bereit/`), Übersicht und Einbauzahlen in `AUFBEREITUNG.md`.
+- Eckenschatten gebacken: Eckhaus, Bürgerhaus, Heinrichsdorff, Schlechtendahl, Haustüren, Auslage; neu und fein: Kamp 1/3/15, Dom Westbau.
+  Geprüft: Validator 0/0, Positionen/Knoten/Materialien/Extras identisch zur Lieferung (`tools/zulieferung/vergleich.py`). Bilder: `pruef/zu-eckenschatten.jpg`, `pruef/zu-dom.jpg`.
+- Lageprobe in der echten Kachel `t001` (Tag und Dämmerung, Bestand / Lieferung / aufbereitet): `pruef/zu-lage-*.jpg`.
+  Eckhaus und Bürgerhaus passgenau. Schlechtendahl zu breit für die Lücke (Entscheidung Nils).
+- Flache Haustür für geschlossene Wände: `pruef/zu-tueren.jpg`.
+- Im Testbrowser geprüft (three.js r128, Spiel-Licht nach Regel 10, Farbabstimmung des Spiels). Nicht im laufenden Spiel und nicht auf dem Cloud-Rechner geprüft.
+- Fehler unterwegs: Erster Backlauf skalierte die UV-Atlanten falsch (graue Rechtecke auf Wänden). In der Eckenschatten-Ansicht gesehen, behoben, alles neu gebacken.
+
 ## Runde 1 (17:20–19:20) · v13-119
 - Prüfmodus `?pruef=x,z[,radius]`: Start ohne Ankunftsszene an einem festen Punkt, nur dessen Umgebung, ohne Bedienelemente.
   `&leer=1` ohne Figuren und Fahrzeuge, `&fx=roh` ohne Bildeffekte, `&stim=tag` neutrales Licht, `&haus=0` ohne Hausbauteile.
