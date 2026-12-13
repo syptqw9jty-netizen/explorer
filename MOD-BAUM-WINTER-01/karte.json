@@ -1,0 +1,72 @@
+{
+  "id": "MOD-BAUM-WINTER-01",
+  "zweck": "Laubfreie März-Bäume in zwei Detailstufen",
+  "einsatzort": "Westerntor und Promenade auf dem Musterabschnitt",
+  "masse_m": [
+    8.874,
+    12.55,
+    8.708
+  ],
+  "pivot": "Stammachse am Boden, y=0",
+  "ausrichtung": "Y oben, X Ost, −Z Nord. Einheiten Meter.",
+  "kachel_m": null,
+  "dateien": {
+    "eiche_nah": "eiche_nah.glb",
+    "eiche_fern": "eiche_fern.glb",
+    "buche_nah": "buche_nah.glb",
+    "buche_fern": "buche_fern.glb"
+  },
+  "quelle": "https://github.com/syptqw9jty-netizen/explorer/blob/2b6532574d3a5aa473465ba6bcb8727edf7b3765/daemmerungsrand/w/natur/vegetation-quellen.txt",
+  "lizenz": "CC0",
+  "belegt_oder_vorschlag": "vorschlag",
+  "offen": "Vorschlag für Wuchs und Standorte. Jeweils genau eine Detailstufe aktivieren. Vor Ort Kronenfreiheit zu Fahrleitungen, Anschluss an geneigte Böden und Übergang in Bewegung prüfen.",
+  "masse_hinweis": "Hauptmaß der Eiche. Einzelwerte je Variante unter modelle in x,y,z.",
+  "modelle": {
+    "eiche_nah": {
+      "masse_m": [
+        8.874,
+        12.55,
+        8.708
+      ],
+      "dreiecke": 17977,
+      "bytes": 1212588
+    },
+    "eiche_fern": {
+      "masse_m": [
+        8.369,
+        12.55,
+        8.258
+      ],
+      "dreiecke": 2878,
+      "bytes": 145568
+    },
+    "buche_nah": {
+      "masse_m": [
+        6.935,
+        11.65,
+        6.997
+      ],
+      "dreiecke": 17953,
+      "bytes": 1139724
+    },
+    "buche_fern": {
+      "masse_m": [
+        6.351,
+        11.65,
+        6.458
+      ],
+      "dreiecke": 2314,
+      "bytes": 117852
+    }
+  },
+  "herkunft": "Stieleiche 076 und Rotbuche 077 aus dem CC0-Bestand. Eigene laubfreie Neuausformung und Rindenvarianten.",
+  "regelstand": 1,
+  "sha256": {
+    "eiche_nah.glb": "9e58ccccbbff97f573d827ca4c30818970f0e699c96ec6dae0cbedc832c7eb1b",
+    "buche_fern.glb": "83bc9e14c4b52a245e32e242b762552bc10cbef8d69ec6f4f023c3cbfc50b00f",
+    "eiche_fern.glb": "e66d11268d9e19f3a7fd5e54cad603657dbc84e6360e2526d37e89fd9a0b8448",
+    "vorschau.jpg": "8255f92e5f6be3699ad19b3436c0dda7ace61ce43f751c018bc41a98cdcff666",
+    "buche_nah.glb": "48cb3b01f7d0157cfbb8243d5863751197651b1ba4d9267083b110b09cc7d2c8"
+  },
+  "nutzdaten_bytes": 2615732
+}

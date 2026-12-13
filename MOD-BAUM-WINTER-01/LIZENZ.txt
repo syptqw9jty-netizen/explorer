@@ -1,0 +1,21 @@
+CC0 1.0 Universal · eigene Wintervarianten auf Basis der CC0-Projektmodelle
+https://github.com/syptqw9jty-netizen/explorer/blob/2b6532574d3a5aa473465ba6bcb8727edf7b3765/daemmerungsrand/w/natur/vegetation-quellen.txt · Abschnitt Baumkronen, 076 und 077
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+eiche_nah.glb und eiche_fern.glb · CC0
+Astachsen aus https://github.com/syptqw9jty-netizen/explorer/blob/2b6532574d3a5aa473465ba6bcb8727edf7b3765/daemmerungsrand/w/natur/b/eiche0.glb
+Eigene neue Stamm- und Astquerschnitte, Wurzelfuß, Zweige, UV und Detailstufen.
+Rindenfarbkarte · CC0 · Rob Tuytel · https://polyhaven.com/a/bark_brown_01
+https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_brown_01/bark_brown_01_diff_2k.jpg
+Original MD5 844daf37120a327bb77ac907102d69c0
+
+buche_nah.glb und buche_fern.glb · CC0
+Astachsen aus https://github.com/syptqw9jty-netizen/explorer/blob/2b6532574d3a5aa473465ba6bcb8727edf7b3765/daemmerungsrand/w/natur/b/buche0.glb
+Eigene neue Stamm- und Astquerschnitte, Wurzelfuß, Zweige, UV und Detailstufen.
+Rindenfarbkarte · CC0 · Rob Tuytel · https://polyhaven.com/a/tree_bark_03
+https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/tree_bark_03/tree_bark_03_diff_2k.jpg
+Original MD5 5ca9ee65b42be92e1c7800385721ff56
+
+vorschau.jpg · eigene Modellansichten · CC0
+karte.json · eigene Messdaten und Vorschläge · CC0
