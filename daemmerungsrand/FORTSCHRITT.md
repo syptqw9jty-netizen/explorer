@@ -16,7 +16,7 @@ danach Windows-Build. Handy-Fassung bleibt unverändert (alle Änderungen hinter
 - Desktop 13.116.0 · startet im Vollbild, `--direkt` und `--fenster`, Anleitung in desktop/VAGON.md
 - v13-117 · Bild schärfer (eine Probe + Nachschärfen unter 1,5-fach, weniger Schleier), drei echte Laternenlichter, Blickweite beim Fahren, Untertitel nicht mehr hinter „Weiter“
 - v13-117 · Vorzeichnen rundum nur mit kräftiger Grafikkarte (sonst Blickrichtung + Schrägen), Umkreis 260 m; Ladeschlange am Rechner: beim Vorladen 8 zugleich, im Spiel 2 mit Pause
-- Desktop 13.117.0
+- Desktop 13.118.0 (Vorladen mit bis zu 24 Ladevorgängen zugleich)
 
 ## Offen (Reihenfolge)
 1. Rückmeldung von Vagon abwarten (Bildrate, Vorladezeit, Auffälligkeiten) und nachbessern

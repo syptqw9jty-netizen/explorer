@@ -1410,7 +1410,7 @@ function spielOrt(o){if(nav){$('ort').value=o;place(nav.orte[o])}}
     m.itemStart=function(u){VOR.offen++;VOR.ges++;VOR.zuletzt=performance.now();a.call(m,u)};
     m.itemEnd=function(u){VOR.offen=Math.max(0,VOR.offen-1);VOR.zuletzt=performance.now();b.call(m,u)};
     m.itemError=function(u){if(VOR.fehler.length<40&&/\.glb/.test(String(u)))VOR.fehler.push(String(u).split('?')[0]);c.call(m,u)};
-    window.__ladeStufe=function(){return VOR.fertig?[2,24]:[8,0]};try{$('tt').textContent='Klicken für Ton'}catch(e){}try{$('hint').textContent='W A S D gehen · Umschalt laufen · Maus umsehen (einmal ins Bild klicken) · E handeln · M Karte · Tab Einstellungen · Gamepad wird erkannt'}catch(e){}})();
+    window.__ladeStufe=function(){return VOR.fertig?[2,24]:[24,0]};try{$('tt').textContent='Klicken für Ton'}catch(e){}try{$('hint').textContent='W A S D gehen · Umschalt laufen · Maus umsehen (einmal ins Bild klicken) · E handeln · M Karte · Tab Einstellungen · Gamepad wird erkannt'}catch(e){}})();
   function vorZeig(p,txt){if(p>VOR.p)VOR.p=p;try{$('lp').classList.add('vor');$('startorte').hidden=true;$('pz').textContent=Math.round(VOR.p*100)+' %';$('bar').firstChild.style.width=(VOR.p*100).toFixed(1)+'%';$('pt').textContent=txt;
       if(VOR.fehler.length)$('hint').textContent=VOR.fehler.length+(VOR.fehler.length===1?' Datei konnte':' Dateien konnten')+' nicht geladen werden. Das Spiel startet trotzdem; mit „Neu laden“ im Browser lässt es sich noch einmal versuchen.'}catch(e){}return false}
   function vorWarm(i){try{var T=THREE;if(!VOR.rt){VOR.rt=new T.WebGLRenderTarget(256,144,{depthBuffer:true});VOR.rt.texture.encoding=renderer.outputEncoding;VOR.kam=new T.PerspectiveCamera(100,16/9,camera.near,Math.min(camera.far,VOR.weit))}
@@ -4283,7 +4283,7 @@ try{if(/[?&]diag=1/.test(location.search)){window.__DIAG={f:0,err:[],t0:Date.now
     setInterval(function(){
       var D=window.__DIAG,n=D.f,dt=(Date.now()-D.t0)/1000;fps=n-letzte;letzte=n;
       var z=[];
-      z.push('v13-117  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf+(window.__qs?'  Stufe '+window.__qs.stufe+(window.__qs.wahl==='auto'?' (auto)':'')+' ×'+(+window.__qs.ss).toFixed(2):'')+(window.__vor&&window.__vor.dauer?'  Vorladen '+Math.round(window.__vor.dauer)+' s':''));
+      z.push('v13-118  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf+(window.__qs?'  Stufe '+window.__qs.stufe+(window.__qs.wahl==='auto'?' (auto)':'')+' ×'+(+window.__qs.ss).toFixed(2):'')+(window.__vor&&window.__vor.dauer?'  Vorladen '+Math.round(window.__vor.dauer)+' s':''));
       try{var E=window.__ex?window.__ex():null;
         if(!E){z.push('__ex fehlt — Skript nicht fertig')}
         else{
