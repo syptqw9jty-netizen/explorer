@@ -1,0 +1,137 @@
+{
+  "id": "MOD-KAMP15-01",
+  "masse_m": [
+    5.54,
+    12.935,
+    8.23
+  ],
+  "frontpunkte_xz": [
+    [
+      596.4125682496617,
+      -120.46896402080513
+    ],
+    [
+      601.9334317503383,
+      -120.92903597919486
+    ]
+  ],
+  "position_xyz": [
+    599.173,
+    0.16,
+    -120.699
+  ],
+  "rotation_y_rad": 0.08314123188844463,
+  "dreiecke": 11548,
+  "nutzdaten_bytes": 2171776,
+  "materialien": 18,
+  "mittlere_helligkeit_0_255": {
+    "Kalkputz": 173.1,
+    "Werkstein": 148.9,
+    "Tonpfanne": 54.0,
+    "Backstein": 76.4,
+    "Fensterholz": 92.6,
+    "Eiche": 81.5,
+    "Scheibe": 89.7,
+    "Zink": 170.9,
+    "Eisen": 39.6,
+    "Messing": 149.9,
+    "Emaille": 210.6,
+    "Gardine": 88.2,
+    "Auslagenlicht": 41.0,
+    "Schatten": 26.5,
+    "Schaufensterglas": 132.4,
+    "Filz": 219.3,
+    "Opalglas": 246.3,
+    "Leder": 125.0
+  },
+  "zweck": "Fassadenmodell mit Schaufenster für die Rechnerfassung",
+  "einsatzort": "Kamp 15, Paderborn",
+  "pivot": "Mittig am Fuß der Straßenfront",
+  "ausrichtung": "Meter, Y oben, +Z Straße, +X nach rechts bei Blick vom Kamp",
+  "kachel_m": null,
+  "quelle": [
+    "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=25",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0064"
+  ],
+  "lizenz": "CC0-1.0",
+  "belegt_oder_vorschlag": "Vorschlag mit Bild- und Adressbelegen",
+  "belegt": "Störmann, Schuhmachermeister, Kamp 15. Straßenbild der 1930er mit heller Markise und schmalen Öffnungen.",
+  "vorschlag": "Ockerweißer Putz, einheitliche dunkle Fenster, Position der Haustür und Auslage, Schuhleisten und Kartons, Dach und Rückseite.",
+  "offen": "Zeitpunkt der Aufnahme, exaktes Aufmaß, Grenzen zu 13 und 17, Konflikt mit Hinterhäusern t022, Höhen, Kollision und Figurenwege. Keine verifizierte Ladenaufschrift.",
+  "grundriss_xz": [
+    [
+      596.4125682496617,
+      -120.46896402080513
+    ],
+    [
+      601.9334317503383,
+      -120.92903597919486
+    ],
+    [
+      601.249967451142,
+      -129.13060756955022
+    ],
+    [
+      595.7291039504654,
+      -128.6705356111605
+    ]
+  ],
+  "aabb_m": [
+    [
+      -2.77,
+      0,
+      -8.7065
+    ],
+    [
+      2.77,
+      12.935,
+      1.569
+    ]
+  ],
+  "bestand": {
+    "kennung": "P04/KAM15",
+    "anschluss_links_m": 1.569,
+    "anschluss_rechts_m": 3.702,
+    "kollision_t022_ab_tiefe_m": 4.74,
+    "einbau_freigegeben": false
+  },
+  "test": {
+    "basis": "79adad10371de862c50ace8bccb19d1ba826d8b6",
+    "browser": "Chromium, SwiftShader, Three.js r128, 1280 × 768. Separate Szene",
+    "kamera_tag_abend": [
+      1.6,
+      1.7,
+      11.67
+    ],
+    "ziel": [
+      0,
+      6.2,
+      0
+    ],
+    "fov_grad": 60,
+    "webgl_fehler": 0,
+    "validator_fehler": 0,
+    "validator_warnungen": 0,
+    "normalenfehler": 0,
+    "ao_uv1_materialien": 16,
+    "abend_emissive_linear_materialien": 6,
+    "textur_max_px": 1024,
+    "spiel": "ungeprüft"
+  },
+  "messung_helligkeit": "Mittleres sRGB mit Materialtönung, vor Vertexfarben und Licht",
+  "regelstand": 4,
+  "sha256": {
+    "abend.jpg": "feb6fe5875ba1d993839e502f321181ea83c3954e70fded5df4b26943a96d3a3",
+    "kamp15.glb": "afccb003f94d7e7af6abeb58a047db46586cd77719d463cf74b062c80164efd5",
+    "studio.jpg": "b59b2f54b99d5f1a5d34e5e0bbf4aa2dc95eb3dd4753dff0c63309cc88ec9a4b",
+    "analyse.md": "85803f62f605dfd7a0d431bcbac523967e7be43b214180bd8f2b0f036f1769ad",
+    "LIZENZ.txt": "fee83081b6503e7e2009c3c08a5aa3b56ac21d6c57c9215116d4aa107fb88898",
+    "vorschau.jpg": "983c379b24c563b5e4f0d0be8c3edb3457906c249c8e4aad650327ab7c2158c3"
+  },
+  "dateien": {
+    "modell": "kamp15.glb",
+    "abend": "abend.jpg",
+    "studio": "studio.jpg",
+    "vorschau": "vorschau.jpg"
+  }
+}
