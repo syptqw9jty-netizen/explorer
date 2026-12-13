@@ -20,8 +20,8 @@ Eckhaus, Bürgerhaus, Heising, Sparkasse und Heinrichsdorff sind damit reiner Da
 | `eckhaus.glb` | MOD-LEITBAU-03 | Eckenschatten gebacken (6 Materialien, 512–1024 px) | `w/zu/eckhaus.glb` (LBH, v13-123) | Tausch |
 | `buergerhaus.glb` | MOD-WESTERN-01 | Eckenschatten gebacken (7 Materialien) | `w/zu/buergerhaus.glb` (LBH, v13-123) | Tausch |
 | `heinrichsdorff.glb` | MOD-HEINRICHSDORFF-01 | Eckenschatten gebacken (9 Materialien). Erledigt Teil 3/3 von MOD-ECKENSCHATTEN-01 | `w/zu/heinrichsdorff.glb` (MP2.H) | Tausch |
-| `heising.glb` | MOD-HEISING-02, Fassung 22:03 | unverändert (Eckenschatten von ChatGPT, geprüft: keine Flecken) | `w/zu/heising.glb?v=2` → `?v=3` | Tausch |
-| `sparkasse.glb` | MOD-SPARKASSE-01, Fassung 22:04 | unverändert (Eckenschatten von ChatGPT, Portal 142 Punkte nachgebessert) | `w/zu/sparkasse.glb` (nur `?sparkasse=1`) | wartet auf Bank-Umzug |
+| `heising.glb` | MOD-HEISING-02, Fassung 22:03 | unverändert (Eckenschatten von ChatGPT, geprüft: keine Flecken) | `w/zu/heising.glb` | **eingebaut v13-124** (`?v=3`, gleiche Datei) |
+| `sparkasse.glb` | MOD-SPARKASSE-01, Fassung 22:04 | unverändert (Eckenschatten von ChatGPT, Portal 142 Punkte nachgebessert) | `w/zu/sparkasse.glb` | **eingebaut v13-124** (`?v=2`, gleiche Datei) |
 | `schlechtendahl.glb` | MOD-SCHLECHTENDAHL-01 | Eckenschatten gebacken | – | **Lage offen**, siehe unten |
 | `tuer_fuellung.glb`, `tuer_oberlicht.glb` | MOD-HAUSTUER-01 | Eckenschatten (Türholz) | `w/zu/tuer_fuellung.glb` | Tausch |
 | `tuer_fuellung_flach.glb`, `tuer_oberlicht_flach.glb` | MOD-HAUSTUER-01 | **flache Fassung** für Wände ohne Öffnung, siehe unten | Stauchung auf halbe Tiefe entfällt | Code (2 Zahlen) |
