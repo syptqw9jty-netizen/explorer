@@ -1,0 +1,147 @@
+{
+  "id": "MOD-KAMP01-01",
+  "masse_m": [
+    7.84,
+    16.921,
+    9.36
+  ],
+  "frontpunkte_xz": [
+    [
+      537.4,
+      -145.8
+    ],
+    [
+      541.7904,
+      -139.30461796042758
+    ]
+  ],
+  "position_xyz": [
+    539.5952,
+    0.16,
+    -142.5523089802138
+  ],
+  "rotation_y_rad": -0.9764105267938352,
+  "dreiecke": 11412,
+  "nutzdaten_bytes": 2511960,
+  "materialien": 21,
+  "mittlere_helligkeit_0_255": {
+    "Kalkputz": 161.9,
+    "Werkstein": 148.9,
+    "Tonpfanne": 59.1,
+    "Backstein": 76.4,
+    "Fensterholz": 184.3,
+    "Eiche": 65.5,
+    "Scheibe": 89.7,
+    "Zink": 170.9,
+    "Eisen": 39.6,
+    "Messing": 149.9,
+    "Emaille": 210.6,
+    "Gardine": 88.2,
+    "Auslagenlicht": 41.0,
+    "Schatten": 26.5,
+    "Schaufensterglas": 132.4,
+    "Filz": 219.3,
+    "Schrift": 45.8,
+    "Vorhang": 214.7,
+    "Opalglas": 246.3,
+    "Goldkante": 165.3,
+    "Samt": 231.2
+  },
+  "zweck": "Rechner-Nahmodell für den Übergang Rathausplatz zum Kamp",
+  "einsatzort": "Kamp 1, Paderborn",
+  "pivot": "Mitte am Fuß der Straßenfront",
+  "ausrichtung": "Meter, +Y oben, +Z zum Kamp, +X nach rechts bei Blick vom Kamp",
+  "kachel_m": null,
+  "ersatz": null,
+  "dateien": {
+    "modell": "kamp01.glb",
+    "vorschau": "vorschau.jpg",
+    "befund": "analyse.md",
+    "lizenz": "LIZENZ.txt"
+  },
+  "regelstand": 4,
+  "quelle": [
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki%3Apaderborn_paderborn_stadt_0057",
+    "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=25",
+    "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=154"
+  ],
+  "lizenz": "CC0",
+  "belegt_oder_vorschlag": "vorschlag",
+  "belegt": "Kamp 1, Geschwister Uhlenhuth. Anzeige Aug. Uhlenhuth auf S. 285, unter anderem Spazierstöcke, Kämme und Bürsten. Die Schrägaufnahme zeigt drei Fensterachsen und eine abgewalmte Giebelspitze.",
+  "vorschlag": "Helle Putzfassade, einfacher Schaufenstereinbau, Tür links, Neusatz mit gesperrten Versalien und Auslage mit Stöcken, Bürsten, Kämmen und Dosen.",
+  "offen": "Maße, Farben, Bauweise, Beschriftung am Gebäude, Ladeneinteilung und Warenanordnung sind geschätzt. Die Luftbilder erlauben keine Lesung der Schilder. Lage und Höhe sind im laufenden Spiel zu prüfen.",
+  "messung_helligkeit": "sRGB-Luma vor Licht und Vertexfarbe, bei Texturen mittlerer Farbwert mit sRGB-Tönung, angenähert.",
+  "test": {
+    "basis": "79adad10371de862c50ace8bccb19d1ba826d8b6",
+    "browser": "Chromium, SwiftShader, Three.js r128. Prüfaufbau mit t022 und Nachbar 1800 × 1080. Separate Einzelrenderings 1280 × 768 aus dem GLB auf neutraler Fläche ohne Bestand.",
+    "webgl_fehler": 0,
+    "gltf_validator": {
+      "fehler": 0,
+      "warnungen": 0
+    },
+    "status": "Tag und Abend, Übersicht und Auslage. Separater Testaufbau.",
+    "kamera": "Tag und Abend 1,70 m, FOV 60°, 15,53 m vor Front, 0,80 m rechts der Mitte. Studio separat bei 5 m und 43°.",
+    "glb_bytes": 2511960,
+    "textur_max_px": 2048,
+    "ao_uv1_materialien": 19,
+    "abend_materialien": 9,
+    "fehler_normalen": 0,
+    "t022_git_blob": "f843df3d27fe49546bbe0edd83e2fe0e05fbed25"
+  },
+  "grundmasse_hinweis": "Breite, tatsächliche Gesamthöhe und Tiefe des Wandkörpers. AABB schließt Vorsprünge ein.",
+  "aabb_m": [
+    [
+      -3.92,
+      0.0,
+      -9.47
+    ],
+    [
+      3.92,
+      16.921,
+      0.601
+    ]
+  ],
+  "licht": "Alle Materialien mit extras.tag_emissive_linear und extras.abend_emissive_linear berücksichtigen. Keine eigenen Lampen im GLB. Spiegelung benötigt Umgebung der Szene.",
+  "sha256": {
+    "kamp01.glb": "6aac40d20eda1bcd80a2186e22d09abe6e521cef9b4f9abcf62c4854f8b2cab2",
+    "analyse.md": "ea7d6684c4ed6b96a21fef0dc3740fd698ee059fff8a5b857f5a8f3c9d6d4bb1",
+    "LIZENZ.txt": "297f95c8119d0dd80da78229f2ca1faf91d44aae7c49e7266af1054ba8457d1a",
+    "vorschau.jpg": "1083e376901b10004986b6b7cd078a92acf22620a89d2fef706b82f572f7720c"
+  },
+  "auslagentiefe_m": 4.28,
+  "ao": "Embree, 24 Richtungen pro Eckpunkt. glTF occlusionTexture auf UV1, Rotkanal. Gekachelte Oberflächen behalten auf UV0 ihre eigene Rauheitskarte. Transparente Materialien ohne eigene AO-Karte.",
+  "version": 1,
+  "bestand": {
+    "register": "P04/KAM1",
+    "register_position_xz": [
+      542.062,
+      -142.444
+    ],
+    "register_breite": 5.5,
+    "platzring_knoten": "Kamp 1",
+    "status": "Beide Varianten im geprüften Spielcode ausgefiltert. Neue Platzierung, kein direkter Austausch."
+  },
+  "grundriss_xz": [
+    [
+      537.4,
+      -145.8
+    ],
+    [
+      541.7904,
+      -139.304618
+    ],
+    [
+      549.545091,
+      -144.546218
+    ],
+    [
+      546.39695,
+      -149.203738
+    ]
+  ],
+  "private_vorschauen_sha256": {
+    "studio.jpg": "f2890bceaca6dd9a54756afdfa8b960d80af0a2d0881a9170e1ef16f0379cd05",
+    "abend.jpg": "2d1abb9bb5a9fdea153690851e3a9722877fda44b8fb703fbf5a5ace92a26cbe"
+  },
+  "bildhinweis": "Vollständiger Bildsatz im privaten Paket Kamp_01_03_Mit_Ansichten.zip. Die öffentliche JPEG-Übertragung wurde teilweise blockiert."
+}
