@@ -76,6 +76,16 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Fehler unterwegs: Mein erster Einbau überschrieb eine vorhandene Variable (`LB`, Straßenachsen). Im Prüflauf sofort aufgefallen, umbenannt.
 - Offen: KRITIK-R3 Nr. 1, 3, 4; Rahmenfarbe je Haus (BEL-FENSTERFARBE-01); Bank verschieben und Sparkasse einsetzen (eigene Runde).
 
+## Runde 6 (23:15–00:40) · v13-124
+- Zeile am Marienplatz nach BEL-MARIENPLATZ-01 (`ZL`, `zlRechne`, `zlKnoten`; `?zeile=0` stellt die alte Lage her): Die Commerz- und Privatbank
+  (Rathausplatz 14) steht 10 m weiter rechts, die Städtische Sparkasse (Marienplatz 2a) neben Haus Heising, dazwischen ein 2 m breiter Hofzugang.
+  Die Häuser Rathausplatz 12 bis 2 geben je 1,67 m ab; vorläufig in Zeilenrichtung gestaucht (10 bis 13 %), äußere Ecke von Nr. 2 unverändert.
+- Begehbarkeit nachgeführt und im Prüfmodus gemessen: Sparkasse gesperrt, Hofzugang frei, Bank an neuer Stelle gesperrt, alte Bankfläche vor der Sparkasse frei.
+- Heising und Sparkasse in der Fassung mit eingebackenen Eckenschatten (MOD-ECKENSCHATTEN-01, zweiter UV-Satz).
+- Geprüft und nicht von mir: Die braunen Balken mit hellem Streifen vor der Zeile gibt es auch mit `?haus=0`, sie gehören zum Bestand.
+- Nicht geprüft: Figurenwege und Fahrzeuge entlang der verschobenen Zeile über längere Zeit; Bildrate mit den zusätzlichen Modellen auf echter Grafikkarte.
+- Testumgebung: Am Marienplatz in Stufe „Hoch“ mit Figuren reicht der Speicher der Testmaschine nicht mehr (Abbruch ohne Spielfehler); geprüft wurde in Stufe HD.
+
 # Früherer Lauf · Vorzeige-Ausschnitt Rechner (13. Dez. 2026 nachmittags)
 
 Ziel: Bahnhof → Westerntor → Westernstraße → Marienplatz in der Abenddämmerung, flüssig am Rechner (Vagon),

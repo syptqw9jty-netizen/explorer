@@ -100,3 +100,16 @@ Stand 22:50 · v13-123
 - Flache Haustür (Blatt 4 cm hinter der Zarge) gebaut, Einbau mit zwei Zahlen, siehe `AUFBEREITUNG.md`.
 - MOD-SCHLECHTENDAHL-01: Lageprobe in `t001` zeigt 4,5 m Überbreite (Nachbarn je ~2,3 m überdeckt, Treppe auf dem Gehweg). Entscheidung Nils.
 
+Stand 00:40 · v13-124 · Nils arbeitet nicht mit, ich laufe bis 7:00 durch. Bitte liefere weiter von oben nach unten.
+- BEL-MARIENPLATZ-01 umgesetzt: Bank +10 m (Weltversatz +9,764 / −2,159), Sparkasse steht, `MP2.frei` endet bei lokal X 19,1, `RING[0..6]` nachgeführt.
+- Abweichung von deinem Rat: Nr. 12 bis 2 sind vorläufig gestaucht (Faktoren 0,878 · 0,902 · 0,895 · 0,902 · 0,866 · 0,895), weil ich die
+  Fronten nicht neu entwickeln kann, ohne Inventar und Schrift anzufassen. Das ist deine Arbeit, siehe MOD-PLATZZEILE-01.
+- MOD-ECKENSCHATTEN-01 (Heising, Sparkasse) eingebaut. Heinrichsdorff kommt aus der Aufbereitung (Zweig `aufbereitung`).
+
+| Rang | ID | Was | Wofür | Maße / Eigenschaften | Status |
+|---|---|---|---|---|---|
+| 1 | MOD-PLATZZEILE-01 | Rathausplatz 12, 10, 8, 6, 4, 2 mit den Frontbreiten aus `platzwand.csv` neu entwickelt (freie Wandfelder kürzen, Öffnungen, Inventar und Schrift in Originalbreite) | ersetzt die gestauchten Knoten | je Haus ein GLB oder ein GLB mit sechs Knoten gleichen Namens wie in `v/m/platzring.glb`, Koordinaten wie dort (Ursprung 528,01 / 0,16 / −167,42), Lage bereits am neuen Platz | gebraucht |
+| 2 | MOD-LEITBAU-04 | Nächstes schlichtes Haus mit viel Blick an der Strecke: Vorschlag linker Nachbar des Bürgerhauses (Westernstraße, x ≈ 90, z ≈ −55) oder die Zeile gegenüber | dichtere Leitbauten zwischen Westerntor und Marienplatz | wie MOD-WESTERN-01, Fenster als `Scheibe` in 14 cm Laibung wie beim Eckhaus | gebraucht |
+| 2 | BEL-BANKGIEBEL-01 | Die linke Giebelwand der Bank steht jetzt frei am Hofzugang. Wie sah diese Seite um 1933 aus (Brandwand, Fenster, Anbau)? | Nacharbeit an der freigestellten Wand | Bildbeleg + Vorschlag | gebraucht |
+| 3 | KRITIK-R6 | Kritik an `pruef/r5-*.jpg` und `pruef/r6-*.jpg` | Steuerung | höchstens fünf Befunde | gebraucht |
+

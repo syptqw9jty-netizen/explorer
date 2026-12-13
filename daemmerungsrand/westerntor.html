@@ -1298,7 +1298,7 @@ function ringOcc(){var i,j,n=0;for(i=6;i<=7;i++)for(j=4;j<=5;j++){var k=i+'_'+j,
   for(i=6;i<=7;i++)for(j=4;j<=5;j++){var k2='h'+i+'_'+j,h=hoeT(i,j);if(RG.oc[k2]){n++;continue}if(!h.d)continue;RG.oc[k2]=1;n++;for(v=0;v<500;v++){var z2=(j*500+v+0.5)/2-1350;if(z2<-264||z2>-96)continue;for(u=0;u<500;u++){var x2=(i*500+u+0.5)/2-1250;if(x2<430||x2>594)continue;if(imP(RFREI,x2,z2))h.d[v*500+u]=32}}}RG.fertig=n===8}
 function platzY(x,z){return x>430&&x<566&&z>-217&&z<-139&&imP(RFREI,x,z)?0.16:0}
 function ringLaden(){RG.on=1;LD.load('v/m/platzring.glb?v=43',function(g){var o=g.scene,weg=[];o.traverse(function(m){var nm=m.name||'';if(/^Platzgrund|^Gleis|^Sichtkulisse|^Kamp[ _]1$|^Kamp[ _]3$|^Anschluss[ _]Kaufhaus/.test(nm))weg.push(m)});weg.forEach(function(w){if(w.parent)w.parent.remove(w);w.traverse(function(m){if(!m.isMesh)return;m.geometry.dispose()})});
-    o.traverse(function(m){if(m.isMesh){var gl=m.material.transparent;m.castShadow=!gl;m.receiveShadow=!gl;m.material.envMapIntensity=0.5;if(m.material.map)m.material.map.anisotropy=ANI}});o.position.set(528.01,0.16,-167.42);schmutz(o);scene.add(o);RG.o=o;RG.y=1;try{RG.vm=verschmelz(o)}catch(e){}shC.x=1e9});
+    o.traverse(function(m){if(m.isMesh){var gl=m.material.transparent;m.castShadow=!gl;m.receiveShadow=!gl;m.material.envMapIntensity=0.5;if(m.material.map)m.material.map.anisotropy=ANI}});o.position.set(528.01,0.16,-167.42);try{zlKnoten(o)}catch(e){window.__zlErr=String(e)}schmutz(o);scene.add(o);RG.o=o;RG.y=1;try{RG.vm=verschmelz(o)}catch(e){}shC.x=1e9});
   /* durchgehendes Kopfsteinpflaster über der freien Platzfläche (liegt auf Gehsteighöhe) */
   var sh=new THREE.Shape();RFREI.forEach(function(p,i){if(i)sh.lineTo(p[0],-p[1]);else sh.moveTo(p[0],-p[1])});var pg=new THREE.ShapeGeometry(sh);pg.rotateX(-Math.PI/2);var td=gtex('v/setts_d.jpg',true),tn=gtex('v/setts_n.jpg',false);td.repeat.set(0.4,0.4);tn.repeat.set(0.4,0.4);var pm=new THREE.MeshStandardMaterial({map:td,normalMap:tn,roughness:0.62,envMapIntensity:0.9});pm.name='Platzpflaster';pm.defines=MOB?{WX:'',WXL:''}:{WX:''};gfx(pm,{pud:1,art:'platzpflaster',stein:2,flip:1});var pf=new THREE.Mesh(pg,pm);pf.position.y=0.16;pf.receiveShadow=true;scene.add(pf);RG.pf=pf}
 function ringTick(){var d=Math.hypot(me.x-505,me.z+188);if(!RG.fertig&&d<420)ringOcc();if(!RG.on&&d<(MOB?250:380))ringLaden();if(RG.o&&!RG.y&&d<150){var y=hAt(526.3,-163.0);if(y>0||d<60){RG.y=1;RG.o.position.y=y}}}
@@ -1320,21 +1320,32 @@ function sgNah(){LD.load(MOB?'v/m/sg_eg_m.glb?v=1':'v/m/sg_eg.glb?v=1',function(
    Abschaltbar: Zahnrad → Ansicht → Hausbauteile, oder ?haus=0. */
 var HD={an:false,L:null,L2:null,P:null,matB:null,M:null,mat:null,n:0,k:0,Z:[],weit:210,nah:95};
 try{HD.an=QS.an&&localStorage.getItem('ab32-haus')!=='0'&&!/[?&]haus=0/.test(location.search)}catch(e){HD.an=QS.an}
-window.__hd=HD;
+window.__hd=HD;if(PRUEF)window.__occ=function(x,z){return occAt(x,z)};
 /* Leitbauten am Marienplatz nach historischem Vorbild (Modelle und Lageprobe von ChatGPT, Nachweise auf dem Zweig zulieferung):
    Nr. 4 Heinrichsdorff · Nr. 2 Heisingsches Haus · Nr. 2a Städtische Sparkasse stehen in einer Flucht. Entscheidung Nils 13.12.2026:
    Das Original hat Vorrang, der Bestand wird angepasst. Am Rechner weichen dafür die Außenhülle der alten Form von Nr. 2, das schlichte
    Nachbarhaus rechts (Kachel t023, lokal 7,5–23,3 m) und der Fahrweg links. Kollision und Boden folgen der neuen Zeile. ?mp2=0 schaltet alles ab.
    Lokale Achsen: x entlang der Platzfront nach rechts, z zum Platz, Ursprung Frontmitte Nr. 2. */
+/* Zeile am Rathausplatz nach BEL-MARIENPLATZ-01 (Rechner): Die Commerz- und Privatbank (Rathausplatz 14) rückt 10 m nach rechts an den
+   Übergang zum Rathausplatz, damit die Städtische Sparkasse (Marienplatz 2a) neben Haus Heising steht. Die Häuser Nr. 12 bis 2 geben je
+   1,67 m Frontbreite ab, die äußere Ecke von Nr. 2 bleibt. Vorläufig werden sie dafür in Zeilenrichtung gestaucht (10 bis 13 %);
+   eine neu entwickelte Fassung der sechs Fronten ist bei ChatGPT angefragt (MOD-PLATZZEILE-01). ?zeile=0 stellt die alte Lage her. */
+var ZL={an:false,t:10,d:[1,0],M:[]};
+function zlRechne(){var a=RING[0][0],b=RING[6][1],L=Math.hypot(b[0]-a[0],b[1]-a[1]),dx=(b[0]-a[0])/L,dz=(b[1]-a[1])/L,i;ZL.d=[dx,dz];
+  for(i=0;i<7;i++){var P=RING[i],ax=P[0][0],az=P[0][1],w=Math.hypot(P[1][0]-ax,P[1][1]-az),k=i?(w-ZL.t/6)/w:1,t=i?ZL.t-ZL.t/6*(i-1):ZL.t,x0=1e9,x1=-1e9,z0=1e9,z1=-1e9;ZL.M.push({k:k,t:t,ax:ax,az:az});
+    P.forEach(function(q){var s=(q[0]-ax)*dx+(q[1]-az)*dz,v=s*(k-1)+t;q[0]+=dx*v;q[1]+=dz*v;x0=Math.min(x0,q[0]);x1=Math.max(x1,q[0]);z0=Math.min(z0,q[1]);z1=Math.max(z1,q[1])});P.bb=[x0,x1,z0,z1]}}
+function zlKnoten(o){if(!ZL.an)return;var N=['14','12','10','8','6','4','2'],dx=ZL.d[0],dz=ZL.d[1],n=0;o.children.forEach(function(c){var m=/^Rathausplatz[ _](\d+)$/.exec(c.name||''),i=m?N.indexOf(m[1]):-1;if(i<0)return;var q=ZL.M[i],k1=q.k-1,cl=q.t+k1*((o.position.x-q.ax)*dx+(o.position.z-q.az)*dz);
+    c.updateMatrix();c.matrix.premultiply(new THREE.Matrix4().set(1+k1*dx*dx,0,k1*dx*dz,dx*cl, 0,1,0,0, k1*dx*dz,0,1+k1*dz*dz,dz*cl, 0,0,0,1));c.matrixAutoUpdate=false;n++});ZL.n=n;window.__zl=ZL}
 var MP2={an:false,s:0,o:null,x:425.31,z:-208.063,r:-0.0825,em:[],O:[],
-  H:[{f:'w/zu/heising.glb?v=2',lx:0,lz:0,b:[-6.45,6.45,-12.95,1.95]},
-     {f:'w/zu/sparkasse.glb',lx:11.65,lz:-.018,b:[5.85,17.25,-12.1,.4]},
+  H:[{f:'w/zu/heising.glb?v=3',lx:0,lz:0,b:[-6.45,6.45,-12.95,1.95]},
+     {f:'w/zu/sparkasse.glb?v=2',lx:11.65,lz:-.018,b:[5.85,17.25,-12.1,.4]},
      {f:'w/zu/heinrichsdorff.glb',lx:-10.71,lz:-.018,b:[-15.35,-5.85,-11.95,1.55]}],
   frei:[5.85,23.3,-18.6,3.7]};
 try{MP2.an=HD.an&&!/[?&]mp2=0/.test(location.search);MP2.c=Math.cos(MP2.r);MP2.sn=Math.sin(MP2.r);
   /* Die Sparkasse (Nr. 2a) steht noch nicht: An ihrem Platz steht im Spiel die ausgebaute Commerz- und Privatbank. Erst wenn die Zeile
      rechts davon neu geordnet ist, rückt sie ein. Bis dahin nur zur Probe mit ?sparkasse=1 (überschneidet die Bank). */
-  if(!/[?&]sparkasse=1/.test(location.search)){MP2.H.splice(1,1);MP2.frei=null}}catch(e){}
+  ZL.an=MP2.an&&!/[?&]zeile=0/.test(location.search);
+  if(ZL.an){zlRechne();MP2.frei=[5.85,19.1,-18.6,3.7]}else if(!/[?&]sparkasse=1/.test(location.search)){MP2.H.splice(1,1);MP2.frei=null}}catch(e){window.__zlErr=String(e)}
 function mp2Lok(x,z,o){var dx=x-MP2.x,dz=z-MP2.z;o[0]=dx*MP2.c-dz*MP2.sn;o[1]=dx*MP2.sn+dz*MP2.c;return o}
 var _mp2=[0,0];
 /* wo Kachelgeometrie weicht: die drei Grundrisse und das alte Nachbarhaus */
@@ -1374,7 +1385,7 @@ function lbPfl(G,P,nr,n0){if(!HD.wi){if(nr<60)setTimeout(function(){lbPfl(G,P,nr
 lbLaden();
 function hdIn(P,s,y){for(var i=0;i<P.length;i+=6){var x1=P[i],y1=P[i+1],x2=P[i+2],y2=P[i+3],x3=P[i+4],y3=P[i+5],d=(y2-y3)*(x1-x3)+(x3-x2)*(y1-y3);if(Math.abs(d)<1e-9)continue;var u=((y2-y3)*(s-x3)+(x3-x2)*(y-y3))/d,v=((y3-y1)*(s-x3)+(x1-x3)*(y-y3))/d;if(u>=-.001&&v>=-.001&&u+v<=1.001)return i}return -1}
 function hdHat(q,P,i){var sa=Math.min(P[i],P[i+2],P[i+4]),sb=Math.max(P[i],P[i+2],P[i+4]);for(var k=0;k<q.w.length;k++)if(q.w[k]>sa-1.2&&q.w[k]<sb+1.2)return 1;return 0}
-function hdBox(q,s,y,off,br,ho,ti,r,g,b,mi){var d=q.d+off,hx=-q.nz*s+q.nx*d,hz=q.nx*s+q.nz*d;/* handgebaute Orte bleiben frei: dort ist die Kachelwand entfernt */if(!HD.frei&&HD.sn&&(imSchnitt(hx,hz)||mp2Schnitt(hx,hz))||HD.dn&&(imDom(hx,hz)||(y>21&&hx>596&&hx<720&&hz>-424&&hz<-346)))return;HD.L.push(-q.nz*s+q.nx*d,y,q.nx*s+q.nz*d,q.nx,q.nz,br,ho,ti,r,g,b,mi)}
+function hdBox(q,s,y,off,br,ho,ti,r,g,b,mi){var d=q.d+off,hx=-q.nz*s+q.nx*d,hz=q.nx*s+q.nz*d;/* handgebaute Orte bleiben frei: dort ist die Kachelwand entfernt *//* auch 60 cm hinter der Wandebene prüfen: Pflaster und Schwellen vor einem entfernten Haus entfallen mit */var ix=hx-q.nx*(off+.6),iz=hz-q.nz*(off+.6);if(!HD.frei&&HD.sn&&(imSchnitt(hx,hz)||mp2Schnitt(hx,hz)||imSchnitt(ix,iz)||mp2Schnitt(ix,iz))||HD.dn&&(imDom(hx,hz)||(y>21&&hx>596&&hx<720&&hz>-424&&hz<-346)))return;HD.L.push(-q.nz*s+q.nx*d,y,q.nx*s+q.nz*d,q.nx,q.nz,br,ho,ti,r,g,b,mi)}
 function hdFuge(iv){iv.sort(function(a,b){return a[0]-b[0]});var o=[],i;for(i=0;i<iv.length;i++){if(o.length&&iv[i][0]<=o[o.length-1][1]+.03)o[o.length-1][1]=Math.max(o[o.length-1][1],iv[i][1]);else o.push([iv[i][0],iv[i][1]])}return o}
 function hdGruppe(q,mi){var P=q._t,Lg=q.s1-q.s0,ev=q.ev>1e8?q.ym:q.ev,i,k,bi,fi,nb=0,tb=0,off=0,tuer=null;
   if(Lg>3.4){nb=Math.floor(Lg/2.5);off=(Lg-nb*2.5)*.5;tb=Math.floor(nb*.5);
@@ -4500,7 +4511,7 @@ try{var _dU=/[?&]diag=1/.test(location.search);if(_dU||QS.an&&!PRUEF){window.__D
     setInterval(function(){
       var D=window.__DIAG,n=D.f,dt=(Date.now()-D.t0)/1000;fps=n-letzte;letzte=n;
       var z=[];
-      z.push('v13-123  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf+(window.__qs?'  Stufe '+window.__qs.stufe+(window.__qs.wahl==='auto'?' (auto)':'')+' ×'+(+window.__qs.ss).toFixed(2):'')+(window.__vor&&window.__vor.dauer?'  Vorladen '+Math.round(window.__vor.dauer)+' s':''));
+      z.push('v13-124  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf+(window.__qs?'  Stufe '+window.__qs.stufe+(window.__qs.wahl==='auto'?' (auto)':'')+' ×'+(+window.__qs.ss).toFixed(2):'')+(window.__vor&&window.__vor.dauer?'  Vorladen '+Math.round(window.__vor.dauer)+' s':''));
       try{var E=window.__ex?window.__ex():null;
         if(!E){z.push('__ex fehlt — Skript nicht fertig')}
         else{
