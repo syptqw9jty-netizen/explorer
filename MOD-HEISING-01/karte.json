@@ -52,9 +52,55 @@
   },
   "messung_helligkeit": "Mittel der sRGB-Luma Y′ (0,2126 / 0,7152 / 0,0722). Basiskarte inklusive linearem Materialfaktor vor Vertexfarbe, Licht, Transparenz und Emission.",
   "fenster": "Sonderfall mit bereits modellierter Fensterteilung und Bogen. Präfix MP2_ schützt vor doppelten Standardrahmen. MP2_Glas dunkel und MP2_Scheibe entsprechen Glas dunkel und Scheibe. Für MP2_Scheibe emissiveFactor interpolieren, Tag [0,0,0], Abend [1,0.51,0.19] linear.",
-  "pruefung": "Khronos glTF Validator 2.0.0-dev.3.10, 0 Fehler und 0 Warnungen. Reimport Blender 4.3.2, Cycles, feste Kamera in zwei Lichtständen. Einbau, Browser und GPU-Messung offen.",
+  "pruefung": "Khronos glTF Validator 2.0.0-dev.3.10, 0 Fehler und 0 Warnungen. Reimport Blender 4.3.2, Cycles, feste Kamera in zwei Lichtständen. Einbau und GPU-Messung offen.",
   "sha256": {
     "heising.glb": "905a5dc8b80e7f9ea25161a62d556bee2610b0aae69f99270526a0fda17e06ad",
     "vorschau.jpg": "37b8f6c78322904efb0c5901b818708e1c34c6ae99a5041ee6e8ed7ada64a24c"
+  },
+  "testbrowser": {
+    "datum": "2026-12-13",
+    "umfang": "Isolierte Ladeprobe im Desktop-Testbrowser, unabhängig vom Spiel. Keine Abnahme von Einbau oder Bildrate.",
+    "renderer": "Chromium 131.0.6778.0, WebGL 2, ANGLE SwiftShader, Three.js r128",
+    "three_git_blob": "b14f47c0908bab15e890b468d53bb07db0be3a18",
+    "gltfloader_git_blob": "cfa518ede1b0893f1da14347d78fcd19355f3686",
+    "aufbau": "1152 × 704, je Modell dieselbe Kamera bei Tag und Abend. Nur das jeweilige GLB mit Studiolicht.",
+    "messungen": {
+      "heising.glb": {
+        "dreiecke": 38539,
+        "zeichenaufrufe_je_bild": 26,
+        "abmessungen_m": [
+          12.46791,
+          19.61028,
+          14.18296
+        ],
+        "gl_fehler_tag_abend": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "abgleich_bestand": {
+    "html_git_blob": "43d64a19f4a1430ee84f2dde5053fbda965674b3",
+    "aufbau": "Lokale Kopie des unveränderten Spiels, Chromium, 1152 × 704, Software-WebGL. Prüfmodus ohne Figuren, Ton aus. Alle sechs benötigten Viertel geladen, zwei weitere Ladevorgänge beim Freigeben der Ansicht offen.",
+    "abfrage": "westerntor.html?pruef=376,-177,105&leer=1&fx=roh&stim=tag",
+    "kamera_gesamt": [
+      423,
+      1.825,
+      -182,
+      425.31,
+      7.355,
+      -208.063
+    ],
+    "kamera_portal": [
+      419,
+      1.715,
+      -196.5,
+      425.31,
+      4.015,
+      -208.063
+    ],
+    "beobachtung": "Sichtprüfung am unveränderten Bestand. Der Stufengiebel sitzt an der vermuteten Stelle. Die Front hat links eine große Bogenöffnung, darüber je vier Fenster in zwei Etagen und einen fensterlosen Giebel. Auf der rechten Erdgeschosshälfte fehlen Schaufenster.",
+    "einbaugrenze": "Das neue Modell weicht gemäß historischen Ansichten in der Anordnung der Öffnungen ab. Mittiges Portal, zwei Schaufenster und zusätzliche Fenstergruppen. Die alte Türposition ist nicht deckungsgleich. Vor Einsatz Hauszuordnung, Zugang, Trigger, Bord und Kollision einzeln abgleichen. Nur als separater Vorschlag geliefert. Kein Austausch durch die Zulieferung."
   }
 }

@@ -47,5 +47,18 @@
     "gardinen.jpg": "553dd1c1d1e4d8a07d6cc80509043b33b6ef969bd5c7b338465c14fb0a2327f0",
     "vorschau.jpg": "84ef54ebd3120f1886566aa263b9800c9a33433b9b03fd94f94257adfa873e7d"
   },
-  "nutzdaten_bytes": 104671
+  "nutzdaten_bytes": 104671,
+  "testbrowser": {
+    "datum": "2026-12-13",
+    "umfang": "Isolierte Ladeprobe im Desktop-Testbrowser, unabhängig vom Spiel. Keine Abnahme von Einbau oder Bildrate.",
+    "renderer": "Chromium 131.0.6778.0, WebGL 2, ANGLE SwiftShader, Three.js r128",
+    "three_git_blob": "b14f47c0908bab15e890b468d53bb07db0be3a18",
+    "dekodiert_mit": "THREE.TextureLoader r128",
+    "geladene_bilder_px": {
+      "gardinen.jpg": [
+        1024,
+        512
+      ]
+    }
+  }
 }

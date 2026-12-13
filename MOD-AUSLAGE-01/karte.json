@@ -71,5 +71,28 @@
     "auslage.glb": "70d2271d45dd2cef558e636cb66d9abbf054a63f87968f9c9412a4763698b609",
     "vorschau.jpg": "fa3d722c2a498b0be0c2c4f3b4d3e7f4b57c0b1135e3876212db4dec51d337a9"
   },
-  "nutzdaten_bytes": 850776
+  "nutzdaten_bytes": 850776,
+  "testbrowser": {
+    "datum": "2026-12-13",
+    "umfang": "Isolierte Ladeprobe im Desktop-Testbrowser, unabhängig vom Spiel. Keine Abnahme von Einbau oder Bildrate.",
+    "renderer": "Chromium 131.0.6778.0, WebGL 2, ANGLE SwiftShader, Three.js r128",
+    "three_git_blob": "b14f47c0908bab15e890b468d53bb07db0be3a18",
+    "gltfloader_git_blob": "cfa518ede1b0893f1da14347d78fcd19355f3686",
+    "aufbau": "1152 × 704, je Modell dieselbe Kamera bei Tag und Abend. Nur das jeweilige GLB mit Studiolicht.",
+    "messungen": {
+      "auslage.glb": {
+        "dreiecke": 2254,
+        "zeichenaufrufe_je_bild": 4,
+        "abmessungen_m": [
+          1.30599,
+          0.14199,
+          0.30099
+        ],
+        "gl_fehler_tag_abend": [
+          0,
+          0
+        ]
+      }
+    }
+  }
 }
