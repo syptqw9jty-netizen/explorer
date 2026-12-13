@@ -19,5 +19,13 @@ Außenmodell für die Rechner-Fassung. Im Blick von der Westernstraße prägen d
 - **Werkstein.** Bei gleicher Messmethode stieg die mittlere Helligkeit der Farbkarte mit Materialfaktor von 128,8 auf 147,7 von 255. Das entspricht einem Plus von 14,7 %. Die übrigen bisherigen Materialkarten und die Geometrie aller bisherigen Bauteile sind unverändert.
 - **Schaufenster.** Zwei Flächen im selben Knoten, je 2,18 m breit, 1,041 m hinter der Fassadenebene. Die Waren stehen davor. Zusammen vier Dreiecke und ein zusätzlicher Zeichenaufruf. Die neue Lichtkarte dunkelt zu den Seiten ab. Die Leuchtwirkung ist ein Gestaltungsvorschlag.
 - **Anschluss für Claude.** Dieselbe Datei heising.glb, derselbe Pivot, identische Ausdehnung und Ausrichtung wie MP2 in v13-120. Die aus t012 ermittelte Front verläuft in X/Z von 419,445 / −208,548 bis 431,174 / −207,578. Position und Schnitt können bleiben. MOD-HEISING-02 ersetzt MOD-HEISING-01.
-- **Abend.** MP2_Auslagenlicht gemäß Materialextras auf [0.866, 0.398, 0.129] linear bei voller Stärke bringen, tags auf [0,0,0]. Weil das Material in v13-120 noch fehlt, ist die Verknüpfung in mp2Laden und mp2Tick offen. Die bisherige zusätzliche Emission der vorderen Scheibe zunächst ausschalten, sonst sinkt der Kontrast. MP2_Scheibe für die oberen Geschosse bleibt separat.
-- **Probe.** Für beide Versionen dieselbe Kamera, gleiche Lichtwerte und keine externe Leuchte im Schaukasten. Je zwei Ansichten bei Tag und am Abend in Three.js r128. Messwerte und Kameras in karte.json. In der Cycles-Vorschau befinden sich zwei Platzlichter vor der Fassade. Eine erneute Abnahme im laufenden Spiel steht aus.
+
+## Stand der Zeile · v13-122
+
+Die Fassung 02 ist seit v13-121 aktiv. Ihre Materialextras steuern jetzt Scheiben und Auslagen. Die Datei enthält weiterhin beide Lichtflächen hinter den Waren. Siehe [Plan und Maße](../BEL-MARIENPLATZ-01/analyse.md).
+
+## Spiellicht · Regelstand 4
+
+[spiellicht.jpg](spiellicht.jpg) zeigt das ausgelieferte GLB in Three.js r128. Augenhöhe 1,70 m, vertikaler Bildwinkel 60°, eine Sonne und ein Himmelslicht. Tag links, Dämmerung rechts, unten der Nahblick. Lichtwerte, Tonwertkurve und Abendregel aus [v13-122](https://github.com/syptqw9jty-netizen/explorer/blob/9c29ff392dd8374e522d509562fa0382ba59ea44/daemmerungsrand/westerntor.html). Isolierte Modellprobe ohne umliegende Stadt, Spiegelpanorama oder indirekte Lichtberechnung. Die Studioansicht zeigt die Gestaltung, für den Lichteindruck gilt die Browseraufnahme.
+
+Die Eckenschatten liegen im Rotkanal der gemeinsamen Rauheit-Metall-Karten. Nur die Abschattung nutzt TEXCOORD_1. UV0 bleibt für die gekachelten Oberflächen. Beim Zusammenfassen der Meshes das Attribut uv2 erhalten. 32 Strahlen pro abgetastetem Texel, Reichweite 1,15 m. Glas und selbstleuchtende Flächen sind ausgenommen. Im Vergleich der identischen Nahaufnahme mit und ohne Abschattung wurden 634.144 Pixel um mindestens zwei Tonwerte in einem Kanal dunkler. Die Prüfung umfasst den Modelltest, keine Messung der Bildrate im Spiel.
