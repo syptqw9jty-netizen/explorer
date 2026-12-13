@@ -35,6 +35,22 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
    Die Bildstreifen GRA-GARDINEN-01 und GRA-RAUM-01 würden das weiter verbessern.
 5. Dunkle untere Felder der Bahnhofsfenster (L03): geplant. Der Bahnhof ist ein Einzelmodell mit eigenen Glasnamen, noch nicht angeschlossen.
 
+## Runde 3 (20:45–22:00) · v13-121
+- MOD-HEISING-02 eingebaut: Auslagenlicht und Scheiben folgen den Abendwerten aus den Material-Extras.
+- KRITIK-R2 Nr. 3: Raum hinter Fenstern weicher, Lichtzentrum unter dem Kämpfer, hellste Stelle gedämpft. Große Scheiben (Herzheim) abends wärmer und ruhiger.
+- Haustüren im Bild bestätigt (Rückseite Westernstraße): sie stehen an Wänden mit gezeichneten Türen. An Straßenfronten mit modellierten
+  Fenstern bleibt die gezeichnete Tür, deren unteres Drittel der gezeichnete Sockel überdeckt (Altbestand, nicht behoben).
+- Messung: Aufbereitung je Kachel im Testbrowser bis 312 ms (8 Kacheln 1,0 s gesamt, mit Hausbauteilen). Auf dem Cloud-Rechner nicht gemessen;
+  `window.__kz` = [Summe ms, größter Einzelwert, Anzahl].
+- Nicht eingebaut: MOD-SPARKASSE-01 und MOD-HEINRICHSDORFF-01 (Lagekonflikt mit Tuchladen bzw. Fahrweg, Entscheidung Nils).
+
+### Offen für die nächste Sitzung
+1. Messwerte vom Cloud-Rechner (F3): Bilder/s je Stufe, Vorladezeit, Ruckler beim Laufen
+2. Lage der Zeile Marienplatz 2a / 2 / 4
+3. Gezeichnete Türen an Straßenfronten (Sockel überdeckt das untere Drittel), Stufen am Hang (`?stufen=1`)
+4. Bahnhofsfenster (KRITIK-R1 Nr. 5), Bildstreifen für Gardinen und Räume, Ziegelmauerwerk, Geschäftsschilder nach BEL-LADEN-01
+5. Nachladen in Portionen
+
 # Früherer Lauf · Vorzeige-Ausschnitt Rechner (13. Dez. 2026 nachmittags)
 
 Ziel: Bahnhof → Westerntor → Westernstraße → Marienplatz in der Abenddämmerung, flüssig am Rechner (Vagon),

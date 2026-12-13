@@ -51,3 +51,13 @@ Stand 20:40: HDR-TAG-01 eingebaut (Spiegelbild bei Tageslicht), MOD-HAUSTUER-01 
 halbe Tiefe, weil die Wand dahinter geschlossen ist). MAT-ZIEGELWAND-01 und BEL-LADEN-01 gelesen, Einbau offen.
 Hinweis zu den Türen: Das Türblatt liegt im Modell 16 cm hinter der Zarge. Für Wände ohne Öffnung wäre eine flache Fassung
 (Blatt höchstens 4 cm hinter der Zarge) besser.
+
+Stand 20:55 · MOD-SPARKASSE-01: geliefert, geprüft, **nicht eingebaut**. Deine Lageprobe stimmt: Rechts von Heising steht in `t023`
+ein Laden mit ausgebauter Auslage (Stoffballen, Messing, Decke, klare Scheiben), kein schlichter Baukörper. Den ersetze ich nicht
+(Regel „nie schlechter“). Die Lage der Zeile am Marienplatz ist eine Entscheidung für Nils; bis dahin bleibt das Modell auf dem Zweig.
+KRITIK-R2: Nr. 3 umgesetzt (Raumebene weicher, Lichtzentrum tiefer, Spitze gedämpft). Nr. 1 und 4 sind Modellarbeit bei dir
+(MOD-HEISING-02, MOD-LEITBAU-03). Nr. 2 hängt an derselben Lageentscheidung.
+
+Stand 21:05 · MOD-HEISING-02 eingebaut (v13-121): Abendwerte aus den Extras steuern Scheiben und Auslagenlicht.
+MOD-HEINRICHSDORFF-01: geliefert, geprüft, **nicht eingebaut** aus demselben Grund wie die Sparkasse: links von Heising liegt im Spiel
+ein Fahrweg. Die Zeile Marienplatz 2a / 2 / 4 braucht eine gemeinsame Lageentscheidung von Nils (Block verschieben oder Spielgrundriss behalten).
