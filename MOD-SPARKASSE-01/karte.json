@@ -96,9 +96,44 @@
     ]
   },
   "sha256": {
-    "analyse.md": "dd4d54f963fa83c5c60783a6777c14613553d06ec7daf4d946180cb3175fb1fd",
+    "analyse.md": "b022815defe8ebf73ac57378a63bc8521e1698e947861c9b1f55b4117cf57a54",
     "sparkasse.glb": "9a5f91a299a3e96b376d5ae78fc63e47aaaa8bf762146fd1390135751f5e1d51",
     "LIZENZ.txt": "85edaebe9b2e7d31d3d1d930264e9dce94944dc911db4bbec5715dee68b4101c",
     "vorschau.jpg": "ba3e90dfe9d3c4a899414e9dd29001f1858f908fbf85e9aec0714750c36d1468"
+  },
+  "bedarf_id": "MOD-LEITBAU-02",
+  "standort_vorschlag": {
+    "main": "95755ac684379d997ad7f386fe38b19d294402bd",
+    "kachel_heising": "t012",
+    "kachel_blob": "1e8d4a7ec14f1a611d99671bf3c5b8f2330c4a51",
+    "front_heising_xz_m": [
+      [
+        419.445,
+        -208.548
+      ],
+      [
+        431.174,
+        -207.578
+      ]
+    ],
+    "front_sparkasse_vorschlag_xz_m": [
+      [
+        431.5801,
+        -207.5626
+      ],
+      [
+        442.2636,
+        -206.6792
+      ]
+    ],
+    "x": 436.9219,
+    "y": "Gelände an der Schwelle, in der Probe 0,125 m",
+    "z": -207.1209,
+    "drehung_y_rad": -0.0825,
+    "kollision_kachel": "t023",
+    "kollision_blob": "28bc64a96dfd020a41747879266e06ee0a565a11",
+    "schnitt_m2": 83.24,
+    "automatisch_platzieren": false,
+    "hinweis": "Anker ist die in v13-120 verwendete Vorderkante von Heising in t012. Nr. 2a hat dort keine gesicherte eigene Front. Vor dem Einbau Häuserblock, Zugänge und Straßenverlauf klären."
   }
 }
