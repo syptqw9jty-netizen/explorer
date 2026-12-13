@@ -1,0 +1,312 @@
+{
+  "aabb_m": [
+    [
+      620.56232,
+      0.005,
+      -366.89597
+    ],
+    [
+      633.53552,
+      10.396,
+      -363.95413
+    ]
+  ],
+  "normalenfehler": 0,
+  "dreiecke": 25230,
+  "nutzdaten_bytes": 3903092,
+  "materialien": 5,
+  "ao_materialien": 5,
+  "ohne_ao_deckend": [],
+  "abend_materialien": [
+    "DPORT_Muschelkalk",
+    "DPORT_Bogensandstein",
+    "DPORT_Schnitzerei",
+    "DPORT_Eiche",
+    "DPORT_Eisen"
+  ],
+  "max_textur_px": 2048,
+  "id": "MOD-DOM-PORTAL-01",
+  "zweck": "Inneres Paradiesportal mit Doppelzugang, Figuren und Wandanschluss",
+  "einsatzort": "Paderborn, Dom, Südseite, Rückwand der Paradiesvorhalle",
+  "masse_m": [
+    12.9732,
+    10.391,
+    2.94184
+  ],
+  "pivot": [
+    0,
+    0,
+    0
+  ],
+  "ausrichtung": "Y oben, Meter, Weltkoordinaten, Front nach Südsüdost (5 Grad östlich von Süd). Gleiche Transformation wie dom.glb",
+  "position_xyz": [
+    0,
+    0,
+    0
+  ],
+  "rotation_y_rad": 0,
+  "frontpunkte_xz": [
+    [
+      623.49126,
+      -363.93824
+    ],
+    [
+      631.48473,
+      -364.63758
+    ]
+  ],
+  "mitte_xz": [
+    627.33142,
+    -366.07757
+  ],
+  "kachel_m": null,
+  "quelle": [
+    "https://digital.ub.uni-paderborn.de/ihd/content/pageview/429734",
+    "https://commons.wikimedia.org/wiki/File:Paderborn_Dom_asv2024-05_img03.jpg",
+    "https://www.paderborn.de/microsite/naturkundemuseum/download/Pilgerherberge_im_Dom_zu_Paderborn.pdf",
+    "https://de.wikipedia.org/wiki/Paderborner_Dom#Paradiesvorhalle_und_Paradiesportal"
+  ],
+  "lizenz": "CC0-1.0 GLB",
+  "belegt_oder_vorschlag": "Rekonstruktionsvorschlag aus historischen und heutigen Fotos",
+  "belegt": "Zwei Kleeblattöffnungen, Figurenfolge, drei Bogenläufe und Türgriffe nach Ludorff Tafel 32",
+  "vorschlag": "Fortbestand 1933, vereinfachte Bildhauerei, Farben und Maße, heller Wandanschluss, Achsversatz +0,40 m",
+  "offen": "Innenraum, Durchbruch, Bewegung der Türen, Figurenwege, Spielkollision und mobile Messung",
+  "lod": "Bestehenden Eingang in Distanz behalten. Portal und gefilterte Hülle gemeinsam innerhalb 26 m, Rückwechsel ab 33 m vorgeschlagen. Mobil zunächst aus.",
+  "regelstand": 5,
+  "licht": "Alle fünf Materialien passiv mit Nullvektor für Tag und Abend. Keine Lampen.",
+  "mittlere_helligkeit_0_255": {
+    "DPORT_Muschelkalk": 167.2,
+    "DPORT_Bogensandstein": 142.6,
+    "DPORT_Schnitzerei": 82.5,
+    "DPORT_Eiche": 114.3,
+    "DPORT_Eisen": 39.6
+  },
+  "messung_helligkeit": "sRGB-Mittel der Albedo mit Materialfarbe vor Vertexfarbe, AO und Beleuchtung",
+  "ao": {
+    "strahlen": 36,
+    "reichweite_m": 1.15,
+    "staerke": 0.96,
+    "boden_y": 0.046,
+    "materialien": {
+      "DPORT_Muschelkalk": {
+        "kante_px": 2048,
+        "flaeche_m2": 708.0,
+        "texel_pro_m": 60.8,
+        "abgetastet": 2978450,
+        "belegung": 0.71,
+        "rot_mittel": 87.0,
+        "rot_p05": 1,
+        "sekunden": 30.4
+      },
+      "DPORT_Bogensandstein": {
+        "kante_px": 512,
+        "flaeche_m2": 82.2,
+        "texel_pro_m": 44.7,
+        "abgetastet": 123961,
+        "belegung": 0.473,
+        "rot_mittel": 93.0,
+        "rot_p05": 4,
+        "sekunden": 32.1
+      },
+      "DPORT_Schnitzerei": {
+        "kante_px": 512,
+        "flaeche_m2": 33.6,
+        "texel_pro_m": 69.9,
+        "abgetastet": 157535,
+        "belegung": 0.601,
+        "rot_mittel": 58.6,
+        "rot_p05": 1,
+        "sekunden": 34.0
+      },
+      "DPORT_Eiche": {
+        "kante_px": 256,
+        "flaeche_m2": 13.7,
+        "texel_pro_m": 54.6,
+        "abgetastet": 53414,
+        "belegung": 0.815,
+        "rot_mittel": 137.0,
+        "rot_p05": 1,
+        "sekunden": 34.7
+      },
+      "DPORT_Eisen": {
+        "kante_px": 512,
+        "flaeche_m2": 1.0,
+        "texel_pro_m": 400.5,
+        "abgetastet": 167025,
+        "belegung": 0.637,
+        "rot_mittel": 102.5,
+        "rot_p05": 2,
+        "sekunden": 36.7
+      }
+    },
+    "sekunden": 36.8
+  },
+  "basis": {
+    "main": "d716c5e5448a81c69a79a50fbaa5b5db87b7f7ca",
+    "dom.glb": "4c25d0e00a76cb0ac8e93240005fc7500207af18",
+    "aufbereitung/dom_paradies.glb": "d12db82010c58a3be29336eac23b48ae341ae7fd",
+    "aufbereitung/dom_west.glb": "654a0cc45e89200393f6aaddf46d2e9f7cb96cb2"
+  },
+  "ausblenden_test_mesh_0_primitive_zu_dreiecken_inklusive": {
+    "0": [
+      9939,
+      9959
+    ],
+    "1": [
+      420,
+      572
+    ],
+    "8": [
+      0,
+      20
+    ],
+    "9": [
+      0,
+      23
+    ]
+  },
+  "pruefboxen": [
+    {
+      "start_xz": [
+        625.33674,
+        -357.78316
+      ],
+      "ende_xz": [
+        624.79463,
+        -363.97949
+      ],
+      "breite_m": 0.94,
+      "y_m": [
+        0.08,
+        2.21
+      ],
+      "treffer_dreiecksgrenzen": 0
+    },
+    {
+      "start_xz": [
+        629.93916,
+        -358.18582
+      ],
+      "ende_xz": [
+        629.39705,
+        -364.38215
+      ],
+      "breite_m": 0.94,
+      "y_m": [
+        0.08,
+        2.21
+      ],
+      "treffer_dreiecksgrenzen": 0
+    },
+    {
+      "start_xz": [
+        626.55727,
+        -363.68198
+      ],
+      "ende_xz": [
+        626.39603,
+        -365.52494
+      ],
+      "breite_m": 0.87,
+      "y_m": [
+        0.133,
+        2.08
+      ],
+      "treffer_dreiecksgrenzen": 0
+    },
+    {
+      "start_xz": [
+        628.50981,
+        -363.85281
+      ],
+      "ende_xz": [
+        628.34857,
+        -365.69577
+      ],
+      "breite_m": 0.87,
+      "y_m": [
+        0.133,
+        2.08
+      ],
+      "treffer_dreiecksgrenzen": 0
+    }
+  ],
+  "test": {
+    "browser": "Chromium, SwiftShader, Three.js r128, 1500 × 900. Kameras jeweils XYZ, Ziel XYZ und vertikaler FOV in Grad nach Szenenverschiebung (−658 / 0 / 384).",
+    "kameras": [
+      [
+        -29.9217,
+        1.7,
+        26.4588,
+        -30.666,
+        3.33,
+        17.9513,
+        60
+      ],
+      [
+        -33.01,
+        1.7,
+        24.089,
+        -30.6008,
+        3.24,
+        18.0661,
+        60
+      ],
+      [
+        -29.879,
+        3.37,
+        26.947,
+        -30.6547,
+        3.64,
+        18.0808,
+        53
+      ],
+      [
+        -28.8899,
+        1.7,
+        21.7309,
+        -31.0207,
+        2.724,
+        18.143,
+        60
+      ],
+      [
+        -31.7506,
+        1.7,
+        32.0595,
+        -31.853,
+        3.86,
+        18.4968,
+        60
+      ],
+      [
+        -30.2033,
+        1.7,
+        23.2411,
+        -30.6599,
+        2.51,
+        18.0211,
+        60
+      ]
+    ],
+    "tag_abend_kamera": 0,
+    "studio_kamera": 2,
+    "vergleich_kameras": [
+      0,
+      4
+    ],
+    "webgl_fehler": 0,
+    "validator_fehler": 0,
+    "validator_warnungen": 0,
+    "spiel": "ungeprüft"
+  },
+  "sha256": {
+    "LIZENZ.txt": "44e7e774e33ecf17f85b1a570e02d12499825611bbebe9f6fca84125535e7639",
+    "abend.jpg": "a73a8db0a4c4e293618ec3620770979ea9153b1429a9518bff736a30ae0ab680",
+    "analyse.md": "e93cece87143e9493909fe823be28f7702f155dcf3866dec3e12758b78b98fb4",
+    "portal.glb": "e853d3ea941b7f676e62c9bb97abde74c263e39308c874355659f505a1d7ca75",
+    "studio.jpg": "0af1b15165c60dff68e48cd424a0c7430ca556bb5023cc99a7400b86102acf82",
+    "vergleich.jpg": "b58d39d83f38dff3284bf1299cb08cacd26c29dae789770dbdaefc7c09e1648c",
+    "vorschau.jpg": "6bf02d731ebcf44aa07411c9f33517792e802c2497d8d17baaf7da8cc679c654"
+  }
+}

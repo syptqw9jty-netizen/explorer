@@ -1,0 +1,10 @@
+MOD-DOM-PORTAL-01 · CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+
+portal.glb · Eigene Geometrie, Farbgebung, Eckenschatten und Materialbearbeitung unter CC0.
+Stein aus MAT-WERKSTEIN-01 · Rob Tuytel · https://polyhaven.com/a/sandstone_cracks
+Holz aus MAT-HOLZ-LACK-01 · Rob Tuytel · https://polyhaven.com/a/fine_grained_wood
+Beide Materialquellen CC0 · https://polyhaven.com/license
+Eisen über Materialwerte im Modell. Keine fremden Skulpturdaten, Archivbilder oder Fototexturen des Portals enthalten.
+analyse.md, karte.json · Eigene Dokumentation und Messdaten unter CC0.
+vorschau.jpg, abend.jpg, studio.jpg und vergleich.jpg · eigene Browseraufnahmen mit Projektbestand dom.glb, dom_west.glb, dom_paradies.glb und Testboden MAT-GEHWEG-01. Rechte des Projektbestands bleiben unberührt.
