@@ -34,7 +34,7 @@ Eckenschatten wie bei ChatGPT (Regel 10): Rotkanal der Rauheits-/Metallkarte, gl
 Reichweite 1,15 m, 48 Strahlen je Texel, Boden als Verdecker, etwa 35–60 Texel je Meter. Die Eckfarben (`COLOR_0`) bleiben.
 Neue Texturen höchstens 1024 px (Dom 2048), JPG 4:4:4. Größte Datei 4,7 MB (Heising, unverändert).
 
-## Lage (Lageprobe in Kachel `t001`, Bilder `pruef/zu-lage-*.jpg`)
+## Lage (Lageproben in `t001` bzw. `t022`/`t023` mit Platzring, Bilder `pruef/zu-lage-*.jpg`)
 Lokale Achsen wie `MP2`/`LBH`: x entlang der Front, z zur Straße, Drehung = three.js `rotation.y`. Schnittbox = alter Baukörper + 5 cm.
 
 | Haus | x | y | z | r | Schnittbox lokal [x0,x1,z0,z1] | Befund |
@@ -42,9 +42,9 @@ Lokale Achsen wie `MP2`/`LBH`: x entlang der Front, z zur Straße, Drehung = thr
 | Eckhaus | 19.37445 | 0.12666 | −34.04312 | −1.68603 | [−7.30, 7.30, −11.62, 0.30] | sitzt passgenau, Dach und Gauben wie Bestand |
 | Bürgerhaus | 102.54379 | 0.12666 | −60.72840 | 0.43140 | [−6.80, 6.80, −13.77, 0.30] | sitzt passgenau, Nachbarn unberührt |
 | Schlechtendahl | 177.18142 | 0.12666 | −94.94182 | 0.33416 | [−6.95, 6.95, −10.11, 0.30] | Modell 18,32 m breit, Lücke 13,79 m: überdeckt beide Nachbarn um je ~2,3 m, Treppe 2 m auf dem Gehweg. **Entscheidung Nils**: Nachbarn verschieben (Regel 9) oder anderes Haus |
-| Kamp 1 | 539.5952 | 0.16 | −142.5523 | −0.97641 | aus `karte.json` | Platzring filtert `Kamp 1` bereits aus |
-| Kamp 3 | 543.9828 | 0.16 | −136.0611 | −0.97641 | aus `karte.json` | Platzring filtert `Kamp 3` bereits aus |
-| Kamp 15 | 599.173 | 0.16 | −120.699 | 0.08314 | aus `karte.json` | Hinterhäuser `t022` ab 4,74 m Tiefe im Weg |
+| Kamp 1 | 539.5952 | 0.16 | −142.5523 | −0.97641 | aus `karte.json` | füllt die Lücke, die der Platzring heute lässt (`Kamp 1` ausgefiltert) |
+| Kamp 3 | 543.9828 | 0.16 | −136.0611 | −0.97641 | aus `karte.json` | füllt die Lücke neben Kamp 1 (`Kamp 3` ausgefiltert) |
+| Kamp 15 | 599.173 | 0.16 | −120.699 | 0.08314 | aus `karte.json` | steht vor dem glatten Block aus `t022`; dessen Front dort ausschneiden (Konflikt ab 4,74 m Tiefe) |
 
 Eckhaus: Die Scheiben heißen `Scheibe` und bekommen Rahmen und Abendlicht erst durch `fensterRechner` im Spiel (im Probebild dunkel).
 
