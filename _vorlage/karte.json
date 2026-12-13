@@ -1,0 +1,14 @@
+{
+  "id": "MAT-BEISPIEL-01",
+  "zweck": "",
+  "einsatzort": "",
+  "masse_m": [0, 0, 0],
+  "pivot": "Mitte unten",
+  "ausrichtung": "y oben, Vorderseite +z",
+  "kachel_m": [2, 2],
+  "dateien": {"farbe": "", "normal": "", "rauheit": ""},
+  "quelle": "",
+  "lizenz": "CC0",
+  "belegt_oder_vorschlag": "vorschlag",
+  "offen": ""
+}
