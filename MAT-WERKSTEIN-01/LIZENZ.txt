@@ -1,0 +1,18 @@
+MAT-WERKSTEIN-01 • CC0 1.0 Universal
+https://polyhaven.com/a/sandstone_cracks
+Rob Tuytel · Poly Haven
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+Feinkorn betont, grobe Risse und Relief abgeschwächt, warmes Graubeige. Eigene Variante.
+
+farbe.jpg · CC0 · https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_cracks/sandstone_cracks_diff_2k.jpg
+Original MD5 bc08fe111536bf9b12fa89b43ae90561
+
+normal.jpg · CC0 · https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_cracks/sandstone_cracks_nor_gl_2k.jpg
+Original MD5 f2139f27ed981b9b6788f5065ea97fee
+
+rauheit.jpg · CC0 · https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_cracks/sandstone_cracks_rough_2k.jpg
+Original MD5 242c27221af41d559dfc0281345bba6f
+
+vorschau.jpg · CC0 · verkleinerte Farbkarte
+karte.json und eigene Bearbeitungen · CC0 1.0

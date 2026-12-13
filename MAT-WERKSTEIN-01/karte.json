@@ -1,0 +1,38 @@
+{
+  "id": "MAT-WERKSTEIN-01",
+  "zweck": "Ruhiger Sandstein ohne Fugen",
+  "einsatzort": "Sockel, Sohlbänke und Gewände entlang der Strecke",
+  "masse_m": [
+    0,
+    0,
+    0
+  ],
+  "pivot": "UV-Ursprung",
+  "ausrichtung": "UV, OpenGL +Y, Farbe sRGB, Normal und Rauheit linear",
+  "kachel_m": [
+    1.5,
+    1.5
+  ],
+  "dateien": {
+    "farbe": "farbe.jpg",
+    "normal": "normal.jpg",
+    "rauheit": "rauheit.jpg"
+  },
+  "quelle": "https://polyhaven.com/a/sandstone_cracks",
+  "lizenz": "CC0",
+  "belegt_oder_vorschlag": "vorschlag",
+  "offen": "Gesägte Wirkung über feines Korn und reduziertes Relief angenähert. Vorlage ist natürlich verwittert. Steinart je Gebäude offen.",
+  "quelle_kachel_m": [
+    2.0,
+    2.0
+  ],
+  "bearbeitung": "Feinkorn betont, grobe Risse und Relief abgeschwächt, warmes Graubeige. Eigene Variante.",
+  "regelstand": 1,
+  "sha256": {
+    "normal.jpg": "74edad33b708a2cb5d7ac3facaed1ba76acae878d4efcc56e3087a5657e89c09",
+    "rauheit.jpg": "3d5ac6ce5d3efefee446021611a53e5bfa0a574f83aca44ad1877225a509a49a",
+    "farbe.jpg": "b62b8b0cc86c567dd9c9f753d0ceb358f8c0b43e093ee76df53099a79597e40b",
+    "vorschau.jpg": "cef133f7723c716056c09c6e92037ae932d2408e418e828eb9bb3c72186c227c"
+  },
+  "nutzdaten_bytes": 4753533
+}

@@ -6,3 +6,4 @@
 | 13.12. 17:44 | MAT-PUTZ-01 | [MAT-PUTZ-01/](MAT-PUTZ-01/) | Heller, leicht wolkiger Putz zum Tönen · 3 × 3 m · 2K | CC0 | Vorschlag | geliefert | plastered_wall_04 · drei separate JPG, Normal +Y |
 | 13.12. 17:46 | BEL-ECKHAUS-01 | [BEL-ECKHAUS-01/](BEL-ECKHAUS-01/) | Fenster, Tür, Sockel, Traufe | CC0 | Vergleich + Vorschlag | geliefert | Ortsansicht 1915 und Vergleich Dortmund. Alle cm-Werte als Vorschlag. |
 | 13.12. 17:47 | MAT-GEHWEG-01 | [MAT-GEHWEG-01/](MAT-GEHWEG-01/) | Graues Kleinpflaster · 2 × 2 m · 2K | CC0 | Vorschlag | geliefert | cobblestone_04 · drei separate JPG, Normal +Y |
+| 13.12. 17:48 | MAT-WERKSTEIN-01 | [MAT-WERKSTEIN-01/](MAT-WERKSTEIN-01/) | Ruhiger Sandstein ohne Fugen · 1.5 × 1.5 m · 2K | CC0 | Vorschlag | geliefert | sandstone_cracks · drei separate JPG, Normal +Y |
