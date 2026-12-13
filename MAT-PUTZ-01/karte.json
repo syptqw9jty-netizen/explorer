@@ -1,0 +1,38 @@
+{
+  "id": "MAT-PUTZ-01",
+  "zweck": "Heller, leicht wolkiger Putz zum Tönen",
+  "einsatzort": "Wohnhauszeile und gelbes Eckhaus am Westerntor",
+  "masse_m": [
+    0,
+    0,
+    0
+  ],
+  "pivot": "UV-Ursprung",
+  "ausrichtung": "UV, OpenGL +Y, Farbe sRGB, Normal und Rauheit linear",
+  "kachel_m": [
+    3,
+    3
+  ],
+  "dateien": {
+    "farbe": "farbe.jpg",
+    "normal": "normal.jpg",
+    "rauheit": "rauheit.jpg"
+  },
+  "quelle": "https://polyhaven.com/a/plastered_wall_04",
+  "lizenz": "CC0",
+  "belegt_oder_vorschlag": "vorschlag",
+  "offen": "Optische Annäherung an feinen Kalkputz. Bindemittel der Vorlage nicht belegt. Bei 3 m in beiden Lichtständen Wiederholung und Tönung prüfen. Kein fester Farbton für die Häuser.",
+  "quelle_kachel_m": [
+    3.2,
+    3.2
+  ],
+  "bearbeitung": "Farbkarte neutralisiert und auf ca. 188 sRGB aufgehellt. Unveränderte Reliefzuordnung. Drei separate JPG.",
+  "regelstand": 1,
+  "sha256": {
+    "normal.jpg": "0b76c3e0e7a7b7d3bfff0194fcfa5842ac88c35a2f4ab853a48b6246c2fbc80a",
+    "rauheit.jpg": "165da971b1407924a6b248a546521590edbc4fdd2b236d69450425e25a172c28",
+    "farbe.jpg": "ed2410d61e700963199ee610af074544efe85d5995f27578e11c08a1c2ab557f",
+    "vorschau.jpg": "fdf2c50070e6307718ab6f39f209491cbbc4a3b35d24e693efd8edfbf4a90d0f"
+  },
+  "nutzdaten_bytes": 2517973
+}

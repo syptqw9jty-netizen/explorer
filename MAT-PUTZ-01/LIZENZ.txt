@@ -1,0 +1,18 @@
+MAT-PUTZ-01 • CC0 1.0 Universal
+https://polyhaven.com/a/plastered_wall_04
+Rob Tuytel · Poly Haven
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+Farbkarte neutralisiert und auf ca. 188 sRGB aufgehellt. Unveränderte Reliefzuordnung. Drei separate JPG.
+
+farbe.jpg · CC0 · https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/plastered_wall_04/plastered_wall_04_diff_2k.jpg
+Original MD5 895416a6d0f0b41c8a53a3436bed5a05
+
+normal.jpg · CC0 · https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/plastered_wall_04/plastered_wall_04_nor_gl_2k.jpg
+Original MD5 119d0993d303caadcfe73003db001c42
+
+rauheit.jpg · CC0 · https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/plastered_wall_04/plastered_wall_04_rough_2k.jpg
+Original MD5 f471836a79416eecb11b9863e7f79160
+
+vorschau.jpg · CC0 · verkleinerte Farbkarte
+karte.json und eigene Bearbeitungen · CC0 1.0
