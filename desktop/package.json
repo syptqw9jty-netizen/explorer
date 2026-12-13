@@ -1,7 +1,7 @@
 {
   "name": "der-besucher",
   "productName": "Der Besucher",
-  "version": "13.119.0",
+  "version": "13.120.0",
   "description": "Der Besucher · Paderborn 1933 · Desktop-Ausgabe (offline)",
   "author": "Nils Neumann",
   "main": "main.js",

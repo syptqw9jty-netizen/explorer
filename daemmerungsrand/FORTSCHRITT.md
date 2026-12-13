@@ -15,6 +15,26 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Bild: Voreinstellung am Rechner ohne Korn und Randschatten (Zahnrad → Ansicht → Bildeffekte, drei Stufen). Diagnosetafel mit F3.
 - Zulieferung: zehn Lieferungen von ChatGPT in 17 Minuten; vier eingebaut, Status in `BEDARF.md`.
 
+## Runde 2 (19:05–21:05) · v13-120
+- Heisingsches Haus, Marienplatz 2 (MOD-HEISING-01 von ChatGPT): ersetzt am Rechner die Außenhülle der Kachelform (`MP2`, `mp2Schnitt`, `?mp2=0` schaltet ab).
+- Räume hinter erleuchteten Fenstern (Tapete, Lampe, Möbelschatten, je Fenster verschieden, mit Tiefenversatz), Faltenwurf je Fenster verschieden.
+- Gewände um die Fensterleisten (7 cm vor der Wand), damit Rahmen und Mauer sich im Schrägblick trennen.
+- Umgebungsschatten in Ecken und unter Vorsprüngen (`QS.mAO`), nur in der Ultra-Rechengröße ab 1,5-fach, `?ao=0` schaltet ab.
+- Traufpflaster so breit wie der Grasstreifen, Fußlinien aller Baukörper (`hdFuss`), Sichtweite der Bauteile folgt der Grafikstufe.
+- Haustüren (MOD-HAUSTUER-01) an den gezeichneten Türen, Tageshimmel im Glas (HDR-TAG-01).
+- Touch-Bedienung im Rechner-Build: Knüppel und Knöpfe erscheinen bei kleinem Bild oder sobald eine Berührung ankommt (`tastbarSetz`).
+- Steinstufen vor höher liegenden Türen sind gebaut, aber abgeschaltet (`?stufen=1`): Lage am Hang nicht abgenommen.
+- Desktop 13.119.0 gebaut (Stand Runde 1), Desktop 13.120.0 (Stand Runde 2).
+
+### Antwort auf KRITIK-R1
+1. Grüner Keil an der Ladenfront Bahnhofstraße (G01): Traufpflaster füllt jetzt auch schmale Streifen ab 35 cm. Geprüft an Kamera 03.
+2. Streifen an der Stirnseite des Traufpflasters (M04): behoben, Seitenflächen haben eigene Texturlage.
+3. Flache Einfassung, kein Schatten zwischen Rahmen und Mauer (A02): Gewände ergänzt. Eine echte Laibung (Glas hinter der Wandebene)
+   geht nur mit Öffnungen im Wandmodell; das bleibt Modellarbeit je Leitgebäude.
+4. Gleicher Faltentakt, gleichmäßig helles Fenster (W04): Falten je Fenster verschieden, Raum mit Lichtzentrum dahinter.
+   Die Bildstreifen GRA-GARDINEN-01 und GRA-RAUM-01 würden das weiter verbessern.
+5. Dunkle untere Felder der Bahnhofsfenster (L03): geplant. Der Bahnhof ist ein Einzelmodell mit eigenen Glasnamen, noch nicht angeschlossen.
+
 # Früherer Lauf · Vorzeige-Ausschnitt Rechner (13. Dez. 2026 nachmittags)
 
 Ziel: Bahnhof → Westerntor → Westernstraße → Marienplatz in der Abenddämmerung, flüssig am Rechner (Vagon),

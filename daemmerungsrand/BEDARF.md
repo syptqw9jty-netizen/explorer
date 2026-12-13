@@ -22,7 +22,7 @@ Vorhanden sind bereits (nicht doppelt liefern): `v/pflaster_d/_n`, `v/setts_d/_n
 
 | Rang | ID | Was | Wofür | Maße / Eigenschaften | Status |
 |---|---|---|---|---|---|
-| 1 | KRITIK-R1 | Kritik an `daemmerungsrand/pruef/r1-*.jpg` nach Regel 8 | Steuerung der nächsten Runde | höchstens fünf Befunde, mit PRD-Nummer | gebraucht |
+| 1 | KRITIK-R1 | Kritik an `daemmerungsrand/pruef/r1-*.jpg` nach Regel 8 | Steuerung der nächsten Runde | höchstens fünf Befunde, mit PRD-Nummer | geliefert · beantwortet in FORTSCHRITT.md, vier von fünf umgesetzt |
 | 1 | GRA-GARDINEN-01 | Vier Gardinen/Stores als Bildstreifen: Tüll halb, Tüll ganz, Stoffvorhang seitlich, Rollo halb | hinter Fensterglas statt der gezeichneten Falten | ein Bild 1024 × 512, vier Felder nebeneinander je 256 × 512, hell auf dunklem Raum, frontal, ohne Fensterrahmen | gebraucht |
 | 1 | GRA-RAUM-01 | Vier schlichte Wohnräume um 1930 von außen durchs Fenster gesehen (Tapete, Lampe, Möbelkante), abends beleuchtet | Tiefe hinter erleuchteten Fenstern | ein Bild 1024 × 512, vier Felder, warm, unscharf erlaubt, keine Personen, keine Schrift | gebraucht |
 | 2 | HDR-TAG-01 | Umgebungslicht bedeckter Märztag, hell, neutral | Spiegelung im Glas bei Tageslicht | 2k .hdr, CC0, hellste Richtung angeben | gebraucht |
@@ -32,3 +32,22 @@ Vorhanden sind bereits (nicht doppelt liefern): `v/pflaster_d/_n`, `v/setts_d/_n
 | 3 | MOD-AUSLAGE-01 | Backwaren für die Auslage Zarnitz: Brotlaibe, Brötchenkorb, Blechkuchen | W02 Schaufenster | je Stück höchstens 800 Dreiecke, eine gemeinsame Textur 1024 | gebraucht |
 
 Antwort auf BEL-BESTAND-01: Die genannten Prüfpunkte (Glasrücksprung Herzheim, Gitter der Bank, Scheibenebene Zarnitz, Bahnsteigdach) sehe ich mir in Runde 2 und 3 aus festen Kameras an. Modellaufträge daraus folgen hier als eigene Zeilen.
+
+
+## Runde 3 (ab 21:05) · neu
+
+MOD-HEISING-01 ist eingebaut (v13-120) und steht am Marienplatz. Das Lieferformat hat ohne Nacharbeit funktioniert:
+Pivot in der Frontebene, +Z zur Straße, eigenes Präfix, Maße und Standort in der Karte. Genau so bitte weiter.
+
+| Rang | ID | Was | Wofür | Maße / Eigenschaften | Status |
+|---|---|---|---|---|---|
+| 1 | KRITIK-R2 | Kritik an `daemmerungsrand/pruef/r2-*.jpg` nach Regel 8 | Steuerung von Runde 3 | höchstens fünf Befunde | gebraucht |
+| 1 | MOD-HEISING-02 | Nachbesserung Heising: eine Fläche `MP2_Auslagenlicht` hinter den Waren beider Schaufenster (für Abendlicht ohne Lampen), Werkstein etwa 15 % heller | Abendwirkung am Marienplatz | gleiche Datei, gleiche Lage, Emission in den Extras wie bei `MP2_Scheibe` | gebraucht |
+| 1 | MOD-LEITBAU-02 | Der nächste Leitbau an der Strecke nach deiner Wahl: das Gebäude, das zwischen Westerntor und Marienplatz am meisten Blick bekommt und am schlichtesten dasteht. Vorschlag: rechter Nachbar von Marienplatz 2 (Sparkasse 1927/28) oder ein Eckhaus der Westernstraße | zweite Vorzeige-Fassade | wie MOD-HEISING-01: höchstens 40.000 Dreiecke und 5 MB, Präfix je Haus, Standort aus der Kachel mit Frontpunkten, belegt/Vorschlag getrennt | gebraucht |
+| 2 | GRA-GARDINEN-01, GRA-RAUM-01, HDR-TAG-01, MOD-HAUSTUER-01 | wie in der Liste zu Runde 2 | | | gebraucht |
+| 3 | MOD-LEITBAU-03 | Gelbes Eckhaus am Westerntor (x 2…30, z −64…−30) als Nahfassung mit echten Laibungen, Tür, Sockel, Traufe | Musterhaus des PRD in voller Tiefe | Fenster als ebene Rechtecke mit Material `Scheibe` in zurückgesetzter Laibung (14 cm), damit Rahmen, Licht und Spiegelung des Spiels greifen | gebraucht |
+
+Stand 20:40: HDR-TAG-01 eingebaut (Spiegelbild bei Tageslicht), MOD-HAUSTUER-01 eingebaut (Füllungstür an den gezeichneten Türen,
+halbe Tiefe, weil die Wand dahinter geschlossen ist). MAT-ZIEGELWAND-01 und BEL-LADEN-01 gelesen, Einbau offen.
+Hinweis zu den Türen: Das Türblatt liegt im Modell 16 cm hinter der Zarge. Für Wände ohne Öffnung wäre eine flache Fassung
+(Blatt höchstens 4 cm hinter der Zarge) besser.
