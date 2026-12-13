@@ -1,0 +1,51 @@
+{
+  "id": "GRA-RAUM-01",
+  "zweck": "Wohnräume am Abend",
+  "einsatzort": "Wohnfenster der Musterstrecke · zurückgesetzt hinter Gardinen und Glas",
+  "masse_m": [
+    0,
+    0,
+    0
+  ],
+  "pivot": "entfällt",
+  "ausrichtung": "Bildursprung links oben",
+  "kachel_m": null,
+  "dateien": {
+    "atlas": "raeume.jpg"
+  },
+  "quelle": "Eigene 3D-Miniaturen und prozedurale Materialien, Blender Cycles",
+  "lizenz": "CC0",
+  "belegt_oder_vorschlag": "vorschlag",
+  "offen": "Vier idealtypische Raumausschnitte. Keine belegten Hausinnenräume. Nur abends sanft einblenden. Bei Tag Emission ausschalten. Rahmen, Spiegelung und Gardine separat halten.",
+  "regelstand": 2,
+  "format_px": [
+    1024,
+    512
+  ],
+  "feld_px": [
+    256,
+    512
+  ],
+  "felder_von_links": [
+    "Esstisch",
+    "Leselampe",
+    "Küchenschrank",
+    "Kommode"
+  ],
+  "farbraum": "sRGB",
+  "uv": "Feld i = 0 bis 3. U von (256*i+0.5)/1024 bis (256*i+255.5)/1024. V von 0.5/512 bis 511.5/512. Vor Mipmaps möglichst in vier Texturen teilen.",
+  "mittlere_helligkeit_0_255": 41.0,
+  "helligkeit_je_feld": [
+    53.7,
+    26.0,
+    49.2,
+    34.9
+  ],
+  "messung_helligkeit": "sRGB-Luma Y′ (0,2126 / 0,7152 / 0,0722).",
+  "test": "Vier separate 256 × 512-Ausschnitte am dekodierten JPG. Noch kein Einbau im Spiel.",
+  "sha256": {
+    "raeume.jpg": "25a52b7e21b3d7b981e674de810f3d3951c89e6bb889aba332b4aa664de2a88c",
+    "vorschau.jpg": "5e711797c9f57c919f455dd7cb935a326518779f87c013d0fbed45b0bedee623"
+  },
+  "nutzdaten_bytes": 101765
+}
