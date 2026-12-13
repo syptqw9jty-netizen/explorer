@@ -1,0 +1,107 @@
+{
+  "id": "MOD-HEINRICHSDORFF-01",
+  "zweck": "Geschäft Heinrichsdorff · eigenständiges Außenmodell für die Rechner-Fassung, März 1933",
+  "einsatzort": "Paderborn, Marienplatz 4",
+  "masse_m": [
+    9.40422,
+    14.682,
+    13.3453
+  ],
+  "pivot": "Mitte der Platzfront an der Wand, y = 0 an der Schwelle",
+  "ausrichtung": "Meter, +Y oben, +Z zum Platz, +X nach rechts bei Blick von vorn",
+  "kachel_m": null,
+  "dateien": {
+    "modell": "heinrichsdorff.glb",
+    "vorschau": "vorschau.jpg",
+    "lizenz": "LIZENZ.txt",
+    "belege": "analyse.md"
+  },
+  "quelle": "Einwohnerbuch Paderborn 1933/34, Blätter 35, 95, 173 und 176. Bildsammlung K. J. Rhode. Links und Zuordnung in analyse.md",
+  "lizenz": "CC0",
+  "belegt_oder_vorschlag": "vorschlag",
+  "offen": "Keine begehbaren Innenräume. Die Auslage ist ein Vorschlag. Maße, Farben, Relief, Ausführung der Beschriftung sowie Rückseite sind angenähert. Blocklage, Schwelle, Wege, Kollision, Einbau und Bildrate im Spiel offen.",
+  "belegt": "Kürschnermeister Heinrichsdorff an Nr. 4, beworbenes Hutsortiment, drei Fensterachsen, Markise, Doppelgaube und Namenszug im Vorkriegsbild.",
+  "regelstand": 2,
+  "modell_bytes": 2946460,
+  "nutzdaten_bytes": 2946460,
+  "dreiecke": 27004,
+  "primitiven": 36,
+  "materialien": 14,
+  "bilder": "14 eingebettete JPEG bis 1024 px, Farbe, Tangentennormalen und Rauheit im G-Kanal für die Baustoffe",
+  "mittlere_helligkeit_0_255": {
+    "MP4_Werkstein": 115.2,
+    "MP4_Kalkputz": 153.5,
+    "MP4_Schattenfuge": 19.6,
+    "MP4_Eiche": 73.3,
+    "MP4_Zink": 104.1,
+    "MP4_Dachziegel": 69.8,
+    "MP4_Scheibe": 45.0,
+    "MP4_Fensterholz": 195.2,
+    "MP4_Glas dunkel": 42.3,
+    "MP4_Schrift": 212.5,
+    "MP4_Bronze": 156.6,
+    "MP4_Opalglas": 224.4,
+    "MP4_Tuch": 180.7,
+    "MP4_Schaufensterglas": 138.9
+  },
+  "messung_helligkeit": "Mittlere sRGB-Luma Y′ (0,2126 / 0,7152 / 0,0722). Basiskarte inklusive linearem Materialfaktor vor Vertexfarbe, Licht, Transparenz und Emission.",
+  "knoten": [
+    "Baukoerper",
+    "Anschluss_Heising",
+    "Platzfront",
+    "Schriftzug",
+    "Laden",
+    "Auslage",
+    "Markise"
+  ],
+  "pruefung": "Khronos glTF Validator 2.0.0-dev.3.10, 0 Fehler und 0 Warnungen. Blender 4.3.2, Cycles nach GLB-Reimport. Studioaufnahmen mit externer Beleuchtung und Pflaster.",
+  "testbrowser": {
+    "lauf": "Chromium 131.0.6778.0, SwiftShader WebGL 2, Three.js r128. Isoliert, 1152 × 704, Tag und Dämmerung, feste Kamera.",
+    "dreiecke_je_bild": 27004,
+    "zeichenaufrufe_je_bild": 36,
+    "gl_fehler_tag_abend": [
+      0,
+      0
+    ]
+  },
+  "fenster": "Leisten und Teilung vorhanden. Keine zusätzlichen Rahmen generieren. MP4_Scheibe und MP4_Opalglas haben emissiveFactor 0. Steuerung über extras.abend_emissive_linear und extras.tag_emissive_linear. Schrift separat ausblendbar.",
+  "bezug": {
+    "modell": "MOD-HEISING-01",
+    "lokal_xyz_m": [
+      -10.71,
+      0,
+      -0.018
+    ],
+    "drehung_y_relativ_rad": 0,
+    "wandbreite_m": 8.84,
+    "tiefe_m": 11.52,
+    "hinweis": "Nur für gemeinsame Modellprobe. Anschluss_Heising kann separat ausgeblendet werden. Keine automatische Weltplatzierung."
+  },
+  "abgleich_bestand": {
+    "main": "86221c63e6ee1aab2415bcd0085f76e0bc647f19",
+    "annahme": "Fassadenmitte Heising 425.31 / −208.063, Drehung um Y −0.0825 rad",
+    "konflikt": "Diagonale Bodenflächen Fahrweg in t000. Wegeführung prüfen.",
+    "kamera_position_ziel": [
+      410.422,
+      1.825,
+      -191.8347,
+      414.6663,
+      5.715,
+      -208.9431
+    ],
+    "kamera_reihe": [
+      422.32,
+      1.825,
+      -179.95,
+      425.31,
+      7.655,
+      -208.063
+    ]
+  },
+  "sha256": {
+    "analyse.md": "9ae5e2fdb44ba118b9c905f22374b318dfc7c68c68b6f109dfa18371ef52bef1",
+    "LIZENZ.txt": "b6f3900797d439d34921415a4024e598b627e8e8f82042becfaceac427b369a9",
+    "vorschau.jpg": "8905dbfb92bfab9a9021849e74bb1fbaceb2c5a72ac4bdefc1ef4fbdb03a23ae",
+    "heinrichsdorff.glb": "74e1069ce1e92d4e7babd09fbe7e28e786298369f57be0475398ea7d1a757fbe"
+  }
+}
