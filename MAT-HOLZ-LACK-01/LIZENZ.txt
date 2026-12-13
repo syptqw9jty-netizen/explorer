@@ -1,0 +1,18 @@
+MAT-HOLZ-LACK-01 • CC0 1.0 Universal
+https://polyhaven.com/a/fine_grained_wood
+Rob Tuytel · Poly Haven
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+Faser eines fein gemaserten Holzes, eigene weißgraue Lackfarbe mit ungleichmäßiger Rauheit. Normalrelief reduziert.
+
+farbe.jpg · CC0 · https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/fine_grained_wood/fine_grained_wood_col_2k.jpg
+Original MD5 cfbfbf2cc0e0633af9b959a0e6e17182
+
+normal.jpg · CC0 · https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/fine_grained_wood/fine_grained_wood_nor_gl_2k.jpg
+Original MD5 24423b733087ca4cefe5833d131a1f62
+
+rauheit.jpg · CC0 · https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/fine_grained_wood/fine_grained_wood_rough_2k.jpg
+Original MD5 1356433f66fe066762c1be121f76738d
+
+vorschau.jpg · CC0 · verkleinerte Farbkarte
+karte.json und eigene Bearbeitungen · CC0 1.0

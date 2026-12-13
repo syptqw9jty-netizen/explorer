@@ -1,0 +1,38 @@
+{
+  "id": "MAT-HOLZ-LACK-01",
+  "zweck": "Leicht gealterter weißgrauer Holzlack",
+  "einsatzort": "Fensterrahmen und Türprofile der Strecke",
+  "masse_m": [
+    0,
+    0,
+    0
+  ],
+  "pivot": "UV-Ursprung",
+  "ausrichtung": "UV, OpenGL +Y, Farbe sRGB, Normal und Rauheit linear",
+  "kachel_m": [
+    1,
+    1
+  ],
+  "dateien": {
+    "farbe": "farbe.jpg",
+    "normal": "normal.jpg",
+    "rauheit": "rauheit.jpg"
+  },
+  "quelle": "https://polyhaven.com/a/fine_grained_wood",
+  "lizenz": "CC0",
+  "belegt_oder_vorschlag": "vorschlag",
+  "offen": "Faser senkrecht im Bild. V entlang des Holzes führen, an Querhölzern mitsamt Tangenten drehen. Anstrich je Gebäude prüfen.",
+  "quelle_kachel_m": [
+    0.6,
+    0.6
+  ],
+  "bearbeitung": "Faser eines fein gemaserten Holzes, eigene weißgraue Lackfarbe mit ungleichmäßiger Rauheit. Normalrelief reduziert.",
+  "regelstand": 1,
+  "sha256": {
+    "normal.jpg": "ba74d6455600d55b8189055a847cccdcb499ae42d97c9bf05505da494920e62f",
+    "rauheit.jpg": "c71c1145f9f6e961efa291b3b54f4df79f9aac3c11cac231ca9f33d6cfedf8f2",
+    "farbe.jpg": "3b337c15933162c5ebbad908471b241043cadfa762dc84e56c0fe8b0985ffda9",
+    "vorschau.jpg": "fe20787371da4ae6942cf28ebbefa5c1b394c04467c15cb9cea5b2773df92404"
+  },
+  "nutzdaten_bytes": 2528149
+}
