@@ -31,11 +31,20 @@ Herkunft und Status aller Pakete: `daemmerungsrand/ASSETS.md`.
 - Wandflächen bekommen Putz- und Schmutzzeichnung über `stadtOberflaechen` und `wandAttr`.
 - Neue Modelle für die Stadt sollten dieselben Materialnamen benutzen, dann greifen Licht und Fensterlogik sofort.
 
+## Hausbauteile und Fenster (nur Rechner, ab v13-119)
+- `fensterRechner`: Fensterbild auf der Scheibe (Rahmen, Stulp, Kämpfer, Gardine, Spiegelung, Abendlicht). Gilt für die Materialnamen
+  `Fenster`, `Glas dunkel`, `Scheibe…`, `Historisches Glas…`. Größe je Fenster steht im Attribut `fgr` (Meter).
+- `hdScheibe`: echte Leisten vor jeder Scheibe. `hdWand`/`hdGruppe`: Bauteile an Wänden mit gezeichneten Fenstern.
+- Aufbereitete Zulieferung liegt in `w/zu/` (Herkunft: `w/zu/HERKUNFT.md`).
+- Wer neue Hausmodelle liefert: Scheiben als ebene Rechtecke (zwei Dreiecke) mit einem dieser Materialnamen anlegen,
+  dann bekommen sie Rahmen, Licht und Spiegelung von selbst.
+
 ## Licht und Bild (nur Rechner)
 - Abenddämmerung: `abdStep`, Werte in `ABD`. Laternen: Liste `LAT`. Stufen HD/Hoch/Ultra: `QS`, `qsRender`.
 - Vorladen und Ladebildschirm: `VOR`, `vorSchritt`. Kacheln laden: `pump`, `R_LOAD`.
 
 ## Prüfen
 - Adresse mit `?diag=1` zeigt Bildrate und Stufe. `?stim=tag` schaltet neutrales Tageslicht.
-- Feste Prüfkameras: siehe Abschnitt „Prüfmodus“ in `FORTSCHRITT.md`, sobald er steht.
+- Prüfmodus: `westerntor.html?pruef=x,z&leer=1&fx=roh&stim=tag` startet am Punkt x/z ohne Figuren, Effekte und Bedienelemente.
+  Feste Kameras der Strecke: `pruef/kameras.json`. Vergleichsbilder jeder Runde: `pruef/*.jpg` (zum Ansehen und Kritisieren).
 - Werkzeuge: `tools/glbread.py` (GLB lesen), `tools/pruefen.sh`, `tools/mobile-load-smoke.py`.

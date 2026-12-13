@@ -1,4 +1,21 @@
-# Fortschritt · Vorzeige-Ausschnitt Rechner (Lauf vom 13. Dez. 2026)
+# Fortschritt · Rechner-Fassung, Lauf vom 13. Dez. 2026 abends (Zwei-Stunden-Runden)
+
+Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF.md` · Wegweiser: `WEGWEISER.md`
+
+## Runde 1 (17:20–19:20) · v13-119
+- Prüfmodus `?pruef=x,z[,radius]`: Start ohne Ankunftsszene an einem festen Punkt, nur dessen Umgebung, ohne Bedienelemente.
+  `&leer=1` ohne Figuren und Fahrzeuge, `&fx=roh` ohne Bildeffekte, `&stim=tag` neutrales Licht, `&haus=0` ohne Hausbauteile.
+  Zwölf feste Kameras der Strecke: siehe `pruef/kameras.json`. Bilder je Runde in `pruef/`.
+- Fenster am Rechner (`fensterRechner`): Rahmen, Stulp und Kämpfer in echten Maßen je Fenstergröße, helle Lackfarben, Gardinen,
+  spiegelndes Glas (Abendhimmel aus HDR-DAEMMERUNG-01), abends Raumlicht. Greift jetzt auch beim häufigsten Glas der Stadt
+  („Historisches Glas – Mittelgrund“, rund 9.500 Fenster, bisher dunkle Fläche) sowie bei „Glas dunkel“, „Scheibe“, „Fenster“.
+- Hausbauteile (`HD`, `hdWand`, `hdScheibe`, `hdBau`): echte Leisten vor den Scheiben; an Häusern mit nur gezeichneten Fenstern
+  Sohlbank, Fasche, Türgewände mit Schwelle, Sockel, Traufgesims und Rinne. Ein Zeichenvorgang je 64-m-Zelle, nur nahe Zellen sichtbar.
+- Traufpflaster (`hdPflaster`, `tools/hausboden.py`): wo Wiese bis an die Hauswand reicht, liegt ein Streifen Kleinpflaster (MAT-GEHWEG-01).
+- Bild: Voreinstellung am Rechner ohne Korn und Randschatten (Zahnrad → Ansicht → Bildeffekte, drei Stufen). Diagnosetafel mit F3.
+- Zulieferung: zehn Lieferungen von ChatGPT in 17 Minuten; vier eingebaut, Status in `BEDARF.md`.
+
+# Früherer Lauf · Vorzeige-Ausschnitt Rechner (13. Dez. 2026 nachmittags)
 
 Ziel: Bahnhof → Westerntor → Westernstraße → Marienplatz in der Abenddämmerung, flüssig am Rechner (Vagon),
 danach Windows-Build. Handy-Fassung bleibt unverändert (alle Änderungen hinter `QS.an`, d. h. nicht MOB, nicht Sparmodus).

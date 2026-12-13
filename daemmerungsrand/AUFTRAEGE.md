@@ -114,3 +114,11 @@ Stand 2. Dez. 2026, 15:30, Version v13-66. Status: **erledigt** · **teilweise**
 - erledigt: Windows-Build startet im Vollbild (`--direkt`, `--fenster`), Anleitung `desktop/VAGON.md`.
 - ungeprüft (nur auf echter Grafikkarte prüfbar): Bildrate je Stufe, Vorladezeit, Ruckler beim Gehen, Speicherbedarf am Marienplatz. Im Testbrowser (Software-Grafik, 7 GB) bricht die Rechner-Fassung beim Ortswechsel über mehrere Viertel aus Speichermangel ab – ungepackte 2K-Bilder; Abhilfe ist der KTX2-Schritt.
 - offen: Strecke bis Rathaus/Dom/Synagoge, Pader mit Boot, Landfahrt/Natur (Wind, Spuren, Schäden), Nachladen in Portionen (Kachelaufbereitung läuft am Stück), KTX2, vorberechnetes Licht.
+
+## v13-119 · Hausbauteile, Fenster und Prüfmodus am Rechner (13. Dez. 2026 abends, Runde 1)
+Auftrag (Nils): Ästhetik-PRD am Rechner umsetzen, parallel mit ChatGPT als Zulieferer, in Zwei-Stunden-Runden.
+- Prüfmodus mit festen Kameras (`?pruef=`), leere Fassung ohne Figuren (`&leer=1`), Bildeffekte schaltbar (`?fx=`), Diagnose mit F3.
+- Fenster: `fensterRechner` für alle Scheibenmaterialien der Stadtkacheln, darunter erstmals „Historisches Glas – Mittelgrund“.
+- Hausbauteile: `HD`/`hdWand`/`hdScheibe`/`hdPflaster`, Wiesenraster `w/zu/wiese.png` aus `tools/hausboden.py`.
+- Zulieferung eingebaut: BEL-ECKHAUS-01 (Maße als Vorschlag), MAT-GEHWEG-01, MAT-WERKSTEIN-01, HDR-DAEMMERUNG-01 (nur Spiegelbild).
+- Alles hinter `QS.an` bzw. `HD.an` (nur Rechner). Abschaltbar: Zahnrad → Ansicht → Hausbauteile, `?haus=0`.

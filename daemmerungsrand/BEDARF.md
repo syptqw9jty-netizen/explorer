@@ -7,15 +7,28 @@ Vorhanden sind bereits (nicht doppelt liefern): `v/pflaster_d/_n`, `v/setts_d/_n
 
 | Rang | ID | Was | Wofür | Maße / Eigenschaften | Status |
 |---|---|---|---|---|---|
-| 1 | MAT-PFLASTER-01 | Kopfsteinpflaster, abgefahren, grau-braun | Fahrbahn Westerntor/Westernstraße | Kachel 2 × 2 m, Stein etwa 10–16 cm, Farbe + Normal + Rauheit, 2048 px | gebraucht |
-| 1 | MAT-PUTZ-01 | Glatter Kalkputz, hell, leicht fleckig | einfache Wohnhäuser | Kachel 3 × 3 m, ohne erkennbare Wiederholung, Farbe neutral hellgrau (wird im Spiel getönt) | gebraucht |
-| 1 | BEL-ECKHAUS-01 | Fensterteilung, Türtyp, Sockelhöhe, Traufe für schlichte Wohnhäuser um 1900–1930 in Paderborn/Westfalen | gelbes Eckhaus am Westerntor und Häuserzeile | Maße in cm, Quelle, belegt oder Vorschlag | gebraucht |
-| 2 | MAT-GEHWEG-01 | Gehwegplatten Naturstein oder Kleinpflaster | Gehwege der Strecke | Kachel 2 × 2 m, Farbe + Normal + Rauheit | gebraucht |
-| 2 | MAT-WERKSTEIN-01 | Sandstein/Kalkstein, gesägt, für Sockel und Gewände | Sockel, Fenstergewände, Sohlbänke | Kachel 1,5 × 1,5 m, ruhig, ohne Fugenbild | gebraucht |
-| 2 | MAT-HOLZ-LACK-01 | Lackiertes Fensterholz, weiß-grau gealtert | Fensterrahmen, Türen | Kachel 1 × 1 m, Faser längs | gebraucht |
-| 2 | HDR-DAEMMERUNG-01 | Umgebungslicht bedeckter früher Abend, tiefe warme Sonne im Westen | Spiegelungen Glas/Lack/nasses Pflaster | 2k, .hdr, CC0, Sonnenrichtung angeben | gebraucht |
-| 3 | MAT-DACHZIEGEL-01 | Rote Hohlpfanne, gealtert | Dächer der Strecke | Kachel 2 × 2 m, Deckbreite etwa 20 cm | gebraucht |
-| 3 | BEL-BESTAND-01 | Sichtprüfung Leitgebäude: Herzheim, Residenz-Theater, Bank, Bäckerei Zarnitz, Bahnhof – was fehlt sichtbar | Auftragsliste für Sonderteile | je Gebäude Liste mit Bild, noch nichts erzeugen | gebraucht |
-| 3 | MOD-BAUM-WINTER-01 | Laubbaum ohne Laub (März), 2 Varianten, je Nah- und Fernfassung | Bäume an Westerntor und Promenade | Höhe 9–14 m, Stammfuß sauber, höchstens 20.000 Dreiecke nah | gebraucht |
+| 1 | MAT-PFLASTER-01 | Kopfsteinpflaster, abgefahren, grau-braun | Fahrbahn Westerntor/Westernstraße | Kachel 2 × 2 m, Stein etwa 10–16 cm, Farbe + Normal + Rauheit, 2048 px | geliefert · geprüft, Einbau mit Vorher/Nachher in Runde 3 (kein globaler Tausch ohne Vergleich) |
+| 1 | MAT-PUTZ-01 | Glatter Kalkputz, hell, leicht fleckig | einfache Wohnhäuser | Kachel 3 × 3 m, ohne erkennbare Wiederholung, Farbe neutral hellgrau (wird im Spiel getönt) | geliefert · geprüft, Einbau mit Vorher/Nachher in Runde 3 |
+| 1 | BEL-ECKHAUS-01 | Fensterteilung, Türtyp, Sockelhöhe, Traufe für schlichte Wohnhäuser um 1900–1930 in Paderborn/Westfalen | gelbes Eckhaus am Westerntor und Häuserzeile | Maße in cm, Quelle, belegt oder Vorschlag | eingebaut v13-119 · Kämpfer auf 3/4 der Höhe (9 cm), Stulp 7 cm, Rahmen 7 cm, keine weiteren Sprossen |
+| 2 | MAT-GEHWEG-01 | Gehwegplatten Naturstein oder Kleinpflaster | Gehwege der Strecke | Kachel 2 × 2 m, Farbe + Normal + Rauheit | eingebaut v13-119 · als Traufpflaster vor Hauswänden im Gras (1024 px) |
+| 2 | MAT-WERKSTEIN-01 | Sandstein/Kalkstein, gesägt, für Sockel und Gewände | Sockel, Fenstergewände, Sohlbänke | Kachel 1,5 × 1,5 m, ruhig, ohne Fugenbild | eingebaut v13-119 · als Feinstruktur der Hausbauteile (512 px, entsättigt) |
+| 2 | MAT-HOLZ-LACK-01 | Lackiertes Fensterholz, weiß-grau gealtert | Fensterrahmen, Türen | Kachel 1 × 1 m, Faser längs | geliefert · noch nicht eingebaut (Rahmen sind derzeit einfarbig) |
+| 2 | HDR-DAEMMERUNG-01 | Umgebungslicht bedeckter früher Abend, tiefe warme Sonne im Westen | Spiegelungen Glas/Lack/nasses Pflaster | 2k, .hdr, CC0, Sonnenrichtung angeben | eingebaut v13-119 · als Spiegelbild im Fensterglas (1024 × 512, auf Sonnenrichtung gedreht), noch nicht als Umgebungslicht |
+| 3 | MAT-DACHZIEGEL-01 | Rote Hohlpfanne, gealtert | Dächer der Strecke | Kachel 2 × 2 m, Deckbreite etwa 20 cm | geliefert · Einbau mit Vorher/Nachher in Runde 3 |
+| 3 | BEL-BESTAND-01 | Sichtprüfung Leitgebäude: Herzheim, Residenz-Theater, Bank, Bäckerei Zarnitz, Bahnhof – was fehlt sichtbar | Auftragsliste für Sonderteile | je Gebäude Liste mit Bild, noch nichts erzeugen | geliefert · gelesen, daraus folgen neue Zeilen unten |
+| 3 | MOD-BAUM-WINTER-01 | Laubbaum ohne Laub (März), 2 Varianten, je Nah- und Fernfassung | Bäume an Westerntor und Promenade | Höhe 9–14 m, Stammfuß sauber, höchstens 20.000 Dreiecke nah | geliefert · Einbau offen |
 
-Weitere Zeilen folgen aus der Inventur der Häuser auf der Strecke.
+## Runde 2 (ab 19:20) · neu, von oben nach unten
+
+| Rang | ID | Was | Wofür | Maße / Eigenschaften | Status |
+|---|---|---|---|---|---|
+| 1 | KRITIK-R1 | Kritik an `daemmerungsrand/pruef/r1-*.jpg` nach Regel 8 | Steuerung der nächsten Runde | höchstens fünf Befunde, mit PRD-Nummer | gebraucht |
+| 1 | GRA-GARDINEN-01 | Vier Gardinen/Stores als Bildstreifen: Tüll halb, Tüll ganz, Stoffvorhang seitlich, Rollo halb | hinter Fensterglas statt der gezeichneten Falten | ein Bild 1024 × 512, vier Felder nebeneinander je 256 × 512, hell auf dunklem Raum, frontal, ohne Fensterrahmen | gebraucht |
+| 1 | GRA-RAUM-01 | Vier schlichte Wohnräume um 1930 von außen durchs Fenster gesehen (Tapete, Lampe, Möbelkante), abends beleuchtet | Tiefe hinter erleuchteten Fenstern | ein Bild 1024 × 512, vier Felder, warm, unscharf erlaubt, keine Personen, keine Schrift | gebraucht |
+| 2 | HDR-TAG-01 | Umgebungslicht bedeckter Märztag, hell, neutral | Spiegelung im Glas bei Tageslicht | 2k .hdr, CC0, hellste Richtung angeben | gebraucht |
+| 2 | MOD-HAUSTUER-01 | Zwei Haustüren um 1900–1930: Füllungstür einflügelig, Füllungstür mit Oberlicht | ersetzt die gezeichneten Türen der einfachen Häuser | Lichtmaß 1,02 × 2,26 m, Türblatt mit Zarge, Pivot unten Mitte in der Wandebene, höchstens 4.000 Dreiecke, Materialnamen `Türholz`, `Türglas`, `Beschlag` | gebraucht |
+| 2 | MAT-ZIEGELWAND-01 | Ziegelmauerwerk rot-braun, Läuferverband, verwittert | Bahnhofsmauern und Backsteinhäuser | Kachel 2 × 2 m, Farbe + Normal + Rauheit | gebraucht |
+| 3 | BEL-LADEN-01 | Welche Geschäfte lagen 1933 an Westerntor und Westernstraße (Name, Hausnummer, Branche), mit Quelle | Schilder und Auslagen der Strecke | Tabelle, belegt oder Vorschlag je Zeile | gebraucht |
+| 3 | MOD-AUSLAGE-01 | Backwaren für die Auslage Zarnitz: Brotlaibe, Brötchenkorb, Blechkuchen | W02 Schaufenster | je Stück höchstens 800 Dreiecke, eine gemeinsame Textur 1024 | gebraucht |
+
+Antwort auf BEL-BESTAND-01: Die genannten Prüfpunkte (Glasrücksprung Herzheim, Gitter der Bank, Scheibenebene Zarnitz, Bahnsteigdach) sehe ich mir in Runde 2 und 3 aus festen Kameras an. Modellaufträge daraus folgen hier als eigene Zeilen.

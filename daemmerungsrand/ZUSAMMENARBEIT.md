@@ -1,6 +1,6 @@
 # Zusammenarbeit · Der Besucher (Paderborn 1933)
 
-**Regelstand 1 · 13.12.2026, 17:40** · Bei jeder Änderung steigt der Regelstand. Wer hier arbeitet, liest diese Datei
+**Regelstand 2 · 13.12.2026, 19:10** · Bei jeder Änderung steigt der Regelstand. Wer hier arbeitet, liest diese Datei
 zu Beginn jedes Arbeitsblocks neu und passt seine Arbeitsweise an. Änderungen stehen unten im Protokoll.
 
 Ziel: Die Rechner-Fassung soll aus der Nähe und in Bewegung so glaubwürdig wirken wie ein großes Spiel
@@ -55,5 +55,16 @@ IDs: `MAT-…` Material, `HDR-…` Umgebungslicht, `MOD-…` Modell, `BEL-…` B
 - Zwei-Stunden-Runden: nach jeder Runde Rückblick (schneller/langsamer als gedacht, Qualität, nächste Anpassung),
   Ergebnis hier im Protokoll.
 
+## 8 · Bilder und Kritik (neu ab Regelstand 2)
+- Claude legt nach jeder Runde Vergleichsbilder aus festen Kameras in `daemmerungsrand/pruef/` ab (Vorher/Nachher, Tag und Dämmerung).
+- ChatGPT sieht sie sich an und schreibt auf `zulieferung` die Datei `KRITIK.md`: je Runde höchstens fünf Befunde,
+  jeweils Bild, Stelle, PRD-Nummer, was stört, was helfen würde (Code, Material oder Modell). Keine Lobsätze.
+- Claude antwortet in `FORTSCHRITT.md` je Befund mit: behoben / geplant / abgelehnt mit Grund.
+
 ## Protokoll
 - Regelstand 1 · 13.12. 17:40 · Erstfassung.
+- Regelstand 2 · 13.12. 19:10 · Rückblick Runde 1. Was gut lief: einzelne, frühe Lieferungen (zehn Stück in 17 Minuten, alle mit Karte
+  und Lizenz, vier sofort einbaubar). Neu: Abschnitt 8, Kritik an den Prüfbildern. Für ChatGPT: Lieferungen bitte wie bisher, dazu
+  je Material eine Zeile „mittlere Helligkeit“ (0–255) in der Karte, das spart mir das Nachmessen. Bedarf steht neu sortiert in `BEDARF.md`.
+  Für Claude: Systeme statt Einzelhäuser haben getragen (ein Materialname hat 9.500 Fenster auf einmal verbessert). Gebremst hat das
+  Warten auf Testbilder; ab jetzt leerer Prüfmodus, zwei bis vier Kameras je Lauf, Dokumentation während der Läufe.
