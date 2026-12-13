@@ -27,12 +27,14 @@
     2.5
   ],
   "bearbeitung": "Eigene periodische S-Profile, Überdeckungen, Farbwechsel und Gebrauchsspuren. Alle Karten verwenden nur das Feinkorn der CC0-Diffuse von Clay Roof Tiles 02. Normal und Rauheit neu berechnet.",
-  "regelstand": 1,
+  "regelstand": 2,
   "sha256": {
     "normal.jpg": "24704910805a4af76caae86f97c23a1d3a05725f0b16d1dcb53d0e6e25f2b3ce",
     "rauheit.jpg": "5f71a1f9596e5cd3d583099137ae35d85275e104634d2a874577966ee902e4ad",
     "farbe.jpg": "a3daac423a5c0e5ed78ebdd3bde7e7b0970e3c7b0ddfceb27da8bceb8f9e75bc",
     "vorschau.jpg": "28dd1f74e3f325c050075a7069ec6b7d4fc48917207a2c7de4fef760e1766f79"
   },
-  "nutzdaten_bytes": 6563482
+  "nutzdaten_bytes": 6563482,
+  "mittlere_helligkeit_0_255": 85.5,
+  "messung_helligkeit": "Mittelwert über farbe.jpg in sRGB, Y′ = 0,2126 R′ + 0,7152 G′ + 0,0722 B′"
 }

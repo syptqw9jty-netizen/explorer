@@ -27,12 +27,14 @@
     2.5
   ],
   "bearbeitung": "Originalkarten",
-  "regelstand": 1,
+  "regelstand": 2,
   "sha256": {
     "normal.jpg": "78834e893939745d66ae7adac38b060a29239b26b7fdbe3bf3200daf98751d70",
     "rauheit.jpg": "56fd1444f1aa8e9de7df3011d13d6e54d4988cc455f1ae9954f5da409e9e12c9",
     "farbe.jpg": "e4c9917cd32faecd56986e029c63d8662ab99075448e5b3f0d862493577b731a",
     "vorschau.jpg": "e38293ae1c9b99f61ea349fea1c68df7923da1dda9dd79ccc2e775002f258fca"
   },
-  "nutzdaten_bytes": 7200047
+  "nutzdaten_bytes": 7200047,
+  "mittlere_helligkeit_0_255": 99.8,
+  "messung_helligkeit": "Mittelwert über farbe.jpg in sRGB, Y′ = 0,2126 R′ + 0,7152 G′ + 0,0722 B′"
 }

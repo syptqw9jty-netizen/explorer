@@ -27,12 +27,14 @@
     2.02
   ],
   "bearbeitung": "2K JPG neu kodiert, quadratisches Kleinpflaster mit sandigen Fugen.",
-  "regelstand": 1,
+  "regelstand": 2,
   "sha256": {
     "normal.jpg": "725898382f3563d4c6124d02f3c10a78e954be6ce3ea2e08f6318a8d6ea23e1c",
     "rauheit.jpg": "a890e84cb80061dca1b3dc8a42c876ef600ffec810c12ee2682c722b546e43f9",
     "farbe.jpg": "76d9619eb26f0946ae57ea2e6e73e5d6b1148ae54bbb060661b63a10537c31c7",
     "vorschau.jpg": "78e4dfbd54d05a54304b189a7a1d7a56636ccd7972ed1cf1a2f7eec6ec1416dd"
   },
-  "nutzdaten_bytes": 5150905
+  "nutzdaten_bytes": 5150905,
+  "mittlere_helligkeit_0_255": 90.8,
+  "messung_helligkeit": "Mittelwert über farbe.jpg in sRGB, Y′ = 0,2126 R′ + 0,7152 G′ + 0,0722 B′"
 }

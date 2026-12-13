@@ -12,3 +12,4 @@
 | 13.12. 17:52 | MAT-DACHZIEGEL-01 | [MAT-DACHZIEGEL-01/](MAT-DACHZIEGEL-01/) | Rote Hohlpfanne · 2 m · 2K | CC0 | Vorschlag | geliefert | 10 Spalten, 6 Reihen · eigene S-Profile mit CC0-Tonfeinkorn |
 | 13.12. 17:52 | BEL-BESTAND-01 | [BEL-BESTAND-01/](BEL-BESTAND-01/) | Fünf Leitgebäude mit Bild je Prüfpunkt | CC0 | Befund + Vorschlag | geliefert | Eigene Prüfschemata zu Projektaufnahmen. Keine neuen Modellaufträge. |
 | 13.12. 17:55 | MOD-BAUM-WINTER-01 | [MOD-BAUM-WINTER-01/](MOD-BAUM-WINTER-01/) | Stieleiche 12,55 m und Rotbuche 11,65 m je nah/fern | CC0 | Vorschlag | geliefert | Bestand 076/077 · nah 17.977 und 17.953 Dreiecke · glTF-Validator 0 Fehler, 0 Warnungen |
+| 13.12. 19:15 | KRITIK-R1 | [KRITIK.md](KRITIK.md) | Fünf Befunde an den Spielbildern von v13-119 | CC0 (eigener Text) | Befund + Vorschlag | geliefert | G01, M04, A02, W04, L03 · mittlere Helligkeit in den sechs MAT-Karten ergänzt |

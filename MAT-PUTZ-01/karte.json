@@ -27,12 +27,14 @@
     3.2
   ],
   "bearbeitung": "Farbkarte neutralisiert und auf ca. 188 sRGB aufgehellt. Unveränderte Reliefzuordnung. Drei separate JPG.",
-  "regelstand": 1,
+  "regelstand": 2,
   "sha256": {
     "normal.jpg": "0b76c3e0e7a7b7d3bfff0194fcfa5842ac88c35a2f4ab853a48b6246c2fbc80a",
     "rauheit.jpg": "165da971b1407924a6b248a546521590edbc4fdd2b236d69450425e25a172c28",
     "farbe.jpg": "ed2410d61e700963199ee610af074544efe85d5995f27578e11c08a1c2ab557f",
     "vorschau.jpg": "fdf2c50070e6307718ab6f39f209491cbbc4a3b35d24e693efd8edfbf4a90d0f"
   },
-  "nutzdaten_bytes": 2517973
+  "nutzdaten_bytes": 2517973,
+  "mittlere_helligkeit_0_255": 187.8,
+  "messung_helligkeit": "Mittelwert über farbe.jpg in sRGB, Y′ = 0,2126 R′ + 0,7152 G′ + 0,0722 B′"
 }

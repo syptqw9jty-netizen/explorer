@@ -27,12 +27,14 @@
     0.6
   ],
   "bearbeitung": "Faser eines fein gemaserten Holzes, eigene weißgraue Lackfarbe mit ungleichmäßiger Rauheit. Normalrelief reduziert.",
-  "regelstand": 1,
+  "regelstand": 2,
   "sha256": {
     "normal.jpg": "ba74d6455600d55b8189055a847cccdcb499ae42d97c9bf05505da494920e62f",
     "rauheit.jpg": "c71c1145f9f6e961efa291b3b54f4df79f9aac3c11cac231ca9f33d6cfedf8f2",
     "farbe.jpg": "3b337c15933162c5ebbad908471b241043cadfa762dc84e56c0fe8b0985ffda9",
     "vorschau.jpg": "fe20787371da4ae6942cf28ebbefa5c1b394c04467c15cb9cea5b2773df92404"
   },
-  "nutzdaten_bytes": 2528149
+  "nutzdaten_bytes": 2528149,
+  "mittlere_helligkeit_0_255": 198.1,
+  "messung_helligkeit": "Mittelwert über farbe.jpg in sRGB, Y′ = 0,2126 R′ + 0,7152 G′ + 0,0722 B′"
 }
