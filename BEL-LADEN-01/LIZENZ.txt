@@ -1,0 +1,7 @@
+BEL-LADEN-01 · CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+
+geschaefte.csv, befund.md und vorschau.jpg · eigene Tatsachenauswahl, Normalisierung, Analyse und Gestaltung unter CC0 1.0, soweit eigene Rechte bestehen. Keine Archivbilder oder Anzeigen mitgeliefert. Die Freigabe erfasst keine fremden Werke oder Marken.
+Quelle der Geschäftsdaten · Einwohnerbuch der Stadt Paderborn 1933/34 · https://www.archive.nrw.de/stadt-und-kreisarchiv-paderborn/digitaler-lesesaal · https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf
+
+karte.json und eigene Vorschau · CC0 1.0

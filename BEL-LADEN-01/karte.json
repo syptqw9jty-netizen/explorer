@@ -1,0 +1,28 @@
+{
+  "id": "BEL-LADEN-01",
+  "zweck": "Branchen und historische Geschäftsanschriften für Schilder und Auslagen",
+  "einsatzort": "Westerntor, Beginn der Bahnhofstraße, Westernstraße",
+  "masse_m": null,
+  "pivot": "entfällt",
+  "ausrichtung": "Anschriften nach historischem Straßenverzeichnis",
+  "kachel_m": null,
+  "dateien": {
+    "tabelle": "geschaefte.csv",
+    "hinweise": "befund.md"
+  },
+  "quelle": "Einwohnerbuch der Stadt Paderborn 1933/34 · Stadt- und Kreisarchiv Paderborn · https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf",
+  "lizenz": "CC0",
+  "belegt_oder_vorschlag": "belegt",
+  "offen": "Exakte Belegung im März 1933, Schriftzüge und Zuordnung der Fenster offen. Die Spalte Status gilt für die Verzeichnisaussage. Vorschläge stehen separat in befund.md.",
+  "regelstand": 2,
+  "stand": "1933/34",
+  "format": "UTF-8 BOM, Trenner Semikolon, 1 Kopfzeile",
+  "zeilen": 62,
+  "hausnummern_westernstrasse": 35,
+  "sha256": {
+    "befund.md": "d0822929119418539f16639bd569adb077b43aa6d7b97b014f23d93102f65287",
+    "geschaefte.csv": "486f56abcce29d81879ebd81c578e43b8c4519316a1beee7a129287efef15755",
+    "vorschau.jpg": "4845af9619d24f7a6e753a051431194dd06c03fa32805f1409184fdc7595d9a7"
+  },
+  "nutzdaten_bytes": 23510
+}
