@@ -1,0 +1,83 @@
+{
+  "id": "BEL-BESTAND-01",
+  "zweck": "Sichtprüfung und Liste möglicher Sonderteile",
+  "einsatzort": "Marienplatz, Westerntor, Bahnhof",
+  "masse_m": [
+    0,
+    0,
+    0
+  ],
+  "pivot": null,
+  "ausrichtung": "Prüfschemata",
+  "kachel_m": null,
+  "dateien": {
+    "befund": "befund.md",
+    "herzheim": "herzheim.jpg",
+    "theater": "theater.jpg",
+    "bank": "bank.jpg",
+    "zarnitz": "zarnitz.jpg",
+    "bahnhof": "bahnhof.jpg"
+  },
+  "quelle": "Projektaufnahmen von Nils, Bildnummern in befund.md",
+  "lizenz": "CC0",
+  "belegt_oder_vorschlag": "belegt",
+  "offen": "Sichtbefunde belegt im Bild. Technische Ursache und Sonderteile offen. Kein Modell erzeugt.",
+  "befunde": [
+    {
+      "bild": "herzheim",
+      "objekt": "L. Herzheim",
+      "belege": "IMG_0347, IMG_0281",
+      "art": "Spiel",
+      "sichtbar": "Die beiden Fensterbänder haben eine klare Teilung. Rahmen und Brüstungen wirken aus der Entfernung fast bündig. Die Auslagen stehen vor einem gleichmäßigen Hintergrund.",
+      "pruefen": "Seitlich an einer Achse Glasrücksprung und Pfostentiefe prüfen. Die Laibungen an der Ecke verfolgen. Auslagen und Rückwand in der Tiefe trennen.",
+      "vorschlag": "Nur falls das Eckprofil im GLB fehlt und sich nicht aus den vorhandenen Profilen fortführen lässt."
+    },
+    {
+      "bild": "theater",
+      "objekt": "Residenz-Theater",
+      "belege": "DEF55C39…, IMG_0281",
+      "art": "Modell und Fernbild",
+      "sichtbar": "Sohlbänke, Glas, Vorhänge, Schriftzug, Vitrinen und offenes Portal sind erkennbar. Hinter der ersten Leuchte verliert sich der Eingang im Dunkeln.",
+      "pruefen": "Im laufenden Spiel das Eintrittsniveau und den Kontakt der Türblätter prüfen. Glas vor dem Plakat und Tiefe des Durchgangs bei neutraler Belichtung kontrollieren.",
+      "vorschlag": "Kein Sonderteil aus dieser Ansicht ableitbar. Schriftzug und Plakate erhalten."
+    },
+    {
+      "bild": "bank",
+      "objekt": "Bank am Westerntor",
+      "belege": "IMG_0743, IMG_0744",
+      "art": "Spiel",
+      "sichtbar": "Rundbogen, Gitter, Fensterbank und Kelleröffnung sind vorhanden. Haltepunkte des Gitters sind kaum lesbar. Dünne dunkle Linien laufen über den Putz.",
+      "pruefen": "Im Schrägblick Gitterabstand, Auflager und Glas dahinter prüfen. Dunkle Linien bei fester Kamera mit und ohne Fassadenüberlagerung vergleichen.",
+      "vorschlag": "Allenfalls belegte Sonderhalter. Den Bogen und die Gitterteilung beibehalten."
+    },
+    {
+      "bild": "zarnitz",
+      "objekt": "Bäckerei Zarnitz",
+      "belege": "IMG_0745, IMG_0746, IMG_0747",
+      "art": "Spiel",
+      "sichtbar": "Waage, Regale, Lampe und Auslage sind vorhanden. Schrift und Backwaren verlieren im Nahbild Kontur. Die Scheibenebene ist schwer zu erkennen.",
+      "pruefen": "Schriftauflösung und Kantenglättung prüfen. Scheibe, Holzpfosten, Auslage und Raumabschluss im seitlichen Vorbeigehen trennen. Schwelle an der Tür prüfen.",
+      "vorschlag": "Erst Waren im Bestand prüfen. Die vorhandene Waage ist kein Neubauauftrag."
+    },
+    {
+      "bild": "bahnhof",
+      "objekt": "Hauptbahnhof",
+      "belege": "FB5E08AF…, A8DA15BF…, IMG_0319, IMG_0267",
+      "art": "Vergleich und Spiel",
+      "sichtbar": "Die Tafel zeigt zwei Modellstände. Am Bahnsteig sind Uhr, Stützen und Bögen sichtbar. Nebel verdeckt in der Fahrt die hinteren Anschlüsse.",
+      "pruefen": "Geladenen Stand identifizieren. Unter dem Dach die Verbindung von Stütze, Strebe und Träger sowie Bogenrahmen und Bahnsteigkante prüfen. Schalter separat vor Ort abgleichen.",
+      "vorschlag": "Ein individueller Stützenkopf kommt erst nach Detailansicht und historischem Vergleich infrage."
+    }
+  ],
+  "regelstand": 1,
+  "sha256": {
+    "theater.jpg": "5759d3e3509cb4f5c2bf1b3e3879acf273592cbdaaf5b5a305378c9814b7c33f",
+    "bahnhof.jpg": "e864816bfa498a3c5613f177ea1258c524cdb0ba92388ef1ba732aba0146da54",
+    "herzheim.jpg": "98500faa35f12fc3cca6fe929eae44d5795a2df086f00bcbab2886ba5c9ec686",
+    "befund.md": "63ea842abd5a5279481695dbb392317999283e4dd0154e96af0f13b4191268f8",
+    "vorschau.jpg": "42b51694da2eca236e5275e75a8587be3ac20675b8da79c65df1c73552fa6fa9",
+    "bank.jpg": "f2e64f97cc5b36bb555dbc114724484a24f3706ae7a85254afb4283f68539f52",
+    "zarnitz.jpg": "22eab842ddce15c0969f5df2d3ec2228d7d7d8390eb9bde4a8f60dd3bd7210a0"
+  },
+  "nutzdaten_bytes": 656020
+}

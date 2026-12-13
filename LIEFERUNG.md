@@ -10,3 +10,4 @@
 | 13.12. 17:50 | MAT-HOLZ-LACK-01 | [MAT-HOLZ-LACK-01/](MAT-HOLZ-LACK-01/) | Leicht gealterter weißgrauer Holzlack · 1 × 1 m · 2K | CC0 | Vorschlag | geliefert | fine_grained_wood · drei separate JPG, Normal +Y |
 | 13.12. 17:51 | HDR-DAEMMERUNG-01 | [HDR-DAEMMERUNG-01/](HDR-DAEMMERUNG-01/) | Bedeckter Abendhimmel · Radiance 2K | CC0 | Vorschlag | geliefert | Belfast Sunset Pure Sky · hellste Stelle auf −X / West, Höhe ca. 2° |
 | 13.12. 17:52 | MAT-DACHZIEGEL-01 | [MAT-DACHZIEGEL-01/](MAT-DACHZIEGEL-01/) | Rote Hohlpfanne · 2 m · 2K | CC0 | Vorschlag | geliefert | 10 Spalten, 6 Reihen · eigene S-Profile mit CC0-Tonfeinkorn |
+| 13.12. 17:52 | BEL-BESTAND-01 | [BEL-BESTAND-01/](BEL-BESTAND-01/) | Fünf Leitgebäude mit Bild je Prüfpunkt | CC0 | Befund + Vorschlag | geliefert | Eigene Prüfschemata zu Projektaufnahmen. Keine neuen Modellaufträge. |
