@@ -1,0 +1,272 @@
+{
+  "id": "MOD-LEITBAU-03",
+  "zweck": "Nahmodell des gelben Eckhauses mit echten Fensteröffnungen für die Rechner-Fassung",
+  "einsatzort": "Westerntor, Kopf der Häuserzeile in t001, zwei Gauben",
+  "masse_m": [
+    15.160367965698242,
+    10.2505464553833,
+    12.518997192382812
+  ],
+  "pivot": "Mitte der Türfront in der Wandebene, y = 0 am Sockelfuß",
+  "ausrichtung": "Meter, +Y oben, +Z aus der Tür, +X zum freien Giebel",
+  "kachel_m": null,
+  "dateien": {
+    "modell": "eckhaus.glb",
+    "vorschau": "vorschau.jpg",
+    "lizenz": "LIZENZ.txt",
+    "belege": "analyse.md"
+  },
+  "quelle": "Kachel t001.glb und vier Prüfkameras v13-120. Örtliche Ansicht von 1915 und Vergleich aus Oberdorstfeld siehe analyse.md und BEL-ECKHAUS-01.",
+  "lizenz": "CC0",
+  "belegt_oder_vorschlag": "vorschlag",
+  "offen": "Farbe, Fassadenprofile, Türdetails und Dachdeckung angenähert. Anschluss an die Zeile, Kollision, Baum vor Tür, Fensterlicht und Bildrate im Spiel prüfen.",
+  "belegt": "Spielbestand t001 mit Türlage, Fensterachsen, zwei Gauben und Dachform. Keine gesicherte historische Zuordnung des Einzelhauses.",
+  "regelstand": 2,
+  "modell_bytes": 2610148,
+  "nutzdaten_bytes": 2610148,
+  "dreiecke": 24138,
+  "primitiven": 25,
+  "materialien": 10,
+  "bilder": "10 eingebettete JPEG bis 1024 px, Farbe, Tangentennormalen und Rauheit im G-Kanal für die Baustoffe",
+  "mittlere_helligkeit_0_255": {
+    "WT3_Kalkstein": 122.2,
+    "WT3_Zink": 107.0,
+    "Scheibe": 37.7,
+    "WT3_Eiche": 69.8,
+    "WT3_Oberlicht": 39.9,
+    "WT3_Messing": 138.5,
+    "WT3_Anstrich": 176.1,
+    "WT3_Schiefer": 70.4,
+    "WT3_Schattenfuge": 19.6,
+    "WT3_Kalkputz": 159.4
+  },
+  "messung_helligkeit": "Mittlere sRGB-Luma Y′ (0,2126 / 0,7152 / 0,0722). Basiskarte inklusive linearem Materialfaktor vor Vertexfarbe, Licht, Transparenz und Emission.",
+  "knoten": [
+    "Fassaden",
+    "Gewande",
+    "Fensterglas",
+    "Haustuer",
+    "Traufgesims",
+    "Entwaesserung",
+    "Schieferdach",
+    "Dachgauben"
+  ],
+  "pruefung": "Khronos glTF Validator 2.0.0-dev.3.10, 0 Fehler und 0 Warnungen. Cycles nach GLB-Reimport. Studioaufnahmen mit externer Beleuchtung und Pflaster, simuliertem Fensterlicht und Rahmen aus separatem Test.",
+  "testbrowser": {
+    "lauf": "Chromium 131.0.6778.0, SwiftShader WebGL 2, Three.js r128. Isoliert, 1152 × 704, Tag und Dämmerung, feste Kamera.",
+    "funktionen_v13_120": [
+      "fensterUV",
+      "hdScheibe",
+      "hdBox",
+      "umHash"
+    ],
+    "erkannte_rechtecke": 37,
+    "rahmenteile": 326,
+    "pruefaufbau": "Testboden mit 2 Dreiecken + Rahmen als Instanzen, alle Kameras außer Zeile-roh. Ohne Fensterlicht im Browser.",
+    "kamera_lokal_und_ergebnis": {
+      "Nah": {
+        "cam": [
+          9.444679641766072,
+          1.5733384213616535,
+          -5.7496113265923485,
+          -9.57639502640829,
+          3.2483384213616535,
+          12.558821661179588
+        ],
+        "result": {
+          "tri": 28052,
+          "calls": 27,
+          "error": 0
+        }
+      },
+      "Zeile-roh": {
+        "cam": [
+          10.741545643713703,
+          1.6983384213616535,
+          -11.939775991041296,
+          -15.348083355744027,
+          3.8733384213616535,
+          6.180137327478034
+        ],
+        "result": {
+          "tri": 24140,
+          "calls": 26,
+          "error": 0
+        }
+      },
+      "Zeile": {
+        "cam": [
+          10.741545643713703,
+          1.6983384213616535,
+          -11.939775991041296,
+          -15.348083355744027,
+          3.8733384213616535,
+          6.180137327478034
+        ],
+        "result": {
+          "tri": 28052,
+          "calls": 27,
+          "error": 0
+        }
+      },
+      "Ecke": {
+        "cam": [
+          26.64476629684298,
+          1.5883384213616534,
+          12.393073674747592,
+          1.49773564364828,
+          4.588338421361653,
+          -4.829784663149928
+        ],
+        "result": {
+          "tri": 28052,
+          "calls": 27,
+          "error": 0
+        }
+      },
+      "Tuer": {
+        "cam": [
+          3.7558653056463323,
+          1.6983384213616535,
+          5.982285001331732,
+          -0.01475803607165847,
+          1.5183384213616535,
+          0.01927832559410953
+        ],
+        "result": {
+          "tri": 28052,
+          "calls": 27,
+          "error": 0
+        }
+      },
+      "Gesamt": {
+        "cam": [
+          10,
+          2.4,
+          14,
+          0.38,
+          4.0,
+          -3.57
+        ],
+        "result": {
+          "tri": 28052,
+          "calls": 27,
+          "error": 0
+        }
+      },
+      "Abend": {
+        "cam": [
+          10,
+          2.4,
+          14,
+          0.38,
+          4.0,
+          -3.57
+        ],
+        "result": {
+          "tri": 28052,
+          "calls": 27,
+          "error": 0
+        }
+      }
+    }
+  },
+  "fenster": {
+    "material": "Scheibe",
+    "laibung_m": 0.14,
+    "gemessen_m_min_max": [
+      0.139999634,
+      0.140000231
+    ],
+    "rechtecke_nach_seite": {
+      "tuerseite": 9,
+      "freier_giebel": 8,
+      "rueckseite": 10,
+      "anschlussgiebel": 8,
+      "gauben": 2
+    },
+    "hinweis": "Je Scheibe 4 Ecken und 6 Indizes. Fensterfunktion einmal nach Welttransformation anwenden. WT3_Oberlicht ist das Türoberlicht und erhält keine weitere Leiste."
+  },
+  "standort": {
+    "main": "95755ac684379d997ad7f386fe38b19d294402bd",
+    "kachel": "daemmerungsrand/w/t/t001.glb",
+    "git_blob": "5d64ec69a8b5c6021aa3d04244edfb761aca1a37",
+    "pivot_xyz_m": [
+      19.37445362,
+      0.12666158,
+      -34.04312325
+    ],
+    "drehung_y_rad": -1.6860295147,
+    "frontpunkte_xz_m": [
+      [
+        20.207608,
+        -41.24125
+      ],
+      [
+        18.541299,
+        -26.844996
+      ]
+    ],
+    "vier_ecken_bestand_xz_m": [
+      [
+        20.207608,
+        -41.24125
+      ],
+      [
+        18.541299,
+        -26.844996
+      ],
+      [
+        30.032334,
+        -25.524934
+      ],
+      [
+        31.677002,
+        -39.921188
+      ]
+    ],
+    "wandbreite_m": 14.49236752,
+    "wandtiefe_m": 11.556,
+    "kamera_welt_position_ziel_m": {
+      "Nah": [
+        24,
+        1.7,
+        -24,
+        8,
+        3.375,
+        -45
+      ],
+      "Zeile": [
+        30,
+        1.825,
+        -22,
+        15,
+        4.0,
+        -50
+      ],
+      "Ecke": [
+        4,
+        1.7149999999999999,
+        -9,
+        24,
+        4.715,
+        -32
+      ],
+      "Tuer": [
+        13,
+        1.825,
+        -31,
+        19.357,
+        1.645,
+        -34.06
+      ]
+    },
+    "hinweis": "Dachüberstand abweichend vom Wandkörper. Am Anschlussgiebel Traufe und Rohre gegen Nachbarhaus prüfen. Alten Körper mit Glas nur auf Rechner ersetzen."
+  },
+  "sha256": {
+    "eckhaus.glb": "d51790f95dfed1735c04f6d43dcb37ba3c2e6993bc5d5d32fca904100c221989",
+    "analyse.md": "108fd92c77684b7485ec92d4914bf0d4f58e9ed2f503ab674545e1cac30e2c35",
+    "LIZENZ.txt": "bd4b8dc2fa6a604388be0764fefe44113aa46673b641f4379f5ba378e16919e2",
+    "vorschau.jpg": "9be60dcbe12d8533750f129706e6ce43995d596b025570e7e5d763dbb539226a"
+  }
+}
