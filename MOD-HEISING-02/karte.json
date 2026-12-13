@@ -1,0 +1,154 @@
+{
+  "id": "MOD-HEISING-02",
+  "zweck": "Eigenständige Nahfassung des Heisingschen Hauses mit plastischer Platzfront für die Rechner-Fassung",
+  "einsatzort": "Marienplatz 2, im Bereich der Kachel w/t/t012.glb",
+  "masse_m": [
+    12.468,
+    19.61,
+    14.183
+  ],
+  "pivot": "Mitte unten in der Ebene der Platzfront [0,0,0], ohne vorspringende Bauteile",
+  "ausrichtung": "Meter, +Y oben, +Z zum Platz, +X nach rechts bei Blick von vorn",
+  "kachel_m": null,
+  "dateien": {
+    "modell": "heising.glb",
+    "befund": "analyse.md",
+    "vorschau": "vorschau.jpg",
+    "lizenz": "LIZENZ.txt"
+  },
+  "quelle": "Eigenbau nach Ludorff Tafel 104, Bildsammlung zum Marienplatz, Stadt Paderborn und LWL. Nachweise in analyse.md. Materialquellen in LIZENZ.txt.",
+  "lizenz": "CC0",
+  "belegt_oder_vorschlag": "vorschlag",
+  "belegt": "Giebelform, Voluten, Obelisken, Erker, Fenstergruppen, barockes Portal und Vorkriegsansicht mit Schaufenstern und Markisen.",
+  "offen": "Maße, Farben, Waren, Beleuchtung und Rückseite sind Annäherungen. Einbau der Fassung 02 und GPU-Abnahme offen.",
+  "regelstand": 2,
+  "nutzdaten_bytes": 4576612,
+  "dreiecke": 38543,
+  "primitiven": 27,
+  "materialien": 12,
+  "bilder": "15 JPEG im GLB, maximal 1024 px",
+  "mittlere_helligkeit_0_255": {
+    "MP2_Putz hell": 192.2,
+    "MP2_Werkstein": 147.7,
+    "MP2_Glas dunkel": 42.3,
+    "MP2_Fensterholz": 197.8,
+    "MP2_Scheibe": 45.0,
+    "MP2_Schattenfuge": 18.6,
+    "MP2_Zink": 91.3,
+    "MP2_Eiche": 63.9,
+    "MP2_Messing": 145.1,
+    "MP2_Schaufensterglas": 123.5,
+    "MP2_Dachziegel": 84.2,
+    "MP2_Auslagenlicht": 33.2
+  },
+  "messung_helligkeit": "Mittel der sRGB-Luma Y′ (0,2126 / 0,7152 / 0,0722). Basiskarte inklusive linearem Materialfaktor vor Vertexfarbe, Licht, Transparenz und Emission.",
+  "fenster": "MP2_Scheibe und MP2_Auslagenlicht getrennt schalten. Je Material Wert aus extras.abend_emissive_linear oder extras.tag_emissive_linear. Emission im GLB zunächst aus. Lichtfläche hinter der Ware. Glas davor als Glas erhalten.",
+  "pruefung": "Khronos glTF Validator 2.0.0-dev.3.10, 0 Fehler und 0 Warnungen. Reimport Blender 4.3.2, Cycles, feste Kamera in zwei Lichtständen. Einbau und GPU-Messung offen.",
+  "standort": {
+    "kachel_blob": "1e8d4a7ec14f1a611d99671bf3c5b8f2330c4a51",
+    "x": 425.31,
+    "y": "Gelände an der Schwelle",
+    "z": -208.063,
+    "drehung_y_rad": -0.0825,
+    "wandbreite_m": 11.77,
+    "baukoerpertiefe_m": 12.4,
+    "hinweis": "Wie MP2 in v13-120, nur heising.glb ersetzen. Alte und neue Fassung nicht gleichzeitig laden."
+  },
+  "ersetzt": "MOD-HEISING-01",
+  "vergleich": {
+    "main": "95755ac684379d997ad7f386fe38b19d294402bd",
+    "quelle_sha256": "905a5dc8b80e7f9ea25161a62d556bee2610b0aae69f99270526a0fda17e06ad",
+    "werkstein_y_alt": 128.8,
+    "werkstein_y_neu": 147.7,
+    "aenderung_prozent": 14.7,
+    "neue_dreiecke": 4,
+    "weitere_zeichenaufrufe": 1,
+    "platzierung_unveraendert": true
+  },
+  "testbrowser": {
+    "lauf": "Chromium 131.0.6778.0, Three.js r128, WebGL 2 mit SwiftShader. Modelltest, 1152 × 704, 58° hoch. Tag und Abend.",
+    "gesamt": [
+      -1.85,
+      2.447,
+      21,
+      0,
+      9.663,
+      0
+    ],
+    "auslage": [
+      2.655,
+      1.66,
+      3.126,
+      3.653,
+      1.88,
+      -0.151
+    ],
+    "ohne_zusaetzliche_lampe_in_der_auslage": true,
+    "ergebnis_neu": [
+      {
+        "i": 3,
+        "night": false,
+        "tri": 38543,
+        "calls": 27,
+        "error": 0
+      },
+      {
+        "i": 3,
+        "night": true,
+        "tri": 38543,
+        "calls": 27,
+        "error": 0
+      },
+      {
+        "i": 4,
+        "night": false,
+        "tri": 38099,
+        "calls": 23,
+        "error": 0
+      },
+      {
+        "i": 4,
+        "night": true,
+        "tri": 38099,
+        "calls": 23,
+        "error": 0
+      }
+    ],
+    "ergebnis_alt": [
+      {
+        "i": 5,
+        "night": false,
+        "tri": 38539,
+        "calls": 26,
+        "error": 0
+      },
+      {
+        "i": 5,
+        "night": true,
+        "tri": 38539,
+        "calls": 26,
+        "error": 0
+      },
+      {
+        "i": 6,
+        "night": false,
+        "tri": 38095,
+        "calls": 22,
+        "error": 0
+      },
+      {
+        "i": 6,
+        "night": true,
+        "tri": 38095,
+        "calls": 22,
+        "error": 0
+      }
+    ]
+  },
+  "sha256": {
+    "heising.glb": "6541f380875964276c44f64dc71a78a20e556b01ec18909fb5771f4dc8b3dcae",
+    "analyse.md": "641fb68094648f2d36dd4e4b0b184d061aa43f98a8f66bb5360e17d095dedebb",
+    "LIZENZ.txt": "8455cc12f7df2162bcb5d39401204564d9aa409f9b7f4ebe963d82608724de6b",
+    "vorschau.jpg": "0e7869978a08b6c482bc273ab4121f5e1176fa06e3d805eeb7c27e45f6831720"
+  }
+}
