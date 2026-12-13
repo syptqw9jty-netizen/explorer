@@ -1,0 +1,8 @@
+MOD-DOM-PARADIES-01 · CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+Eigene Modellgeometrie, Farbvarianten und Daten unter CC0. Keine Archivbilder eingebettet. Alle Materialquellen unter CC0, Details in den jeweiligen Lieferordnern.
+
+MAT-WERKSTEIN-01 · Rob Tuytel · https://polyhaven.com/a/sandstone_cracks
+https://polyhaven.com/license
+JPGs sind eigene Browseransichten und zeigen zusätzlich dom.glb und MAT-GEHWEG-01 aus dem Projekt. Keine gesonderte Freigabe der Bestandsanteile.
+Eigene Steinschichtung, Fugen und Relief mit Oberflächendetail aus MAT-WERKSTEIN-01. Die Browseransichten zeigen außerdem MOD-DOM-WEST-01. Es sind keine Referenzbilder enthalten.

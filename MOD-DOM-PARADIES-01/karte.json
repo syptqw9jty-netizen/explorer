@@ -1,0 +1,133 @@
+{
+  "id": "MOD-DOM-PARADIES-01",
+  "masse_m": [
+    15.585,
+    19.312,
+    13.439
+  ],
+  "dreiecke": 9045,
+  "nutzdaten_bytes": 1898980,
+  "materialien": 5,
+  "mittlere_helligkeit_0_255": {
+    "Quader": 177.4,
+    "Werkstein": 167.2,
+    "Zink": 170.9,
+    "Eisen": 39.6,
+    "Schatten": 26.5
+  },
+  "zweck": "Ergänzung der südlichen Vorhalle, Doppelarkade mit offener Passage, Rundbogenfries und Giebel",
+  "einsatzort": "Paderborn, Dom, Paradies",
+  "pivot": [
+    0,
+    0,
+    0
+  ],
+  "ausrichtung": "Weltkoordinaten, Y oben, Meter. Identische Matrix wie dom.glb",
+  "position_xyz": [
+    0,
+    0,
+    0
+  ],
+  "rotation_y_rad": 0,
+  "frontpunkte_xz": [
+    [
+      620.4388,
+      -355.1362
+    ],
+    [
+      635.22233,
+      -356.4296
+    ]
+  ],
+  "mitte_xz": [
+    627.83056,
+    -355.7829
+  ],
+  "wege_xz": [
+    [
+      [
+        625.70366,
+        -353.58918
+      ],
+      [
+        624.78853,
+        -364.04923
+      ]
+    ],
+    [
+      [
+        630.30608,
+        -353.99184
+      ],
+      [
+        629.39095,
+        -364.45188
+      ]
+    ]
+  ],
+  "kollision_saeule_xz": [
+    [
+      627.03262,
+      -356.75706
+    ],
+    [
+      628.44722,
+      -356.88082
+    ],
+    [
+      628.59713,
+      -355.16737
+    ],
+    [
+      627.18253,
+      -355.04361
+    ]
+  ],
+  "kachel_m": null,
+  "quelle": [
+    "https://commons.wikimedia.org/wiki/File:Ludorff-PB-Paderborn-Dom-Suedostansicht.jpg",
+    "https://commons.wikimedia.org/wiki/File:90704_PB_Dom_Vorhalle.JPG",
+    "https://www.paderborn.de/microsite/naturkundemuseum/download/Pilgerherberge_im_Dom_zu_Paderborn.pdf"
+  ],
+  "lizenz": "CC0-1.0 GLB",
+  "belegt_oder_vorschlag": "Vorschlag mit Bildvergleich",
+  "belegt": "Vorhalle nach dem Umbau von 1859–61, Doppeldurchgang und Giebelgliederung",
+  "vorschlag": "Detailmaße, Farbwerte, Steinlagen, Profil, Boden, Deckenabschluss und Fensterrelief",
+  "offen": "Innere Portalskulpturen und Versatz, Seitenöffnungen, Dachdetails, Kollision, Höhen und Wege im Spiel",
+  "lod": "Vorschlag auf Rechnern bis 95 m, neu laden bei 80 m. Hülle erhalten. Mobil zunächst deaktiviert.",
+  "licht": "Keine Lichtquellen oder Leuchtflächen. Rein passives Material.",
+  "messung_helligkeit": "sRGB-Albedo mit Materialfarbe vor Beleuchtung und Vertexfarbe",
+  "test": {
+    "basis": "79adad1",
+    "dom_blob": "4c25d0e00a76cb0ac8e93240005fc7500207af18",
+    "browser": "Chromium, SwiftShader, Three.js r128, 1500 × 900. Szenenursprung um (−658 / 0 / 384) verschoben",
+    "kamera": [
+      -29,
+      1.7,
+      46
+    ],
+    "ziel": [
+      -30.15,
+      8.75,
+      28
+    ],
+    "fov_grad": 60,
+    "webgl_fehler": 0,
+    "validator_fehler": 0,
+    "validator_warnungen": 0,
+    "normalenfehler": 0,
+    "ao_uv1_materialien": 5,
+    "textur_max_px": 1024,
+    "spiel": "ungeprüft"
+  },
+  "regelstand": 4,
+  "sha256": {
+    "abend.jpg": "ecf98ffd9b2fdd5112bf65a91b2f19bdf02c8558d9b0b246bc7e0836b1589b62",
+    "studio.jpg": "ff200fe52b4b0869db3e9fe25d3b0681106765b21a9ea55b1d83e4f04e9f5e71",
+    "analyse.md": "008c15be9658628d9af5de660a95849080aeddc69416b4bb3b8da0c7f3a09c59",
+    "LIZENZ.txt": "73dd4a8856da519973a98e7d1285e67da3b1b4884398266a8a6963149831a95c",
+    "dom-paradies.glb": "cd7a9606253c9fd77cee96313a08c6ec2cb90bd66591e22433a191808fe87298",
+    "vergleich.jpg": "88fb3b1c414d54371b0aac3c95cafb5df883600fa54316caecee9ddfecfe2f00",
+    "vorschau.jpg": "3a115ce24d73cc674a77b6aceadc76431e893888330cbcf56d9d0382b9e411e3"
+  }
+}
