@@ -1,0 +1,104 @@
+{
+  "id": "MOD-SPARKASSE-01",
+  "zweck": "Städtische Sparkasse · eigenständiges Außenmodell für die Rechner-Fassung, März 1933",
+  "einsatzort": "Paderborn, Marienplatz 2a",
+  "masse_m": [
+    11.285,
+    13.582,
+    12.35803
+  ],
+  "pivot": "Mitte der Platzfront an der Wand, y = 0 an der Schwelle",
+  "ausrichtung": "Meter, +Y oben, +Z zum Platz, +X nach rechts bei Blick von vorn",
+  "kachel_m": null,
+  "dateien": {
+    "modell": "sparkasse.glb",
+    "vorschau": "vorschau.jpg",
+    "lizenz": "LIZENZ.txt",
+    "belege": "analyse.md"
+  },
+  "quelle": "Heimatverein Paderborn, Aufnahme der Sparkasse von 1928, Stadt Paderborn und Bildsammlung K. J. Rhode. Links und Zuordnung in analyse.md",
+  "lizenz": "CC0",
+  "belegt_oder_vorschlag": "vorschlag",
+  "offen": "Kassenhalle und Innenräume fehlen. Maße, Farben, Relief, Ausführung der Beschriftung sowie Rückseite sind angenähert. Blocklage, Schwelle, Wege, Kollision, Einbau und Bildrate im Spiel offen.",
+  "belegt": "Drei Rundbögen, Inschrift, 2 + 3 + 2 Fenster im Hauptband, mittiger Dachaufbau. Neubau 1927/28 rechts neben Heising.",
+  "regelstand": 2,
+  "modell_bytes": 1896420,
+  "nutzdaten_bytes": 1896420,
+  "dreiecke": 15355,
+  "primitiven": 27,
+  "materialien": 12,
+  "bilder": "14 eingebettete JPEG bis 1024 px, Farbe, Tangentennormalen und Rauheit im G-Kanal für die Baustoffe",
+  "mittlere_helligkeit_0_255": {
+    "MP2A_Werkstein": 116.5,
+    "MP2A_Kalkputz": 187.6,
+    "MP2A_Schattenfuge": 19.6,
+    "MP2A_Eiche": 73.3,
+    "MP2A_Zink": 104.1,
+    "MP2A_Dachziegel": 62.8,
+    "MP2A_Glas dunkel": 42.3,
+    "MP2A_Bronze": 156.6,
+    "MP2A_Scheibe": 45.0,
+    "MP2A_Opalglas": 224.4,
+    "MP2A_Schrift": 212.5,
+    "MP2A_Fensterholz": 195.2
+  },
+  "messung_helligkeit": "Mittlere sRGB-Luma Y′ (0,2126 / 0,7152 / 0,0722). Basiskarte inklusive linearem Materialfaktor vor Vertexfarbe, Licht, Transparenz und Emission.",
+  "knoten": [
+    "Baukoerper",
+    "Anschluss_Heising",
+    "Arkaden",
+    "Schriftzug",
+    "Platzfront",
+    "Jalousien"
+  ],
+  "pruefung": "Khronos glTF Validator 2.0.0-dev.3.10, 0 Fehler und 0 Warnungen. Blender 4.3.2, Cycles nach GLB-Reimport. Studioaufnahmen mit externer Beleuchtung und Pflaster.",
+  "testbrowser": {
+    "lauf": "Chromium 131.0.6778.0, SwiftShader WebGL 2, Three.js r128. Isoliert, 1152 × 704, Tag und Dämmerung, feste Kamera.",
+    "dreiecke_je_bild": 15355,
+    "zeichenaufrufe_je_bild": 27,
+    "gl_fehler_tag_abend": [
+      0,
+      0
+    ]
+  },
+  "fenster": "Leisten und Teilung vorhanden. Keine zusätzlichen Rahmen generieren. MP2A_Scheibe und MP2A_Opalglas haben emissiveFactor 0. Steuerung über extras.abend_emissive_linear und extras.tag_emissive_linear. Schrift separat ausblendbar.",
+  "bezug": {
+    "modell": "MOD-HEISING-01",
+    "lokal_xyz_m": [
+      11.65,
+      0,
+      -0.018
+    ],
+    "drehung_y_relativ_rad": 0,
+    "wandbreite_m": 10.72,
+    "tiefe_m": 11.67,
+    "hinweis": "Nur für gemeinsame Modellprobe. Anschluss_Heising kann separat ausgeblendet werden. Keine automatische Weltplatzierung."
+  },
+  "abgleich_bestand": {
+    "main": "86221c63e6ee1aab2415bcd0085f76e0bc647f19",
+    "annahme": "Fassadenmitte Heising 425.31 / −208.063, Drehung um Y −0.0825 rad",
+    "konflikt": "Überschneidung mit Commerz- und Privatbank, t023. Eigene Fassadenfläche bleibt 10,72 m breit.",
+    "kamera_position_ziel": [
+      432.2307,
+      1.825,
+      -190.4327,
+      436.4021,
+      5.385,
+      -207.1458
+    ],
+    "kamera_reihe": [
+      422.32,
+      1.825,
+      -179.95,
+      425.31,
+      7.655,
+      -208.063
+    ]
+  },
+  "sha256": {
+    "analyse.md": "dd4d54f963fa83c5c60783a6777c14613553d06ec7daf4d946180cb3175fb1fd",
+    "sparkasse.glb": "9a5f91a299a3e96b376d5ae78fc63e47aaaa8bf762146fd1390135751f5e1d51",
+    "LIZENZ.txt": "85edaebe9b2e7d31d3d1d930264e9dce94944dc911db4bbec5715dee68b4101c",
+    "vorschau.jpg": "ba3e90dfe9d3c4a899414e9dd29001f1858f908fbf85e9aec0714750c36d1468"
+  }
+}
