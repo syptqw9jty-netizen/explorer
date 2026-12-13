@@ -1,0 +1,8 @@
+MOD-AUSLAGE-01 · CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+
+auslage.glb · zwei Brote, Korb mit sieben Brötchen, Blech mit zwölf Kuchenstücken und eine gemeinsame eingebettete JPEG-Farbtextur. Geometrie, Farbkarte, Flechtmuster und Materialien vollständig selbst erstellt, CC0 1.0.
+vorschau.jpg · eigene Aufnahmen des erneut geladenen GLB mit zwei Lichtvarianten im Modellstudio, CC0 1.0.
+Keine Fremdmodelle, Ladenzeichen oder Originalfotos enthalten. Der Hinweis auf die Bäckerei dient der historischen Zuordnung und ist kein Nachweis ihres Angebots.
+
+karte.json und eigene Vorschau · CC0 1.0

@@ -1,0 +1,75 @@
+{
+  "id": "MOD-AUSLAGE-01",
+  "zweck": "Drei separat platzierbare Warengruppen für die Ladenauslage",
+  "einsatzort": "W02 · Bäckerei Zarnitz, Bahnhofstraße 3 am Westerntor",
+  "masse_m": [
+    1.306,
+    0.142,
+    0.301
+  ],
+  "pivot": "Jedes Kind hat einen eigenen Ursprung in der Mitte seiner Auflage, Y = 0. Die Gruppe ist zur Vorschau nebeneinander angeordnet.",
+  "ausrichtung": "Meter, Y oben, Front +Z. Abmessungen als Breite, Höhe, Tiefe.",
+  "kachel_m": null,
+  "dateien": {
+    "modell": "auslage.glb"
+  },
+  "quelle": "Eigener Entwurf nach BEDARF.md. Betriebsanschrift aus BEL-LADEN-01, Einwohnerbuch 1933/34, PDF-Blatt 167. Brotformen, Korb und Blechkuchen sind Vorschläge.",
+  "lizenz": "CC0",
+  "belegt_oder_vorschlag": "vorschlag",
+  "offen": "Auswahl und Anordnung sind Vorschläge. Rücksprung zum Glas, Regaltiefe und Licht in W02 prüfen. Bei Übernahme einzelner Knoten ihre lokale Position an der Auflage neu setzen und die gemeinsame Textur erhalten.",
+  "regelstand": 2,
+  "knoten": {
+    "Brotlaibe": {
+      "dreiecke": 732,
+      "masse_m": [
+        0.3274,
+        0.1002,
+        0.301
+      ],
+      "position_m": [
+        -0.458,
+        0,
+        0
+      ]
+    },
+    "Broetchenkorb": {
+      "dreiecke": 774,
+      "masse_m": [
+        0.3731,
+        0.142,
+        0.2327
+      ],
+      "position_m": [
+        0,
+        0,
+        0
+      ]
+    },
+    "Blechkuchen": {
+      "dreiecke": 748,
+      "masse_m": [
+        0.4604,
+        0.0447,
+        0.27
+      ],
+      "position_m": [
+        0.458,
+        0,
+        0
+      ]
+    }
+  },
+  "dreiecke": 2254,
+  "textur": "1 × 1024 × 1024 px JPEG im GLB, sRGB. Die Blechfarbe ist ein Materialwert ohne Textur.",
+  "mittlere_helligkeit_0_255": {
+    "Backwaren": 111.8,
+    "Schwarzblech": 82.5
+  },
+  "messung_helligkeit": "sRGB-Luma Y′ über die ganze Basiskarte oder den Materialfarbwert vor Vertexfarbe, Licht und Reflexion.",
+  "pruefung": "Khronos glTF Validator mit 0 Fehlern und 0 Warnungen. Je Knoten Dreiecke aus den GLB-Indexpuffern und Abmessungen aus den Positionsdaten ermittelt. Blender-Reimport in Cycles aus gleicher Kamera bei zwei Lichtständen. Einbau im Spiel offen.",
+  "sha256": {
+    "auslage.glb": "70d2271d45dd2cef558e636cb66d9abbf054a63f87968f9c9412a4763698b609",
+    "vorschau.jpg": "fa3d722c2a498b0be0c2c4f3b4d3e7f4b57c0b1135e3876212db4dec51d337a9"
+  },
+  "nutzdaten_bytes": 850776
+}
