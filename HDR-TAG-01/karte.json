@@ -1,0 +1,60 @@
+{
+  "id": "HDR-TAG-01",
+  "zweck": "Neutrales, bedecktes Tageslicht für die Märzstimmung",
+  "einsatzort": "Rechner · Spiegelungen im Glas der Musterstrecke und neutrales Prüflicht",
+  "masse_m": [
+    0,
+    0,
+    0
+  ],
+  "pivot": "Umgebungszentrum",
+  "ausrichtung": "Equirektangular, Y oben, u = atan2(z,x)/(2π) + 0,5, Bildursprung links oben. Richtung ungedreht. Maximum des linearen Y in der oberen Hälfte. Pixel ab 0.",
+  "kachel_m": null,
+  "dateien": {
+    "umgebung": "tag.hdr"
+  },
+  "quelle": "https://polyhaven.com/a/overcast_soil_puresky",
+  "lizenz": "CC0",
+  "belegt_oder_vorschlag": "vorschlag",
+  "offen": "Beleuchtungsvorschlag ohne historischen Ortsbezug. Die breiteste Lichtquelle ist die Wolkendecke. Hellsten Pixel als Drehreferenz verwenden, in Spielbeleuchtung und auf Glas testen.",
+  "regelstand": 2,
+  "messung": {
+    "format_px": [
+      2048,
+      1024
+    ],
+    "pixel_xy": [
+      956,
+      314
+    ],
+    "uv_von_oben": [
+      0.467041,
+      0.3071289
+    ],
+    "azimut_ab_x_nach_z_grad": -11.865,
+    "hoehe_grad": 34.717,
+    "richtung_xyz": [
+      0.804415,
+      0.569521,
+      -0.169007
+    ],
+    "rgb_spitze_linear": [
+      5.75,
+      5.1875,
+      4.53125
+    ],
+    "himmel_rgb_mittel_linear": [
+      1.4449,
+      1.4294,
+      1.4328
+    ]
+  },
+  "mittlere_helligkeit_0_255": 160.3,
+  "helligkeit_himmel_0_255": 181.2,
+  "messung_helligkeit": "Nur zur Einordnung der Vorschau. Je linearem RGB-Kanal c zuerst 255 × (0,68c / (1 + 0,68c))^(1/2,2), danach mittlere sRGB-Luma. Original ohne Begrenzung als lineares RGBE laden.",
+  "sha256": {
+    "tag.hdr": "5414e1ac0c35e451d28595b2a2cba05e2ca301fdeb755b0a469408443093dafc",
+    "vorschau.jpg": "45020381dd83b590f026fd33ce6d67a595c9ba5c91096ad20f3e9a39ea20256f"
+  },
+  "nutzdaten_bytes": 4568000
+}

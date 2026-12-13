@@ -1,0 +1,12 @@
+HDR-TAG-01 · CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+
+tag.hdr · Overcast Soil (Pure Sky) · Poly Haven · CC0
+Sergej Majboroda (Original), Jarod Guest (Himmel)
+https://polyhaven.com/a/overcast_soil_puresky
+https://polyhaven.com/license
+https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/overcast_soil_puresky_2k.hdr
+Original MD5 877caf0680d7269037995f6567a67103
+vorschau.jpg · eigene Tonwertdarstellung der CC0-Karte.
+
+karte.json und eigene Vorschau · CC0 1.0

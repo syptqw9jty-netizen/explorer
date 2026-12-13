@@ -16,3 +16,4 @@
 | 13.12. 19:20 | MOD-HEISING-01 | [MOD-HEISING-01/](MOD-HEISING-01/) | Heisingsches Haus · Marienplatz 2 · Außenmodell für die Nähe | CC0 | Bildbeleg + Vorschlag | geliefert | 38.539 Dreiecke · 4,51 MB · vermutete Bestandsfront in t012 abgleichen · eigenes Fenstermaterial · Tag und Abend als Modellansicht |
 | 13.12. 19:23 | GRA-GARDINEN-01 | [GRA-GARDINEN-01/](GRA-GARDINEN-01/) | Vier Gardinen und Rollos · 1024 × 512 | CC0 | Vorschlag | geliefert | Tüll halb und ganz, geraffter Vorhang, Rollo · vier Felder je 256 × 512 · sRGB |
 | 13.12. 19:25 | GRA-RAUM-01 | [GRA-RAUM-01/](GRA-RAUM-01/) | Wohnräume am Abend · 1024 × 512 | CC0 | Vorschlag | geliefert | Vier Felder je 256 × 512 · Esstisch, Leselampe, Küche und Kommode · hinter GRA-GARDINEN-01 |
+| 13.12. 19:26 | HDR-TAG-01 | [HDR-TAG-01/](HDR-TAG-01/) | Bedeckter Tageshimmel · Radiance 2K | CC0 | Vorschlag | geliefert | Overcast Soil Pure Sky · Maximum bei 34,72° Höhe, −11,87° ab +X in Richtung +Z · linear laden |
