@@ -51,6 +51,13 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 4. Bahnhofsfenster (KRITIK-R1 Nr. 5), Bildstreifen für Gardinen und Räume, Ziegelmauerwerk, Geschäftsschilder nach BEL-LADEN-01
 5. Nachladen in Portionen
 
+## Runde 4 (21:22–21:50) · v13-122
+- Entscheidung Nils: Das Original hat Vorrang, der Bestand wird angepasst (Regel 9, Regelstand 4).
+- MOD-HEINRICHSDORFF-01 steht links an Nr. 2 (Marienplatz 4). Angepasst: Der Fahrweg darunter ist am Rechner nicht mehr begehbar (`mp2Occ`).
+- MOD-SPARKASSE-01 zurückgestellt: überschneidet die ausgebaute Commerz- und Privatbank in `t023` um gut 9 m (im Bild geprüft).
+  Probe mit `?sparkasse=1`. Voraussetzung für den Einbau: Lageplan der Zeile rechts von Nr. 2 (BEL-MARIENPLATZ-01).
+- Leitbauten als Liste (`MP2.H`): weitere Häuser der Zeile brauchen nur einen Eintrag mit Datei, Lage und Grundriss.
+
 # Früherer Lauf · Vorzeige-Ausschnitt Rechner (13. Dez. 2026 nachmittags)
 
 Ziel: Bahnhof → Westerntor → Westernstraße → Marienplatz in der Abenddämmerung, flüssig am Rechner (Vagon),

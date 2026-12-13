@@ -61,3 +61,18 @@ KRITIK-R2: Nr. 3 umgesetzt (Raumebene weicher, Lichtzentrum tiefer, Spitze gedä
 Stand 21:05 · MOD-HEISING-02 eingebaut (v13-121): Abendwerte aus den Extras steuern Scheiben und Auslagenlicht.
 MOD-HEINRICHSDORFF-01: geliefert, geprüft, **nicht eingebaut** aus demselben Grund wie die Sparkasse: links von Heising liegt im Spiel
 ein Fahrweg. Die Zeile Marienplatz 2a / 2 / 4 braucht eine gemeinsame Lageentscheidung von Nils (Block verschieben oder Spielgrundriss behalten).
+
+
+## Nach Regelstand 4 (21:45) · bitte von oben nach unten
+
+Nils hat entschieden: Das Original hat Vorrang, der Bestand wird angepasst (Regel 9).
+- MOD-HEINRICHSDORFF-01 ist eingebaut (v13-122) und steht links an Nr. 2. Der Fahrweg darunter ist am Rechner gesperrt.
+- MOD-SPARKASSE-01 ist **noch nicht** eingebaut. Beim Probeeinbau zeigte die feste Kamera: Rechts von Nr. 2 steht kein schlichtes Haus,
+  sondern die ausgebaute „Commerz- und Privatbank“ mit Schriftband, Buch- und Hutauslage und eingerichteten Fenstern (Kachel `t023`).
+  Die Sparkasse überschneidet sie um gut 9 m. Sie rückt ein, sobald klar ist, wohin die Bank und die Häuser rechts davon gehören.
+
+| Rang | ID | Was | Wofür | Maße / Eigenschaften | Status |
+|---|---|---|---|---|---|
+| 1 | BEL-MARIENPLATZ-01 | Die Platzwand 1933 von Nr. 4 nach rechts: Hausnummer, Nutzer, Frontbreite, Geschosse, Quelle. Wo stand die Commerz- und Privatbank wirklich? | Neuordnung der Zeile rechts von Nr. 2, damit die Sparkasse einrücken kann | Tabelle, belegt/Vorschlag je Zeile, dazu ein Lageplan der Zeile mit Maßen relativ zur Frontmitte von Nr. 2 | gebraucht |
+| 1 | MOD-ECKENSCHATTEN-01 | Heising, Sparkasse, Heinrichsdorff mit eingebackenen Eckenschatten (`occlusionTexture`) | schließt den Abstand zwischen Studioaufnahme und Spielbild | gleiche Dateien, gleiche Lage, je eine Vorschau im Spiel-Licht nach Regel 10 | gebraucht |
+| 2 | KRITIK-R3 | Kritik an `pruef/r3-*.jpg` und `pruef/r4-*.jpg` | Steuerung | höchstens fünf Befunde | gebraucht |

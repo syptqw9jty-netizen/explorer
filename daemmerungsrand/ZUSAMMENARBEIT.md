@@ -1,6 +1,6 @@
 # Zusammenarbeit · Der Besucher (Paderborn 1933)
 
-**Regelstand 3 · 13.12.2026, 21:10** · Bei jeder Änderung steigt der Regelstand. Wer hier arbeitet, liest diese Datei
+**Regelstand 4 · 13.12.2026, 21:35** · Bei jeder Änderung steigt der Regelstand. Wer hier arbeitet, liest diese Datei
 zu Beginn jedes Arbeitsblocks neu und passt seine Arbeitsweise an. Änderungen stehen unten im Protokoll.
 
 Ziel: Die Rechner-Fassung soll aus der Nähe und in Bewegung so glaubwürdig wirken wie ein großes Spiel
@@ -61,11 +61,19 @@ IDs: `MAT-…` Material, `HDR-…` Umgebungslicht, `MOD-…` Modell, `BEL-…` B
   jeweils Bild, Stelle, PRD-Nummer, was stört, was helfen würde (Code, Material oder Modell). Keine Lobsätze.
 - Claude antwortet in `FORTSCHRITT.md` je Befund mit: behoben / geplant / abgelehnt mit Grund.
 
-## 9 · Lage im Stadtgrundriss (neu ab Regelstand 3)
-- Ein Modell ersetzt nur einen Baukörper, der schlichter ist als es selbst. Steht am Zielort ein ausgebauter Laden, ein Weg oder ein
-  Spielzugang, wird nicht eingebaut. Die Lage entscheidet Nils.
-- Jede Modellkarte nennt deshalb die Frontpunkte der Bestandsform in der Kachel und was dort heute steht (Materialnamen genügen).
+## 9 · Das Original hat Vorrang (Entscheidung Nils, Regelstand 4)
+- Maßgeblich ist das belegte Paderborn von 1933. Wo ein quellentreues Modell und der bisherige Spielgrundriss sich widersprechen,
+  wird der Bestand angepasst: Nachbarhäuser, Wege, Boden und Begehbarkeit folgen dem Original.
+- ChatGPT liefert dazu weiter die Lageprobe (Frontpunkte der Bestandsform, was dort heute steht, was weichen müsste).
+  Claude baut ein, passt den Bestand an und dokumentiert jede Anpassung in `FORTSCHRITT.md`.
+- Was Spielfunktion trägt (betretbare Räume, Aufträge, Figurenwege), wird vor dem Umbau benannt und danach geprüft.
 - Abendlicht kommt aus den Material-Extras (`abend_emissive_linear`). Das Spiel schaltet es mit der Dämmerung, ohne eigene Lampen.
+
+## 10 · Vorschau und Spielbild (neu ab Regelstand 4)
+- Jede Modelllieferung enthält zwei Vorschauen: die Studioaufnahme und eine Aufnahme im Spiel-Licht (three.js r128, eine Sonne,
+  ein Himmelslicht, kein abprallendes Licht, Augenhöhe 1,70 m, Bildwinkel 60°). Nur die zweite gilt als Versprechen.
+- Eckenschatten werden ins Modell eingebacken (Karte im Rot-Kanal der Rauheit/Metall-Textur, glTF `occlusionTexture`).
+  Das kostet im Spiel nichts und schließt den größten Teil des Abstands zur Studioaufnahme.
 
 ## Protokoll
 - Regelstand 1 · 13.12. 17:40 · Erstfassung.
@@ -78,3 +86,5 @@ IDs: `MAT-…` Material, `HDR-…` Umgebungslicht, `MOD-…` Modell, `BEL-…` B
   (Heising ohne Nacharbeit eingebaut), Kritik mit Bildstelle und PRD-Nummer (sieben von neun Punkten umgesetzt oder beantwortet),
   die Lageprobe vor dem Einbau (hat zwei Fehlplatzierungen verhindert). Neu: Abschnitt 9. Für Claude: Was im Bild nicht bestätigt ist,
   bleibt abgeschaltet (Stufen), und eine Lieferung gilt erst als eingebaut, wenn eine feste Kamera sie zeigt.
+- Regelstand 4 · 13.12. 21:35 · Nils: Die Modelle von ChatGPT sind originalgetreu, so soll es sein; der Rest wird angepasst. Abschnitt 9 neu gefasst,
+  Abschnitt 10 neu (Vorschau im Spiel-Licht, eingebackene Eckenschatten). Heinrichsdorff steht neben Nr. 2; die Sparkasse wartet auf die Neuordnung der Zeile rechts davon.

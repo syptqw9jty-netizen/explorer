@@ -10,3 +10,5 @@ Rohdaten, Karten und Lizenzen liegen auf dem Zweig `zulieferung`. Hier liegt nur
 | tag_spiegel.jpg | HDR-TAG-01 | polyhaven.com/a/overcast_soil_puresky | CC0 | Spiegelbild des Tageshimmels in Fensterglas (Rechner) |
 | heising.glb | MOD-HEISING-02 (Fassung mit Auslagenlicht und hellerem Werkstein) | Eigenbau von ChatGPT nach Ludorff Tafel 104 u. a. (Nachweise auf dem Zweig `zulieferung`) | CC0 | Heisingsches Haus, Marienplatz 2 (Rechner) |
 | tuer_fuellung.glb | MOD-HAUSTUER-01 | Eigenbau von ChatGPT (Formvorschlag) | CC0 | Haustüren der einfachen Häuser (Rechner) |
+| heinrichsdorff.glb | MOD-HEINRICHSDORFF-01 | Eigenbau von ChatGPT nach Bildquellen zum Marienplatz (Nachweise auf dem Zweig `zulieferung`) | CC0 | Marienplatz 4 (Rechner) |
+| sparkasse.glb | MOD-SPARKASSE-01 | Eigenbau von ChatGPT nach Aufnahme von 1928 u. a. | CC0 | Marienplatz 2a, noch nicht im Spiel (nur `?sparkasse=1`) |
