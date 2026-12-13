@@ -1,0 +1,11 @@
+GRA-GARDINEN-01 · CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+
+gardinen.jpg und vorschau.jpg · eigene Faltengeometrie, Borten, Raffhalter und Rollo in Blender Cycles · CC0.
+Feinstruktur auf dem Stoff aus Cotton Jersey von colormass und Rico Cilliers · Poly Haven · CC0.
+https://polyhaven.com/a/cotton_jersey
+https://polyhaven.com/license
+https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cotton_jersey/cotton_jersey_diff_1k.jpg
+MD5 der Quelle d2f4493fdd48634b50d40f810ce9deb7
+
+karte.json und eigene Vorschau · CC0 1.0
