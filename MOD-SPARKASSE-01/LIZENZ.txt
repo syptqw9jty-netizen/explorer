@@ -34,3 +34,6 @@ Eigene Messwerte, Angaben und Texte · CC0 1.0. Historische Belege sind in analy
 
 lage.jpg
 Eigene maßstäbliche Zeichnung der Maßvorschläge und gemessenen Überschneidungen im Spielstand v13-120, CC0 1.0. Quellen der Messwerte in analyse.md. Die Zeichnung ist ein Prüfmittel für die Spielwelt.
+
+Regelstand 4 · CC0 1.0
+Die zusätzliche UV-Belegung, die aus der eigenen Geometrie berechnete Abschattung im Rotkanal sowie spiellicht.jpg und die ergänzenden Prüfwerte sind eigene Arbeiten. Die oben genannten Texturquellen gelten weiterhin.

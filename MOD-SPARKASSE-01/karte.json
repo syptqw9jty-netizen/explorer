@@ -15,20 +15,21 @@
     "vorschau": "vorschau.jpg",
     "lizenz": "LIZENZ.txt",
     "belege": "analyse.md",
-    "lageprobe": "lage.jpg"
+    "lageprobe": "lage.jpg",
+    "spiellicht": "spiellicht.jpg"
   },
   "quelle": "Heimatverein Paderborn, Aufnahme der Sparkasse von 1928, Stadt Paderborn und Bildsammlung K. J. Rhode. Links und Zuordnung in analyse.md",
   "lizenz": "CC0",
   "belegt_oder_vorschlag": "vorschlag",
-  "offen": "Kassenhalle und Innenräume fehlen. Maße, Farben, Relief, Ausführung der Beschriftung sowie Rückseite sind angenähert. Blocklage, Schwelle, Wege, Kollision, Einbau und Bildrate im Spiel offen.",
+  "offen": "Einbau der AO-Fassung, Auslagen, Übergänge und Begehbarkeit prüfen. Fassadenfarben, Tiefen und verdeckte Bereiche sind rekonstruiert. Keine begehbare Innenausstattung. GPU-Messung offen.",
   "belegt": "Drei Rundbögen, Inschrift, 2 + 3 + 2 Fenster im Hauptband, mittiger Dachaufbau. Neubau 1927/28 rechts neben Heising.",
-  "regelstand": 2,
-  "modell_bytes": 1896420,
-  "nutzdaten_bytes": 1896420,
+  "regelstand": 4,
+  "modell_bytes": 2924692,
+  "nutzdaten_bytes": 2924692,
   "dreiecke": 15355,
   "primitiven": 27,
   "materialien": 12,
-  "bilder": "14 eingebettete JPEG bis 1024 px, Farbe, Tangentennormalen und Rauheit im G-Kanal für die Baustoffe",
+  "bilder": "Eingebettete JPEG bis 1024 px je Kante. Farbe und Normalen mit UV0. Gemeinsame Karte mit Abschattung R über UV1, Rauheit G und Metall B über UV0. Metallanteil zusätzlich über Faktor.",
   "mittlere_helligkeit_0_255": {
     "MP2A_Werkstein": 116.5,
     "MP2A_Kalkputz": 187.6,
@@ -52,19 +53,20 @@
     "Platzfront",
     "Jalousien"
   ],
-  "pruefung": "Khronos glTF Validator 2.0.0-dev.3.10, 0 Fehler und 0 Warnungen. Blender 4.3.2, Cycles nach GLB-Reimport. Studioaufnahmen mit externer Beleuchtung und Pflaster.",
+  "pruefung": "GLB nach AO im Khronos Validator ohne Fehler und Warnungen. Three.js r128, zwei Kameras, Tag und Dämmerung, zusätzlich AO-Gegenprobe. Siehe pruefung_r4.",
   "testbrowser": {
-    "lauf": "Chromium 131.0.6778.0, SwiftShader WebGL 2, Three.js r128. Isoliert, 1152 × 704, Tag und Dämmerung, feste Kamera.",
-    "dreiecke_je_bild": 15355,
-    "zeichenaufrufe_je_bild": 27,
-    "gl_fehler_tag_abend": [
+    "lauf": "Chromium 131.0.6778.0, Three.js r128, 1024 × 1000, siehe pruefung_r4",
+    "gl_fehler": [
+      0,
+      0,
+      0,
       0,
       0
     ]
   },
   "fenster": "Leisten und Teilung vorhanden. Keine zusätzlichen Rahmen generieren. MP2A_Scheibe und MP2A_Opalglas haben emissiveFactor 0. Steuerung über extras.abend_emissive_linear und extras.tag_emissive_linear. Schrift separat ausblendbar.",
   "bezug": {
-    "modell": "MOD-HEISING-01",
+    "modell": "MOD-HEISING-02",
     "lokal_xyz_m": [
       11.65,
       0,
@@ -73,12 +75,12 @@
     "drehung_y_relativ_rad": 0,
     "wandbreite_m": 10.72,
     "tiefe_m": 11.67,
-    "hinweis": "Nur für gemeinsame Modellprobe. Anschluss_Heising kann separat ausgeblendet werden. Keine automatische Weltplatzierung."
+    "hinweis": "MP2 beibehalten, Anschluss_Heising kann separat ausgeblendet werden. Ursprung und Drehung siehe BEL-MARIENPLATZ-01."
   },
   "abgleich_bestand": {
-    "main": "86221c63e6ee1aab2415bcd0085f76e0bc647f19",
+    "main": "9c29ff392dd8374e522d509562fa0382ba59ea44",
     "annahme": "Fassadenmitte Heising 425.31 / −208.063, Drehung um Y −0.0825 rad",
-    "konflikt": "Überschneidung mit Commerz- und Privatbank, t023. Eigene Fassadenfläche bleibt 10,72 m breit.",
+    "konflikt": "RING[0] überlappt den geplanten Grundriss um 33,44 m². Separat t023 auf Reste prüfen.",
     "kamera_position_ziel": [
       432.2307,
       1.825,
@@ -97,10 +99,11 @@
     ]
   },
   "sha256": {
-    "LIZENZ.txt": "f84d30fc12140d808f0c680ba521dac80f7d084cf64fb488105d38f7aeb259cf",
-    "analyse.md": "10a7f9e9f274da8eb97bbe5913608e5b0ea89b5718d5b8c09b8a85c36da48d02",
+    "spiellicht.jpg": "bd7718b65e109e2828076af6f140863fc693d2817812903c5a3a45a3fa95e7cb",
+    "analyse.md": "b5d1542d09f2084841a0ac50ef2db14d914338cf5bdb9a3f8a071c2578def8d0",
     "lage.jpg": "6dd53608719d8d30bfaf91ef1dbd85d9fa1974d78cfa63a52080e315fc01ff99",
-    "sparkasse.glb": "9a5f91a299a3e96b376d5ae78fc63e47aaaa8bf762146fd1390135751f5e1d51",
+    "sparkasse.glb": "1f50550d26c633bfed6474769d46e775aeba632aa616ffb03dd7c1bc7a902a9d",
+    "LIZENZ.txt": "afbabc659e529a401b1dd3f7ab75c61a142e8635adb1050eb536872c4d603880",
     "vorschau.jpg": "ba3e90dfe9d3c4a899414e9dd29001f1858f908fbf85e9aec0714750c36d1468"
   },
   "bedarf_id": "MOD-LEITBAU-02",
@@ -129,17 +132,387 @@
       ]
     ],
     "x": 436.9219,
-    "y": "Gelände an der Schwelle, in der Probe 0,125 m",
+    "y": 0,
     "z": -207.1209,
     "drehung_y_rad": -0.0825,
-    "kollision_kachel": "t023",
-    "kollision_blob": "28bc64a96dfd020a41747879266e06ee0a565a11",
-    "schnitt_m2": 83.24,
     "automatisch_platzieren": false,
-    "hinweis": "Anker ist die in v13-120 verwendete Vorderkante von Heising in t012. Nr. 2a hat dort keine gesicherte eigene Front. Vor dem Einbau Häuserblock, Zugänge und Straßenverlauf klären.",
-    "mindestversatz_links_ohne_durchgang_m": 9.19,
-    "abstand_von_linker_kante_bis_bank_min_m": 1.53,
-    "linke_kante_bank_lokal_x_m": 7.82,
-    "projektion": "Draufsicht mit gleicher Flucht und Drehung. Ohne Dach, Überstand und Sicherheitsabstand. Bei 9,19 m fehlen ein Durchgang und eine Lösung für t000. Keine Freigabe zur Verschiebung."
-  }
+    "hinweis": "Siehe BEL-MARIENPLATZ-01. lage.jpg dokumentiert nur die Altform in t023.",
+    "kollision": "v/m/platzring.glb · RING[0] · Rathausplatz 14",
+    "schnitt_m2": 33.44,
+    "schnitt_altform_t023_m2": 83.24
+  },
+  "bezug_regelstand_4": "BEL-MARIENPLATZ-01",
+  "nachtrag_id": "MOD-ECKENSCHATTEN-01",
+  "lage_r4": {
+    "adresse": "Marienplatz 2a",
+    "belegt": "Städtische Sparkasse Paderborn, Hausmeister Luhn",
+    "beleg": [
+      "A",
+      "E",
+      "F",
+      "G"
+    ],
+    "geschosse": 2,
+    "geschosse_status": "Bildbefund",
+    "grenze": "zwei Hauptgeschosse, Fensterzone im Dach extra",
+    "breite_bestand_bzw_modell_m": 10.72,
+    "breite_vorschlag_m": 10.72,
+    "bestand_bzw_modell_xz_lokal": [
+      [
+        6.29,
+        -0.018
+      ],
+      [
+        17.01,
+        -0.018
+      ],
+      [
+        17.01,
+        -11.688
+      ],
+      [
+        6.29,
+        -11.688
+      ]
+    ],
+    "vorschlag_xz_lokal": [
+      [
+        6.29,
+        -0.018
+      ],
+      [
+        17.01,
+        -0.018
+      ],
+      [
+        17.01,
+        -11.688
+      ],
+      [
+        6.29,
+        -11.688
+      ]
+    ],
+    "bestand_bzw_modell_xz_welt": [
+      [
+        431.5801,
+        -207.5626
+      ],
+      [
+        442.2636,
+        -206.6792
+      ],
+      [
+        443.2253,
+        -218.3095
+      ],
+      [
+        432.5418,
+        -219.1929
+      ]
+    ],
+    "vorschlag_xz_welt": [
+      [
+        431.5801,
+        -207.5626
+      ],
+      [
+        442.2636,
+        -206.6792
+      ],
+      [
+        443.2253,
+        -218.3095
+      ],
+      [
+        432.5418,
+        -219.1929
+      ]
+    ]
+  },
+  "einbau_r4": "MP2 in v13-122 setzt Y = 0. Die frühere 0,125 m Studio-Aufstellung ist kein geänderter Pivot. Lage und Drehung übernehmen, Zugang, Laufwege, Untergrund und Aufträge prüfen.",
+  "ao": {
+    "kanal": "occlusionTexture R",
+    "texturkoordinaten": 1,
+    "staerke": 0.96,
+    "strahlen": 32,
+    "reichweite_m": 1.15,
+    "details": {
+      "stoneR": {
+        "kante_px": 1024,
+        "inseln": 2930,
+        "texel_pro_m": 41.1,
+        "abgetastet": 497049,
+        "rot_mittel": 139.93,
+        "rot_p05": 39,
+        "rot_min": 13
+      },
+      "limeR": {
+        "kante_px": 1024,
+        "inseln": 28,
+        "texel_pro_m": 40.6,
+        "abgetastet": 669070,
+        "rot_mittel": 226.55,
+        "rot_p05": 41,
+        "rot_min": 15
+      },
+      "woodR": {
+        "kante_px": 1024,
+        "inseln": 1041,
+        "texel_pro_m": 44.4,
+        "abgetastet": 664233,
+        "rot_mittel": 134.38,
+        "rot_p05": 40,
+        "rot_min": 13
+      },
+      "tileR": {
+        "kante_px": 512,
+        "inseln": 751,
+        "texel_pro_m": 21.2,
+        "abgetastet": 99840,
+        "rot_mittel": 218.92,
+        "rot_p05": 41,
+        "rot_min": 8
+      }
+    },
+    "winkel_verpackt_int16": false,
+    "basis_sha256": "9a5f91a299a3e96b376d5ae78fc63e47aaaa8bf762146fd1390135751f5e1d51",
+    "geaenderte_positionen": 162,
+    "max_aenderung_m": 0.117,
+    "pruefung": "Indexpuffer, UV0, Eckfarben und Knotenstruktur gegen die vorherige GLB binär verglichen. Positionsänderungen nur im inneren Portal von Nr. 2a."
+  },
+  "pruefung_r4": {
+    "validator": "2.0.0-dev.3.10",
+    "fehler": 0,
+    "warnungen": 0,
+    "webgl": {
+      "three": "128",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "fov": 60,
+      "hoehe": 1.7,
+      "aufloesung": [
+        1024,
+        1000
+      ],
+      "em": [
+        "MP2A_Scheibe",
+        "MP2A_Opalglas"
+      ],
+      "ao": [
+        "MP2A_Fensterholz",
+        "MP2A_Eiche",
+        "MP2A_Werkstein",
+        "MP2A_Kalkputz",
+        "MP2A_Dachziegel"
+      ],
+      "teile": 27,
+      "dreiecke": 15355,
+      "bilder": [
+        {
+          "kamera": [
+            2.4,
+            1.7,
+            14.18,
+            0,
+            6.45,
+            0
+          ],
+          "licht": "Tag",
+          "nah": 0,
+          "ao": 1,
+          "sonne": [
+            1,
+            0.875,
+            0.729,
+            2.25
+          ],
+          "richtung": [
+            0.9318985175241004,
+            0.2589423917260486,
+            0.25399604485813887
+          ],
+          "himmel": [
+            0.6,
+            0.62,
+            0.68,
+            0.74
+          ],
+          "boden": [
+            0.36,
+            0.32,
+            0.28
+          ],
+          "belichtung": 0.68,
+          "tri": 15357,
+          "calls": 28,
+          "error": 0
+        },
+        {
+          "kamera": [
+            2.4,
+            1.7,
+            14.18,
+            0,
+            6.45,
+            0
+          ],
+          "licht": "Abend",
+          "nah": 0,
+          "ao": 1,
+          "sonne": [
+            0.9076,
+            0.6732,
+            0.5008,
+            2.3848272
+          ],
+          "richtung": [
+            0.9318985175241004,
+            0.2589423917260486,
+            0.25399604485813887
+          ],
+          "himmel": [
+            0.594,
+            0.5514,
+            0.5640000000000001,
+            0.56942112
+          ],
+          "boden": [
+            0.36,
+            0.32,
+            0.28
+          ],
+          "belichtung": 0.6048748,
+          "tri": 15357,
+          "calls": 28,
+          "error": 0
+        },
+        {
+          "kamera": [
+            -2.12,
+            1.7,
+            5.55,
+            0,
+            2.77,
+            0
+          ],
+          "licht": "Tag",
+          "nah": 1,
+          "ao": 1,
+          "sonne": [
+            1,
+            0.875,
+            0.729,
+            2.25
+          ],
+          "richtung": [
+            0.9318985175241004,
+            0.2589423917260486,
+            0.25399604485813887
+          ],
+          "himmel": [
+            0.6,
+            0.62,
+            0.68,
+            0.74
+          ],
+          "boden": [
+            0.36,
+            0.32,
+            0.28
+          ],
+          "belichtung": 0.68,
+          "tri": 15353,
+          "calls": 27,
+          "error": 0
+        },
+        {
+          "kamera": [
+            -2.12,
+            1.7,
+            5.55,
+            0,
+            2.77,
+            0
+          ],
+          "licht": "Tag",
+          "nah": 1,
+          "ao": 0,
+          "sonne": [
+            1,
+            0.875,
+            0.729,
+            2.25
+          ],
+          "richtung": [
+            0.9318985175241004,
+            0.2589423917260486,
+            0.25399604485813887
+          ],
+          "himmel": [
+            0.6,
+            0.62,
+            0.68,
+            0.74
+          ],
+          "boden": [
+            0.36,
+            0.32,
+            0.28
+          ],
+          "belichtung": 0.68,
+          "tri": 15353,
+          "calls": 27,
+          "error": 0
+        },
+        {
+          "kamera": [
+            -2.12,
+            1.7,
+            5.55,
+            0,
+            2.77,
+            0
+          ],
+          "licht": "Abend",
+          "nah": 1,
+          "ao": 1,
+          "sonne": [
+            0.9076,
+            0.6732,
+            0.5008,
+            2.3848272
+          ],
+          "richtung": [
+            0.9318985175241004,
+            0.2589423917260486,
+            0.25399604485813887
+          ],
+          "himmel": [
+            0.594,
+            0.5514,
+            0.5640000000000001,
+            0.56942112
+          ],
+          "boden": [
+            0.36,
+            0.32,
+            0.28
+          ],
+          "belichtung": 0.6048748,
+          "tri": 15353,
+          "calls": 27,
+          "error": 0
+        }
+      ],
+      "chromium": "131.0.6778.0"
+    },
+    "vergleich_ao_nah_tag": {
+      "dunkler_min_2_je_mindestens_ein_kanal_pixel": 414062,
+      "anteil_prozent": 40.4
+    },
+    "referenz_licht": "9c29ff392dd8374e522d509562fa0382ba59ea44",
+    "test": "Isoliert. Eine Sonne, ein Himmelslicht. Keine Reflexionsumgebung, Zusatzleuchten oder indirekte Beleuchtung. Wolken und Reflexionsumgebung des Spiels sind außerhalb der Probe.",
+    "cloud": "Bildrate offen"
+  },
+  "ordner_bytes": 4496906
 }

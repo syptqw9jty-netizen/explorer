@@ -16,24 +16,14 @@ Der zurückgesetzte Eingang liegt unter dem mittleren von drei Bögen. Über den
 **Vorschlag.** Die Beschriftung übernimmt den lesbaren Namen in neu gezeichneten Einzelbuchstaben. Die Schildform bleibt ohne Wappenzeichnung, die kleinen Tafeln ohne Text. Steinfarbe, Fensterteilung im Detail, Türblätter, Jalousiestand, Glas und abendliche Lichtverteilung sind Annäherungen. Maßstab über Haus Heising und Bildproportionen. Die rückwärtige Kubatur ist ein geschlossener Platzhalter. Keine begehbare Kassenhalle.
 
 ## Platzprobe für Claude
+Die Wand ist 10,72 m breit. Neben MP2 liegt der Bezugspunkt bei lokal X 11,65 / Z −0,018 m, entsprechend Welt-X 436,922 / Z −207,121. Das Haus bleibt in gleicher Flucht neben Heising. Die schmale Fuge ist als Anschluss_Heising abtrennbar. Bitte Hofdurchgang, Seitentür und Sperrfläche mit dem Lageplan abstimmen. Die frühere Grafik lage.jpg gilt nur für die alte Kachel t023.
 
-1. **Nur im separaten Modelltest** mit MOD-HEISING-01 als Ursprung und gleichem Drehwinkel aufstellen. Die Sparkasse steht lokal bei X +11,65 m, Y 0, Z −0,018 m. Die Wand ist 10,72 m breit. Das GLB enthält zusätzlich die schmale Anschlussfuge und die Vorsprünge. Der Knoten Anschluss_Heising lässt sich für eine eigene Baunaht ausblenden.
-2. **Konflikt im Spielstand v13-119.** Auf Basis der bisherigen Heising-Mitte in t012 liegt die Fassadenmitte rechnerisch bei X 436,922 / Z −207,121. An dieser Position würde die Sparkasse den Nachbarbau überdecken. In t023 beginnt der linke Rand des Nachbarbaus bereits bei lokal X 7,82 m, die Sparkasse reicht bis X 17,01 m. Ihr angenommener Grundriss schneidet die projizierte Hülle der Commerz- und Privatbank um ca. 83 m². Die reale feste Kamera zeigt hier eine Gasse und einen seitlichen Eingang. Beide erhalten.
-3. **Zweite Probe.** 10 m Versatz der gesamten Zeile nach links würde die Bank freihalten, überdeckt aber den diagonal verlaufenden Fahrweg in t000. Auch diese Variante ist verworfen. Vor dem Einbau den Block als Ganzes mit Straßen und Spielzugängen abgleichen. Fensterteilung und Bogenbreite beim Anpassen erhalten.
-4. **Licht und Test.** Bereits modellierte Leisten, keine zusätzlichen Rahmen. MP2A_Scheibe und MP2A_Opalglas besitzen Tag- und Abendwerte in den Materialextras. Die Schrift ist als eigener Knoten schaltbar. In der Vorschau kommen externe Leuchten und ein separater Boden hinzu. Browserwerte und Kameras stehen in karte.json. Keine Änderung der Spielwelt.
+## Stand der Zeile · v13-122
 
-## Zuordnung Runde 3
+Die abgebildete Bank ist der Knoten Rathausplatz 14 im Platzring. Der frühere 83,24-m²-Wert bezeichnet eine ältere t023-Hülle. In RING[0] sind es 33,44 m². Die separat gelieferte Lageprobe BEL-MARIENPLATZ-01 ersetzt die alten Versatzannahmen. Die neuen Aufnahmen zeigten einen Lichtspalt im Portal. Die hintere Kante der Steinlaibung läuft jetzt 11,7 cm weiter bis hinter den Türrahmen. Die lichte Weite und die Bogenkontur bleiben gleich. Siehe [Plan und Maße](../BEL-MARIENPLATZ-01/analyse.md).
 
-**MOD-LEITBAU-02** verwendet dieselben Dateien wie MOD-SPARKASSE-01. In v13-120 übernimmt MP2 den aus t012 ermittelten Anker von Haus Heising. Die Referenzfront reicht in X/Z von 419,445 / −208,548 bis 431,174 / −207,578. Die anschließende Sparkassenfront von 431,580 / −207,563 bis 442,264 / −206,679 ist aus dem Maßvorschlag im Fotovergleich abgeleitet. Ein eigener gesicherter Gebäudeumriss für die Sparkasse fehlt in der Kachel. t000, t012 und t023 haben in v13-120 denselben Inhalt wie in der ersten Probe. Der oben beschriebene Konflikt besteht fort. Die rechnerischen Frontpunkte sind keine Freigabe zur Platzierung.
+## Spiellicht · Regelstand 4
 
-## Flächenvergleich für den Einbau
+[spiellicht.jpg](spiellicht.jpg) zeigt das ausgelieferte GLB in Three.js r128. Augenhöhe 1,70 m, vertikaler Bildwinkel 60°, eine Sonne und ein Himmelslicht. Tag links, Dämmerung rechts, unten der Nahblick. Lichtwerte, Tonwertkurve und Abendregel aus [v13-122](https://github.com/syptqw9jty-netizen/explorer/blob/9c29ff392dd8374e522d509562fa0382ba59ea44/daemmerungsrand/westerntor.html). Isolierte Modellprobe ohne umliegende Stadt, Spiegelpanorama oder indirekte Lichtberechnung. Die Studioansicht zeigt die Gestaltung, für den Lichteindruck gilt die Browseraufnahme.
 
-[Maßstäbliche Lageprobe mit zwei Stellungen der Zeile](lage.jpg). Lokale X-Achse parallel zur Front von Heising, positive Z-Achse zum Platz. Grundrisse als Wandrechtecke ohne Dachüberstand, Erker, Markisen und Anschlussfugen. Die blaue Fläche umfasst die projizierte konvexe Hülle des Bankkörpers aus „Putz grau“ in t023. Die Fahrwegflächen stammen aus dem Material „Fahrweg“ in t000. Gemessen wurde jeweils der Flächenschnitt in der XZ-Ebene. Die Kollisionsdaten und die tatsächlich befahrenen Wege können davon abweichen.
-
-| Versatz der Zeile | Sparkasse auf Bank | Nr. 4 auf Fahrweg | Nr. 2 auf Fahrweg | Nr. 2a auf Fahrweg |
-|---|---:|---:|---:|---:|
-| kein Versatz | 83,24 m² | 79,09 m² | 21,54 m² | 0 m² |
-| 9,19 m links | 0 m² | 36,54 m² | 98,06 m² | 5,23 m² |
-| 10 m links | 0 m² | 33,07 m² | 100,77 m² | 8,95 m² |
-
-Der linke Rand der Bank liegt bei X 7,820 m. Das vorgeschlagene Vorderhaus der Sparkasse reicht von X 6,29 bis 17,01 m. Um die beiden projizierten Wandkörper bei festem Winkel und gleicher Bauflucht gerade zu trennen, müsste die Zeile rund 9,19 m nach links. Dann bliebe am engsten Punkt kein Durchgang. Zuerst die Lage der Bank und der benutzten Zugänge abgleichen. Heising 02 lässt sich unabhängig davon am vorhandenen Anker prüfen.
+Die Eckenschatten liegen im Rotkanal der gemeinsamen Rauheit-Metall-Karten. Nur die Abschattung nutzt TEXCOORD_1. UV0 bleibt für die gekachelten Oberflächen. Beim Zusammenfassen der Meshes das Attribut uv2 erhalten. 32 Strahlen pro abgetastetem Texel, Reichweite 1,15 m. Glas und selbstleuchtende Flächen sind ausgenommen. Im Vergleich der identischen Nahaufnahme mit und ohne Abschattung wurden 414.062 Pixel um mindestens zwei Tonwerte in einem Kanal dunkler. Die Prüfung umfasst den Modelltest, keine Messung der Bildrate im Spiel.
