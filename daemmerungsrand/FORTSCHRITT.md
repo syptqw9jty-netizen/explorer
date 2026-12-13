@@ -14,6 +14,9 @@ danach Windows-Build. Handy-Fassung bleibt unverändert (alle Änderungen hinter
 - v13-116 · Fensterlicht auch hinter den schlichten dunklen Scheiben (je Fenster verschieden), wärmerer Abendhimmel
 - v13-116 · Strecke Bahnhof–Marienplatz im Testbrowser abgelaufen (7 Punkte × 4 Richtungen), Handy-Gegenprobe ohne Fehler
 - Desktop 13.116.0 · startet im Vollbild, `--direkt` und `--fenster`, Anleitung in desktop/VAGON.md
+- v13-117 · Bild schärfer (eine Probe + Nachschärfen unter 1,5-fach, weniger Schleier), drei echte Laternenlichter, Blickweite beim Fahren, Untertitel nicht mehr hinter „Weiter“
+- v13-117 · Vorzeichnen rundum nur mit kräftiger Grafikkarte (sonst Blickrichtung + Schrägen), Umkreis 260 m; Ladeschlange am Rechner: beim Vorladen 8 zugleich, im Spiel 2 mit Pause
+- Desktop 13.117.0
 
 ## Offen (Reihenfolge)
 1. Rückmeldung von Vagon abwarten (Bildrate, Vorladezeit, Auffälligkeiten) und nachbessern

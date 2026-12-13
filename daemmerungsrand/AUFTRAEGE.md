@@ -106,3 +106,11 @@ Stand 2. Dez. 2026, 15:30, Version v13-66. Status: **erledigt** · **teilweise**
 - Oberfläche: eigener Block `@media (orientation:portrait)` am Ende des Stils (Ladebild unten, Untertitel über den Daumen, Antworten als Tafel unten, Dokumente volle Breite).
 - Messung (Swiftshader, gleicher Ort): hochkant weniger Zeichenaufrufe und Dreiecke als quer (z. B. 741/990 Tsd. gegen 786/1,6 Mio.), Bildzeit nicht schlechter.
 - offen: Schulterblick mit Figur hochkant am Gerät prüfen (Figur lädt im Testbrowser nicht).
+
+## v13-114 bis v13-117 · Rechner-Fassung für Vagon (10.–13. Dez. 2026)
+- v13-114 erledigt: Ladevorrang am Telefon (Spielfigur, Fahrer, Bewegungen vor Autos und Passanten); vorher kam die Figur als letztes von rund 70 Modellen.
+- Auftrag 13. Dez.: Vorzeige-Ausschnitt Bahnhof → Westerntor → Westernstraße → Marienplatz in einer Abendstimmung, flüssig am Rechner, Windows-Build für Vagon. Alles nur am Rechner (`QS.an`), Telefon unverändert.
+- erledigt: Stufen HD/Hoch/Ultra mit Automatik (`QS`), Kinoqualität repariert (silbergraue Figuren), Abenddämmerung als Grundstimmung (`WET.man='daemmer'`), Fensterlicht (auch schlichte Scheiben), Laternenlicht (drei echte Lichter), Scheinwerfer, Vorladen mit echtem Fortschritt (`VOR`), Gehen/Laufen an der Tastatur, Schultertasten am Gamepad, Blickweite beim Fahren, Diagnosefeld oben Mitte.
+- erledigt: Windows-Build startet im Vollbild (`--direkt`, `--fenster`), Anleitung `desktop/VAGON.md`.
+- ungeprüft (nur auf echter Grafikkarte prüfbar): Bildrate je Stufe, Vorladezeit, Ruckler beim Gehen, Speicherbedarf am Marienplatz. Im Testbrowser (Software-Grafik, 7 GB) bricht die Rechner-Fassung beim Ortswechsel über mehrere Viertel aus Speichermangel ab – ungepackte 2K-Bilder; Abhilfe ist der KTX2-Schritt.
+- offen: Strecke bis Rathaus/Dom/Synagoge, Pader mit Boot, Landfahrt/Natur (Wind, Spuren, Schäden), Nachladen in Portionen (Kachelaufbereitung läuft am Stück), KTX2, vorberechnetes Licht.
