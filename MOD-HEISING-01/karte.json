@@ -1,0 +1,60 @@
+{
+  "id": "MOD-HEISING-01",
+  "zweck": "Eigenständige Nahfassung des Heisingschen Hauses mit plastischer Platzfront für die Rechner-Fassung",
+  "einsatzort": "Marienplatz 2, im Bereich der Kachel w/t/t012.glb",
+  "masse_m": [
+    12.468,
+    19.61,
+    14.183
+  ],
+  "pivot": "Mitte unten in der Ebene der Platzfront [0,0,0], ohne vorspringende Bauteile",
+  "ausrichtung": "Meter, +Y oben, +Z zum Platz, +X nach rechts bei Blick von vorn",
+  "kachel_m": null,
+  "dateien": {
+    "modell": "heising.glb",
+    "befund": "analyse.md",
+    "vorschau": "vorschau.jpg",
+    "lizenz": "LIZENZ.txt"
+  },
+  "quelle": "Eigenbau nach Ludorff Tafel 104, Bildsammlung zum Marienplatz, Stadt Paderborn und LWL. Nachweise in analyse.md. Materialquellen in LIZENZ.txt.",
+  "lizenz": "CC0",
+  "belegt_oder_vorschlag": "vorschlag",
+  "belegt": "Giebelform, Voluten, Obelisken, Erker, Fenstergruppen, barockes Portal und Vorkriegsansicht mit Schaufenstern und Markisen.",
+  "offen": "Bauzustand während der Restaurierung 1933/34, Auslage, Farben, Dach und Rückseite. Maße aus Bildproportionen und Kachel abgeleitet. Keine Innenräume. Anschluss, Sichtwechsel und Kollision vor Einbau prüfen.",
+  "standort_vorschlag": {
+    "kachel_blob": "1e8d4a7ec14f1a611d99671bf3c5b8f2330c4a51",
+    "x": 425.31,
+    "y": "Gelände an der Schwelle",
+    "z": -208.063,
+    "drehung_y_rad": -0.0825,
+    "wandbreite_m": 11.77,
+    "baukoerpertiefe_m": 12.4,
+    "hinweis": "Bestandsform vor Ort abgleichen. Außenhaut getrennt wechseln, keine doppelte Front."
+  },
+  "regelstand": 2,
+  "nutzdaten_bytes": 4514640,
+  "dreiecke": 38539,
+  "primitiven": 26,
+  "materialien": 11,
+  "bilder": "14 JPEG im GLB, maximal 1024 px",
+  "mittlere_helligkeit_0_255": {
+    "MP2_Putz hell": 192.2,
+    "MP2_Werkstein": 128.8,
+    "MP2_Glas dunkel": 42.3,
+    "MP2_Fensterholz": 197.8,
+    "MP2_Scheibe": 45,
+    "MP2_Schattenfuge": 18.6,
+    "MP2_Zink": 91.3,
+    "MP2_Eiche": 63.9,
+    "MP2_Messing": 145.1,
+    "MP2_Schaufensterglas": 123.5,
+    "MP2_Dachziegel": 84.2
+  },
+  "messung_helligkeit": "Mittel der sRGB-Luma Y′ (0,2126 / 0,7152 / 0,0722). Basiskarte inklusive linearem Materialfaktor vor Vertexfarbe, Licht, Transparenz und Emission.",
+  "fenster": "Sonderfall mit bereits modellierter Fensterteilung und Bogen. Präfix MP2_ schützt vor doppelten Standardrahmen. MP2_Glas dunkel und MP2_Scheibe entsprechen Glas dunkel und Scheibe. Für MP2_Scheibe emissiveFactor interpolieren, Tag [0,0,0], Abend [1,0.51,0.19] linear.",
+  "pruefung": "Khronos glTF Validator 2.0.0-dev.3.10, 0 Fehler und 0 Warnungen. Reimport Blender 4.3.2, Cycles, feste Kamera in zwei Lichtständen. Einbau, Browser und GPU-Messung offen.",
+  "sha256": {
+    "heising.glb": "905a5dc8b80e7f9ea25161a62d556bee2610b0aae69f99270526a0fda17e06ad",
+    "vorschau.jpg": "37b8f6c78322904efb0c5901b818708e1c34c6ae99a5041ee6e8ed7ada64a24c"
+  }
+}
