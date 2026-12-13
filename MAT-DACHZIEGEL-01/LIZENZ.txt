@@ -1,0 +1,13 @@
+MAT-DACHZIEGEL-01 • CC0 1.0 Universal
+https://polyhaven.com/a/clay_roof_tiles_02
+Amal Kumar · Poly Haven
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+Eigene periodische S-Profile, Überdeckungen, Farbwechsel und Gebrauchsspuren. Alle Karten verwenden nur das Feinkorn der CC0-Diffuse von Clay Roof Tiles 02. Normal und Rauheit neu berechnet.
+
+farbe.jpg · CC0 · https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/clay_roof_tiles_02/clay_roof_tiles_02_diff_2k.jpg
+Original MD5 0a1350644116c58a19908b22f569bf8e
+
+normal.jpg und rauheit.jpg · eigene Relief- und Rauheitsberechnung mit demselben CC0-Feinkorn der obigen Farbquelle · CC0
+vorschau.jpg · eigene Miniatur · CC0
+karte.json · eigene Angaben · CC0
