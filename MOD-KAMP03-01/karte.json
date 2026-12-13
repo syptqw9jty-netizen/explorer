@@ -1,0 +1,145 @@
+{
+  "id": "MOD-KAMP03-01",
+  "masse_m": [
+    7.83,
+    17.150999,
+    5.37
+  ],
+  "frontpunkte_xz": [
+    [
+      541.7904,
+      -139.30461796042758
+    ],
+    [
+      546.1752,
+      -132.81752084692604
+    ]
+  ],
+  "position_xyz": [
+    543.9828,
+    0.16,
+    -136.0610694036768
+  ],
+  "rotation_y_rad": -0.9764105267938297,
+  "dreiecke": 10963,
+  "nutzdaten_bytes": 2405704,
+  "materialien": 20,
+  "mittlere_helligkeit_0_255": {
+    "Werkstein": 153.6,
+    "Tonpfanne": 59.1,
+    "Backstein": 76.4,
+    "Fensterholz": 184.3,
+    "Eiche": 65.5,
+    "Scheibe": 89.7,
+    "Zink": 170.9,
+    "Eisen": 39.6,
+    "Messing": 149.9,
+    "Emaille": 210.6,
+    "Gardine": 88.2,
+    "Auslagenlicht": 41.0,
+    "Schatten": 26.5,
+    "Schaufensterglas": 132.4,
+    "Filz": 219.3,
+    "Schrift": 73.3,
+    "Vorhang": 214.7,
+    "Opalglas": 246.3,
+    "Goldkante": 165.3,
+    "Samt": 231.2
+  },
+  "zweck": "Rechner-Nahmodell für den Übergang Rathausplatz zum Kamp",
+  "einsatzort": "Kamp 3, Paderborn",
+  "pivot": "Mitte am Fuß der Straßenfront",
+  "ausrichtung": "Meter, +Y oben, +Z zum Kamp, +X nach rechts bei Blick vom Kamp",
+  "kachel_m": null,
+  "ersatz": null,
+  "dateien": {
+    "modell": "kamp03.glb",
+    "befund": "analyse.md",
+    "lizenz": "LIZENZ.txt"
+  },
+  "regelstand": 4,
+  "quelle": [
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki%3Apaderborn_paderborn_stadt_0058",
+    "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=25",
+    "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=142"
+  ],
+  "lizenz": "CC0",
+  "belegt_oder_vorschlag": "vorschlag",
+  "belegt": "Kamp 3, Klempnerei und Installationsgeschäft Heinr. Schomberg, Haus- und Küchengeräte, Telefon 2557 laut Anzeige S. 260. Das Straßenverzeichnis führt weitere Bewohner auf. Im Luftbild sind steiler Giebel und zwei helle Fenstergruppen erkennbar.",
+  "vorschlag": "Dunkle Ziegelfront, Tür rechts, nach der Anzeige neu gesetztes Schild und Auslage mit Kessel, Emaillewaren und Tassen. Die Vermietung der gesamten Front an Schomberg ist ungesichert.",
+  "offen": "Maße, Farben, Bauweise, Beschriftung am Gebäude, Ladeneinteilung und Warenanordnung sind geschätzt. Die Luftbilder erlauben keine Lesung der Schilder. Lage und Höhe sind im laufenden Spiel zu prüfen.",
+  "messung_helligkeit": "sRGB-Luma vor Licht und Vertexfarbe, bei Texturen mittlerer Farbwert mit sRGB-Tönung, angenähert.",
+  "test": {
+    "basis": "79adad10371de862c50ace8bccb19d1ba826d8b6",
+    "browser": "Chromium, SwiftShader, Three.js r128. Prüfaufbau mit t022 und Nachbar 1800 × 1080. Separate Einzelrenderings 1280 × 768 aus dem GLB auf neutraler Fläche ohne Bestand.",
+    "webgl_fehler": 0,
+    "gltf_validator": {
+      "fehler": 0,
+      "warnungen": 0
+    },
+    "status": "Tag und Abend, Übersicht und Auslage. Separater Testaufbau.",
+    "kamera": "Tag und Abend 1,70 m, FOV 60°, 15,53 m vor Front, 0,80 m rechts der Mitte. Studio separat bei 5 m und 43°.",
+    "glb_bytes": 2405704,
+    "textur_max_px": 2048,
+    "ao_uv1_materialien": 18,
+    "abend_materialien": 9,
+    "fehler_normalen": 0,
+    "t022_git_blob": "f843df3d27fe49546bbe0edd83e2fe0e05fbed25"
+  },
+  "grundmasse_hinweis": "Breite, tatsächliche Gesamthöhe und Tiefe des Wandkörpers. AABB schließt Vorsprünge ein.",
+  "aabb_m": [
+    [
+      -3.915,
+      0.0,
+      -5.48
+    ],
+    [
+      3.915,
+      17.150999,
+      0.601
+    ]
+  ],
+  "licht": "Alle Materialien mit extras.tag_emissive_linear und extras.abend_emissive_linear berücksichtigen. Keine eigenen Lampen im GLB. Spiegelung benötigt Umgebung der Szene.",
+  "sha256": {
+    "kamp03.glb": "e42073fcdf6d9999506464a7f8be163eb609a27ccbc7705aa803e0ea40fb0ebb",
+    "analyse.md": "84b131d5f9c2b86d7259fceba4a0d8fac5b81361902e32659c1bcb68193b7ee6",
+    "LIZENZ.txt": "e33a3da077b55f313d8dcee3e7477ad748200fbb1584e75cdeda18049dd86393"
+  },
+  "auslagentiefe_m": 4.28,
+  "ao": "Embree, 24 Richtungen pro Eckpunkt. glTF occlusionTexture auf UV1, Rotkanal. Gekachelte Oberflächen behalten auf UV0 ihre eigene Rauheitskarte. Transparente Materialien ohne eigene AO-Karte.",
+  "version": 1,
+  "bestand": {
+    "register": "P04/KAM3",
+    "register_position_xz": [
+      547.387,
+      -135.936
+    ],
+    "register_breite": 5.82,
+    "platzring_knoten": "Kamp 3",
+    "status": "Beide Varianten im geprüften Spielcode ausgefiltert. Neue Platzierung, kein direkter Austausch."
+  },
+  "grundriss_xz": [
+    [
+      541.7904,
+      -139.304618
+    ],
+    [
+      546.1752,
+      -132.817521
+    ],
+    [
+      550.624205,
+      -135.824721
+    ],
+    [
+      546.239405,
+      -142.311818
+    ]
+  ],
+  "private_vorschauen_sha256": {
+    "studio.jpg": "fb3825ccae013728c41401e03c1ff8b5a184f1e1194b697fba333c3391c38f18",
+    "abend.jpg": "cb496a32699e53e739ec19409fa3a70f66d282ef9eaf272cc437020eef4ee951",
+    "vorschau.jpg": "86f16137c71a24b21d7bd8864ce1e7251f6ed5b7c00e770958c3833ca2c95b3f"
+  },
+  "bildhinweis": "Vollständiger Bildsatz im privaten Paket Kamp_01_03_Mit_Ansichten.zip. Die öffentliche JPEG-Übertragung wurde teilweise blockiert."
+}

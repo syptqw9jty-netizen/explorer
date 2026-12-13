@@ -1,0 +1,13 @@
+MOD-KAMP03-01 · CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+Eigene Modellgeometrie, Farbvarianten und Daten unter CC0. Keine Archivbilder eingebettet. Alle Materialquellen unter CC0, Details in den jeweiligen Lieferordnern.
+
+MAT-PUTZ-01 · Rob Tuytel · https://polyhaven.com/a/plastered_wall_04
+MAT-WERKSTEIN-01 · Rob Tuytel · https://polyhaven.com/a/sandstone_cracks
+MAT-HOLZ-LACK-01 · Rob Tuytel · https://polyhaven.com/a/fine_grained_wood
+MAT-DACHZIEGEL-01 · eigene Profile mit Feinkorn von Amal Kumar · https://polyhaven.com/a/clay_roof_tiles_02
+MAT-ZIEGELWAND-01 · Dimitrios Savva · https://polyhaven.com/a/brick_wall_10
+GRA-GARDINEN-01 · eigene Faltengeometrie mit Feinstruktur von colormass und Rico Cilliers · https://polyhaven.com/a/cotton_jersey
+https://polyhaven.com/license
+
+Die drei JPG-Dateien sind eigene 3D-Renderings des jeweiligen GLB vor neutralem Hintergrund. Schrift als Rastertextur mit Liberation Sans Bold bzw. Montserrat Bold (SIL OFL).
