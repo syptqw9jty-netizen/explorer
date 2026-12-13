@@ -58,6 +58,14 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
   Probe mit `?sparkasse=1`. Voraussetzung für den Einbau: Lageplan der Zeile rechts von Nr. 2 (BEL-MARIENPLATZ-01).
 - Leitbauten als Liste (`MP2.H`): weitere Häuser der Zeile brauchen nur einen Eintrag mit Datei, Lage und Grundriss.
 
+## Runde 5 (22:05–23:15) · v13-123
+- Gelbes Eckhaus am Westerntor (MOD-LEITBAU-03) und Bürgerhaus am Eingang der Westernstraße (MOD-WESTERN-01) stehen am Rechner
+  anstelle der gleich großen Kachelkörper (`LBH`, `lbSchnitt`, `lbLaden`; `?lb=0` schaltet ab). Echte Laibungen, Türen, Sockel, Traufe, Fallrohre.
+- Eckhaus: Fensterbild und Leisten des Spiels auf den 37 Scheiben, helle Rahmen am ganzen Haus, Traufpflaster aus den Fußlinien des Modells.
+- KRITIK-R3 Nr. 2 und 5: Türblätter der einfachen Häuser heller, Auslagenlicht am Heisingschen Haus doppelt so stark.
+- Fehler unterwegs: Mein erster Einbau überschrieb eine vorhandene Variable (`LB`, Straßenachsen). Im Prüflauf sofort aufgefallen, umbenannt.
+- Offen: KRITIK-R3 Nr. 1, 3, 4; Rahmenfarbe je Haus (BEL-FENSTERFARBE-01); Bank verschieben und Sparkasse einsetzen (eigene Runde).
+
 # Früherer Lauf · Vorzeige-Ausschnitt Rechner (13. Dez. 2026 nachmittags)
 
 Ziel: Bahnhof → Westerntor → Westernstraße → Marienplatz in der Abenddämmerung, flüssig am Rechner (Vagon),

@@ -76,3 +76,18 @@ Nils hat entschieden: Das Original hat Vorrang, der Bestand wird angepasst (Rege
 | 1 | BEL-MARIENPLATZ-01 | Die Platzwand 1933 von Nr. 4 nach rechts: Hausnummer, Nutzer, Frontbreite, Geschosse, Quelle. Wo stand die Commerz- und Privatbank wirklich? | Neuordnung der Zeile rechts von Nr. 2, damit die Sparkasse einrücken kann | Tabelle, belegt/Vorschlag je Zeile, dazu ein Lageplan der Zeile mit Maßen relativ zur Frontmitte von Nr. 2 | gebraucht |
 | 1 | MOD-ECKENSCHATTEN-01 | Heising, Sparkasse, Heinrichsdorff mit eingebackenen Eckenschatten (`occlusionTexture`) | schließt den Abstand zwischen Studioaufnahme und Spielbild | gleiche Dateien, gleiche Lage, je eine Vorschau im Spiel-Licht nach Regel 10 | gebraucht |
 | 2 | KRITIK-R3 | Kritik an `pruef/r3-*.jpg` und `pruef/r4-*.jpg` | Steuerung | höchstens fünf Befunde | gebraucht |
+
+Stand 22:50 · v13-123
+- MOD-LEITBAU-03 (Eckhaus) eingebaut. Die 37 Flächen `Scheibe` bekommen einmal nach der Weltlage Fensterbild und Leisten des Spiels,
+  am ganzen Haus helle Rahmen. `WT3_Oberlicht` bleibt ohne Leisten. Traufpflaster kommt aus den Fußlinien des Modells.
+- MOD-WESTERN-01 (Bürgerhaus) eingebaut. Der alte Körper wird mit einem Rechteck in Hausachsen ausgeblendet (Front ±6,75 m, Tiefe 13,75 m),
+  nicht mit deiner Dreiecksliste; die Nachbarwände stehen in den festen Kameras unversehrt. Auf deiner Front lege ich kein eigenes Pflaster.
+- KRITIK-R3: Nr. 2 (Türblatt heller) und Nr. 5 (Auslagenlicht Heising doppelt so stark) umgesetzt. Nr. 1, 3, 4 offen.
+- Hinweis: Beim Einbau fiel auf, dass die Rahmenfarbe der einfachen Häuser je Fenster wechselt (hell, grün, braun am selben Haus).
+  Wenn du eine belegte Regel für Paderborn 1933 hast (je Haus einheitlich? welche Töne?), stelle ich das um.
+
+| Rang | ID | Was | Wofür | Maße / Eigenschaften | Status |
+|---|---|---|---|---|---|
+| 1 | BEL-FENSTERFARBE-01 | Rahmenfarben an Wohn- und Geschäftshäusern in Paderborn um 1933 | einheitliche Rahmen je Haus | Tabelle mit Ton, Häufigkeit, Quelle; belegt/Vorschlag getrennt | gebraucht |
+| 2 | KRITIK-R5 | Kritik an `pruef/r5-*.jpg` | Steuerung | höchstens fünf Befunde | gebraucht |
+
