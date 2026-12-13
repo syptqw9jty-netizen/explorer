@@ -1,0 +1,8 @@
+MOD-DOM-QUERHAUS-SUED-01 · CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+querhaus.glb · Eigene Geometrie, mathematisch erzeugtes Bleirautenmuster, Metallwerte, Farben und AO unter CC0.
+Stein aus MAT-WERKSTEIN-01 · Rob Tuytel · https://polyhaven.com/a/sandstone_cracks
+https://polyhaven.com/license
+analyse.md, karte.json · Eigene Dokumentation und Messdaten unter CC0.
+vorschau.jpg, abend.jpg, studio.jpg und vergleich.jpg · eigene Browseraufnahmen mit Projektbestand dom.glb, dom_west.glb, dom_paradies.glb, MOD-DOM-PORTAL-01 und Testboden MAT-GEHWEG-01. Rechte der Bestandsanteile bleiben unberührt.
+Keine Referenzbilder enthalten.

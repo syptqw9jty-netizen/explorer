@@ -1,0 +1,233 @@
+{
+  "aabb_m": [
+    [
+      682.1557,
+      2.8885,
+      -365.50159
+    ],
+    [
+      689.00055,
+      19.26784,
+      -363.78369
+    ]
+  ],
+  "normalenfehler": 0,
+  "dreiecke": 19346,
+  "nutzdaten_bytes": 2591108,
+  "materialien": 4,
+  "ao_materialien": 4,
+  "ohne_ao_deckend": [],
+  "abend_materialien": [
+    "DQS_Muschelkalk",
+    "DQS_Bogensandstein",
+    "DQS_Bleifeld",
+    "DQS_Eisen"
+  ],
+  "max_textur_px": 1024,
+  "id": "MOD-DOM-QUERHAUS-SUED-01",
+  "zweck": "Maßwerk des südlichen Ostquerhausfensters",
+  "einsatzort": "Paderborn, Dom, Südseite des Ostquerhauses",
+  "masse_m": [
+    6.84485,
+    16.37934,
+    1.7179
+  ],
+  "pivot": [
+    0,
+    0,
+    0
+  ],
+  "ausrichtung": "Y oben, Meter, Weltkoordinaten, 5 Grad östlich von Süd. Identische Matrix wie dom.glb",
+  "position_xyz": [
+    0,
+    0,
+    0
+  ],
+  "rotation_y_rad": 0,
+  "frontpunkte_xz": [
+    [
+      682.25435,
+      -363.78369
+    ],
+    [
+      689.00058,
+      -364.37391
+    ]
+  ],
+  "mitte_xz": [
+    685.54859,
+    -364.98036
+  ],
+  "kachel_m": null,
+  "quelle": [
+    "https://commons.wikimedia.org/wiki/File:Ludorff-PB-Paderborn-Dom-Suedostansicht.jpg",
+    "https://commons.wikimedia.org/wiki/File:Paderborn_Dom_asv2024-05_img13.jpg"
+  ],
+  "lizenz": "CC0-1.0 GLB",
+  "belegt_oder_vorschlag": "Rekonstruktionsvorschlag mit historischem Bildvergleich",
+  "belegt": "Mehrfach profilierter Spitzbogen und paarweise gruppierte Lanzetten. Vier Bahnen und drei Vierpässe im neueren Foto.",
+  "vorschlag": "Übertragung der Maßwerkdetails auf 1933, Bleirauten, Maße, Farbtöne, Abendlicht",
+  "offen": "Verglasung von 1933, Durchsicht, Giebel, Skulpturen, Strebepfeiler, Reliefs, Test im Spiel",
+  "lod": "Zusatz bis 65 m, neu laden ab 52 m. Vorhandenes Fenster als Fernstufe belassen. Mobil erst nach Test zuschalten.",
+  "regelstand": 5,
+  "licht": "DQS_Bleifeld abend_emissive_linear [0.045,0.033,0.016], Tag und übrige Materialien passiv. Keine Lampen.",
+  "mittlere_helligkeit_0_255": {
+    "DQS_Muschelkalk": 167.2,
+    "DQS_Bogensandstein": 142.6,
+    "DQS_Bleifeld": 56.0,
+    "DQS_Eisen": 39.6
+  },
+  "messung_helligkeit": "sRGB-Mittel der Albedo mit Materialfarbe vor Vertexfarbe, AO und Beleuchtung",
+  "ao": {
+    "strahlen": 32,
+    "reichweite_m": 1.15,
+    "staerke": 0.96,
+    "boden_y": 0.0,
+    "materialien": {
+      "DQS_Muschelkalk": {
+        "kante_px": 1024,
+        "flaeche_m2": 164.7,
+        "texel_pro_m": 63.1,
+        "abgetastet": 268098,
+        "belegung": 0.256,
+        "rot_mittel": 134.5,
+        "rot_p05": 6,
+        "sekunden": 3.1
+      },
+      "DQS_Bogensandstein": {
+        "kante_px": 512,
+        "flaeche_m2": 21.8,
+        "texel_pro_m": 86.7,
+        "abgetastet": 145815,
+        "belegung": 0.556,
+        "rot_mittel": 98.0,
+        "rot_p05": 10,
+        "sekunden": 4.5
+      },
+      "DQS_Bleifeld": {
+        "kante_px": 1024,
+        "flaeche_m2": 74.6,
+        "texel_pro_m": 93.7,
+        "abgetastet": 758799,
+        "belegung": 0.724,
+        "rot_mittel": 158.6,
+        "rot_p05": 15,
+        "sekunden": 10.5
+      },
+      "DQS_Eisen": {
+        "kante_px": 512,
+        "flaeche_m2": 15.2,
+        "texel_pro_m": 103.7,
+        "abgetastet": 85604,
+        "belegung": 0.327,
+        "rot_mittel": 128.5,
+        "rot_p05": 6,
+        "sekunden": 11.7
+      }
+    },
+    "sekunden": 11.8
+  },
+  "basis": {
+    "main": "d716c5e5448a81c69a79a50fbaa5b5db87b7f7ca",
+    "dom.glb": "4c25d0e00a76cb0ac8e93240005fc7500207af18",
+    "aufbereitung/dom_paradies.glb": "d12db82010c58a3be29336eac23b48ae341ae7fd",
+    "aufbereitung/dom_west.glb": "654a0cc45e89200393f6aaddf46d2e9f7cb96cb2",
+    "portal.glb": "3e025711019dedd24603fc88e55640281667c8c2"
+  },
+  "pruefboxen": [
+    {
+      "start_xz": [
+        682.24013,
+        -362.9824
+      ],
+      "ende_xz": [
+        689.15372,
+        -363.58726
+      ],
+      "breite_m": 1.32,
+      "y_m": [
+        0.1,
+        2.2
+      ],
+      "treffer_dreiecksgrenzen": 0
+    }
+  ],
+  "test": {
+    "browser": "Chromium, SwiftShader, Three.js r128, 1500 × 900. Kameras jeweils XYZ, Ziel XYZ und vertikaler FOV in Grad nach Szenenverschiebung (−658 / 0 / 384).",
+    "kameras": [
+      [
+        29.0112,
+        1.7,
+        35.7378,
+        27.5601,
+        9.12,
+        19.1511,
+        60
+      ],
+      [
+        38.7117,
+        1.7,
+        31.8776,
+        27.5732,
+        9.47,
+        19.3006,
+        60
+      ],
+      [
+        29.447,
+        11.06,
+        40.7188,
+        27.5488,
+        11.06,
+        19.0216,
+        46
+      ],
+      [
+        23.9786,
+        14.4,
+        25.2565,
+        27.5592,
+        15.92,
+        19.1412,
+        50
+      ],
+      [
+        17.1066,
+        1.7,
+        48.8251,
+        27.5775,
+        15,
+        19.3504,
+        60
+      ],
+      [
+        28.1222,
+        15.21,
+        25.5766,
+        27.5618,
+        15.91,
+        19.1711,
+        50
+      ]
+    ],
+    "tag_abend_kamera": 0,
+    "studio_kamera": 2,
+    "vergleich_kameras": [
+      0,
+      5
+    ],
+    "webgl_fehler": 0,
+    "validator_fehler": 0,
+    "validator_warnungen": 0,
+    "spiel": "ungeprüft"
+  },
+  "sha256": {
+    "LIZENZ.txt": "542ae4e1f64ee376772bd123d55e69c70d0eb41608821d42f59e3e050e54bc86",
+    "abend.jpg": "1b92c4b6b44f83235687f594d150db08bed96460ee799e0884c993a50853549e",
+    "analyse.md": "c88c7b62451f0b22b945fcd0676eb64156b853c4ab0857cb7bc200762ac6cb6b",
+    "querhaus.glb": "250a4069c7a56ff3372da696f7a7b91fe85f1fc9806ee31363bded2f4c860888",
+    "studio.jpg": "ef781845a47fb5f087635a60813449d06e9d052a3fd22810bf75e8e44c2be2be",
+    "vergleich.jpg": "80511b640410557fc1042b42c0a70942412539ec7d3ae5480fe0b2edfa72be32",
+    "vorschau.jpg": "2f9992ff1bc6963a5fdd6a4c391048d9aad03e1445fe01450412067afe8c5397"
+  }
+}
