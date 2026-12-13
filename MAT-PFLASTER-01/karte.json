@@ -1,0 +1,38 @@
+{
+  "id": "MAT-PFLASTER-01",
+  "zweck": "Abgefahrenes graubraunes Kopfsteinpflaster",
+  "einsatzort": "Fahrbahn Westerntor und Westernstraße",
+  "masse_m": [
+    0,
+    0,
+    0
+  ],
+  "pivot": "UV-Ursprung",
+  "ausrichtung": "UV, OpenGL +Y, Farbe sRGB, Normal und Rauheit linear",
+  "kachel_m": [
+    2,
+    2
+  ],
+  "dateien": {
+    "farbe": "farbe.jpg",
+    "normal": "normal.jpg",
+    "rauheit": "rauheit.jpg"
+  },
+  "quelle": "https://polyhaven.com/a/cobblestone_pavement",
+  "lizenz": "CC0",
+  "belegt_oder_vorschlag": "vorschlag",
+  "offen": "15 Reihen auf 2 m ergeben ca. 13,3 cm Raster. Quelle für den Spielmaßstab von 2,5 m auf 2 m je Kachel ansetzen. Anderes Steinbild als pflaster, setts und cobble. Fugen und Glanz unter beiden Lichtständen im Spiel prüfen. Kein Ortsnachweis.",
+  "quelle_kachel_m": [
+    2.5,
+    2.5
+  ],
+  "bearbeitung": "Originalkarten",
+  "regelstand": 1,
+  "sha256": {
+    "normal.jpg": "78834e893939745d66ae7adac38b060a29239b26b7fdbe3bf3200daf98751d70",
+    "rauheit.jpg": "56fd1444f1aa8e9de7df3011d13d6e54d4988cc455f1ae9954f5da409e9e12c9",
+    "farbe.jpg": "e4c9917cd32faecd56986e029c63d8662ab99075448e5b3f0d862493577b731a",
+    "vorschau.jpg": "e38293ae1c9b99f61ea349fea1c68df7923da1dda9dd79ccc2e775002f258fca"
+  },
+  "nutzdaten_bytes": 7200047
+}
