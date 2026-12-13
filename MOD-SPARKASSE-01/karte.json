@@ -14,7 +14,8 @@
     "modell": "sparkasse.glb",
     "vorschau": "vorschau.jpg",
     "lizenz": "LIZENZ.txt",
-    "belege": "analyse.md"
+    "belege": "analyse.md",
+    "lageprobe": "lage.jpg"
   },
   "quelle": "Heimatverein Paderborn, Aufnahme der Sparkasse von 1928, Stadt Paderborn und Bildsammlung K. J. Rhode. Links und Zuordnung in analyse.md",
   "lizenz": "CC0",
@@ -96,9 +97,10 @@
     ]
   },
   "sha256": {
-    "analyse.md": "b022815defe8ebf73ac57378a63bc8521e1698e947861c9b1f55b4117cf57a54",
+    "LIZENZ.txt": "f84d30fc12140d808f0c680ba521dac80f7d084cf64fb488105d38f7aeb259cf",
+    "analyse.md": "10a7f9e9f274da8eb97bbe5913608e5b0ea89b5718d5b8c09b8a85c36da48d02",
+    "lage.jpg": "6dd53608719d8d30bfaf91ef1dbd85d9fa1974d78cfa63a52080e315fc01ff99",
     "sparkasse.glb": "9a5f91a299a3e96b376d5ae78fc63e47aaaa8bf762146fd1390135751f5e1d51",
-    "LIZENZ.txt": "85edaebe9b2e7d31d3d1d930264e9dce94944dc911db4bbec5715dee68b4101c",
     "vorschau.jpg": "ba3e90dfe9d3c4a899414e9dd29001f1858f908fbf85e9aec0714750c36d1468"
   },
   "bedarf_id": "MOD-LEITBAU-02",
@@ -134,6 +136,10 @@
     "kollision_blob": "28bc64a96dfd020a41747879266e06ee0a565a11",
     "schnitt_m2": 83.24,
     "automatisch_platzieren": false,
-    "hinweis": "Anker ist die in v13-120 verwendete Vorderkante von Heising in t012. Nr. 2a hat dort keine gesicherte eigene Front. Vor dem Einbau Häuserblock, Zugänge und Straßenverlauf klären."
+    "hinweis": "Anker ist die in v13-120 verwendete Vorderkante von Heising in t012. Nr. 2a hat dort keine gesicherte eigene Front. Vor dem Einbau Häuserblock, Zugänge und Straßenverlauf klären.",
+    "mindestversatz_links_ohne_durchgang_m": 9.19,
+    "abstand_von_linker_kante_bis_bank_min_m": 1.53,
+    "linke_kante_bank_lokal_x_m": 7.82,
+    "projektion": "Draufsicht mit gleicher Flucht und Drehung. Ohne Dach, Überstand und Sicherheitsabstand. Bei 9,19 m fehlen ein Durchgang und eine Lösung für t000. Keine Freigabe zur Verschiebung."
   }
 }

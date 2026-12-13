@@ -25,3 +25,15 @@ Der zurückgesetzte Eingang liegt unter dem mittleren von drei Bögen. Über den
 ## Zuordnung Runde 3
 
 **MOD-LEITBAU-02** verwendet dieselben Dateien wie MOD-SPARKASSE-01. In v13-120 übernimmt MP2 den aus t012 ermittelten Anker von Haus Heising. Die Referenzfront reicht in X/Z von 419,445 / −208,548 bis 431,174 / −207,578. Die anschließende Sparkassenfront von 431,580 / −207,563 bis 442,264 / −206,679 ist aus dem Maßvorschlag im Fotovergleich abgeleitet. Ein eigener gesicherter Gebäudeumriss für die Sparkasse fehlt in der Kachel. t000, t012 und t023 haben in v13-120 denselben Inhalt wie in der ersten Probe. Der oben beschriebene Konflikt besteht fort. Die rechnerischen Frontpunkte sind keine Freigabe zur Platzierung.
+
+## Flächenvergleich für den Einbau
+
+[Maßstäbliche Lageprobe mit zwei Stellungen der Zeile](lage.jpg). Lokale X-Achse parallel zur Front von Heising, positive Z-Achse zum Platz. Grundrisse als Wandrechtecke ohne Dachüberstand, Erker, Markisen und Anschlussfugen. Die blaue Fläche umfasst die projizierte konvexe Hülle des Bankkörpers aus „Putz grau“ in t023. Die Fahrwegflächen stammen aus dem Material „Fahrweg“ in t000. Gemessen wurde jeweils der Flächenschnitt in der XZ-Ebene. Die Kollisionsdaten und die tatsächlich befahrenen Wege können davon abweichen.
+
+| Versatz der Zeile | Sparkasse auf Bank | Nr. 4 auf Fahrweg | Nr. 2 auf Fahrweg | Nr. 2a auf Fahrweg |
+|---|---:|---:|---:|---:|
+| kein Versatz | 83,24 m² | 79,09 m² | 21,54 m² | 0 m² |
+| 9,19 m links | 0 m² | 36,54 m² | 98,06 m² | 5,23 m² |
+| 10 m links | 0 m² | 33,07 m² | 100,77 m² | 8,95 m² |
+
+Der linke Rand der Bank liegt bei X 7,820 m. Das vorgeschlagene Vorderhaus der Sparkasse reicht von X 6,29 bis 17,01 m. Um die beiden projizierten Wandkörper bei festem Winkel und gleicher Bauflucht gerade zu trennen, müsste die Zeile rund 9,19 m nach links. Dann bliebe am engsten Punkt kein Durchgang. Zuerst die Lage der Bank und der benutzten Zugänge abgleichen. Heising 02 lässt sich unabhängig davon am vorhandenen Anker prüfen.

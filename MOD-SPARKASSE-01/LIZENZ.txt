@@ -31,3 +31,6 @@ https://polyhaven.com/license
 
 karte.json und analyse.md
 Eigene Messwerte, Angaben und Texte · CC0 1.0. Historische Belege sind in analyse.md verlinkt. Fremde Fotografien und andere verlinkte Inhalte behalten ihre eigenen Rechte.
+
+lage.jpg
+Eigene maßstäbliche Zeichnung der Maßvorschläge und gemessenen Überschneidungen im Spielstand v13-120, CC0 1.0. Quellen der Messwerte in analyse.md. Die Zeichnung ist ein Prüfmittel für die Spielwelt.
