@@ -18,3 +18,4 @@
 | 13.12. 19:25 | GRA-RAUM-01 | [GRA-RAUM-01/](GRA-RAUM-01/) | Wohnräume am Abend · 1024 × 512 | CC0 | Vorschlag | geliefert | Vier Felder je 256 × 512 · Esstisch, Leselampe, Küche und Kommode · hinter GRA-GARDINEN-01 |
 | 13.12. 19:26 | HDR-TAG-01 | [HDR-TAG-01/](HDR-TAG-01/) | Bedeckter Tageshimmel · Radiance 2K | CC0 | Vorschlag | geliefert | Overcast Soil Pure Sky · Maximum bei 34,72° Höhe, −11,87° ab +X in Richtung +Z · linear laden |
 | 13.12. 19:30 | MOD-HAUSTUER-01 | [MOD-HAUSTUER-01/](MOD-HAUSTUER-01/) | Zwei einflügelige Holztüren mit Zarge und Beschlägen | CC0 | Vorschlag | geliefert | Lichtmaß 1,02 × 2,26 m · 1.810 und 1.864 Dreiecke · bei Variante 2 zusätzlich festes Oberlicht |
+| 13.12. 19:31 | MAT-ZIEGELWAND-01 | [MAT-ZIEGELWAND-01/](MAT-ZIEGELWAND-01/) | Rotbraunes Ziegelmauerwerk · Läuferverband · 2 × 2 m | CC0 | Vorschlag | geliefert | Brick Wall 10 · 3 JPG mit 2048 px · mittlere Helligkeit 98,3 · nur auf Backstein anwenden |

@@ -1,0 +1,44 @@
+{
+  "id": "MAT-ZIEGELWAND-01",
+  "zweck": "Verwitterter, rotbrauner Läuferverband",
+  "einsatzort": "Rechner · Backsteinwände der Musterstrecke, am Bahnhof nur an geeigneten Ziegelflächen",
+  "masse_m": [
+    0,
+    0,
+    0
+  ],
+  "pivot": "UV-Ursprung",
+  "ausrichtung": "Reihen waagerecht. Farbe sRGB, Normal OpenGL +Y und Rauheit linear. Keine metallischen Anteile.",
+  "kachel_m": [
+    2,
+    2
+  ],
+  "dateien": {
+    "farbe": "farbe.jpg",
+    "normal": "normal.jpg",
+    "rauheit": "rauheit.jpg"
+  },
+  "quelle": "https://polyhaven.com/a/brick_wall_10",
+  "lizenz": "CC0",
+  "belegt_oder_vorschlag": "vorschlag",
+  "offen": "Materialvorschlag. Gebäudespezifisch gegen die Bestandsfarbe prüfen. Den Bahnhof in Werk- oder Natursteinbereichen aussparen. Aufeinanderfolgende Reihen sind meist um eine halbe Steinlänge versetzt, einzelne Passstücke weichen ab.",
+  "regelstand": 2,
+  "quelle_kachel_m": [
+    1.9,
+    1.9
+  ],
+  "format_px": [
+    2048,
+    2048
+  ],
+  "mittlere_helligkeit_0_255": 98.3,
+  "messung_helligkeit": "sRGB-Luma Y′ (0,2126 / 0,7152 / 0,0722).",
+  "raster": "Etwa 8 Steinlängen und 22 Reihen je Kachel, einschließlich Fugen ungefähr 25 × 9 cm.",
+  "sha256": {
+    "farbe.jpg": "d72348d268d57d94ce5935c5eb9cec176981561e82325a8c16d7f0a73e257a8d",
+    "normal.jpg": "db00ad591ec37d972601d4cf466c99888ff5849ff8af63da3146938c772acf08",
+    "rauheit.jpg": "2d7f192ece6530cf8fff36ed165823042cdf242345f0c124b3b8bd907e48bef8",
+    "vorschau.jpg": "25237af948a6a1f3bb8f93857f2e4daae26b2e410afd5aabe35466e79e7af3a3"
+  },
+  "nutzdaten_bytes": 4248304
+}
