@@ -1,0 +1,31 @@
+MOD-WESTERN-01 · Bürgerhaus mit zwei Gauben, Westernstraße · Nordseite, Paderborn
+CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+buergerhaus.glb
+Eigener, neu konstruierter Außenbau. Geometrie, UVs, Reliefvereinfachungen, Materialbearbeitungen, Glas- und Emissionskarten sind eigene Arbeiten unter CC0 1.0. Der Bestand wurde für Lage und Maßstab ausgewertet. Das Paket enthält weder das Bestandsmesh noch Archivfotografien.
+
+Eingebettete JPG-Karten für Farbe, Normalen (+Y) und Rauheit sind Bearbeitungen folgender CC0-Quellen von Poly Haven. Die Kürzel N und R stehen für Normale und Rauheit.
+
+lime, limeN, limeR · MAT-PUTZ-01 · Rob Tuytel
+https://polyhaven.com/a/plastered_wall_04
+stone, stoneN, stoneR · MAT-WERKSTEIN-01 · auch Feinstruktur für den Schiefer · Rob Tuytel
+https://polyhaven.com/a/sandstone_cracks
+wood, woodN, woodR · MAT-HOLZ-LACK-01 · Rob Tuytel
+https://polyhaven.com/a/fine_grained_wood
+glass, glow · selbst berechnete Falten, Abschattung und Lichtverteilung · CC0
+
+vorschau.jpg
+Eigene Modellansichten und Satz · CC0 1.0. Zusätzlich im Renderstudio verwendet
+MAT-PFLASTER-01 · Charlotte Baglioni · CC0
+https://polyhaven.com/a/cobblestone_pavement
+HDR-DAEMMERUNG-01 · Greg Zaal, Dimitrios Savva, Jarod Guest · CC0
+https://polyhaven.com/a/belfast_sunset_puresky
+HDR-TAG-01 · Sergej Majboroda, Jarod Guest · CC0
+https://polyhaven.com/a/overcast_soil_puresky
+Lizenz der verwendeten Poly-Haven-Daten
+https://polyhaven.com/license
+
+karte.json und analyse.md
+Eigene Messwerte, Angaben und Texte · CC0 1.0. Historische Belege sind in analyse.md verlinkt. Fremde Fotografien und andere verlinkte Inhalte behalten ihre eigenen Rechte.

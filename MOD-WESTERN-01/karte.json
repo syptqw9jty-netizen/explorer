@@ -1,0 +1,773 @@
+{
+  "id": "MOD-WESTERN-01",
+  "zweck": "Passgenaue Nahfassung des zweigeschossigen Putzhauses mit mittiger Tür und zwei Gauben in t001. Eigenständige, unbeschriftete Hausvariante.",
+  "einsatzort": "Westernstraße · Nordseite · Rechner-Fassung",
+  "masse_m": [
+    14.119646,
+    11.994843,
+    15.119318
+  ],
+  "pivot": "Mitte der Front in der äußeren Wandebene, y = 0 am Sockelfuß. Vorsprünge vor der Wand positiv.",
+  "ausrichtung": "Meter, +Y oben, +Z zur Straße, +X nach rechts bei Blick von vorn",
+  "kachel_m": null,
+  "dateien": {
+    "modell": "buergerhaus.glb",
+    "vorschau": "vorschau.jpg",
+    "lizenz": "LIZENZ.txt",
+    "belege": "analyse.md"
+  },
+  "quelle": [
+    "https://commons.wikimedia.org/wiki/File:1915-Westerntor.jpg",
+    "https://github.com/syptqw9jty-netizen/explorer/tree/zulieferung/BEL-ECKHAUS-01",
+    "https://western-kompanie.de/wp-content/uploads/publikationen/Western-Heft-2012.pdf#page=55"
+  ],
+  "lizenz": "CC0",
+  "belegt_oder_vorschlag": "vorschlag",
+  "offen": "Historische Hausnummer ungeklärt. Vor Einbau von Nils bestätigen lassen. Die Zuordnung zum Hotel zur Post bleibt offen. Bei einer Entscheidung für das Hotel nicht überlagern.",
+  "belegt": "Direkt gemessener Spielbestand, fünf Achsen zur Straße, 39 Wandfenster, zwei Gaubenfenster, eine mittige Tür, Satteldach und Schiefermaterial.",
+  "vorschlag": "Bruchsteinfarbe, Anstrich, Fensterfaschen, Türkassetten, Profilmaße und Verteilung der beleuchteten Fenster sind Vorschläge nach lokalen Vergleichsbauten.",
+  "regelstand": 3,
+  "modell_bytes": 2283980,
+  "nutzdaten_bytes": 2283980,
+  "sha256": "3563f5aeee1ebe860a0efc247c4f9568ed42f2ca35ece7ff6f0bbf0e10c4cf0e",
+  "dreiecke": 20194,
+  "primitiven": 24,
+  "materialien": 11,
+  "bilder": "11 eingebettete JPEG bis 1024 px. Baustoffe mit Farbe, Tangentennormalen und Rauheit im G-Kanal.",
+  "mittlere_helligkeit_0_255": {
+    "WS01_Kalkputz": 174.0,
+    "WS01_Fasche": 189.7,
+    "WS01_Sandstein": 122.6,
+    "WS01_Fensterglas": 44.9,
+    "WS01_Rahmenlack": 180.7,
+    "WS01_Zink": 106.4,
+    "WS01_Messing": 153.1,
+    "WS01_Scheibe": 44.4,
+    "WS01_Eiche": 64.0,
+    "WS01_Schattenfuge": 19.6,
+    "WS01_Schiefer": 64.7
+  },
+  "helligkeit_methode": "sRGB-Luma 709 der linearen Textur mal Grundfarbfaktor, zurück in sRGB. Ohne Licht, Eckfarben und Emission.",
+  "abendlicht": {
+    "WS01_Scheibe": {
+      "abend_emissive_linear": [
+        1.0,
+        0.51,
+        0.19
+      ],
+      "tag_emissive_linear": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "standort": {
+    "main": "30b09faec8802ebe768e13a3b2191374aa9a2442",
+    "version": "v13-121",
+    "kachel": "daemmerungsrand/w/t/t001.glb",
+    "git_blob": "5d64ec69a8b5c6021aa3d04244edfb761aca1a37",
+    "frontpunkte_xz_m": [
+      [
+        96.40875,
+        -57.9043329
+      ],
+      [
+        108.678838,
+        -63.5524687
+      ]
+    ],
+    "bestandsmaterialien_front": [
+      "Dunkles Holz",
+      "Eichenholz",
+      "Fensterlaibung",
+      "Historisches Glas – Mittelgrund",
+      "Holzrahmen",
+      "Kalkstein",
+      "Putz 1"
+    ],
+    "materialien_im_pruefbereich": [
+      "Dunkles Holz",
+      "Eichenholz",
+      "Fensterlaibung",
+      "Historisches Glas – Mittelgrund",
+      "Holzrahmen",
+      "Kalkstein",
+      "Putz 1",
+      "Schiefer.001"
+    ],
+    "bestand_wand_b_t_h_m": [
+      13.50765,
+      13.72076,
+      6.44883
+    ],
+    "modell_wand_b_t_h_m": [
+      13.50765,
+      13.72076,
+      6.449
+    ],
+    "breitendifferenz_m": 0.0,
+    "bestand_fenster_vorne_pro_etage": [
+      4,
+      5
+    ],
+    "bestand_tueren_vorn": 1,
+    "bestand_und_modell_ausrichtung_y_rad": 0.4314007266,
+    "nachbar_grundrisse_schnitt_m2": {},
+    "projektion_weitere_kacheln_m2": {
+      "t000 · Boden · Haus": 185.335,
+      "t000 · Boden · Vorzone": 3.512,
+      "t000 · Wiese · scanbasiert · Haus": 185.335,
+      "t000 · Wiese · scanbasiert · Vorzone": 3.512
+    },
+    "hintergrund": "Rechteckige Baukörper aus Achsen der t001-Wände. Flächensumme der projizierten Dreiecke aus t000, 007, 012, 013, 022 und 023. Der Streifen vor der Wand hat die ganze Breite und reicht bis zur Vorderkante des jeweiligen Sockelbereichs. Boden und Wiese liegen auch unter Häusern. Kein Laufwegtest.",
+    "pivot_xyz_m": [
+      102.54379401,
+      0.12666158,
+      -60.72840078
+    ],
+    "drehung_y_rad": 0.4314007266,
+    "skalierung": [
+      1,
+      1,
+      1
+    ],
+    "status": "Standortvorschlag im Bestand. Vor Einbau von Nils bestätigen lassen.",
+    "oeffnungen_je_wand": [
+      9,
+      10,
+      10,
+      10
+    ],
+    "gauben": 2,
+    "ausschnitt": {
+      "mesh": 0,
+      "zaehlung": "ab null je Primitive, beide Grenzen inklusive, nur am benannten Git-Blob vor weiterer Bearbeitung",
+      "dreiecke": [
+        {
+          "primitive": 9,
+          "material": "Kalkstein",
+          "erstes_dreieck": 5920,
+          "letztes_dreieck": 6329,
+          "anzahl_ursprung": 13487
+        },
+        {
+          "primitive": 10,
+          "material": "Fensterlaibung",
+          "erstes_dreieck": 7850,
+          "letztes_dreieck": 8269,
+          "anzahl_ursprung": 16950
+        },
+        {
+          "primitive": 12,
+          "material": "Putz 1",
+          "erstes_dreieck": 84,
+          "letztes_dreieck": 119,
+          "anzahl_ursprung": 226
+        },
+        {
+          "primitive": 13,
+          "material": "Historisches Glas – Mittelgrund",
+          "erstes_dreieck": 3100,
+          "letztes_dreieck": 3285,
+          "anzahl_ursprung": 6774
+        },
+        {
+          "primitive": 14,
+          "material": "Holzrahmen",
+          "erstes_dreieck": 1126,
+          "letztes_dreieck": 1198,
+          "anzahl_ursprung": 2527
+        },
+        {
+          "primitive": 15,
+          "material": "Dunkles Holz",
+          "erstes_dreieck": 140,
+          "letztes_dreieck": 149,
+          "anzahl_ursprung": 330
+        },
+        {
+          "primitive": 16,
+          "material": "Eichenholz",
+          "erstes_dreieck": 77,
+          "letztes_dreieck": 82,
+          "anzahl_ursprung": 206
+        },
+        {
+          "primitive": 17,
+          "material": "Schiefer.001",
+          "erstes_dreieck": 8,
+          "letztes_dreieck": 19,
+          "anzahl_ursprung": 68
+        }
+      ]
+    },
+    "lageprobe_webgl": {
+      "entnommen": 1153,
+      "anzahl": 8,
+      "frames": [
+        {
+          "i": 0,
+          "night": false,
+          "p": [
+            106,
+            1.7149999999999999,
+            -50,
+            102.5,
+            4.215,
+            -61
+          ],
+          "t": 101065,
+          "e": 0
+        },
+        {
+          "i": 1,
+          "night": false,
+          "p": [
+            106,
+            1.7149999999999999,
+            -50,
+            102.5,
+            4.215,
+            -61
+          ],
+          "t": 120106,
+          "e": 0
+        },
+        {
+          "i": 0,
+          "night": true,
+          "p": [
+            106,
+            1.7149999999999999,
+            -50,
+            102.5,
+            4.215,
+            -61
+          ],
+          "t": 101065,
+          "e": 0
+        },
+        {
+          "i": 1,
+          "night": true,
+          "p": [
+            106,
+            1.7149999999999999,
+            -50,
+            102.5,
+            4.215,
+            -61
+          ],
+          "t": 120106,
+          "e": 0
+        },
+        {
+          "i": 0,
+          "night": false,
+          "p": [
+            118,
+            1.825,
+            -54,
+            104,
+            5.025,
+            -61
+          ],
+          "t": 145221,
+          "e": 0
+        },
+        {
+          "i": 1,
+          "night": false,
+          "p": [
+            118,
+            1.825,
+            -54,
+            104,
+            5.025,
+            -61
+          ],
+          "t": 164262,
+          "e": 0
+        },
+        {
+          "i": 0,
+          "night": true,
+          "p": [
+            118,
+            1.825,
+            -54,
+            104,
+            5.025,
+            -61
+          ],
+          "t": 145221,
+          "e": 0
+        },
+        {
+          "i": 1,
+          "night": true,
+          "p": [
+            118,
+            1.825,
+            -54,
+            104,
+            5.025,
+            -61
+          ],
+          "t": 164262,
+          "e": 0
+        },
+        {
+          "i": 0,
+          "night": false,
+          "p": [
+            104,
+            1.825,
+            -57.7,
+            102.54,
+            1.645,
+            -60.72
+          ],
+          "t": 101065,
+          "e": 0
+        },
+        {
+          "i": 1,
+          "night": false,
+          "p": [
+            104,
+            1.825,
+            -57.7,
+            102.54,
+            1.645,
+            -60.72
+          ],
+          "t": 120050,
+          "e": 0
+        },
+        {
+          "i": 0,
+          "night": true,
+          "p": [
+            104,
+            1.825,
+            -57.7,
+            102.54,
+            1.645,
+            -60.72
+          ],
+          "t": 101065,
+          "e": 0
+        },
+        {
+          "i": 1,
+          "night": true,
+          "p": [
+            104,
+            1.825,
+            -57.7,
+            102.54,
+            1.645,
+            -60.72
+          ],
+          "t": 120050,
+          "e": 0
+        }
+      ]
+    },
+    "oeffnungen_wand_lokal_m": {
+      "front": [
+        [
+          -6.052386,
+          -4.735945,
+          0.843974,
+          2.553563
+        ],
+        [
+          -3.36053,
+          -2.044088,
+          0.843974,
+          2.553563
+        ],
+        [
+          2.04284,
+          3.359282,
+          0.843974,
+          2.553563
+        ],
+        [
+          4.734697,
+          6.070796,
+          0.843974,
+          2.553563
+        ],
+        [
+          -6.052386,
+          -4.735945,
+          3.722143,
+          5.410092
+        ],
+        [
+          -3.36053,
+          -2.044088,
+          3.722143,
+          5.410092
+        ],
+        [
+          -0.668674,
+          0.667426,
+          3.722143,
+          5.410092
+        ],
+        [
+          2.04284,
+          3.359282,
+          3.722143,
+          5.410092
+        ],
+        [
+          4.734697,
+          6.070796,
+          3.722143,
+          5.410092
+        ]
+      ],
+      "rechts": [
+        [
+          -6.158944,
+          -4.822844,
+          0.843974,
+          2.553563
+        ],
+        [
+          -3.399065,
+          -2.082624,
+          0.843974,
+          2.553563
+        ],
+        [
+          -0.658845,
+          0.657597,
+          0.843974,
+          2.553563
+        ],
+        [
+          2.081376,
+          3.397817,
+          0.843974,
+          2.553563
+        ],
+        [
+          4.821596,
+          6.148647,
+          0.843974,
+          2.553563
+        ],
+        [
+          -6.158944,
+          -4.822844,
+          3.722143,
+          5.410092
+        ],
+        [
+          -3.399065,
+          -2.082624,
+          3.722143,
+          5.410092
+        ],
+        [
+          -0.658845,
+          0.657597,
+          3.722143,
+          5.410092
+        ],
+        [
+          2.081376,
+          3.397817,
+          3.722143,
+          5.410092
+        ],
+        [
+          4.821596,
+          6.148647,
+          3.722143,
+          5.410092
+        ]
+      ],
+      "rueckseite": [
+        [
+          -6.074852,
+          -4.747802,
+          0.843974,
+          2.553563
+        ],
+        [
+          -3.363338,
+          -2.055945,
+          0.843974,
+          2.553563
+        ],
+        [
+          -0.671482,
+          0.635911,
+          0.843974,
+          2.553563
+        ],
+        [
+          2.020374,
+          3.347425,
+          0.843974,
+          2.553563
+        ],
+        [
+          4.731888,
+          6.04833,
+          0.843974,
+          2.553563
+        ],
+        [
+          -6.074852,
+          -4.747802,
+          3.722143,
+          5.410092
+        ],
+        [
+          -3.363338,
+          -2.055945,
+          3.722143,
+          5.410092
+        ],
+        [
+          -0.671482,
+          0.635911,
+          3.722143,
+          5.410092
+        ],
+        [
+          2.020374,
+          3.347425,
+          3.722143,
+          5.410092
+        ],
+        [
+          4.731888,
+          6.04833,
+          3.722143,
+          5.410092
+        ]
+      ],
+      "links": [
+        [
+          -6.149895,
+          -4.842502,
+          0.843974,
+          2.553563
+        ],
+        [
+          -3.409674,
+          -2.082624,
+          0.843974,
+          2.553563
+        ],
+        [
+          -0.678503,
+          0.657597,
+          0.843974,
+          2.553563
+        ],
+        [
+          2.081376,
+          3.397817,
+          0.843974,
+          2.553563
+        ],
+        [
+          4.821596,
+          6.138038,
+          0.843974,
+          2.553563
+        ],
+        [
+          -6.149895,
+          -4.842502,
+          3.722143,
+          5.410092
+        ],
+        [
+          -3.409674,
+          -2.082624,
+          3.722143,
+          5.410092
+        ],
+        [
+          -0.678503,
+          0.657597,
+          3.722143,
+          5.410092
+        ],
+        [
+          2.081376,
+          3.397817,
+          3.722143,
+          5.410092
+        ],
+        [
+          4.821596,
+          6.138038,
+          3.722143,
+          5.410092
+        ]
+      ]
+    },
+    "konvention": "Pro Wand von außen gesehen. Ursprung an der jeweiligen Wandmitte am Sockel. Je Fenster x links, x rechts, y unten, y oben.",
+    "tuer_lokal_m": [
+      -0.673354,
+      0.668986,
+      0.043281,
+      2.575204
+    ],
+    "kamera_welt_position_ziel_m": {
+      "Alarm": [
+        106,
+        1.7149999999999999,
+        -50,
+        102.5,
+        4.215,
+        -61
+      ],
+      "Zeile": [
+        118,
+        1.825,
+        -54,
+        104,
+        5.025,
+        -61
+      ],
+      "Eintritt": [
+        104,
+        1.825,
+        -57.7,
+        102.54,
+        1.645,
+        -60.72
+      ]
+    },
+    "pruefung_oeffnungen": {
+      "vergleich": "Kanten der exportierten Glasflächen zu Bestandsöffnungen im jeweiligen Wandkoordinatensystem, Tür an vier Laibungsecken. Nur Breite und Höhe. Tiefe des Glases absichtlich verändert. Kachelpositionen sind quantisiert.",
+      "fenster_inkl_gauben": 41,
+      "tueren": 1,
+      "maximaler_fehler_fenster_xy_m": 4.1e-07,
+      "maximaler_fehler_tuer_xy_m": 3e-08,
+      "prueftoleranz_m": 1e-05
+    }
+  },
+  "pruefung": {
+    "validator": "2.0.0-dev.3.10",
+    "fehler": 0,
+    "warnungen": 0,
+    "isolierter_browser": {
+      "three": "128",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "files": [
+        [
+          "MOD-WESTERN-01/buergerhaus.glb",
+          24,
+          20194,
+          [
+            14.11965,
+            11.99484,
+            15.11932
+          ]
+        ]
+      ],
+      "emission": [
+        "WS01_Scheibe"
+      ],
+      "textures": [
+        1024,
+        512,
+        512,
+        1024,
+        512,
+        256,
+        512,
+        256,
+        1024,
+        512,
+        512,
+        1024,
+        1024,
+        512,
+        256,
+        512
+      ],
+      "frames": [
+        {
+          "i": 0,
+          "night": false,
+          "position_target_m": [
+            4.8,
+            1.708,
+            14.01,
+            0,
+            4.876,
+            0
+          ],
+          "tri": 20196,
+          "calls": 25,
+          "error": 0
+        },
+        {
+          "i": 0,
+          "night": true,
+          "position_target_m": [
+            4.8,
+            1.708,
+            14.01,
+            0,
+            4.876,
+            0
+          ],
+          "tri": 20196,
+          "calls": 25,
+          "error": 0
+        },
+        {
+          "i": 1,
+          "night": false,
+          "position_target_m": [
+            -2.141,
+            1.67,
+            4.52,
+            0,
+            1.833,
+            0
+          ],
+          "tri": 20140,
+          "calls": 23,
+          "error": 0
+        },
+        {
+          "i": 1,
+          "night": true,
+          "position_target_m": [
+            -2.141,
+            1.67,
+            4.52,
+            0,
+            1.833,
+            0
+          ],
+          "tri": 20140,
+          "calls": 23,
+          "error": 0
+        }
+      ],
+      "chromium": "131.0.6778.0"
+    },
+    "format": "1152 × 704, 58 Grad vertikal, lokaler Stand. Testboden hat zwei zusätzliche Dreiecke.",
+    "spiel": "Einbau und Bildrate offen."
+  },
+  "ordner_bytes": 2841801
+}
