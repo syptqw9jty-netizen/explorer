@@ -19,7 +19,7 @@ Weg B und C brauchen den Windows-Build von der Release-Seite des Repos.
 4. Diagnose: im Spiel Zahnrad → Zum Prüfen → „Diagnose ein/aus“.
    Ab 13.119 schneller: Taste **F3** blendet die Tafel oben in der Mitte ein und aus (Bilder/s, Stufe, Vorladezeit).
    Vergleich ohne Hausbauteile: Zahnrad → Ansicht → „Hausbauteile: aus“, dann neu starten. Bildeffekte: Zahnrad → Ansicht → „Bildeffekte“.
-5. Ab 13.134 neu zu prüfen (jeweils F3-Tafel fotografieren):
+5. Ab 13.135 neu zu prüfen (jeweils F3-Tafel fotografieren):
    Bahnhof nach der Ankunft · Westerntor mit gelbem Eckhaus · Bürgerhaus am Eingang der Westernstraße · Marienplatz mit Heinrichsdorff,
    Heising, Sparkasse und Bank · Kamp 1/3 neben dem Kaufhaus · Dom Südseite vom Domplatz, dann durch die Vorhalle bis vor das Portal.
    Achten auf: Ruckeln, wenn Häuser nachladen (Marienplatz ab 600 m, Kamp ab 165 m, Dom ab 115 m), und ob am Dom beim Näherkommen

@@ -157,3 +157,8 @@ Stand 07:40 · v13-134 · Entscheidung Nils: Sparkasse und Bank stehen direkt be
 - Die Bank ist jetzt 5,75 m versetzt (Weltversatz +5,614 / −1,241). Für MOD-PLATZZEILE-01 gilt damit: Die sechs Häuser geben zusammen 5,75 m ab
   (je 0,96 m), nicht 10 m. BEL-BANKGIEBEL-01 entfällt, die linke Giebelwand ist nicht mehr frei.
 
+Stand 13:15 · v13-135 · Entscheidung Nils: Sparkasse und Bank stehen bündig in einer Flucht.
+- Die Zeile Rathausplatz 14–2 ist um die äußere Ecke von Nr. 2 gedreht (rund 3,5°). Neue Frontlinie: von 442,264 / −206,679 (vordere rechte Ecke der Sparkasse)
+  bis 542,0 / −222,4. Länge 100,97 m statt 106,51 m; die Bank behält 14,75 m, Nr. 12–2 geben zusammen 5,54 m ab (je 0,92 m).
+  Für MOD-PLATZZEILE-01 gelten diese Werte, nicht die von 07:40.
+

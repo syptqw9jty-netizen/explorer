@@ -175,6 +175,14 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
   Die Testmaschine braucht am Marienplatz jetzt rund 11 Sekunden je Bild (vorher rund 0,1 s) und 315 s bis zum Start (vorher rund 255 s).
   Sie kann nur S3TC und rechnet ohne Grafikkarte; ob das auf echter Grafikkarte auch bremst, zeigt erst Vagon. Die Bank ragt hinten rund 1,7 m in den Baukörper der Sparkasse (von außen nicht sichtbar).
 
+## Runde 16 (12:15–13:15) · v13-135 · Entscheidung Nils: Sparkasse und Bank bündig, kein Versatz
+- Ursache des Versatzes: Die Front Heising/Sparkasse und die Front der Zeile Rathausplatz 14–2 liegen im Spiel auf zwei Linien, rund 6 m gegeneinander versetzt.
+- Lösung (`zlRechne`, `zlKnoten` neu): Die ganze Zeile dreht sich um die feste äußere Ecke von Nr. 2 (rund 3,5°), bis die vordere linke Ecke der Bank
+  auf der vorderen rechten Ecke der Sparkasse liegt. Keine Stufe mehr, auch nicht zwischen Bank und Nr. 12. Nr. 12–2 sind um 5 bis 8 % gestaucht.
+- Die freie Platzfläche (`RFREI`: Pflaster, Höhe, Begehbarkeit) folgt der neuen Front und reicht jetzt bis vor die Sparkasse; die dunkle Bodenplatte davor ist weg.
+- Geprüft (Tag, ohne Figuren, `pruef/r16-zeile-buendig.jpg`): bündiger Anschluss, durchgehendes Pflaster, keine Fehler; gemessen: Sparkasse und Bank gesperrt, Fläche davor frei.
+- Nicht geprüft: Dämmerung, Figuren und Fahrzeuge an der gedrehten Zeile; Rückseite der Zeile (rückt am Bankende 6 m nach hinten, dort können sich Baukörper überschneiden).
+
 ## Offene Liste (2-do)
 1. **Nachbarhäuser Westernstraße 24 und 28** neu, passend zur vollen Breite von Nr. 26 (bei ChatGPT angefragt: MOD-SCHLECHTENDAHL-NACHBARN-01); bis dahin freie Flächen. Hofbau hinter Nr. 26 ebenfalls neu.
 2. Überlagerte Fenster an der Kachelgrenze östlich von Nr. 26 beheben (Bestand, KRITIK-R3 Nr. 3).
