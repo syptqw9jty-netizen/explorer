@@ -1,0 +1,15 @@
+{
+  "validierte_GLB": 24,
+  "fehler": 0,
+  "warnungen": 0,
+  "dreiecke_v2": 161127,
+  "dreiecke_v3": 152887,
+  "portal_datei_identisch": true,
+  "rasterstrahlen": 2321080,
+  "fehlstellen_im_test": 0,
+  "texturen_rgba_mit_mips_bytes_modular_geteilt": 161830229,
+  "texturen_rgba_mit_mips_bytes_kompakt_geteilt": 22020096,
+  "referenz": "Three.js r128, Mesa EGL mit GLES-Adapter. WebGLRenderer, vier Modellansichten pro Fassung, jeweils GL-Fehlercode 0. Ohne Stadtgeometrie, Nachbearbeitung und Wetter.",
+  "viewer": "11 Kameras, Lichtwechsel und Reset in separatem Javascript-Test mit nachgebildeten Seitenelementen bei 390 × 655 und 980 × 675 geprüft.",
+  "offen": "Browser-, iPhone- und Spieltest. Keine Aussage über Physik oder topologische Wasserdichtigkeit."
+}

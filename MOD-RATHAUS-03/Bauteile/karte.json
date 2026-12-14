@@ -1,0 +1,273 @@
+{
+  "zweck": "Einzelteile zur Wiederverwendung. Im Haus bereits modelliert. Nicht zusätzlich laden.",
+  "einheit": "m",
+  "pivot": "Bauteilachse auf Höhe der tiefsten Stelle. Die Fassadenebene liegt bei Z=0, die Säulenachse bei Z=-0,56 m.",
+  "ausrichtung": "Vorne +Z, Höhe +Y, rechts +X. Ohne Rathausdrehung.",
+  "hinweis": "Fassadenbauteile für Wandanschluss, zum Teil mit offener Rückseite. Feste Tageszeit und feste Zeigerstellung sind gestalterische Annahmen.",
+  "dateien": [
+    {
+      "datei": "01_Fenster_zweifach.glb",
+      "bytes": 280152,
+      "dreiecke": 870,
+      "primitives": 9,
+      "masse_xyz_m": [
+        1.896,
+        1.9206,
+        0.3345
+      ],
+      "min_xyz_m": [
+        -0.948,
+        0.0,
+        -0.145
+      ],
+      "max_xyz_m": [
+        0.948,
+        1.9206,
+        0.1895
+      ],
+      "sha256": "7490bb45b66127753d5b6faee0a21adf99c235145354ea5701b41248ebdf0aab"
+    },
+    {
+      "datei": "02_Fenster_dreifach.glb",
+      "bytes": 303316,
+      "dreiecke": 1168,
+      "primitives": 10,
+      "masse_xyz_m": [
+        2.684,
+        1.9206,
+        0.3345
+      ],
+      "min_xyz_m": [
+        -1.342,
+        0.0,
+        -0.145
+      ],
+      "max_xyz_m": [
+        1.342,
+        1.9206,
+        0.1895
+      ],
+      "sha256": "1170abf3f0b33d378778e088d01917bc7ee05652146d4850e64af99d07fd09ef"
+    },
+    {
+      "datei": "03_Fenster_vierfach.glb",
+      "bytes": 326368,
+      "dreiecke": 1466,
+      "primitives": 11,
+      "masse_xyz_m": [
+        3.336,
+        1.9296,
+        0.3345
+      ],
+      "min_xyz_m": [
+        -1.668,
+        0.0,
+        -0.145
+      ],
+      "max_xyz_m": [
+        1.668,
+        1.9296,
+        0.1895
+      ],
+      "sha256": "473d567646bfdc165070aa1ae1a3b3aae4e08a40ff9bddbda0c7bfb0cf0b27f9"
+    },
+    {
+      "datei": "04_Kellerfenster.glb",
+      "bytes": 175836,
+      "dreiecke": 122,
+      "primitives": 3,
+      "masse_xyz_m": [
+        1.007,
+        0.982,
+        0.232
+      ],
+      "min_xyz_m": [
+        -0.5035,
+        0.0,
+        -0.133
+      ],
+      "max_xyz_m": [
+        0.5035,
+        0.982,
+        0.099
+      ],
+      "sha256": "6b67f8c5c2baafa938cef81cd3fac14129d53e5f1f83c44799e60e1f8c0710fb"
+    },
+    {
+      "datei": "05_Nordportal.glb",
+      "bytes": 347112,
+      "dreiecke": 1342,
+      "primitives": 9,
+      "masse_xyz_m": [
+        2.924,
+        3.4162,
+        0.611
+      ],
+      "min_xyz_m": [
+        -1.462,
+        0.0,
+        -0.1825
+      ],
+      "max_xyz_m": [
+        1.462,
+        3.4162,
+        0.4285
+      ],
+      "sha256": "ebc0c2fbd1034b065a1fa8aaa2fe7370abdef7c594652bc70ae548b72f846815"
+    },
+    {
+      "datei": "06_Nebeneingang.glb",
+      "bytes": 312392,
+      "dreiecke": 964,
+      "primitives": 9,
+      "masse_xyz_m": [
+        1.896,
+        3.406,
+        0.611
+      ],
+      "min_xyz_m": [
+        -0.948,
+        0.0,
+        -0.1825
+      ],
+      "max_xyz_m": [
+        0.948,
+        3.406,
+        0.4285
+      ],
+      "sha256": "c64da933fdffe1abd1b5b543e5d394274e80c970cc5759853b7166f63cb97303"
+    },
+    {
+      "datei": "07_Laubensaeule.glb",
+      "bytes": 263504,
+      "dreiecke": 1100,
+      "primitives": 3,
+      "masse_xyz_m": [
+        1.15,
+        1.8795,
+        1.15
+      ],
+      "min_xyz_m": [
+        -0.575,
+        0.0,
+        -1.135
+      ],
+      "max_xyz_m": [
+        0.575,
+        1.8795,
+        0.015
+      ],
+      "sha256": "f0695ad47b295aa768528f971d843f86b4d0493f3e579990843e116ceb0bd3c7"
+    },
+    {
+      "datei": "08_Rundbogen.glb",
+      "bytes": 281392,
+      "dreiecke": 610,
+      "primitives": 4,
+      "masse_xyz_m": [
+        3.3954,
+        1.7236,
+        1.072
+      ],
+      "min_xyz_m": [
+        -1.6977,
+        0.0,
+        -0.93
+      ],
+      "max_xyz_m": [
+        1.6977,
+        1.7236,
+        0.142
+      ],
+      "sha256": "7ca42057d7012e044ab453f0ab6c8e09c1e7334a81a493e780c2202b66b8d885"
+    },
+    {
+      "datei": "09_Erker.glb",
+      "bytes": 757276,
+      "dreiecke": 4204,
+      "primitives": 15,
+      "masse_xyz_m": [
+        3.546,
+        4.9515,
+        1.3355
+      ],
+      "min_xyz_m": [
+        -1.773,
+        0.0,
+        -0.12
+      ],
+      "max_xyz_m": [
+        1.773,
+        4.9515,
+        1.2155
+      ],
+      "sha256": "1881395ec939acb3c0d067fdaaa5e44b02656f510c07cb5a24c6d233542feb18"
+    },
+    {
+      "datei": "10_Uhr.glb",
+      "bytes": 214736,
+      "dreiecke": 713,
+      "primitives": 5,
+      "masse_xyz_m": [
+        1.3935,
+        1.3973,
+        0.326
+      ],
+      "min_xyz_m": [
+        -0.7047,
+        0.0,
+        -0.085
+      ],
+      "max_xyz_m": [
+        0.6888,
+        1.3973,
+        0.241
+      ],
+      "sha256": "d33393fbfece1443d0aba9d409eb7cbf06cf9b1104e198e2beff7f1efcc056b2"
+    },
+    {
+      "datei": "11_Spitze.glb",
+      "bytes": 178496,
+      "dreiecke": 224,
+      "primitives": 2,
+      "masse_xyz_m": [
+        0.388,
+        1.58,
+        0.25
+      ],
+      "min_xyz_m": [
+        -0.194,
+        0.0,
+        -0.125
+      ],
+      "max_xyz_m": [
+        0.194,
+        1.58,
+        0.125
+      ],
+      "sha256": "7698e152c3b691ee229e885677d2c562533d43093331328200fb5bf20fcf937f"
+    },
+    {
+      "datei": "12_Fallrohr.glb",
+      "bytes": 12020,
+      "dreiecke": 220,
+      "primitives": 2,
+      "masse_xyz_m": [
+        0.2397,
+        7.9891,
+        0.507
+      ],
+      "min_xyz_m": [
+        -0.1198,
+        0.0,
+        0.003
+      ],
+      "max_xyz_m": [
+        0.1198,
+        7.9891,
+        0.51
+      ],
+      "sha256": "b12a7c41b861350b2bb15fb991a7e8726dd806f69c5c07dab4a2b032805c402b"
+    }
+  ]
+}

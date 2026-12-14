@@ -1,0 +1,701 @@
+{
+  "id": "MOD-RATHAUS-03",
+  "zweck": "Komplette Außenhülle als Ersatz der sechs Außenmodule 02 für die Desktop-Nahstufe",
+  "einsatzort": "Paderborn, historisches Rathaus am Rathausplatz",
+  "jahr": 1933,
+  "status": "Private Modellstudie, im Hauptspiel nicht eingebaut",
+  "masse_m": {
+    "ost_west": 29.843,
+    "nord_sued": 25.611,
+    "hoehe": 20.71
+  },
+  "min_max_hausachsen_m": [
+    [
+      -14.97,
+      -13.1055,
+      -0.01
+    ],
+    [
+      14.873,
+      12.5055,
+      20.7
+    ]
+  ],
+  "position_spiel": [
+    531.185,
+    "RH.n.position.y beibehalten",
+    -201.965
+  ],
+  "pivot": "Unveraendert zum bestehenden Rathaus. Native Orientierung 0.066 rad bereits in den Vertices.",
+  "drehung_y": 0,
+  "ausrichtung": "glTF +Y nach oben, vor der eingerechneten Drehung +X Osten und +Z Süden. In der Messung stehen min_lokal und max_lokal in der Folge Ost, Nord, Höhe.",
+  "lageprobe_xz_welt": {
+    "korpus": [
+      [
+        522.5148,
+        -189.476
+      ],
+      [
+        546.4975,
+        -191.0611
+      ],
+      [
+        544.9687,
+        -214.1907
+      ],
+      [
+        520.986,
+        -212.6055
+      ]
+    ],
+    "front_laubengang": [
+      [
+        517.4209,
+        -189.1393
+      ],
+      [
+        515.8921,
+        -212.2688
+      ]
+    ],
+    "portalachsen": [
+      [
+        520.5209,
+        -202.4327
+      ],
+      [
+        520.6832,
+        -199.9781
+      ]
+    ],
+    "sued_erker_aussen": [
+      529.0494,
+      -188.8797
+    ],
+    "nord_erker_aussen": [
+      527.3853,
+      -214.0567
+    ],
+    "bestand": "Vorige Außenhülle am selben Rathauspivot vollständig ausblenden. Die Frontlinie ist kein Kollisionspolygon. Lauben freihalten."
+  },
+  "sperre_xz": [
+    {
+      "teil": "Laubensaeule",
+      "polygon_xz": [
+        [
+          517.5654,
+          -204.5424
+        ],
+        [
+          517.4654,
+          -204.8364
+        ],
+        [
+          517.2317,
+          -205.0411
+        ],
+        [
+          516.9271,
+          -205.1015
+        ],
+        [
+          516.6331,
+          -205.0015
+        ],
+        [
+          516.4284,
+          -204.7679
+        ],
+        [
+          516.368,
+          -204.4632
+        ],
+        [
+          516.468,
+          -204.1692
+        ],
+        [
+          516.7016,
+          -203.9645
+        ],
+        [
+          517.0062,
+          -203.9041
+        ],
+        [
+          517.3003,
+          -204.0041
+        ],
+        [
+          517.5049,
+          -204.2377
+        ]
+      ]
+    },
+    {
+      "teil": "Laubensaeule",
+      "polygon_xz": [
+        [
+          517.3273,
+          -208.1445
+        ],
+        [
+          517.2273,
+          -208.4386
+        ],
+        [
+          516.9937,
+          -208.6432
+        ],
+        [
+          516.689,
+          -208.7036
+        ],
+        [
+          516.395,
+          -208.6036
+        ],
+        [
+          516.1903,
+          -208.37
+        ],
+        [
+          516.1299,
+          -208.0654
+        ],
+        [
+          516.2299,
+          -207.7713
+        ],
+        [
+          516.4635,
+          -207.5667
+        ],
+        [
+          516.7682,
+          -207.5062
+        ],
+        [
+          517.0622,
+          -207.6062
+        ],
+        [
+          517.2669,
+          -207.8399
+        ]
+      ]
+    },
+    {
+      "teil": "Laubensaeule",
+      "polygon_xz": [
+        [
+          517.0872,
+          -211.7766
+        ],
+        [
+          516.9872,
+          -212.0706
+        ],
+        [
+          516.7536,
+          -212.2753
+        ],
+        [
+          516.4489,
+          -212.3357
+        ],
+        [
+          516.1549,
+          -212.2357
+        ],
+        [
+          515.9502,
+          -212.0021
+        ],
+        [
+          515.8898,
+          -211.6974
+        ],
+        [
+          515.9898,
+          -211.4034
+        ],
+        [
+          516.2234,
+          -211.1987
+        ],
+        [
+          516.5281,
+          -211.1383
+        ],
+        [
+          516.8221,
+          -211.2383
+        ],
+        [
+          517.0268,
+          -211.4719
+        ]
+      ]
+    },
+    {
+      "teil": "Laubensaeule",
+      "polygon_xz": [
+        [
+          518.5408,
+          -189.7846
+        ],
+        [
+          518.4408,
+          -190.0786
+        ],
+        [
+          518.2072,
+          -190.2833
+        ],
+        [
+          517.9025,
+          -190.3437
+        ],
+        [
+          517.6085,
+          -190.2437
+        ],
+        [
+          517.4038,
+          -190.0101
+        ],
+        [
+          517.3434,
+          -189.7054
+        ],
+        [
+          517.4434,
+          -189.4114
+        ],
+        [
+          517.677,
+          -189.2067
+        ],
+        [
+          517.9817,
+          -189.1463
+        ],
+        [
+          518.2757,
+          -189.2463
+        ],
+        [
+          518.4804,
+          -189.4799
+        ]
+      ]
+    },
+    {
+      "teil": "Laubensaeule",
+      "polygon_xz": [
+        [
+          518.2882,
+          -193.6062
+        ],
+        [
+          518.1882,
+          -193.9003
+        ],
+        [
+          517.9546,
+          -194.1049
+        ],
+        [
+          517.6499,
+          -194.1654
+        ],
+        [
+          517.3559,
+          -194.0654
+        ],
+        [
+          517.1512,
+          -193.8317
+        ],
+        [
+          517.0908,
+          -193.5271
+        ],
+        [
+          517.1908,
+          -193.233
+        ],
+        [
+          517.4244,
+          -193.0284
+        ],
+        [
+          517.7291,
+          -192.968
+        ],
+        [
+          518.0231,
+          -193.068
+        ],
+        [
+          518.2278,
+          -193.3016
+        ]
+      ]
+    },
+    {
+      "teil": "Laubensaeule",
+      "polygon_xz": [
+        [
+          518.0316,
+          -197.4878
+        ],
+        [
+          517.9317,
+          -197.7818
+        ],
+        [
+          517.698,
+          -197.9865
+        ],
+        [
+          517.3934,
+          -198.0469
+        ],
+        [
+          517.0993,
+          -197.9469
+        ],
+        [
+          516.8947,
+          -197.7133
+        ],
+        [
+          516.8343,
+          -197.4086
+        ],
+        [
+          516.9343,
+          -197.1146
+        ],
+        [
+          517.1679,
+          -196.9099
+        ],
+        [
+          517.4725,
+          -196.8495
+        ],
+        [
+          517.7666,
+          -196.9495
+        ],
+        [
+          517.9712,
+          -197.1831
+        ]
+      ]
+    }
+  ],
+  "begehbar": "5 Portalstufen je 0.1512m, Auftritt0.344m. Schwelle0.756m. Laube0.30m. Keine zusaetzliche Groundplane.",
+  "quelle": [
+    {
+      "nr": 1,
+      "quelle": "Junkers Luftbild 22182. Archivsignatur LAV NRW R RW 0229 22182, als Aufnahme der 1930er-Jahre bezeichnet. Auf derselben Seite Aufnahme Kastner um 1912, FD 187 912.",
+      "url": "https://pb.westfalenhoefe.de/doku.php?id=wiki%3Apaderborn_paderborn_stadt_0000_p",
+      "belegt": "Schrägsicht auf die Dachfläche mit zwei größeren Gauben, gestaffelte Schauseite, helle Fensterteilung. Zweite Aufnahme als Vergleich für die Südansicht. Ein exakter Aufnahmetag 1933 ist nicht gesichert."
+    },
+    {
+      "nr": 2,
+      "quelle": "Karl Emil Otto Fritsch, Denkmäler deutscher Renaissance, Band 3, 1891, Tafel 166",
+      "url": "https://commons.wikimedia.org/wiki/File:Denkm%C3%A4ler_deutscher_Renaissance_-_Band3_-_0166.jpg",
+      "belegt": "Gliederung an der Marktseite, Portal und Arkaden, Giebelkontur. Die Kleinteile sind vereinfacht."
+    },
+    {
+      "nr": 3,
+      "quelle": "Max Sonnen, Die Weserrenaissance, 1918, Abb. 123–125",
+      "url": "https://digital.ub.uni-paderborn.de/download/pdf/974157.pdf",
+      "belegt": "Süderker, Fensterpfosten und Laubengang mit Gewölben und Zugankern."
+    },
+    {
+      "nr": 4,
+      "quelle": "Albert Ludorff, Bau- und Kunstdenkmäler des Kreises Paderborn, 1899, Tafeln 97–98",
+      "url": "https://digital.ub.uni-paderborn.de/download/pdf/450586.pdf",
+      "belegt": "Vorkriegsansichten der Traufseite, Einfassung der seitlichen Zugänge und Fenstergruppen."
+    },
+    {
+      "nr": 5,
+      "quelle": "Dehio, Paderborn, Rathaus, Rundbogen",
+      "url": "https://de.dehio.org/ausstattungsobjekt/paderborn-rathaus-rundbogen-0",
+      "belegt": "Erker an den Traufseiten und Werksteingliederung. Als Ergänzung zu den älteren Aufnahmen herangezogen."
+    }
+  ],
+  "lizenz": "Eigene Modellgeometrie und prozedurale Materialien CC0 1.0, siehe LIZENZ.txt",
+  "belegt": "Grundgliederung der Marktseite, Doppelportal, Ausluchten, Säulen, Fensterpfosten, Trauferker und Nordportale nach den verlinkten Aufnahmen.",
+  "vorschlag": [
+    "Die Fassaden sind nach Aufnahmen unterschiedlicher Jahre rekonstruiert. Kein vollständiges Aufmaß von 1933.",
+    "Lage und Teilung insbesondere der Nord- und Ostfenster, Gaubendetails, historische Dachfarbe und Steinfarbtöne sind angenähert.",
+    "Uhrzeit, Glockenbereich, feines Steinornament, Türschnitzerei und Beschläge sind vereinfacht.",
+    "Fenster bleiben optisch geschlossen. Abendliche Beleuchtung ist ein Vorschlag."
+  ],
+  "offen": [
+    "Innenräume der Version 01 separat laden. Ausluchten, Fensterfluchten, Decken zum Dach und Türöffnungen anpassen.",
+    "Vor Einbau in der Stadt Verankerung, Nachbarabstände, Stufen und Kollisionen kontrollieren.",
+    "Test in der echten Spielstadt und auf dem iPhone steht aus."
+  ],
+  "material_helligkeit_0_255": {
+    "RH03_fuss": 137.2,
+    "RH03_stein": 167.1,
+    "RH03_hell": 184.0,
+    "RH03_putz": 218.7,
+    "RH03_waffel": 174.1,
+    "RH03_kalk": 197.9,
+    "RH03_eisen": 46.9,
+    "RH03_dach": 88.1,
+    "RH03_zink": 85.3,
+    "RH03_holz": 70.8,
+    "RH03_glas2": 72.2,
+    "RH03_dunkel": 45.3,
+    "RH03_ziegel": 96.1,
+    "RH03_glas0": 71.1,
+    "RH03_rahmen": 186.4,
+    "RH03_messing": 136.9,
+    "RH03_glas3": 79.7,
+    "RH03_glas1": 83.3,
+    "RH03_ziffer": 220.9,
+    "RHHD_Eichenholz": 80.0,
+    "RHHD_Griffbronze": 114.3,
+    "RHHD_Holzprofil": 68.1,
+    "RHHD_Kalkputz": 208.6,
+    "RHHD_Profilstein": 178.4,
+    "RHHD_Schmiedeeisen": 50.8,
+    "RHHD_Sockel": 143.7,
+    "RHHD_Waffelquader": 170.7,
+    "RHHD_Werkstein": 173.3
+  },
+  "messart": "Mittlere sRGB-Helligkeit der Farbtextur mit linearem Farbfaktor, ohne Licht, Vertexfarben und AO, gewichtet nach Rec. 709.",
+  "kachel_m": "Putz und Kalk in der Standardprojektion 2,7 m. Stein 1,14 m. Dach, Glas, Portale und Sonderteile besitzen eigene UVs.",
+  "modelle": {
+    "arkaden.glb": {
+      "Dreiecke": 18864,
+      "Bytes": 3031960,
+      "min_lokal": [
+        -14.97,
+        -12.0372,
+        0.0
+      ],
+      "max_lokal": [
+        -9.335,
+        11.4372,
+        3.98
+      ],
+      "sha256": "31f594b672ebd492783f0e20dda2e11d13f128fa0a3549c5ceede04f95ea3f3c",
+      "primitives": 14,
+      "ao_px": 2048,
+      "texel_pro_m": 42.79
+    },
+    "dach.glb": {
+      "Dreiecke": 2550,
+      "Bytes": 1547612,
+      "min_lokal": [
+        -9.447,
+        -11.988,
+        7.782
+      ],
+      "max_lokal": [
+        14.558,
+        11.388,
+        18.109
+      ],
+      "sha256": "05c567c4b9b2a862740c37ce162018cf43af1fb2724899f9cec9c1ffc2531035",
+      "primitives": 9,
+      "ao_px": 2048,
+      "texel_pro_m": 38.14
+    },
+    "erker.glb": {
+      "Dreiecke": 8408,
+      "Bytes": 1644228,
+      "min_lokal": [
+        -4.767,
+        -13.1055,
+        3.5198
+      ],
+      "max_lokal": [
+        -1.221,
+        12.5055,
+        8.4713
+      ],
+      "sha256": "6517617b2c3d363f9efaa22a6cbeff83297bbb3ea9e00482f737ba7bd5b56d24",
+      "primitives": 30,
+      "ao_px": 1024,
+      "texel_pro_m": 56.99
+    },
+    "markt.glb": {
+      "Dreiecke": 17413,
+      "Bytes": 3423896,
+      "min_lokal": [
+        -14.7695,
+        -12.175,
+        0.0
+      ],
+      "max_lokal": [
+        -9.235,
+        11.575,
+        8.2853
+      ],
+      "sha256": "56796920d8fc3bb0d9d21ff7eaa62db49baa730dc6b91df86a3f587abe9b0cdd",
+      "primitives": 58,
+      "ao_px": 2048,
+      "texel_pro_m": 47.62
+    },
+    "nord.glb": {
+      "Dreiecke": 15088,
+      "Bytes": 3230652,
+      "min_lokal": [
+        -9.505,
+        11.05,
+        -0.01
+      ],
+      "max_lokal": [
+        14.605,
+        11.8,
+        7.993
+      ],
+      "sha256": "784fd96516d3d4217351537607a72c28e11058cdf8f71b8d8927695b03b35f1e",
+      "primitives": 15,
+      "ao_px": 2048,
+      "texel_pro_m": 59.43
+    },
+    "ost.glb": {
+      "Dreiecke": 7478,
+      "Bytes": 1471580,
+      "min_lokal": [
+        14.32,
+        -11.97,
+        0.0
+      ],
+      "max_lokal": [
+        14.744,
+        11.37,
+        7.849
+      ],
+      "sha256": "fc0748839f1a6a2b63e3ef5e59372f5210f058cac13390fd3247dbe173ec149a",
+      "primitives": 14,
+      "ao_px": 1024,
+      "texel_pro_m": 31.02
+    },
+    "ostgiebel.glb": {
+      "Dreiecke": 6035,
+      "Bytes": 1240156,
+      "min_lokal": [
+        14.25,
+        -12.23,
+        7.6607
+      ],
+      "max_lokal": [
+        14.873,
+        11.41,
+        19.955
+      ],
+      "sha256": "d51a2278ea505ee2866a3d38f1bf2d522a15db22759f341cced81c84b1e6b1af",
+      "primitives": 12,
+      "ao_px": 1024,
+      "texel_pro_m": 42.2
+    },
+    "portal_hd.glb": {
+      "Dreiecke": 28784,
+      "Bytes": 2824224,
+      "min_lokal": [
+        -14.95,
+        -2.97,
+        0.0032
+      ],
+      "max_lokal": [
+        -9.86,
+        2.85,
+        4.52
+      ],
+      "sha256": "195279512fdfaccb36063a92170019eb11e0fccf6d2c01974bf726a9abdcfb05",
+      "primitives": 24,
+      "ao_px": 1024,
+      "texel_pro_m": 42.14
+    },
+    "schaugiebel.glb": {
+      "Dreiecke": 11794,
+      "Bytes": 1893148,
+      "min_lokal": [
+        -14.7695,
+        -11.927,
+        7.5384
+      ],
+      "max_lokal": [
+        -9.01,
+        11.562,
+        12.93
+      ],
+      "sha256": "5177c07472d4db028988ac6f795753a6a447ce11b7457d8397aaefccc4ebf6df",
+      "primitives": 26,
+      "ao_px": 1024,
+      "texel_pro_m": 46.74
+    },
+    "sued.glb": {
+      "Dreiecke": 14918,
+      "Bytes": 3095336,
+      "min_lokal": [
+        -9.505,
+        -12.4,
+        -0.005
+      ],
+      "max_lokal": [
+        14.605,
+        -11.65,
+        7.993
+      ],
+      "sha256": "be92952a38b66682c192c7a7e8c5623fd74a462ca5f2f3840bf38dd161672a24",
+      "primitives": 15,
+      "ao_px": 2048,
+      "texel_pro_m": 42.18
+    },
+    "westgiebel.glb": {
+      "Dreiecke": 21555,
+      "Bytes": 2671024,
+      "min_lokal": [
+        -10.29,
+        -12.23,
+        7.6607
+      ],
+      "max_lokal": [
+        -9.165,
+        11.41,
+        20.7
+      ],
+      "sha256": "09f1bc41e503d9f67b9b6285edf7b25c529de399d440c0ad70ba1edbd504a78f",
+      "primitives": 14,
+      "ao_px": 1024,
+      "texel_pro_m": 35.04
+    }
+  },
+  "kompakt": {
+    "datei": "Rathaus_1933_03.glb",
+    "bytes": 12921104,
+    "dreiecke": 152887,
+    "primitives": 41,
+    "masse_xyz_m": [
+      31.2064,
+      20.71,
+      26.0711
+    ],
+    "min_xyz_m": [
+      -15.6879,
+      -0.01,
+      -12.6885
+    ],
+    "max_xyz_m": [
+      15.5185,
+      20.7,
+      13.3827
+    ],
+    "sha256": "e5fda011108664096c8b05edaf4e72c529f72f9592faa7d7d1179533985d485d"
+  }
+}

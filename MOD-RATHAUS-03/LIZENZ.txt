@@ -1,0 +1,10 @@
+Rathaus Paderborn 1933 · Außenansicht 03
+
+Die neu konstruierte Architektur, die zwölf abgeleiteten Einzelteile, prozedurale Materialkarten, Schattenkarten sowie die eigenen Modellierungs- und Prüfscripte sind eigene Erzeugnisse und unter CC0 1.0 freigegeben.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+portal_hd.glb stammt unverändert aus MOD-RATHAUS-NAH-02. Für die dort eigens erstellte Portalgeometrie und die zugehörigen Texturen gilt weiterhin die dortige CC0-Freigabe.
+
+Die früheren Rathausmodelle dienten zur Orientierung und zum Vergleich. Nur die beiden Vergleichstafeln enthalten auch Abbildungen des alten Projektstands. Dessen ursprüngliche Rechte bleiben unberührt. Es liegen keine übernommenen Archivfotos oder Archivtexturen bei. Die unter Quellen.md genannten Abbildungen sind gesondert zu beurteilen.
+
+Three.js r128 mit GLTFLoader und OrbitControls im Offline-Betrachter unterliegt der MIT-Lizenz in THREE-LICENSE.txt und im HTML. Externe Entwicklungsabhängigkeiten unterliegen den jeweiligen Lizenzen ihrer Anbieter.
