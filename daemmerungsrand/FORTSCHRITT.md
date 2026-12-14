@@ -231,6 +231,12 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Befund Lieferung: Schild „Café Wiemuth“ mit fehlerhaftem Buchstaben in der Textur. Das kleine Kachelhaus auf der Platzfläche davor steht unverändert.
 - MOD-RATHAUS-03 verglichen (`pruef/r22-rathaus-vergleich.jpg`) und nicht veröffentlicht: aus der Nähe schärfer, aber Giebelzier, Wappen, Pfannendach, Gauben und Patina fehlen gegenüber dem Bestand; Testseite fiel am Ende auf den Startbildschirm zurück. Liegt auf Zweig `rathaus-03b`.
 
+## Runde 23 (23:45–00:50) · v13-141 · Am Busdorf, Teil 1
+- Eingebaut als Zubauten bis 170 m (`w/zu/bd/`): Gemeindehaus Kasseler Straße 5, Fachwerkhaus gegenüber der Synagoge, Gartenmauer mit Eisengitter. Höhe wie die Synagoge; alte Kachelkörper per Schnitt `K` entfernt (Grenze 0,8 m über die Hauskante hinaus, sonst bleiben halbe Wände stehen).
+- Geprüft (`pruef/r24-busdorf.jpg`, links vorher): Tag mit/ohne, Dämmerung; keine Fehler; beide Zugänge der Synagoge und die Straße frei gemessen; Storymarken unverändert.
+- Bewusst nicht eingebaut: St. Vincenz (Storymarke `busdorf.halt` 872/−374 läge im Haus – braucht Nils' Entscheidung), Dachring der Synagoge (greift in die Innenansicht), Nahdetails 02, Häuser 2/3/4/4a/7/9, Nordmauer, Westvorhalle der Busdorfkirche, Kasseler Straße 1/3.
+- Nicht geprüft: Gang durch die Tore in die Synagoge im laufenden Spiel, Figuren, Szene 14 (Kameraziel 851/−375 liegt 0,3 m neben der Freitreppe).
+
 ## Offene Liste (2-do)
 1. **Nachbarhäuser Westernstraße 24 und 28** neu, passend zur vollen Breite von Nr. 26 (bei ChatGPT angefragt: MOD-SCHLECHTENDAHL-NACHBARN-01); bis dahin freie Flächen. Hofbau hinter Nr. 26 ebenfalls neu.
 2. Überlagerte Fenster an der Kachelgrenze östlich von Nr. 26 beheben (Bestand, KRITIK-R3 Nr. 3).
