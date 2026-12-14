@@ -1,0 +1,129 @@
+{
+  "id": "MOD-SYNAGOGE-MAUER-02",
+  "datei": "MOD-SYNAGOGE-MAUER-02.glb",
+  "zweck": "Gartenmauer und Eisengitter · Nahdetails als Ergänzung",
+  "einsatzort": "Am Busdorf 1",
+  "massstab": "Meter, Y oben, lokale Front +Z",
+  "achse_masse": [
+    "Breite X",
+    "Höhe Y",
+    "Tiefe Z"
+  ],
+  "pivot": [
+    847.9334,
+    0,
+    -385.90456
+  ],
+  "ausrichtung": {
+    "rotation_y_rad": 0.173896327,
+    "bezug": "Welt, Three.js · x Ost, z Süd. Y wie SYB, bei Südfassaden +0,12 m. Vor Ort Höhe prüfen."
+  },
+  "belegt": "Erhöhter Sockel, Backsteinband und Eisengitter erscheinen auf beiden Karten. Die beiden Öffnungen richten sich nach den Stufen im Spiel.",
+  "vorschlag": "Teilung der Gitter, Zierkreise, Pfostenprofile, Höhen und Beetkanten folgen dem perspektivischen Eindruck. Ergänzungen in 02 sind gestalterische Annäherungen. Versetzte Ziegellagen mit unterschiedlichem Brand, einzelne Abdeckplatten, eingerollte Eisenbänder, Niete und Pfostenfüße.",
+  "offen": "Nur mit ausgeblendetem Am_Busdorf_Strassenraum laden. Bestehende Stufen und Geländer behalten.",
+  "quelle": {
+    "1908": "https://commons.wikimedia.org/wiki/File:Paderborn._Synagoge.jpg",
+    "1930": "https://commons.wikimedia.org/wiki/File:1930-um-Synagoge-Busdorfkirche.jpg"
+  },
+  "lizenz": "CC0-1.0 für die eigene Modellarbeit, Herkunft der Kulisse in LIZENZ.txt",
+  "masse_m": [
+    36.426,
+    2.301,
+    0.548
+  ],
+  "min_xyz": [
+    -12.963,
+    0.037,
+    -0.274
+  ],
+  "max_xyz": [
+    23.463,
+    2.338,
+    0.274
+  ],
+  "bezug_01": {
+    "erforderlich": "MOD-SYNAGOGE-MAUER-01",
+    "pfad": "../MOD-SYNAGOGE-MAUER-01/MOD-SYNAGOGE-MAUER-01.glb",
+    "sha256": "a23aa150c5e1712ee2b405e6eba40147c459880a4e263f5d992812f7fcbe9ee8",
+    "dreiecke_01": 12600,
+    "dreiecke_01_plus_02": 43730,
+    "faktor": 3.471
+  },
+  "sperre_xz": [],
+  "sperre_welt_xz": [],
+  "system_sperre": "Alle Sperrflächen aus 01 übernehmen. Keine neue Sperrfläche aus den Details ableiten.",
+  "hinweis_einbau": "02 nur zusammen mit MOD-SYNAGOGE-MAUER-01 laden. Als Kind mit lokaler Identität oder separat mit identischer Welttransformation. Beim Wechsel in die Ferne nur 02 ausblenden. Alle Schnitte, Anbindungen und offenen Standortfragen stehen in der Karte zu 01. Keine weitere Sprossenlage erzeugen. Durchgangstest prüft nur Dreiecke der Ergänzung in den angegebenen lokalen X-Intervallen. Torpfeiler und Laufwege im Gesamtspiel prüfen.",
+  "nahdetails": "Versetzte Ziegellagen mit unterschiedlichem Brand, einzelne Abdeckplatten, eingerollte Eisenbänder, Niete und Pfostenfüße.",
+  "durchgang_test_x_m": [
+    [
+      -2.78,
+      -0.32
+    ],
+    [
+      2.26,
+      5.54
+    ]
+  ],
+  "pruefung": {
+    "sha256": "9774a5c1fa7a136f1311975f104035cf2bc04cbf4cf0f040a4cac9caf2ac6178",
+    "bytes": 2724184,
+    "dreiecke": 31130,
+    "primitives": 10,
+    "max_textur_px": 512,
+    "gltf_validator": {
+      "Version": "2.0.0-dev.3.10",
+      "Fehler": 0,
+      "Warnungen": 0,
+      "Info": 0
+    },
+    "AO": "Rotkanal ORM, TEXCOORD_1, 38 Strahlen mit 1,15 m Reichweite. Basis 01 als zusätzlicher Schattengeber. Kleinteile, Metall und Stoff teils ausgenommen.",
+    "texel_pro_m_schaetzung": {
+      "Handstrich · Brand 4": 79.5,
+      "Handstrich · Brand 1": 73.3,
+      "Handstrich · Brand 2": 104.4,
+      "Handstrich · Brand 3": 100.7,
+      "Handstrich · Brand 5": 96.1,
+      "Werkstein · Sandstein": 56.4,
+      "Werkstein · Stoßfuge": 44.4,
+      "Gesims · heller Werkstein": 101.2
+    },
+    "mittlere_helligkeit_0_255": {
+      "Handstrich · Brand 4": 74.4,
+      "Handstrich · Brand 1": 79.3,
+      "Handstrich · Brand 2": 94.7,
+      "Handstrich · Brand 3": 64.1,
+      "Handstrich · Brand 5": 74.7,
+      "Werkstein · Sandstein": 166.7,
+      "Werkstein · Stoßfuge": 131.3,
+      "Gesims · heller Werkstein": 167.7,
+      "Schmiedeeisen · brüniert": 56.8,
+      "Eisen · Kantenabrieb": 97.6
+    },
+    "spiellicht": {
+      "renderer": "Three.js r128 · Chromium 143 mit SwiftShader · separater Modelltest, keine vollständige Spielszene",
+      "fov_y_grad": 60,
+      "auge_m": 1.7,
+      "kamera_xyz_welt": [
+        [
+          842.30831,
+          1.7,
+          -383.36297
+        ],
+        [
+          843.30255,
+          1.483,
+          -385.10121
+        ]
+      ],
+      "sonne_und_hemisphaere": [
+        1.08,
+        0.93
+      ],
+      "abend": [
+        0.48,
+        0.75
+      ],
+      "schatten_px": 2048
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "MOD-SYNAGOGE-DACHRING-02",
+  "datei": "MOD-SYNAGOGE-DACHRING-02.glb",
+  "zweck": "Kupferdach zwischen Oktogon und Tambour · Nahdetails als Ergänzung",
+  "einsatzort": "Am Busdorf 1 · ergänzende Dachhaut",
+  "massstab": "Meter, Y oben, lokale Front +Z",
+  "achse_masse": [
+    "Breite X",
+    "Höhe Y",
+    "Tiefe Z"
+  ],
+  "pivot": [
+    857.90974,
+    0,
+    -398.47019
+  ],
+  "ausrichtung": {
+    "rotation_y_rad": -1.3969,
+    "bezug": "Welt, Three.js · x Ost, z Süd. Y wie SYB, bei Südfassaden +0,12 m. Vor Ort Höhe prüfen."
+  },
+  "belegt": "Die Synagoge erhielt 1928 eine neue Kupferdeckung. Im Außenknoten des Spielmodells lässt sich zwischen Kuppelaufsatz und Mauerkranz eine Lücke messen.",
+  "vorschlag": "Neigung, 14 Scharen pro Seite, Falze und Patina folgen den Anschlusshöhen des vorhandenen Modells. Die historische Blechaufteilung ist unbekannt. Ergänzungen in 02 sind gestalterische Annäherungen. 448 einzelne Blechfelder mit versetzten Querfalzen, Stehfalzen, Halteblechen, Tropfkanten und einer eigenen Materialkarte für die Oxidation.",
+  "offen": "Zusatzteil für syb.glb. Bei einem ersetzten Hauptmodell neu auf Überschneidungen prüfen. Keine Änderung an der Innenkuppel.",
+  "quelle": {
+    "Naarmann": "https://www.lwl.org/hiko-download/OA_DT/Paderborn_%28Naarmann%29_573-590.pdf",
+    "1908": "https://commons.wikimedia.org/wiki/File:Paderborn._Synagoge.jpg",
+    "1930": "https://commons.wikimedia.org/wiki/File:1930-um-Synagoge-Busdorfkirche.jpg",
+    "Stadt": "https://www.paderborn.de/pressearbeit/pressemitteilungen/2017/september/109010100000116421.php"
+  },
+  "lizenz": "CC0-1.0 für die eigene Modellarbeit, Herkunft der Kulisse in LIZENZ.txt",
+  "masse_m": [
+    18.862,
+    2.068,
+    18.862
+  ],
+  "min_xyz": [
+    -9.431,
+    14.976,
+    -9.431
+  ],
+  "max_xyz": [
+    9.431,
+    17.044,
+    9.431
+  ],
+  "bezug_01": {
+    "erforderlich": "MOD-SYNAGOGE-DACHRING-01",
+    "pfad": "../MOD-SYNAGOGE-DACHRING-01/MOD-SYNAGOGE-DACHRING-01.glb",
+    "sha256": "cdb0693260fcb1c5158ffa5a73f70179151ef9ae2f638c144147987c73a2fb2f",
+    "dreiecke_01": 5152,
+    "dreiecke_01_plus_02": 20000,
+    "faktor": 3.882
+  },
+  "sperre_xz": [],
+  "sperre_welt_xz": [],
+  "system_sperre": "Alle Sperrflächen aus 01 übernehmen. Keine neue Sperrfläche aus den Details ableiten.",
+  "hinweis_einbau": "02 nur zusammen mit MOD-SYNAGOGE-DACHRING-01 laden. Als Kind mit lokaler Identität oder separat mit identischer Welttransformation. Beim Wechsel in die Ferne nur 02 ausblenden. Alle Schnitte, Anbindungen und offenen Standortfragen stehen in der Karte zu 01. Keine weitere Sprossenlage erzeugen.",
+  "nahdetails": "448 einzelne Blechfelder mit versetzten Querfalzen, Stehfalzen, Halteblechen, Tropfkanten und einer eigenen Materialkarte für die Oxidation.",
+  "pruefung": {
+    "sha256": "f0ae5441bcfd6d186a719080321fd50e8ecf1c285cd4ab2b66fb97060934d403",
+    "bytes": 1970064,
+    "dreiecke": 14848,
+    "primitives": 7,
+    "max_textur_px": 1024,
+    "gltf_validator": {
+      "Version": "2.0.0-dev.3.10",
+      "Fehler": 0,
+      "Warnungen": 0,
+      "Info": 0
+    },
+    "AO": "Rotkanal ORM, TEXCOORD_1, 38 Strahlen mit 1,15 m Reichweite. Basis 01 als zusätzlicher Schattengeber. Kleinteile, Metall und Stoff teils ausgenommen.",
+    "texel_pro_m_schaetzung": {
+      "Kupferschar · Ton 3": 69.3,
+      "Kupfer · Haftblech": 79.6,
+      "Kupferschar · Ton 1": 45.1,
+      "Kupfer · Oxid": 62.5,
+      "Kupfer · Regenkante": 70.2,
+      "Kupferschar · Ton 4": 70.9,
+      "Kupferschar · Ton 2": 42.0
+    },
+    "mittlere_helligkeit_0_255": {
+      "Kupferschar · Ton 3": 83.8,
+      "Kupfer · Haftblech": 119.1,
+      "Kupferschar · Ton 1": 90.8,
+      "Kupfer · Oxid": 75.3,
+      "Kupfer · Regenkante": 99.9,
+      "Kupferschar · Ton 4": 87.2,
+      "Kupferschar · Ton 2": 83.7
+    },
+    "spiellicht": {
+      "renderer": "Three.js r128 · Chromium 143 mit SwiftShader · separater Modelltest, keine vollständige Spielszene",
+      "fov_y_grad": 60,
+      "auge_m": 1.7,
+      "kamera_xyz_welt": [
+        [
+          845.61754,
+          1.7,
+          -364.40968
+        ],
+        [
+          856.92482,
+          11.02,
+          -398.29717
+        ]
+      ],
+      "sonne_und_hemisphaere": [
+        1.08,
+        0.93
+      ],
+      "abend": [
+        0.48,
+        0.75
+      ],
+      "schatten_px": 2048
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "id": "MOD-VINCENZ-WEST-02",
+  "datei": "MOD-VINCENZ-WEST-02.glb",
+  "zweck": "St.-Vincenz-Krankenhaus · Straßenflügel · Nahdetails als Ergänzung",
+  "einsatzort": "Am Busdorf · gegenüber der Synagoge",
+  "massstab": "Meter, Y oben, lokale Front +Z",
+  "achse_masse": [
+    "Breite X",
+    "Höhe Y",
+    "Tiefe Z"
+  ],
+  "pivot": [
+    882.56386,
+    0.12,
+    -379.49977
+  ],
+  "ausrichtung": {
+    "rotation_y_rad": 3.31548898,
+    "bezug": "Welt, Three.js · x Ost, z Süd. Y wie SYB, bei Südfassaden +0,12 m. Vor Ort Höhe prüfen."
+  },
+  "belegt": "Der Bau von 1900/01 hatte gelbe Klinker, Bruchsteinsockel, Segmentbogenfenster, einen hohen westlichen Kapellengiebel mit Fialen und einen östlichen Turm.",
+  "vorschlag": "Drei Hauptachsen im Westflügel, Kapellenfenster, Giebelstaffelung, Verbindungsbau und Turm folgen der Bildauswertung und Typologie. Der verdeckte Ostabschluss ist verkürzt und die Hofseite vereinfacht. Ergänzungen in 02 sind gestalterische Annäherungen. Segmentbögen mit Schlusssteinen, Gewände der Kapellenfenster, rautenförmige Bleiruten, Sockel, Giebelfialen und Turmgrate.",
+  "offen": "Keine gesicherte Hausnummer für den einzelnen Flügel. Östliches Walmdach und genaue Trennung zum Mutterhaus noch offen. Die Modelle für Am Busdorf 2 und 4 separat kontrollieren.",
+  "quelle": {
+    "1908": "https://commons.wikimedia.org/wiki/File:Paderborn._Synagoge.jpg",
+    "1930": "https://commons.wikimedia.org/wiki/File:1930-um-Synagoge-Busdorfkirche.jpg",
+    "Hohmann": "https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=148",
+    "Chronik": "https://www.barmherzige-schwestern.de/unsere-geschichte/"
+  },
+  "lizenz": "CC0-1.0 für die eigene Modellarbeit, Herkunft der Kulisse in LIZENZ.txt",
+  "masse_m": [
+    32.5013,
+    22.5605,
+    9.5826
+  ],
+  "min_xyz": [
+    -16.8314,
+    0.0035,
+    -9.004
+  ],
+  "max_xyz": [
+    15.6699,
+    22.564,
+    0.5786
+  ],
+  "bezug_01": {
+    "erforderlich": "MOD-VINCENZ-WEST-01",
+    "pfad": "../MOD-VINCENZ-WEST-01/MOD-VINCENZ-WEST-01.glb",
+    "sha256": "6afabac958a137f5e4dd259e81e286fe81bdbeaff090b05a2ab5aff48601b514",
+    "dreiecke_01": 36482,
+    "dreiecke_01_plus_02": 80222,
+    "faktor": 2.199
+  },
+  "sperre_xz": [],
+  "sperre_welt_xz": [],
+  "system_sperre": "Alle Sperrflächen aus 01 übernehmen. Keine neue Sperrfläche aus den Details ableiten.",
+  "hinweis_einbau": "02 nur zusammen mit MOD-VINCENZ-WEST-01 laden. Als Kind mit lokaler Identität oder separat mit identischer Welttransformation. Beim Wechsel in die Ferne nur 02 ausblenden. Alle Schnitte, Anbindungen und offenen Standortfragen stehen in der Karte zu 01. Keine weitere Sprossenlage erzeugen. Haltepunkt und t046 vor Einbau abgleichen. 80.222 Dreiecke zusammen, daher nur bei Bedarf aus der Nähe laden.",
+  "nahdetails": "Segmentbögen mit Schlusssteinen, Gewände der Kapellenfenster, rautenförmige Bleiruten, Sockel, Giebelfialen und Turmgrate.",
+  "pruefung": {
+    "sha256": "c49a7ecfbf12535c379fdda669892a1aace2cfa974224cbed5289ad45cc6c64b",
+    "bytes": 4425532,
+    "dreiecke": 43740,
+    "primitives": 43,
+    "max_textur_px": 640,
+    "gltf_validator": {
+      "Version": "2.0.0-dev.3.10",
+      "Fehler": 0,
+      "Warnungen": 0,
+      "Info": 4
+    },
+    "AO": "Rotkanal ORM, TEXCOORD_1, 38 Strahlen mit 1,15 m Reichweite. Basis 01 als zusätzlicher Schattengeber. Kleinteile, Metall und Stoff teils ausgenommen.",
+    "texel_pro_m_schaetzung": {
+      "Werkstein · Stoßfuge": 43.4,
+      "Werkstein · Sandstein": 40.3,
+      "Fensterholz · Leinöl": 41.0,
+      "Leinöl · Kittfalz": 75.2,
+      "Leinöl · Deckleiste": 105.8,
+      "Ziegel · Rollschicht": 73.9,
+      "Einfassung · Rotsandstein": 42.3,
+      "Eiche · Balkenwerk": 92.7,
+      "Gesims · heller Werkstein": 81.0
+    },
+    "mittlere_helligkeit_0_255": {
+      "Eisen · Kantenabrieb": 97.6,
+      "Werkstein · Stoßfuge": 131.3,
+      "Werkstein · Sandstein": 166.7,
+      "Glas · Leinen": 126.8,
+      "Glas · Webkante": 151.3,
+      "Fensterholz · Leinöl": 212.3,
+      "Leinöl · Kittfalz": 170.7,
+      "Leinöl · Deckleiste": 241.7,
+      "Ziegel · Rollschicht": 105.6,
+      "Einfassung · Rotsandstein": 106.0,
+      "Eiche · Balkenwerk": 63.5,
+      "Gesims · heller Werkstein": 167.7,
+      "Schmiedeeisen · brüniert": 56.8,
+      "Glas · Rollo": 119.4,
+      "Zink · patiniert": 119.1
+    },
+    "spiellicht": {
+      "renderer": "Three.js r128 · Chromium 143 mit SwiftShader · separater Modelltest, keine vollständige Spielszene",
+      "fov_y_grad": 60,
+      "auge_m": 1.7,
+      "kamera_xyz_welt": [
+        [
+          869.97317,
+          1.7,
+          -381.81625
+        ],
+        [
+          873.07963,
+          3.26,
+          -377.77275
+        ]
+      ],
+      "sonne_und_hemisphaere": [
+        1.08,
+        0.93
+      ],
+      "abend": [
+        0.48,
+        0.75
+      ],
+      "schatten_px": 2048
+    }
+  }
+}

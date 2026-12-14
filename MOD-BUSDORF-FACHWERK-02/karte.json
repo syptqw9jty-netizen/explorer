@@ -1,0 +1,135 @@
+{
+  "id": "MOD-BUSDORF-FACHWERK-02",
+  "datei": "MOD-BUSDORF-FACHWERK-02.glb",
+  "zweck": "Fachwerkhaus mit Freitreppe · Nahdetails als Ergänzung",
+  "einsatzort": "Am Busdorf · südliche Straßenseite westlich des Krankenhausgiebels",
+  "massstab": "Meter, Y oben, lokale Front +Z",
+  "achse_masse": [
+    "Breite X",
+    "Höhe Y",
+    "Tiefe Z"
+  ],
+  "pivot": [
+    854.36991,
+    0.12,
+    -373.6839
+  ],
+  "ausrichtung": {
+    "rotation_y_rad": 3.31548898,
+    "bezug": "Welt, Three.js · x Ost, z Süd. Y wie SYB, bei Südfassaden +0,12 m. Vor Ort Höhe prüfen."
+  },
+  "belegt": "Die Karte von 1908 zeigt ein zweigeschossiges Haus mit sichtbarem Balkenraster, hohem Sockel, Freitreppe, Eisengeländer und Gauben. Die Ansicht um 1930 zeigt den Vordergrund nur teilweise.",
+  "vorschlag": "Die Studie ergänzt das Ende der Front auf elf Achsen, den zweiten Treppenlauf, die Haustür, das Dach und die Rückseite. Ergänzungen in 02 sind gestalterische Annäherungen. Hölzerne Verbindungen, Dübel, Fensterbeschläge, Stoffbahnen, gestufte Randsteine, Kelleröffnung und gebogene Stäbe am Treppenlauf.",
+  "offen": "Hausnummer und Nutzer bleiben offen. Den Bau keinem bestimmten Waisenhaus und keinem Orden fest zuordnen.",
+  "quelle": {
+    "1908": "https://commons.wikimedia.org/wiki/File:Paderborn._Synagoge.jpg",
+    "1930": "https://commons.wikimedia.org/wiki/File:1930-um-Synagoge-Busdorfkirche.jpg",
+    "Hohmann": "https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=148"
+  },
+  "lizenz": "CC0-1.0 für die eigene Modellarbeit, Herkunft der Kulisse in LIZENZ.txt",
+  "masse_m": [
+    27.031,
+    14.617,
+    11.72
+  ],
+  "min_xyz": [
+    -13.325,
+    0.0015,
+    -9.805
+  ],
+  "max_xyz": [
+    13.706,
+    14.6185,
+    1.915
+  ],
+  "bezug_01": {
+    "erforderlich": "MOD-BUSDORF-FACHWERK-01",
+    "pfad": "../MOD-BUSDORF-FACHWERK-01/MOD-BUSDORF-FACHWERK-01.glb",
+    "sha256": "9a0fd54379dbcc23d4a526dc7526fdefb3343792cbc15f8620bb587775abfd0c",
+    "dreiecke_01": 21370,
+    "dreiecke_01_plus_02": 56058,
+    "faktor": 2.623
+  },
+  "sperre_xz": [],
+  "sperre_welt_xz": [],
+  "system_sperre": "Alle Sperrflächen aus 01 übernehmen. Keine neue Sperrfläche aus den Details ableiten.",
+  "hinweis_einbau": "02 nur zusammen mit MOD-BUSDORF-FACHWERK-01 laden. Als Kind mit lokaler Identität oder separat mit identischer Welttransformation. Beim Wechsel in die Ferne nur 02 ausblenden. Alle Schnitte, Anbindungen und offenen Standortfragen stehen in der Karte zu 01. Keine weitere Sprossenlage erzeugen.",
+  "nahdetails": "Hölzerne Verbindungen, Dübel, Fensterbeschläge, Stoffbahnen, gestufte Randsteine, Kelleröffnung und gebogene Stäbe am Treppenlauf.",
+  "pruefung": {
+    "sha256": "0e26e0f11adc903052fbd1f440cdec6c352535115643faf081e6db101ad67f82",
+    "bytes": 3018356,
+    "dreiecke": 34688,
+    "primitives": 21,
+    "max_textur_px": 640,
+    "gltf_validator": {
+      "Version": "2.0.0-dev.3.10",
+      "Fehler": 0,
+      "Warnungen": 0,
+      "Info": 4
+    },
+    "AO": "Rotkanal ORM, TEXCOORD_1, 38 Strahlen mit 1,15 m Reichweite. Basis 01 als zusätzlicher Schattengeber. Kleinteile, Metall und Stoff teils ausgenommen.",
+    "texel_pro_m_schaetzung": {
+      "Werkstein · Stoßfuge": 43.1,
+      "Werkstein · Sandstein": 58.1,
+      "Fensterholz · Leinöl": 45.2,
+      "Leinöl · Kittfalz": 57.4,
+      "Leinöl · Deckleiste": 93.1,
+      "Eiche · gestrichen": 41.1,
+      "Eiche · Schattenkante": 67.8,
+      "Eiche · Balkenwerk": 49.4,
+      "Eiche · Profilholz": 74.0,
+      "Gesims · heller Werkstein": 123.7,
+      "Einfassung · Rotsandstein": 93.4,
+      "Ziegel · Rollschicht": 141.9
+    },
+    "mittlere_helligkeit_0_255": {
+      "Eisen · Kantenabrieb": 97.6,
+      "Schmiedeeisen · brüniert": 56.8,
+      "Zink · patiniert": 119.1,
+      "Werkstein · Stoßfuge": 131.3,
+      "Werkstein · Sandstein": 166.7,
+      "Glas · Leinen": 126.8,
+      "Glas · Webkante": 151.3,
+      "Fensterholz · Leinöl": 212.3,
+      "Leinöl · Kittfalz": 170.7,
+      "Leinöl · Deckleiste": 241.7,
+      "Holz · Dübel": 87.6,
+      "Eiche · gestrichen": 82.1,
+      "Eiche · Schattenkante": 47.7,
+      "Eiche · Balkenwerk": 63.5,
+      "Glas · Rollo": 119.4,
+      "Eiche · Profilholz": 100.1,
+      "Messing · angelaufen": 149.3,
+      "Schattenfuge": 35.7,
+      "Gesims · heller Werkstein": 167.7,
+      "Einfassung · Rotsandstein": 106.0,
+      "Ziegel · Rollschicht": 105.6
+    },
+    "spiellicht": {
+      "renderer": "Three.js r128 · Chromium 143 mit SwiftShader · separater Modelltest, keine vollständige Spielszene",
+      "fov_y_grad": 60,
+      "auge_m": 1.7,
+      "kamera_xyz_welt": [
+        [
+          844.07128,
+          1.7,
+          -376.91068
+        ],
+        [
+          846.86165,
+          2.26,
+          -373.85743
+        ]
+      ],
+      "sonne_und_hemisphaere": [
+        1.08,
+        0.93
+      ],
+      "abend": [
+        0.48,
+        0.75
+      ],
+      "schatten_px": 2048
+    }
+  }
+}
