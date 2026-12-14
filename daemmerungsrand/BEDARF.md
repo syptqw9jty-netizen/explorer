@@ -153,3 +153,7 @@ lokal z −2 bis −6,5 m). Kamp 15 überdeckt die Fuge zweier Blöcke. Zwei sau
 | 1 | BEL-KAMP-FLUCHT-01 | Bauflucht Kamp 11–19 um 1933 (Abstand zur Gegenseite, Gehweg), Hausbreiten 13/15/17 | Lage Kamp 15 | gebraucht |
 | 2 | MOD-KAMP13-01, MOD-KAMP17-01 | Nachbarhäuser von Kamp 15 | geschlossene Zeile statt Blöcke | gebraucht |
 
+Stand 07:40 · v13-134 · Entscheidung Nils: Sparkasse und Bank stehen direkt beieinander, kein Hofzugang dazwischen.
+- Die Bank ist jetzt 5,75 m versetzt (Weltversatz +5,614 / −1,241). Für MOD-PLATZZEILE-01 gilt damit: Die sechs Häuser geben zusammen 5,75 m ab
+  (je 0,96 m), nicht 10 m. BEL-BANKGIEBEL-01 entfällt, die linke Giebelwand ist nicht mehr frei.
+

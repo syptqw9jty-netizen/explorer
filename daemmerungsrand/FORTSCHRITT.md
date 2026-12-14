@@ -165,6 +165,16 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Geprüft: vier Kameras bei Tag, keine Fehler (`pruef/r14-schlechtendahl.jpg`). Nicht geprüft: Dämmerung; die frei gewordenen Flächen sind weiter gesperrt (nicht begehbar).
 - Der schräg sitzende dunkle Fensterrahmen am Haus östlich davon ist Bestand (Gegenprobe mit `?lb=0`, `pruef/r14-schlechtendahl-vorher-nachher.jpg`): zwei Fenster überlagern sich an der Kachelgrenze (KRITIK-R3 Nr. 3).
 
+## Runde 15 (07:15–07:40) · v13-134 · Entscheidung Nils: kein Durchgang zwischen Sparkasse und Bank
+- Die Bank rückt nur noch 5,75 m (statt 10 m): Ihre Seitenwand trifft die vordere rechte Ecke der Sparkasse, die Häuser stehen direkt beieinander.
+  Die sechs Häuser dahinter sind dadurch nur noch um 6 bis 8 % gestaucht (vorher 10 bis 13 %).
+- Dabei gefunden und behoben (bestand seit v13-124): Vor der Sparkasse sperrte die Grundkarte einen Streifen, wo früher die Bank stand.
+  Jetzt gemessen: Fläche vor der Sparkasse frei, Sparkasse und Bank gesperrt.
+- Geprüft vor dem Zusammenführen mit v13-133 der Aufbereitungs-Sitzung: vier Kameras bei Tag (`pruef/r15-sparkasse-bank.jpg`), keine Fehler.
+  Nach dem Zusammenführen (mit KTX2-Texturen) nur noch die Messwerte geprüft (Stauchung, Begehbarkeit, keine Fehler), kein Bild:
+  Die Testmaschine braucht am Marienplatz jetzt rund 11 Sekunden je Bild (vorher rund 0,1 s) und 315 s bis zum Start (vorher rund 255 s).
+  Sie kann nur S3TC und rechnet ohne Grafikkarte; ob das auf echter Grafikkarte auch bremst, zeigt erst Vagon. Die Bank ragt hinten rund 1,7 m in den Baukörper der Sparkasse (von außen nicht sichtbar).
+
 ## Offene Liste (2-do)
 1. **Nachbarhäuser Westernstraße 24 und 28** neu, passend zur vollen Breite von Nr. 26 (bei ChatGPT angefragt: MOD-SCHLECHTENDAHL-NACHBARN-01); bis dahin freie Flächen. Hofbau hinter Nr. 26 ebenfalls neu.
 2. Überlagerte Fenster an der Kachelgrenze östlich von Nr. 26 beheben (Bestand, KRITIK-R3 Nr. 3).
