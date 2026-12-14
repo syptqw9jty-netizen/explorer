@@ -114,13 +114,36 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Geprüft im Bild: Nahstufe Langhaus, Giebel, Portal. Fernzustand nur über den Zustandswert geprüft (Blick war verbaut), nicht im Bild.
 - Nicht nachgeführt: Kollision an den neuen Kapellen und Strebepfeilern (es gilt weiter der alte Domumriss).
 
-## Runde 10 (02:20–03:00) · v13-128
+## Runde 10 (02:20–02:46) · v13-128
 - Normaler Spielstart mit Ankunftsszene am Rechner geprüft (v13-127): keine Fehler, keine Seitenfehler.
 - Kamp und Dom in der Dämmerung mit Figuren geprüft: Schaufenster und Fenster leuchten, keine Fehler (`pruef/r9-kamp-dom-abend.jpg`).
 - Leitbauten laden erst in Reichweite (`mp2Nah` ab 600 m, `lbLaden` ab 420 m): Der Start am Bahnhof lädt rund 21 MB weniger.
   Vorladezeit in der Testumgebung 143 s statt 168 s. Fehler unterwegs: Die Ladeflagge hieß wie der Sinuswert des Hauses (`h.s`), die beiden
   Häuser fehlten im Prüfbild; umbenannt, im Bild bestätigt.
 - Vorschlag der Aufbereitung (KTX2-Texturen, ein Viertel des Grafikspeichers, doppelte Dateigröße) nicht eingebaut: erst nach Messung auf Vagon entscheiden.
+
+## Runde 11 (02:50–03:20) · v13-129
+- Sperrflächen am Dom aus den Karten eingetragen (Kapellen, Strebepfeiler, Mittelsäule der Vorhalle; `ZBS`, `zbSperre`) und gemessen:
+  Kapelle, Pfeiler, Säule gesperrt; linker Gang der Vorhalle und Vorplatz frei. Der rechte Gang und die Fläche vor dem Portal sind
+  schon im Bestand gesperrt (alter Domumriss) – nicht geändert.
+- Ultra-Stufe mit Umgebungsschatten an Eckhaus und Bürgerhaus in der Dämmerung: keine Fehler.
+
+## Auswertung der Nacht (Stand 03:20)
+**Schneller als gedacht**
+- Einbau fertiger Modelle: 10 bis 25 Minuten je Haus, sobald Pivot, Drehung und Ausblendliste in der Karte stehen. Die Aufbereitung
+  (zweite Claude-Sitzung, Zweig `aufbereitung`) hat Eckenschatten, flache Türen und Lageproben vorab geliefert; das war reiner Dateitausch.
+- Feste Kameras im Prüfmodus: Jeder Fehler dieser Nacht fiel im ersten Bild auf (überschriebene Variable, fehlende Häuser, frei stehende Tür).
+**Langsamer als gedacht**
+- Die Testmaschine: 2,5 bis 4,5 Minuten bis zum ersten Bild, kein zweiter Lauf nebenher (zweimal versehentlich doppelt gestartet, je rund 15 Minuten verloren).
+- Suche nach den braunen Balken am Marienplatz: 25 Minuten, Ergebnis „Bestand, nicht von mir“. Künftig zuerst die Gegenprobe mit `?haus=0`, dann suchen.
+**Qualität**
+- Größter Sprung: Dom-Südseite, Marienplatz-Zeile, Kamp 1/3. Dort steht jetzt durchgehend modellierte Architektur statt Kulisse.
+- Schwächste Stelle der Strecke bleibt die Westernstraße zwischen Bürgerhaus und Marienplatz: glatte Kachelwände mit aufgesetzten Bauteilen.
+  Das lösen nur weitere Leitbauten (angefragt als MOD-LEITBAU-04) oder Nahfassungen ganzer Zeilen.
+- Nicht messbar von hier: Bildrate, Nachladeruckler und Grafikspeicher auf echter Grafikkarte. Das entscheidet der Vagon-Test.
+**Arbeitsweise ab jetzt**
+- Eine Lieferung = eine Runde = ein Build; nie zwei Prüfläufe gleichzeitig; nach jedem Einbau Tag-Bild, bei Leuchtflächen auch Abend-Bild.
+- Neue Modelle laden grundsätzlich erst in Reichweite und nennen ihre Sperrflächen in der Karte.
 
 # Früherer Lauf · Vorzeige-Ausschnitt Rechner (13. Dez. 2026 nachmittags)
 

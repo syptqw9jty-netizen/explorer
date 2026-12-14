@@ -647,7 +647,7 @@ var HG={},chunks=[];
 var OC={},OCN=0;
 var stadtKachelFehlt={d:null};
 function occT(i,j){if(i<0||j<0||i>=11||j>=9)return stadtKachelFehlt;var k=i+'_'+j,t=OC[k];if(t)return t;t=OC[k]={d:null};var im=new Image();im.crossOrigin='anonymous';im.onload=function(){var c=document.createElement('canvas');c.width=c.height=500;var g=c.getContext('2d');g.drawImage(im,0,0);var px=g.getImageData(0,0,500,500).data,d=new Uint8Array(250000),q;for(q=0;q<250000;q++)d[q]=px[q*4]>127?1:0;t.d=d;c.width=c.height=1};im.src='w/occ/'+k+'.png';return t}
-function occAt(x,z){var _m2=mp2Occ(x,z);if(_m2>=0)return _m2;if(zbSchnitt(x,z))return 1;if(SWIM.in&&Math.abs(x-me.x)<2.5&&Math.abs(z-me.z)<2.5)return 0;if(BOOT.in&&Math.abs(x-BOOT.x)<4&&Math.abs(z-BOOT.z)<4)return 0;/* im Boot: Platz der Figur gilt als frei, sonst schiebt die Kollision sie jedes Bild ans Ufer (Bild sprang hin und her) */if(flpIn(x,z))return flpFrei(x,z)?0:1;if((PAD.M||PAD.L)&&padNass(x,z))return 1;if(landIn(x,z))return 0;if(typeof UM!=='undefined'&&umIn(x,z))return umFrei(x,z)?0:1;if(sybIn(x,z))return sybFrei(x,z)?0:1;if(vbIn(x,z))return vbFrei(x,z)?0:1;if(gbIn(x,z)){var gq=gbUT(x,z);return gbStand(gq[0],gq[1],GB.v,0.05)===null?1:0}var gx=(x+1250)*2,gz=(z+1350)*2;
+function occAt(x,z){var _m2=mp2Occ(x,z);if(_m2>=0)return _m2;if(zbSchnitt(x,z)||zbSperre(x,z))return 1;if(SWIM.in&&Math.abs(x-me.x)<2.5&&Math.abs(z-me.z)<2.5)return 0;if(BOOT.in&&Math.abs(x-BOOT.x)<4&&Math.abs(z-BOOT.z)<4)return 0;/* im Boot: Platz der Figur gilt als frei, sonst schiebt die Kollision sie jedes Bild ans Ufer (Bild sprang hin und her) */if(flpIn(x,z))return flpFrei(x,z)?0:1;if((PAD.M||PAD.L)&&padNass(x,z))return 1;if(landIn(x,z))return 0;if(typeof UM!=='undefined'&&umIn(x,z))return umFrei(x,z)?0:1;if(sybIn(x,z))return sybFrei(x,z)?0:1;if(vbIn(x,z))return vbFrei(x,z)?0:1;if(gbIn(x,z)){var gq=gbUT(x,z);return gbStand(gq[0],gq[1],GB.v,0.05)===null?1:0}var gx=(x+1250)*2,gz=(z+1350)*2;
 if((gx<0||gz<0||gx>=5500||gz>=4500)&&suedAktiv()&&suedInStadt(x,z)&&umStrNah(x,z,3.8))return 0;
 if(gx<0||gz<0||gx>=5500||gz>=4500)return padWegProbe(x,z,0)!==null?0:1;var i=Math.floor(gx/500),j=Math.floor(gz/500),t=occT(i,j);if(!t.d)return 0;return t.d[(Math.floor(gz)-j*500)*500+Math.floor(gx)-i*500]}
 /* Bodenhöhe aus dem Modell (Gehwege, Rasenkanten, Inseln liegen 10–20 cm über der Fahrbahn), in 0,5-cm-Schritten */
@@ -1395,6 +1395,10 @@ var ZB=[{f:'w/zu/dom_west.glb',cx:608.5,cz:-381.9,weit:95},
         {f:'w/zu/kamp01.glb',x:539.5952,y:.16,z:-142.5523,r:-.9764105,weit:150,G:[[537.4,-145.8],[541.7904,-139.3046],[549.5451,-144.5462],[546.397,-149.2037]]},
         {f:'w/zu/kamp03.glb',x:543.9828,y:.16,z:-136.0611,r:-.9764105,weit:150,G:[[541.7904,-139.3046],[546.1752,-132.8175],[550.6242,-135.8247],[546.2394,-142.3118]]}];
 var ZBan=false;try{ZBan=HD.an&&!/[?&]zb=0/.test(location.search);ZB.forEach(function(h){if(h.G){var a=1e9,b=-1e9,c=1e9,d=-1e9;h.G.forEach(function(q){a=Math.min(a,q[0]);b=Math.max(b,q[0]);c=Math.min(c,q[1]);d=Math.max(d,q[1])});h.bb=[a,b,c,d];h.cx=(a+b)/2;h.cz=(c+d)/2}})}catch(e){}
+/* Sperrflächen der Dom-Nahstufen (Kapellen, Strebepfeiler, Mittelsäule der Vorhalle) aus den Karten der Lieferungen; gelten unabhängig von der Sichtweite */
+var ZBS=[[[634.259,-367.09623],[644.24087,-367.96953],[644.7211,-362.48049],[634.73923,-361.60719]],[[644.24087,-367.96953],[666.68514,-369.93315],[667.07124,-365.52],[644.62697,-363.55638]],[[646.95052,-368.20659],[652.64876,-368.70512],[653.2972,-361.29343],[647.59896,-360.7949]],[[658.22745,-369.19319],[663.80614,-369.68127],[664.44935,-362.32935],[658.87066,-361.84128]],[[666.68514,-369.93315],[676.46777,-370.78902],[676.93493,-365.44941],[667.15229,-364.59354]],
+  [[680.0209,-366.66299],[676.66372,-366.36928],[677.06203,-361.81667],[680.4192,-362.11038]],[[690.70011,-367.5973],[694.05728,-367.89101],[694.45558,-363.3384],[691.09841,-363.04469]],[[627.03262,-356.75706],[628.44722,-356.88082],[628.59713,-355.16737],[627.18253,-355.04361]]];
+function zbSperre(x,z){if(!ZBan||x<626||x>695||z<-371||z>-354)return false;for(var i=0;i<ZBS.length;i++)if(imP(ZBS[i],x,z))return true;return false}
 function zbSchnitt(x,z){if(!ZBan)return false;for(var i=0;i<ZB.length;i++){var h=ZB[i],b=h.bb;if(b&&!h.aus&&x>=b[0]&&x<=b[1]&&z>=b[2]&&z<=b[3]&&imP(h.G,x,z))return true}return false}
 function zbTick(){if(!ZBan)return;for(var i=0;i<ZB.length;i++){var h=ZB[i],d=Math.hypot(camera.position.x-h.cx,camera.position.z-h.cz);
     if(h.o){var v=h.o.visible?d<h.weit+(h.hy||0):d<h.weit;if(h.aus0&&!(DOM&&DOM.userData.m0))v=false;h.o.visible=v}else if(!h.s&&d<h.weit+(h.vor||15)){h.s=1;zbLaden(h)}}
@@ -4562,7 +4566,7 @@ try{var _dU=/[?&]diag=1/.test(location.search);if(_dU||QS.an&&!PRUEF){window.__D
     setInterval(function(){
       var D=window.__DIAG,n=D.f,dt=(Date.now()-D.t0)/1000;fps=n-letzte;letzte=n;
       var z=[];
-      z.push('v13-128  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf+(window.__qs?'  Stufe '+window.__qs.stufe+(window.__qs.wahl==='auto'?' (auto)':'')+' ×'+(+window.__qs.ss).toFixed(2):'')+(window.__vor&&window.__vor.dauer?'  Vorladen '+Math.round(window.__vor.dauer)+' s':''));
+      z.push('v13-129  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf+(window.__qs?'  Stufe '+window.__qs.stufe+(window.__qs.wahl==='auto'?' (auto)':'')+' ×'+(+window.__qs.ss).toFixed(2):'')+(window.__vor&&window.__vor.dauer?'  Vorladen '+Math.round(window.__vor.dauer)+' s':''));
       try{var E=window.__ex?window.__ex():null;
         if(!E){z.push('__ex fehlt — Skript nicht fertig')}
         else{
