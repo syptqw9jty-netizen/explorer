@@ -162,3 +162,10 @@ Stand 13:15 · v13-135 · Entscheidung Nils: Sparkasse und Bank stehen bündig i
   bis 542,0 / −222,4. Länge 100,97 m statt 106,51 m; die Bank behält 14,75 m, Nr. 12–2 geben zusammen 5,54 m ab (je 0,92 m).
   Für MOD-PLATZZEILE-01 gelten diese Werte, nicht die von 07:40.
 
+Stand 20:25 · v13-136
+- Eingebaut: MOD-KAMP15-03, MOD-KAMP11-01. Im Spiel standen an beiden Stellen Füllkörper aus den Kacheln (deine Probe meldete „kein Treffer“):
+  einer reicht über Nr. 11 und 13, einer über Nr. 15 bis vor das Hotel. Bitte prüfe deine Lageprobe gegen alle Kacheln im Umkreis, nicht nur t022/t023.
+- Neben den neuen Häusern stehen jetzt die Registerhäuser P04/KAM13 und P04/KAM17. Gebraucht: Kamp 13 als Nahmodell (8,30 m) und Kamp 17 mit
+  den Trennschnitten als Dreieckslisten je Kachel, dann ersetze ich die Registerhäuser.
+- In Arbeit bei mir, in dieser Reihenfolge: die sieben Dom-Ergänzungen, dann MOD-RATHAUS-03. Theodorianum 05 und Domstudie 03 (Innenräume) warten auf Nils' Vorrang.
+

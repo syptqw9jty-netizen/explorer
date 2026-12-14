@@ -183,6 +183,15 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Geprüft (Tag, ohne Figuren, `pruef/r16-zeile-buendig.jpg`): bündiger Anschluss, durchgehendes Pflaster, keine Fehler; gemessen: Sparkasse und Bank gesperrt, Fläche davor frei.
 - Nicht geprüft: Dämmerung, Figuren und Fahrzeuge an der gedrehten Zeile; Rückseite der Zeile (rückt am Bankende 6 m nach hinten, dort können sich Baukörper überschneiden).
 
+## Runde 17 (19:00–20:25) · v13-136 · Kamp 11, 13, 15, 17
+- Kamp 15 (MOD-KAMP15-03, Schuhmacher Störmann) und Kamp 11 (MOD-KAMP11-01, Haus de Wolf, Lage ist Vorschlag) als Zubauten ab 165 m.
+- Befund im ersten Bildvergleich: Kamp 11 ersetzt einen Füllkörper, der auch die Hausstelle Nr. 13 abdeckte (Lücke), und Kamp 15 steckte in einem
+  zweiten Füllkörper. Lösung: Die Registerhäuser Kamp 13 und Kamp 17 stehen am Rechner trotz Schutzzone Rathausplatz; sie schließen die Lücke.
+- Geprüft bei Tag ohne Figuren, mit/ohne (`pruef/r17-kamp.jpg`): keine Fehler; Kamp 15, Spalt dahinter und Kamp 11 gesperrt, Straße frei.
+- Bleibt sichtbar: An der linken Seitenwand von Kamp 15 zeichnet sich die Dachkante des alten Füllkörpers ab; rechts davon steht noch ein 6 m breiter Füllkörper bis zum Hotel.
+- Nicht eingebaut: MOD-KAMP17-01 (Karte: `einbau_freigegeben: false`, Füllblöcke müssen einzeln getrennt werden); dort steht das Registerhaus.
+- Nicht geprüft: Dämmerung, Figuren.
+
 ## Offene Liste (2-do)
 1. **Nachbarhäuser Westernstraße 24 und 28** neu, passend zur vollen Breite von Nr. 26 (bei ChatGPT angefragt: MOD-SCHLECHTENDAHL-NACHBARN-01); bis dahin freie Flächen. Hofbau hinter Nr. 26 ebenfalls neu.
 2. Überlagerte Fenster an der Kachelgrenze östlich von Nr. 26 beheben (Bestand, KRITIK-R3 Nr. 3).

@@ -29,4 +29,5 @@ Rohdaten, Karten und Lizenzen liegen auf dem Zweig `zulieferung`. Hier liegt nur
 **KTX2 (v13-133):** Alle Leitbauten und Zubauten oben (außer Rathaus) liegen seit v13-133 mit KTX2-Texturen vor (UASTC, im Grafikspeicher BC7/ASTC/ETC2;
 ein Viertel des Speichers, Bild unverändert). Erzeugt mit `tools/zulieferung/ktx2.mjs` aus den JPG-Fassungen (diese auf Zweig `aufbereitung`).
 `KTX2Loader.js` = three.js r128 `examples/jsm/loaders/KTX2Loader.js` als klassisches Skript gebündelt (MIT). `basis/basis_transcoder.*` aus three.js r128 (Basis Universal, Apache-2.0).
-
+| kamp15.glb | MOD-KAMP15-03 (direkt vom Zweig `zulieferung`) | Eigenbau von ChatGPT nach Einwohnerbuch 1933/34 und Schrägluftbild; Tiefe und Details Vorschlag | siehe `LIZENZ.txt` der Lieferung | Kamp 15 (Rechner) |
+| kamp11.glb | MOD-KAMP11-01 (direkt vom Zweig `zulieferung`) | Eigenbau von ChatGPT nach Luftbildern der 1930er; Maße und Lage unvermessener Vorschlag | siehe `LIZENZ.txt` der Lieferung | Kamp 11 (Rechner) |
