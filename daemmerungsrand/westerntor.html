@@ -1336,12 +1336,20 @@ window.__hd=HD;if(PRUEF)window.__occ=function(x,z){return occAt(x,z)};
    Übergang zum Rathausplatz, damit die Städtische Sparkasse (Marienplatz 2a) neben Haus Heising steht. Die Häuser Nr. 12 bis 2 geben je
    0,96 m Frontbreite ab, die äußere Ecke von Nr. 2 bleibt. Vorläufig werden sie dafür in Zeilenrichtung gestaucht (6 bis 8 %);
    eine neu entwickelte Fassung der sechs Fronten ist bei ChatGPT angefragt (MOD-PLATZZEILE-01). ?zeile=0 stellt die alte Lage her. */
-var ZL={an:false,t:5.75,d:[1,0],M:[]};/* 5,75 m: Die Seitenwand der Bank trifft die vordere rechte Ecke der Sparkasse, kein Durchgang (Entscheidung Nils 14.12.) */
-function zlRechne(){var a=RING[0][0],b=RING[6][1],L=Math.hypot(b[0]-a[0],b[1]-a[1]),dx=(b[0]-a[0])/L,dz=(b[1]-a[1])/L,i;ZL.d=[dx,dz];
-  for(i=0;i<7;i++){var P=RING[i],ax=P[0][0],az=P[0][1],w=Math.hypot(P[1][0]-ax,P[1][1]-az),k=i?(w-ZL.t/6)/w:1,t=i?ZL.t-ZL.t/6*(i-1):ZL.t,x0=1e9,x1=-1e9,z0=1e9,z1=-1e9;ZL.M.push({k:k,t:t,ax:ax,az:az});
-    P.forEach(function(q){var s=(q[0]-ax)*dx+(q[1]-az)*dz,v=s*(k-1)+t;q[0]+=dx*v;q[1]+=dz*v;x0=Math.min(x0,q[0]);x1=Math.max(x1,q[0]);z0=Math.min(z0,q[1]);z1=Math.max(z1,q[1])});P.bb=[x0,x1,z0,z1]}}
-function zlKnoten(o){if(!ZL.an)return;var N=['14','12','10','8','6','4','2'],dx=ZL.d[0],dz=ZL.d[1],n=0;o.children.forEach(function(c){var m=/^Rathausplatz[ _](\d+)$/.exec(c.name||''),i=m?N.indexOf(m[1]):-1;if(i<0)return;var q=ZL.M[i],k1=q.k-1,cl=q.t+k1*((o.position.x-q.ax)*dx+(o.position.z-q.az)*dz);
-    c.updateMatrix();c.matrix.premultiply(new THREE.Matrix4().set(1+k1*dx*dx,0,k1*dx*dz,dx*cl, 0,1,0,0, k1*dx*dz,0,1+k1*dz*dz,dz*cl, 0,0,0,1));c.matrixAutoUpdate=false;n++});ZL.n=n;window.__zl=ZL}
+var ZL={an:false,d:[1,0],M:[]};
+/* Fassung 14.12. mittags (Entscheidung Nils: Sparkasse und Bank bündig, kein Versatz): Die ganze Zeile Rathausplatz 14 bis 2 dreht sich um die feste
+   äußere Ecke von Nr. 2, bis die vordere linke Ecke der Bank auf der vorderen rechten Ecke der Sparkasse liegt (rund 3,5°, am Bankende 6 m zurück).
+   Die Bank behält ihre Breite, Nr. 12 bis 2 geben den Längenunterschied zu gleichen Teilen ab. Die freie Platzfläche wächst um den Keil davor. */
+function zlRechne(){var a=RING[0][0],b=RING[6][1],L=Math.hypot(b[0]-a[0],b[1]-a[1]),dx=(b[0]-a[0])/L,dz=(b[1]-a[1])/L,c=Math.cos(MP2.r),s=Math.sin(MP2.r),lx=17.01,lz=-.018,
+      Sx=MP2.x+lx*c+lz*s,Sz=MP2.z-lx*s+lz*c,L2=Math.hypot(b[0]-Sx,b[1]-Sz),ex=(b[0]-Sx)/L2,ez=(b[1]-Sz)/L2,ab=(L-L2)/6,lauf=0,i;ZL.d=[dx,dz];ZL.e=[ex,ez];ZL.S=[Sx,Sz];
+  for(i=0;i<7;i++){var P=RING[i],ax=P[0][0],az=P[0][1],w=Math.hypot(P[1][0]-ax,P[1][1]-az),k=i?(w-ab)/w:1,nx=Sx+ex*lauf,nz=Sz+ez*lauf,
+        l00=k*ex*dx+ez*dz,l01=k*ex*dz-ez*dx,l10=k*ez*dx-ex*dz,l11=k*ez*dz+ex*dx,tx=nx-(l00*ax+l01*az),tz=nz-(l10*ax+l11*az),x0=1e9,x1=-1e9,z0=1e9,z1=-1e9;lauf+=w*k;
+    ZL.M.push({k:k,l00:l00,l01:l01,l10:l10,l11:l11,tx:tx,tz:tz});
+    P.forEach(function(q){var x=q[0],z=q[1];q[0]=l00*x+l01*z+tx;q[1]=l10*x+l11*z+tz;x0=Math.min(x0,q[0]);x1=Math.max(x1,q[0]);z0=Math.min(z0,q[1]);z1=Math.max(z1,q[1])});P.bb=[x0,x1,z0,z1]}
+  /* freie Platzfläche: Kante entlang der neuen Front, 0,9 m davor wie bisher */
+  var vx=-ez*.9,vz=ex*.9;if(vz<0){vx=-vx;vz=-vz}var t514=(514-Sx)/ex;RFREI.splice(1,1,[Sx+vx,Sz+vz],[514,Sz+ez*t514+vz])}
+function zlKnoten(o){if(!ZL.an)return;var N=['14','12','10','8','6','4','2'],n=0,ox=o.position.x,oz=o.position.z;o.children.forEach(function(c){var m=/^Rathausplatz[ _](\d+)$/.exec(c.name||''),i=m?N.indexOf(m[1]):-1;if(i<0)return;var q=ZL.M[i];
+    c.updateMatrix();c.matrix.premultiply(new THREE.Matrix4().set(q.l00,0,q.l01,q.l00*ox+q.l01*oz+q.tx-ox, 0,1,0,0, q.l10,0,q.l11,q.l10*ox+q.l11*oz+q.tz-oz, 0,0,0,1));c.matrixAutoUpdate=false;n++});ZL.n=n;window.__zl=ZL}
 var MP2={an:false,s:0,o:null,x:425.31,z:-208.063,r:-0.0825,em:[],O:[],
   H:[{f:'w/zu/heising.glb?v=4',lx:0,lz:0,b:[-6.45,6.45,-12.95,1.95]},
      {f:'w/zu/sparkasse.glb?v=3',lx:11.65,lz:-.018,b:[5.85,17.25,-12.1,.4]},
