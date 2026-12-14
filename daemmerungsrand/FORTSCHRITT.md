@@ -217,6 +217,13 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Offen: Hausfenster am Sockel des Ostchors und Hauskörper an dessen Nordostecke stehen noch; Körnung des Werksteins zeigt schwache Risslinien; Nordseite mit dem neuen Steinsatz nicht im Bild geprüft.
 - Nur auf Vagon prüfbar: Bildrate und Laderuckeln, wenn alle 13 Nahstufen gleichzeitig stehen (rund 300 MB Texturen unkomprimiert).
 
+## Runde 21 (22:45–23:45) · v13-139 · Rathausplatz 12 bis 2 mit Erdgeschossen
+- MOD-PLATZZEILE-03 (sechs Dateien, 70 gemeinsame Texturen in `w/zu/pz3/`) als Nahstufe bis 170 m (zurück ab 190 m); die sechs Knoten des Platzrings bleiben als Fernstufe. `?pz=0` schaltet ab.
+- Lage: Pivot des Platzrings, keine zweite Transformation; Bank Nr. 14 behält ihre. Belegung und Pflaster unverändert (gemessen: Häuser gesperrt, Gehweg davor frei).
+- Geprüft (`pruef/r21-platzzeile.jpg`, oben links vorher): Tag und Dämmerung ohne Figuren, Fuge zur Bank, Nr. 12, Nr. 8, Nr. 4, Übersicht. Keine Fehler. Erster Versuch blieb aus, weil der Schalter vor den Zeilendaten ausgewertet wurde; behoben.
+- Erledigt damit aus der 2-do-Liste: Ersatz der gestauchten Häuser der Zeile.
+- Nicht geprüft: Umschalten nah/fern im Gehen, Figuren und Fahrzeuge vor der Zeile, Rückseiten und die in der Lieferung genannten Dachschnitte t023 (Ziegel dunkel 10–11).
+
 ## Offene Liste (2-do)
 1. **Nachbarhäuser Westernstraße 24 und 28** neu, passend zur vollen Breite von Nr. 26 (bei ChatGPT angefragt: MOD-SCHLECHTENDAHL-NACHBARN-01); bis dahin freie Flächen. Hofbau hinter Nr. 26 ebenfalls neu.
 2. Überlagerte Fenster an der Kachelgrenze östlich von Nr. 26 beheben (Bestand, KRITIK-R3 Nr. 3).

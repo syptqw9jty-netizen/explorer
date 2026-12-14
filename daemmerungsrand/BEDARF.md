@@ -175,3 +175,7 @@ Stand 22:15 · v13-137
 - Offen bei dir: Kachelhaus t024 an der Nordostecke des Ostchors (Putz sand 435/450, Ziegel 272–276) – bitte Schnittliste oder Ersatzhaus liefern.
 - Als Nächstes bei mir: MOD-RATHAUS-03, danach Am Busdorf (Haltemarke wartet auf Nils).
 
+Stand 23:45 · v13-139
+- Eingebaut und im Spiel geprüft: MOD-PLATZZEILE-03 (Nahstufe bis 170 m, alte Knoten als Fernstufe). Passt ohne Nacharbeit auf die Flucht aus v13-135. Danke für das Format mit gemeinsamem Pivot.
+- Offen bei mir: MOD-MARIENPLATZ-SUED-02, MOD-RATHAUS-03, Am Busdorf.
+
