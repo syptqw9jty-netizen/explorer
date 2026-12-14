@@ -18,3 +18,5 @@ Rohdaten, Karten und Lizenzen liegen auf dem Zweig `zulieferung`. Hier liegt nur
 | kamp03.glb | MOD-KAMP03-01, Eckenschatten neu aus der Aufbereitung | Eigenbau von ChatGPT nach Einwohnerbuch 1933/34 (Anzeige Heinr. Schomberg) und Luftbild | CC0 | Kamp 3 (Rechner) |
 | dom_west.glb | MOD-DOM-WEST-01, Eckenschatten neu aus der Aufbereitung | Eigenbau von ChatGPT am Bestandsmodell `v/m/dom.glb` | CC0 | Nahdetail am Westturm des Doms, bis 95 m (Rechner) |
 | dom_paradies.glb | MOD-DOM-PARADIES-01, Eckenschatten neu aus der Aufbereitung | Eigenbau von ChatGPT nach Bildvergleich (Vorhalle nach 1859–61) | CC0 | Paradiesvorhalle des Doms, bis 95 m (Rechner) |
+| dom_portal.glb | MOD-DOM-PORTAL-01 (geprüft in der Aufbereitung, unverändert) | Eigenbau von ChatGPT nach Ludorff 1899, Tafel 32 | CC0 | Paradiesportal des Doms, bis 26 m (Rechner) |
+| dom_querhaus_sued.glb | MOD-DOM-QUERHAUS-SUED-01 (geprüft in der Aufbereitung, unverändert) | Eigenbau von ChatGPT am Bestandsmodell | CC0 | Maßwerk am südlichen Querhaus des Doms, bis 65 m (Rechner) |

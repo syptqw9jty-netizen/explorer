@@ -99,6 +99,14 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Speicher: Alle neun Modelle zusammen belegen rund 425 MB Texturspeicher. Die Kamp-Häuser laden deshalb erst ab 165 m (am Marienplatz noch nicht);
   mit ihnen brach die Testmaschine am Marienplatz ab, ohne sie läuft der Platz mit Figuren durch (845 Texturen).
 
+## Runde 8 (01:25–02:20) · v13-126
+- Dom: Paradiesportal (MOD-DOM-PORTAL-01) innerhalb von 26 m, zurück ab 33 m; solange es steht, weichen 219 Dreiecke der alten Türplatten
+  aus `v/m/dom.glb` (`domHuelle`, an die Dreieckszahlen der Datei gebunden). Maßwerk am südlichen Querhaus (MOD-DOM-QUERHAUS-SUED-01) bis 65 m.
+- Bereinigung an allen Schnittstellen (Dom, Platzring, Bahnhof, Marienplatz): Fenster, Leisten, Sohlbänke und Haustüren, deren Wand
+  weggeschnitten ist, fallen mit (`domFenster`, Raster von 8 m). Vorher stand eine Haustür frei im Paradies vor dem Portal.
+- Fehler im Bestand behoben, **betrifft auch das Handy**: Der Zugton am Bahnhof und die Zeitspuren teilten sich den Namen `ZT`. Bis `w/zeit.json`
+  geladen war, brach am Bahnhof jedes Bild mit einem Fehler ab (im Prüfmodus ohne Figuren dauerhaft). Der Zugton heißt jetzt `ZTO`. Sonst keine Änderung am Handy.
+
 # Früherer Lauf · Vorzeige-Ausschnitt Rechner (13. Dez. 2026 nachmittags)
 
 Ziel: Bahnhof → Westerntor → Westernstraße → Marienplatz in der Abenddämmerung, flüssig am Rechner (Vagon),
