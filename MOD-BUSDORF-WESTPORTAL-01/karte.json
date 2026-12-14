@@ -1,0 +1,588 @@
+{
+  "id": "MOD-BUSDORF-WESTPORTAL-01",
+  "datei": "MOD-BUSDORF-WESTPORTAL-01.glb",
+  "zweck": "Barocke Westvorhalle mit Portal und Rollwerkgiebel · Ersatz am Kirchenmodell",
+  "einsatzort": "Am Busdorf · Westseite der Busdorfkirche St. Petrus und Andreas in Paderborn",
+  "stand": "14.12.2026",
+  "massstab": "Meter, Y oben, Front +Z",
+  "achse_masse": [
+    "Breite X",
+    "Höhe Y",
+    "Tiefe Z"
+  ],
+  "masse_m": [
+    9.87,
+    13.625,
+    6.924
+  ],
+  "min_xyz": [
+    -4.935,
+    -0.072,
+    -6.103
+  ],
+  "max_xyz": [
+    4.935,
+    13.553,
+    0.821
+  ],
+  "pivot": [
+    963.6971,
+    0,
+    -375.2194
+  ],
+  "ausrichtung": {
+    "rotation_y_rad": -1.48365,
+    "bezug": "Gleiche Lage wie die Kirche im Register. Die gemeinsame Ansicht 05 ist um [−900,0,385] verschoben."
+  },
+  "sperre_xz": [
+    [
+      [
+        -4.55,
+        -6.1
+      ],
+      [
+        -4.55,
+        0.046
+      ],
+      [
+        -4.152,
+        0.046
+      ],
+      [
+        -4.152,
+        -6.1
+      ]
+    ],
+    [
+      [
+        4.152,
+        -6.1
+      ],
+      [
+        4.152,
+        0.046
+      ],
+      [
+        4.55,
+        0.046
+      ],
+      [
+        4.55,
+        -6.1
+      ]
+    ],
+    [
+      [
+        -4.55,
+        -0.505
+      ],
+      [
+        -4.55,
+        0.063
+      ],
+      [
+        -0.925,
+        0.063
+      ],
+      [
+        -0.925,
+        -0.505
+      ]
+    ],
+    [
+      [
+        0.925,
+        -0.505
+      ],
+      [
+        0.925,
+        0.063
+      ],
+      [
+        4.55,
+        0.063
+      ],
+      [
+        4.55,
+        -0.505
+      ]
+    ],
+    [
+      [
+        -1.999,
+        -0.032
+      ],
+      [
+        -1.999,
+        0.649
+      ],
+      [
+        -0.924,
+        0.649
+      ],
+      [
+        -0.924,
+        -0.032
+      ]
+    ],
+    [
+      [
+        0.924,
+        -0.032
+      ],
+      [
+        0.924,
+        0.649
+      ],
+      [
+        1.999,
+        0.649
+      ],
+      [
+        1.999,
+        -0.032
+      ]
+    ]
+  ],
+  "sperre_welt_xz": [
+    [
+      [
+        969.37794,
+        -380.28305
+      ],
+      [
+        963.25526,
+        -379.74813
+      ],
+      [
+        963.2899,
+        -379.35164
+      ],
+      [
+        969.41258,
+        -379.88656
+      ]
+    ],
+    [
+      [
+        970.13533,
+        -371.61408
+      ],
+      [
+        964.01265,
+        -371.07915
+      ],
+      [
+        964.04729,
+        -370.68266
+      ],
+      [
+        970.16997,
+        -371.21759
+      ]
+    ],
+    [
+      [
+        963.80417,
+        -379.79609
+      ],
+      [
+        963.23832,
+        -379.74665
+      ],
+      [
+        963.55383,
+        -376.13541
+      ],
+      [
+        964.11968,
+        -376.18484
+      ]
+    ],
+    [
+      [
+        964.28069,
+        -374.34186
+      ],
+      [
+        963.71485,
+        -374.29243
+      ],
+      [
+        964.03035,
+        -370.68118
+      ],
+      [
+        964.5962,
+        -370.73062
+      ]
+    ],
+    [
+      [
+        963.55499,
+        -377.2136
+      ],
+      [
+        962.87658,
+        -377.15433
+      ],
+      [
+        962.97014,
+        -376.08341
+      ],
+      [
+        963.64856,
+        -376.14268
+      ]
+    ],
+    [
+      [
+        963.8094,
+        -374.30169
+      ],
+      [
+        963.13098,
+        -374.24242
+      ],
+      [
+        963.22455,
+        -373.1715
+      ],
+      [
+        963.90296,
+        -373.23077
+      ]
+    ]
+  ],
+  "quelle": {
+    "Stadt Paderborn · Datierung der Vorhalle": "https://www.paderborn.de/tourismus-kultur/sehenswuerdigkeiten/Busdorfkirche_Sehensw.php",
+    "Diözesanmuseum Paderborn · Westseite, Wappen und Schildhalter": "https://dioezesanmuseum-paderborn.de/wp-content/uploads/2019/01/pilgerflyer_pb_busdorf.pdf#page=2",
+    "Bildvergleich · K. D. Wupper, neuere Ansichten von Fassade und Wappen": "https://www.kdwupper.de/busdorfkirche-paderborn.html",
+    "Straßenansicht 1908 · unbekannter Urheber": "https://commons.wikimedia.org/wiki/File:Paderborn._Synagoge.jpg",
+    "Modellregister und Spielgrundlage": "https://github.com/syptqw9jty-netizen/explorer/tree/6eac54ecd8974123de679a4fb16e9ee5c64685e6/daemmerungsrand"
+  },
+  "lizenz": "Eigene Anteile CC0 1.0, siehe LIZENZ.txt",
+  "belegt": "Die Straßenansicht von 1908 zeigt den gestuften Giebel, zwei Fenster nebeneinander und das Portal unter einem Querprofil. Stadt und Diözesanmuseum belegen die barocke Vorhalle des 17. Jahrhunderts. Zwei Löwen halten das Wappen Ferdinands von Fürstenberg.",
+  "ableitung": "Die Eingangsachse, Breite und Bautiefe folgen dem Bestandsmodell. Höhen, Säulen, Profile, Wappen, Inschriftenteile und Rollwerk aus Bildproportionen und neueren Aufnahmen abgeleitet.",
+  "vorschlag": "Spielbare Größenordnung als Annäherung. Freie Modellierung von Türfüllungen, Bleiraster, Löwen, Steinlagen, seitlichen Fenstern und Dachanschluss. Die Inschrift ist nur auszugsweise ausgeführt. Mittleres Giebelfeld ohne hypothetische Inschrift.",
+  "offen": [
+    "Befundtreue der feinen Skulptur, genaue Beschriftung, Türzustand und Materialfarben um 1933.",
+    "Höhenbezug, Laibung am Übergang zum alten Turm und Abstimmung der Sichtachse mit Nr. 2 und Nr. 4a.",
+    "Turm, Laterne, vier Giebel und Seitenbau sind im vorhandenen Projekt weiterhin vereinfacht."
+  ],
+  "lageprobe": {
+    "bezug": "P05a/Busdorf · modelle_Busdorf_LOD0.glb",
+    "stand_main": "6eac54ecd8974123de679a4fb16e9ee5c64685e6",
+    "sha256_urspruengliches_glb": "85d3ce9042a1de0346d0bd7b56f91dde000a2f79a9c71c6c5b56286d3250d286",
+    "frontpunkte_welt_xz": [
+      [
+        963.30109,
+        -379.75213
+      ],
+      [
+        964.09311,
+        -370.68667
+      ]
+    ],
+    "aussenkontur_welt_xz": [
+      [
+        969.37794,
+        -380.28305
+      ],
+      [
+        963.30109,
+        -379.75213
+      ],
+      [
+        964.09311,
+        -370.68667
+      ],
+      [
+        970.16997,
+        -371.21759
+      ]
+    ],
+    "anweisung": "Austausch der westlichen 6,10 m der Vorhalle. Flächen der ersten vier Primitives nur im genannten Ausgangsmodell entfernen. Vier Dreiecke des alten Langdachs vorn auf Z = −6,10 m kürzen, Boden unverändert lassen. Neue Vorhalle an Kirchenpivot setzen. Vor weiterer Integration alle LOD separat prüfen. Keine blinde Überlagerung.",
+    "bereiche": "Dreiecksintervalle je Primitive ab 0, beide Grenzen inklusive. Primitive 5 dient nur zur Orientierung.",
+    "schnitt": [
+      {
+        "primitive": 0,
+        "material": "gk:kalk:88e80d5f",
+        "bereiche": [
+          [
+            766,
+            897
+          ],
+          [
+            966,
+            1101
+          ]
+        ],
+        "dreiecke": 268,
+        "eingriff": "Westteil abtrennen"
+      },
+      {
+        "primitive": 1,
+        "material": "gk:kalkstein:63608135",
+        "bereiche": [
+          [
+            2528,
+            2931
+          ],
+          [
+            3164,
+            3371
+          ],
+          [
+            3396,
+            3627
+          ]
+        ],
+        "dreiecke": 844,
+        "eingriff": "Westteil abtrennen"
+      },
+      {
+        "primitive": 2,
+        "material": "gk:glas:41ecf8e4",
+        "bereiche": [
+          [
+            330,
+            359
+          ],
+          [
+            390,
+            449
+          ]
+        ],
+        "dreiecke": 90,
+        "eingriff": "Westteil abtrennen"
+      },
+      {
+        "primitive": 3,
+        "material": "gk:eisen:cb2942a0",
+        "bereiche": [
+          [
+            516,
+            539
+          ],
+          [
+            576,
+            647
+          ]
+        ],
+        "dreiecke": 96,
+        "eingriff": "Westteil abtrennen"
+      },
+      {
+        "primitive": 4,
+        "material": "gk:schiefer:032aecbf",
+        "bereiche": [
+          [
+            8,
+            11
+          ]
+        ],
+        "dreiecke": 4,
+        "eingriff": "Vordere Dachkante auf z = −6,10 m zurückziehen"
+      },
+      {
+        "primitive": 5,
+        "material": "gk:stein:f4759f94",
+        "bereiche": [
+          [
+            12,
+            13
+          ],
+          [
+            16,
+            23
+          ]
+        ],
+        "dreiecke": 10,
+        "eingriff": "Boden unverändert beibehalten"
+      }
+    ],
+    "ersetzte_dreiecke": 1298,
+    "neue_dreiecke": 23980,
+    "abstand_zur_fahrbahn_m": 3.078,
+    "schnitt_fahrbahn_m2": 0.0,
+    "ueberdeckung_gehwegplatten_m2": 39.263,
+    "abstaende_haeuser_03_m": {
+      "BU2": 36.061,
+      "BU3": 45.225,
+      "BU4": 40.289,
+      "BU4a": 11.374,
+      "BU7_9": 17.268
+    },
+    "rohkoerper": [
+      {
+        "kachel": "t045.glb",
+        "zentrum_xz": [
+          991.802,
+          -377.555
+        ],
+        "flaeche_m2": 1100.85,
+        "schnitt_m2": 54.542,
+        "anteil_prozent": 4.95,
+        "pruefbereiche": [
+          {
+            "primitive": 0,
+            "material": "Sonderbau",
+            "intervalle": [
+              [
+                0,
+                186
+              ]
+            ]
+          },
+          {
+            "primitive": 2,
+            "material": "Schiefer",
+            "intervalle": [
+              [
+                0,
+                47
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "sichtachsen_zur_portalmitte": [
+      {
+        "standort_xz": [
+          877.81,
+          -386.62
+        ],
+        "schnitt_m": {
+          "BU2": 24.759,
+          "BU4a": 22.086
+        }
+      },
+      {
+        "standort_xz": [
+          935.99,
+          -390.387
+        ],
+        "schnitt_m": {
+          "BU4a": 7.22
+        }
+      },
+      {
+        "standort_xz": [
+          951.74,
+          -389.227
+        ],
+        "schnitt_m": {}
+      }
+    ],
+    "sicht": "Grundrissschnitt zwischen Kamerapunkt und Portal. Sicht aus dem westlichen Straßenabschnitt ist verstellt. Nr. 2, Nr. 4a und Kirchenposition nach historischem Lageplan prüfen, keine automatische Verschiebung.",
+    "funktion": "In der Vorhalle lag vorher ein offener Durchgang. Türflügel an Angel_Tuer_Nord und Angel_Tuer_Sued getrennt drehbar. In Ruhe geschlossen. Bei Spielfunktion Öffnungsrichtung, Kollision, Laufweg, Schwelle und Tageszeit separat testen. Die Sperrflächen halten die Türöffnung aus. Kein Innenausbau enthalten.",
+    "rohkoerper_hinweis": "t045 Sonderbau, 54,542 m² Überschneidung auf Grundrissebene. Die bestehende Verdrängung für die ganze Kirche prüfen. Der Treffer ist keine Aufforderung zum Entfernen.",
+    "ansicht": "Im lokalen Vergleich für beide Fassungen sind Metallwerte von 1 am alten Kirchenmodell auf 0 gesetzt. Die vereinfachten Turmseiten und Lücken im Altbau sind außerhalb dieses Austauschs."
+  },
+  "pruefung": {
+    "sha256": "1032e2f9ae142c0d67dd21f178decd5a7e163a106f259122752e003eb69c0113",
+    "bytes": 4350056,
+    "dreiecke": 23980,
+    "primitives": 45,
+    "max_textur_px": 1024,
+    "gltf_validator": {
+      "Version": "2.0.0-dev.3.10",
+      "Fehler": 0,
+      "Warnungen": 0,
+      "Info": 6
+    },
+    "studio": "vorschau.jpg · Blender Cycles",
+    "spiellicht": {
+      "bild": "spiellicht.jpg",
+      "szene": "GLB in Three.js r128 · Sonne und Himmelslicht",
+      "fov_grad": 60,
+      "auge_lokal": [
+        -4.48,
+        1.7,
+        13.43
+      ],
+      "ziel_lokal": [
+        0,
+        5.86,
+        -1.06
+      ]
+    },
+    "ao": "32 Strahlen je Probe auf Hauptflächen, Rotkanal der ORM-Textur. Kleinteile ausgenommen.",
+    "materialien": {
+      "Putz · Weißkalk": {
+        "helligkeit_0_255": 203.9,
+        "ao_px": 1024
+      },
+      "Sockel · Kalkbruchstein": {
+        "helligkeit_0_255": 131.2,
+        "ao_px": 256
+      },
+      "Werkstein · honiggrau": {
+        "helligkeit_0_255": 136.4,
+        "ao_px": 1024
+      },
+      "Werkstein · Patina": {
+        "helligkeit_0_255": 94.3,
+        "ao_px": 512
+      },
+      "Kalkstein · Lichtkante": {
+        "helligkeit_0_255": 154.4,
+        "ao_px": 512
+      },
+      "Holztür · Nussbraun": {
+        "helligkeit_0_255": 41.0,
+        "ao_px": 256
+      },
+      "Eiche · gestrichen": {
+        "helligkeit_0_255": 82.1,
+        "ao_px": 256
+      },
+      "Eiche · Balkenwerk": {
+        "helligkeit_0_255": 63.5,
+        "ao_px": 512
+      },
+      "Eisen · Kantenabrieb": {
+        "helligkeit_0_255": 97.6,
+        "ao_px": null
+      },
+      "Schmiedeeisen · brüniert": {
+        "helligkeit_0_255": 56.8,
+        "ao_px": null
+      },
+      "Messing · angelaufen": {
+        "helligkeit_0_255": 149.3,
+        "ao_px": null
+      },
+      "Inschrift · Teillesung": {
+        "helligkeit_0_255": 158.3,
+        "ao_px": 256
+      },
+      "Wappen · Rot": {
+        "helligkeit_0_255": 73.8,
+        "ao_px": null
+      },
+      "Wappen · Gold": {
+        "helligkeit_0_255": 167.7,
+        "ao_px": 256
+      },
+      "Historisches Glas · Hof": {
+        "helligkeit_0_255": 56.8,
+        "ao_px": null
+      },
+      "Fenster · Bleifassung": {
+        "helligkeit_0_255": 73.9,
+        "ao_px": 256
+      },
+      "Zink · patiniert": {
+        "helligkeit_0_255": 119.1,
+        "ao_px": null
+      },
+      "Schiefer · Altdeutsche Deckung": {
+        "helligkeit_0_255": 79.4,
+        "ao_px": 512
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+MOD-BUSDORF-WESTPORTAL-01 · Busdorfkirche · Vorhalle und Westportal
+
+MOD-BUSDORF-WESTPORTAL-01.glb enthält selbst erzeugte Geometrie, prozedurale Werkstoffe und selbst gesetzte, gekürzte historische Inschrift. spiellicht.jpg und vorschau.jpg sind eigene Renderings. karte.json enthält Einbauvorschläge, Prüfdaten und Nachweise. Keine fremden Fotos und keine Geometrie des alten Kirchenmodells im Einzelmodell.
+
+Eigene Anteile freigegeben unter CC0 1.0, soweit eigene Rechte bestehen.
+https://creativecommons.org/publicdomain/zero/1.0/deed.de
+Für verlinkte Unterlagen gelten die Rechte der jeweiligen Anbieter.
+
+Stadt Paderborn · Datierung der Vorhalle · https://www.paderborn.de/tourismus-kultur/sehenswuerdigkeiten/Busdorfkirche_Sehensw.php
+Diözesanmuseum Paderborn · Westseite, Wappen und Schildhalter · https://dioezesanmuseum-paderborn.de/wp-content/uploads/2019/01/pilgerflyer_pb_busdorf.pdf#page=2
+Bildvergleich · K. D. Wupper, neuere Ansichten von Fassade und Wappen · https://www.kdwupper.de/busdorfkirche-paderborn.html
+Straßenansicht 1908 · unbekannter Urheber · https://commons.wikimedia.org/wiki/File:Paderborn._Synagoge.jpg
+Modellregister und Spielgrundlage · https://github.com/syptqw9jty-netizen/explorer/tree/6eac54ecd8974123de679a4fb16e9ee5c64685e6/daemmerungsrand
