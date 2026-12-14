@@ -237,6 +237,12 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Bewusst nicht eingebaut: St. Vincenz (Storymarke `busdorf.halt` 872/−374 läge im Haus – braucht Nils' Entscheidung), Dachring der Synagoge (greift in die Innenansicht), Nahdetails 02, Häuser 2/3/4/4a/7/9, Nordmauer, Westvorhalle der Busdorfkirche, Kasseler Straße 1/3.
 - Nicht geprüft: Gang durch die Tore in die Synagoge im laufenden Spiel, Figuren, Szene 14 (Kameraziel 851/−375 liegt 0,3 m neben der Freitreppe).
 
+## Runde 24 (00:00–00:35) · v13-142 · Ostchor frei; Spielstart geprüft
+- Normaler Spielstart am Rechner in Stufe Hoch mit v13-141: Ankunftsszene erreicht, keine Fehler.
+- Das Kachelhaus (t024, 8 × 10 m, 8,6 m hoch), das mit der Westhälfte in der Nordostecke des Ostchors steckte, ist per Schnitt `K` entfernt; der Schnitt gilt jetzt auch in Kacheln, die nur zum Dombereich zählen.
+- Die beiden Gitterfenster im Chorsockel gehören zum gelieferten Modell (Kryptafenster), kein Fehler; meine frühere Meldung „Hausfenster am Sockel“ war falsch.
+- Geprüft bei Tag ohne Figuren (vier Ansichten): Körper weg, keine Fehler, Fläche frei gemessen.
+
 ## Offene Liste (2-do)
 1. **Nachbarhäuser Westernstraße 24 und 28** neu, passend zur vollen Breite von Nr. 26 (bei ChatGPT angefragt: MOD-SCHLECHTENDAHL-NACHBARN-01); bis dahin freie Flächen. Hofbau hinter Nr. 26 ebenfalls neu.
 2. Überlagerte Fenster an der Kachelgrenze östlich von Nr. 26 beheben (Bestand, KRITIK-R3 Nr. 3).
