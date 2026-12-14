@@ -1,0 +1,94 @@
+{
+  "id": "BEL-BUSDORF-01",
+  "zweck": "Lageprobe und Forschungsstand",
+  "einsatzort": "Am Busdorf, Paderborn",
+  "masse_m": null,
+  "pivot": [
+    848.34,
+    0,
+    -383.59
+  ],
+  "ausrichtung": "Gegenüber dem SYB-Lokalsystem um +π/2 gedreht. x entlang der Straße zur Kirche.",
+  "quelle": {
+    "1908": "https://commons.wikimedia.org/wiki/File:Paderborn._Synagoge.jpg",
+    "1930": "https://commons.wikimedia.org/wiki/File:1930-um-Synagoge-Busdorfkirche.jpg",
+    "Hohmann": "https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=148",
+    "Naarmann": "https://www.lwl.org/hiko-download/OA_DT/Paderborn_%28Naarmann%29_573-590.pdf",
+    "Gemeinde": "https://jg-paderborn.de/chronik/",
+    "Stadt": "https://www.paderborn.de/pressearbeit/pressemitteilungen/2017/september/109010100000116421.php",
+    "Chronik": "https://www.barmherzige-schwestern.de/unsere-geschichte/"
+  },
+  "lizenz": "Eigene Beiträge CC0 1.0, Bestandsanteile mit Projektnachweis",
+  "belegt": "Siehe README.md und Einzelkarten.",
+  "vorschlag": "Kulisse und Einbauvorschläge gesondert beurteilen.",
+  "offen": "Parzellennachweis Kasseler Straße 5 und Ostanschluss des Klinikflügels.",
+  "objekte": [
+    {
+      "id": "MOD-BUSDORF-FACHWERK-01",
+      "pivot": [
+        854.36991,
+        0.12,
+        -373.6839
+      ],
+      "ausrichtung": {
+        "rotation_y_rad": 3.31548898,
+        "bezug": "Welt, Three.js · x Ost, z Süd. Y wie SYB, bei Südfassaden +0,12 m. Vor Ort Höhe prüfen."
+      },
+      "datei": "MOD-BUSDORF-FACHWERK-01.glb"
+    },
+    {
+      "id": "MOD-KASSELER5-01",
+      "pivot": [
+        840.84334,
+        0,
+        -388.2634
+      ],
+      "ausrichtung": {
+        "rotation_y_rad": 0.173896327,
+        "bezug": "Welt, Three.js · x Ost, z Süd. Y wie SYB, bei Südfassaden +0,12 m. Vor Ort Höhe prüfen."
+      },
+      "datei": "MOD-KASSELER5-01.glb"
+    },
+    {
+      "id": "MOD-SYNAGOGE-DACHRING-01",
+      "pivot": [
+        857.90974,
+        0,
+        -398.47019
+      ],
+      "ausrichtung": {
+        "rotation_y_rad": -1.3969,
+        "bezug": "Welt, Three.js · x Ost, z Süd. Y wie SYB, bei Südfassaden +0,12 m. Vor Ort Höhe prüfen."
+      },
+      "datei": "MOD-SYNAGOGE-DACHRING-01.glb"
+    },
+    {
+      "id": "MOD-SYNAGOGE-MAUER-01",
+      "pivot": [
+        847.9334,
+        0,
+        -385.90456
+      ],
+      "ausrichtung": {
+        "rotation_y_rad": 0.173896327,
+        "bezug": "Welt, Three.js · x Ost, z Süd. Y wie SYB, bei Südfassaden +0,12 m. Vor Ort Höhe prüfen."
+      },
+      "datei": "MOD-SYNAGOGE-MAUER-01.glb"
+    },
+    {
+      "id": "MOD-VINCENZ-WEST-01",
+      "pivot": [
+        882.56386,
+        0.12,
+        -379.49977
+      ],
+      "ausrichtung": {
+        "rotation_y_rad": 3.31548898,
+        "bezug": "Welt, Three.js · x Ost, z Süd. Y wie SYB, bei Südfassaden +0,12 m. Vor Ort Höhe prüfen."
+      },
+      "datei": "MOD-VINCENZ-WEST-01.glb"
+    }
+  ],
+  "dreiecke": 84374,
+  "bytes": 14958532
+}
