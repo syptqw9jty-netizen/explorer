@@ -1,0 +1,9 @@
+RATHAUS PADERBORN · 1933
+
+1. Rathaus_1933_Besichtigung.html nach dem Entpacken in einem aktuellen Browser öffnen. Die Datei enthält alle Modelle und funktioniert ohne Netz und ohne Installation. Die Räume lassen sich über die Schaltflächen wechseln. Ziehen zum Umsehen, Pfeile/WASD zum Gehen. Ein grundlegender Gehmodus ist enthalten, keine fertige Spielintegration.
+2. Die fünf GLB-Dateien können getrennt in Blender oder eine 3D-Anwendung importiert werden. Alle haben den identischen lokalen Ursprung. Keine zusätzliche Rotation anwenden.
+3. Rathaus_1933_editierbar.blend enthält alle Module; Außenhülle sowie Keller/Dach sind in eigenen, zunächst ausgeblendeten Sammlungen. Studio-Kamera mit Tageslicht ist enthalten.
+4. analyse.md, belege.json und karte.json trennen historische Belege von Annäherungen. EINBAU.md erklärt die offenen Anschlüsse für das Hauptspiel.
+5. quellcode/ enthält die parametrische Modellkonstruktion, Optimierung und AO-Erzeugung. Für einen vollständigen Neuaufbau muss das alte Projektmodell als work/rathaus_bestand.glb vorliegen; die Skripte wurden aus einem Arbeitsverzeichnis mit MOD-RATHAUS-1933-01/ und work/ ausgeführt.
+
+Die Innenräume sind eine Rekonstruktionsstudie. Ein exakter Grundriss und die vollständige Ausstattung für 1933 sind nicht gesichert. Die Studioansichten zeigen die Modelle, nicht das Hauptspiel.

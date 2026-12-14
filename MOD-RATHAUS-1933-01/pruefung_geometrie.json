@@ -1,0 +1,104 @@
+{
+  "aussen_dreiecke_identisch": true,
+  "aussen_koordinaten_bitidentisch": true,
+  "source_triangles": 94453,
+  "output_triangles": 94453,
+  "budget_je_modul_eingehalten": true,
+  "files": {
+    "rathaus_innen_eg.glb": {
+      "bytes": 3338444,
+      "dreiecke": 38324,
+      "knoten": 8,
+      "materialien": 15,
+      "bounding_box_m": {
+        "min": [
+          -9.952300071716309,
+          0.5960000157356262,
+          -11.723600387573242
+        ],
+        "max": [
+          15.100299835205078,
+          9.180000305175781,
+          11.370200157165527
+        ]
+      },
+      "sha256": "c34288081912533a47da4cd81e6d9da02cb9807c9b1402a506e9165919f82694"
+    },
+    "rathaus_keller_dach.glb": {
+      "bytes": 616380,
+      "dreiecke": 4744,
+      "knoten": 2,
+      "materialien": 2,
+      "bounding_box_m": {
+        "min": [
+          -10.053600311279297,
+          -2.5899999141693115,
+          -11.721699714660645
+        ],
+        "max": [
+          15.161800384521484,
+          17.48310089111328,
+          11.375200271606445
+        ]
+      },
+      "sha256": "19c69c2e66fbd5a55ea74e9a250e59b16680533281e8f3ca563eea0dddd4af45"
+    },
+    "rathaus_aussen_korpus.glb": {
+      "bytes": 4816020,
+      "dreiecke": 56293,
+      "knoten": 3,
+      "materialien": 3,
+      "bounding_box_m": {
+        "min": [
+          -15.719799995422363,
+          0.0,
+          -12.65470027923584
+        ],
+        "max": [
+          16.451400756835938,
+          20.708900451660156,
+          13.613100051879883
+        ]
+      },
+      "sha256": "de7864bb2ad56d4634bf001f37a989c75c9217f4fb19127975deeca8da467c5c"
+    },
+    "rathaus_aussen_details.glb": {
+      "bytes": 4077332,
+      "dreiecke": 38160,
+      "knoten": 7,
+      "materialien": 16,
+      "bounding_box_m": {
+        "min": [
+          -15.636899948120117,
+          -0.0005000000237487257,
+          -10.76930046081543
+        ],
+        "max": [
+          -8.68280029296875,
+          16.582000732421875,
+          12.95740032196045
+        ]
+      },
+      "sha256": "ef2b29a331573e5cfa16c9e8e9074e9ab38e90ee94b763cb206c9656574e179e"
+    },
+    "rathaus_innen_og.glb": {
+      "bytes": 4186304,
+      "dreiecke": 45740,
+      "knoten": 10,
+      "materialien": 13,
+      "bounding_box_m": {
+        "min": [
+          -15.331299781799316,
+          4.409999847412109,
+          -11.683600425720215
+        ],
+        "max": [
+          15.095800399780273,
+          9.300000190734863,
+          11.051899909973145
+        ]
+      },
+      "sha256": "f9113db4a8bd2423e66fd8c45d17079c4081b1232aabbb0208b3bf6ddd7013d3"
+    }
+  }
+}

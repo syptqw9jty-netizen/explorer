@@ -1,0 +1,78 @@
+{
+  "zieljahr": 1933,
+  "stand": "2026-12-13",
+  "hinweis": "Eine quellenbasierte Raumstudie; keine vollstaendig gesicherte Inventar- und Grundrissrekonstruktion von 1933.",
+  "quellen": [
+    {
+      "id": "Q1",
+      "titel": "Paul Michels: Zur Baugeschichte des Paderborner Rathauses im 18. und 19. Jahrhundert, WZ 111 (1961), S. 301–328",
+      "url": "https://www.lwl.org/westfaelische-geschichte/txt/wz-5781.pdf",
+      "einschraenkung": "Text aus dem indexierten Digitalisat lesbar; aktueller PDF-Abruf leitet um. Tafel VI (1925) und Volmer-Plaene als weiter zu pruefende Originalbilder identifiziert; nicht als gesichtete Bilder ausgeben."
+    },
+    {
+      "id": "Q2",
+      "titel": "Albert Ludorff: Die Bau- und Kunstdenkmaeler des Kreises Paderborn (1899), Tafeln 97/98",
+      "url": "https://digital.ub.uni-paderborn.de/download/pdf/450586.pdf",
+      "einschraenkung": "Tafeln visuell gesichtet; Aussenbeleg von 1893, kein Innenraumbeleg fuer 1933."
+    },
+    {
+      "id": "Q3",
+      "titel": "Stadt Paderborn: Rathaus – Sehenswuerdigkeit",
+      "url": "https://www.paderborn.de/tourismus-kultur/sehenswuerdigkeiten/Rathaus_Sehensw.php"
+    },
+    {
+      "id": "Q4",
+      "titel": "DEHIO: Paderborn / Rathaus",
+      "url": "https://de.dehio.org/bauwerk/paderborn-rathaus-0"
+    },
+    {
+      "id": "Q5",
+      "titel": "Watch-Wiki: Paderborner Rathausuhr, mit Wiedergabe aus Carl Schulte, Lexikon der Uhrmacherkunst (1902)",
+      "url": "https://watch-wiki.org/index.php?title=Paderborner_Rathausuhr",
+      "einschraenkung": "Sekundaer wiedergegebener Zeitzeugen-/Fachtext; 4,38 m Gehaeuse und 0,94 m Hauptzifferblatt sind noch am Originaldruck zu verifizieren."
+    },
+    {
+      "id": "Q6",
+      "titel": "Stadt Paderborn: 400 Jahre Paderborner Rathaus (2013)",
+      "url": "https://www.paderborn.de/pressearbeit/pressemitteilungen/2013/oktober/109010100000132561.php"
+    }
+  ],
+  "merkmale": [
+    {
+      "merkmal": "Erdgeschoss: Museum und Bibliothek, Verkehrsverein in der Suedostecke",
+      "status": "belegt",
+      "quelle": "Q1, S. 324–325",
+      "offen": "Zwischenwaende und Einrichtungspositionen 1933"
+    },
+    {
+      "merkmal": "West-Ost-Halle; Rundbogen auf zwei Saeulenpaaren; dreilaeufige steinerne Haupttreppe",
+      "status": "belegt",
+      "quelle": "Q1, S. 320; Q4",
+      "offen": "Genaue Treppenlaeufe, Masse und Gitterornamente; plastische Ratsherrengesichter nicht erfunden"
+    },
+    {
+      "merkmal": "Festsaal westlich; kleiner Saal suedlich; vier Kacheloefen; Uhr an Westwand",
+      "status": "belegt",
+      "quelle": "Q1, S. 321–323",
+      "offen": "Ofenpositionen, Deckenform, Farben, Moeblierung und exakte Uhrenschnitzerei"
+    },
+    {
+      "merkmal": "Keller: westliche sechs Gewoelbefelder und oestliche Tonnen",
+      "status": "belegt als Bauform",
+      "quelle": "Q1, S. 303–304",
+      "offen": "Fussbodenhoehe und 1933-Zugang im Modell angenaehert"
+    },
+    {
+      "merkmal": "Dachstuhl, Leuchten, Vitrinen, Bestuhlung, Dielen und Wandfelder",
+      "status": "Vorschlag",
+      "quelle": "eigene raeumliche Ausarbeitung; kein Inventarbeleg",
+      "offen": "Dokumentation und Farbquellen"
+    },
+    {
+      "merkmal": "Uhr 4,38 m; Hauptblatt 0,94 m, 20 kleine Anzeigen",
+      "status": "Sekundaerbeleg, vereinfachte Visualisierung",
+      "quelle": "Q5",
+      "offen": "Originaldruck, Genauigkeit der Anzeigeanordnung; keine funktionsfaehige Uhrensimulation"
+    }
+  ]
+}

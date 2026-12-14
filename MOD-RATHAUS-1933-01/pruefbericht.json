@@ -1,0 +1,36 @@
+{
+  "stand": "2026-12-14T05:08+01:00",
+  "GLB_Validator": {
+    "rathaus_aussen_details.glb": {
+      "fehler": 0,
+      "warnungen": 14
+    },
+    "rathaus_aussen_korpus.glb": {
+      "fehler": 0,
+      "warnungen": 2
+    },
+    "rathaus_innen_eg.glb": {
+      "fehler": 0,
+      "warnungen": 0
+    },
+    "rathaus_innen_og.glb": {
+      "fehler": 0,
+      "warnungen": 0
+    },
+    "rathaus_keller_dach.glb": {
+      "fehler": 0,
+      "warnungen": 0
+    }
+  },
+  "geometrie": {
+    "aussen_bitidentische_Dreiecksecken": true,
+    "einzelmodule_unter_5MB_und_60000_Dreiecken": true
+  },
+  "Studio": "In Blender importiert und gerendert; CPU-Bilder entrauscht. Indirektes Licht und Studiolampen sind keine Zusage fuer die Darstellung im Spiel.",
+  "Testbrowser": "Nicht geprueft: der Cloud-Browser konnte den lokalen Testserver nicht erreichen. Die portable HTML-Besichtigung liegt als unabhaengige Datei bei.",
+  "Hauptspiel": "Nicht eingebaut und nicht durchlaufen. Nils hat mit weiter die zuvor konkret angefragte Uebertragung nach syptqw9jty-netizen/explorer, Zweig zulieferung, freigegeben. Einbau folgt getrennt durch den Spielcode-Eigentuemer.",
+  "bekannte_hinweise": [
+    "16 Validatorwarnungen zu abgeleitetem Tangentenraum betreffen ausschliesslich vorhandene Aussenmaterialien. Normalkarten sind erhalten. Neue Innenmodule: null Warnungen.",
+    "Quellenlage, Raumteilung und fehlende Portal-/Kollisionsintegration siehe EINBAU.md und belege.json."
+  ]
+}

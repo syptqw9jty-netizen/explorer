@@ -1,0 +1,11 @@
+NEUE DATEN
+Die neu konstruierte Innengeometrie, prozedural erzeugten Materialkarten, Uhrendarstellung, Texte und Datenkarten werden unter CC0 1.0 bereitgestellt. Keine originalen Archivfotos oder -scans sind als neue Modelltexturen eingebettet.
+
+AUSSENBESTAND
+Die Außenhülle ist eine technische Bearbeitung des bereits im Nutzerprojekt vorhandenen Modells daemmerungsrand/v/m/rh_nah.glb. Die ursprünglichen Rechte und Herkunft bleiben unverändert. Das Quelldokument trägt keine belastbare Urheber-/Lizenzangabe im GLB; eine neue CC0-Erklärung für diese Altbestandteile wird NICHT behauptet. Die Lieferung führt keine neue externe Meshquelle ein.
+
+BROWSERBIBLIOTHEK
+three.js r128 einschließlich GLTFLoader, MIT License, Copyright 2010–2021 Three.js Authors. Die Lizenz wird in THREE-LICENSE.txt mitgeliefert.
+
+HISTORISCHE QUELLEN
+Siehe belege.json. Quellen werden als Beleg verlinkt; deren Texte und Abbildungen werden nicht pauschal als CC0 ausgegeben.

@@ -1,0 +1,230 @@
+{
+  "id": "MOD-RATHAUS-1933-01",
+  "zweck": "Aussenmodell optimieren und eine getrennt nachladbare historische Innenraumstudie fuer 1933 liefern.",
+  "einsatzort": {
+    "name": "Historisches Rathaus Paderborn, Rathausplatz 1",
+    "bestehende_position_spiel_m": [
+      531.185,
+      "RH.n.position.y beibehalten",
+      -201.965
+    ],
+    "drehung_y_rad": 0,
+    "bestand": "v/m/rh_nah.glb, main cd0431d3c9d4aa1330f816b31c6c87340eaa5484",
+    "kachel_m": null
+  },
+  "pivot": "Identisch zum Bestandsmodell (lokaler Ursprung der RH-Gruppe); keine nachtraegliche Verschiebung.",
+  "ausrichtung": "+X Osten, +Y oben, +Z Sueden; die native Vermessung enthaelt ca.0,068 rad Drehung. Aussen und innen gemeinsam ohne weitere Drehung setzen.",
+  "masse_m": {
+    "min": [
+      -15.719799995422363,
+      0.0,
+      -12.65470027923584
+    ],
+    "max": [
+      16.451400756835938,
+      20.708900451660156,
+      13.613100051879883
+    ]
+  },
+  "module": {
+    "rathaus_innen_eg.glb": {
+      "bytes": 3338444,
+      "dreiecke": 38324,
+      "knoten": 8,
+      "materialien": 15,
+      "bounding_box_m": {
+        "min": [
+          -9.952300071716309,
+          0.5960000157356262,
+          -11.723600387573242
+        ],
+        "max": [
+          15.100299835205078,
+          9.180000305175781,
+          11.370200157165527
+        ]
+      },
+      "sha256": "c34288081912533a47da4cd81e6d9da02cb9807c9b1402a506e9165919f82694"
+    },
+    "rathaus_keller_dach.glb": {
+      "bytes": 616380,
+      "dreiecke": 4744,
+      "knoten": 2,
+      "materialien": 2,
+      "bounding_box_m": {
+        "min": [
+          -10.053600311279297,
+          -2.5899999141693115,
+          -11.721699714660645
+        ],
+        "max": [
+          15.161800384521484,
+          17.48310089111328,
+          11.375200271606445
+        ]
+      },
+      "sha256": "19c69c2e66fbd5a55ea74e9a250e59b16680533281e8f3ca563eea0dddd4af45"
+    },
+    "rathaus_aussen_korpus.glb": {
+      "bytes": 4816020,
+      "dreiecke": 56293,
+      "knoten": 3,
+      "materialien": 3,
+      "bounding_box_m": {
+        "min": [
+          -15.719799995422363,
+          0.0,
+          -12.65470027923584
+        ],
+        "max": [
+          16.451400756835938,
+          20.708900451660156,
+          13.613100051879883
+        ]
+      },
+      "sha256": "de7864bb2ad56d4634bf001f37a989c75c9217f4fb19127975deeca8da467c5c"
+    },
+    "rathaus_aussen_details.glb": {
+      "bytes": 4077332,
+      "dreiecke": 38160,
+      "knoten": 7,
+      "materialien": 16,
+      "bounding_box_m": {
+        "min": [
+          -15.636899948120117,
+          -0.0005000000237487257,
+          -10.76930046081543
+        ],
+        "max": [
+          -8.68280029296875,
+          16.582000732421875,
+          12.95740032196045
+        ]
+      },
+      "sha256": "ef2b29a331573e5cfa16c9e8e9074e9ab38e90ee94b763cb206c9656574e179e"
+    },
+    "rathaus_innen_og.glb": {
+      "bytes": 4186304,
+      "dreiecke": 45740,
+      "knoten": 10,
+      "materialien": 13,
+      "bounding_box_m": {
+        "min": [
+          -15.331299781799316,
+          4.409999847412109,
+          -11.683600425720215
+        ],
+        "max": [
+          15.095800399780273,
+          9.300000190734863,
+          11.051899909973145
+        ]
+      },
+      "sha256": "f9113db4a8bd2423e66fd8c45d17079c4081b1232aabbb0208b3bf6ddd7013d3"
+    }
+  },
+  "belegt_vorschlag": "belege.json; Raummasse und Ausstattung nicht vollstaendig belegt",
+  "quelle": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "Q5",
+    "Q6",
+    "vorhandenes Nutzerprojekt"
+  ],
+  "lizenz": "Neue Geometrie, Texturen und Texte CC0. Bestand: Rechte und Herkunft unveraendert. three.js/GLTFLoader MIT.",
+  "kameras_augenhoehe_m": 1.7,
+  "etagen_architektur_hoehen_m": {
+    "EG": 0.756,
+    "OG": 4.55,
+    "Keller": -2.45,
+    "Decke_Festsaal": 9.18
+  },
+  "treppen": [
+    {
+      "start": [
+        4.75,
+        -2.48,
+        0.756
+      ],
+      "end": [
+        7.23,
+        -2.48,
+        2.0206666666666666
+      ],
+      "width": 1.82,
+      "steps": 8
+    },
+    {
+      "start": [
+        8.31,
+        -1.56,
+        2.0206666666666666
+      ],
+      "end": [
+        8.31,
+        0.9199999999999999,
+        3.285333333333333
+      ],
+      "width": 1.82,
+      "steps": 8
+    },
+    {
+      "start": [
+        7.23,
+        2.48,
+        3.285333333333333
+      ],
+      "end": [
+        4.75,
+        2.48,
+        4.55
+      ],
+      "width": 1.82,
+      "steps": 8
+    }
+  ],
+  "startpunkte_lokal_gltf_m": {
+    "Halle": [
+      -8.4827,
+      0.756,
+      1.2793
+    ],
+    "Treppe": [
+      2.1189,
+      0.756,
+      0.2065
+    ],
+    "MuseumNord": [
+      -6.5016,
+      0.756,
+      -4.218
+    ],
+    "Festsaal": [
+      0.6298,
+      4.55,
+      7.7752
+    ],
+    "Uhr": [
+      -6.2241,
+      4.55,
+      -0.8791
+    ],
+    "Keller": [
+      -6.4402,
+      -2.45,
+      8.4571
+    ]
+  },
+  "abendlicht": "Material-Extras abend_emissive_linear an den Leuchtglas-Materialien; keine zusaetzlichen Echtzeitlampen.",
+  "occlusion": "Geometrisch gebackene 1024px AO im Rotkanal einer Karte; occlusionTexture mit texCoord 1.",
+  "offen": [
+    "Tafel VI (1925) und den originalen Uhrendruck bildlich sichern und gegen die Studie abgleichen.",
+    "Vorkriegs-Grundriss und exakte Innenmasse fuer 1933 fehlen.",
+    "Aussenhülle hat geschlossene Tueren und einzelne Ruecklagen: fuer nahtlosen Eintritt portalweise freischneiden; nicht die ganze Hauptfassade ausblenden.",
+    "Die Obergeschossdecke liegt teilweise im Dachraum der bisherigen Huellengeometrie: Ueberlagerung vor Einbau in festen Kameras pruefen.",
+    "Kollisionen, Treppenhoehen, Tueroeffnung und bisherige Rathaus-Storyaktion im Hauptspiel muss der Spielcode-Eigentuemer integrieren.",
+    "Keine Freigabe fuer einen ungeprueften Vollersatz der Handy-Fassung."
+  ]
+}
