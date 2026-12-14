@@ -1,0 +1,544 @@
+{
+  "id": "MOD-BUSDORF-02-MUTTERHAUS-01",
+  "zweck": "Am Busdorf 2 · Mutterhaus der Vinzentinerinnen · eigenständiges Nahmodell als Ersatz für die Detailstufe LOD0 von P05b/BU2",
+  "einsatzort": "Paderborn 1933 · Am Busdorf 2 · Mutterhaus der Vinzentinerinnen",
+  "stand": "14.12.2026",
+  "masse_m": [
+    26.45,
+    16.576,
+    12.8223
+  ],
+  "min_xyz": [
+    -13.225,
+    -0.154,
+    -11.403
+  ],
+  "max_xyz": [
+    13.225,
+    16.422,
+    1.4193
+  ],
+  "pivot": [
+    912.55,
+    0,
+    -384.215
+  ],
+  "lokaler_pivot": "[0, 0, 0] an der Mitte der Hauptwand, +Z nach außen. Y=0 ist der Gehwegbezug. Fundament reicht unter die Nulllinie.",
+  "ausrichtung": {
+    "rotation_y_rad": 3.255592654,
+    "bezug": "Three.js · Meter · X Ost, Y oben, Z Süd. Alle Weltwerte beschreiben eine mögliche Aufstellung im Spiel. Höhe an den Boden anschließen."
+  },
+  "sperre_xz": [
+    [
+      [
+        -13.0,
+        -11.1
+      ],
+      [
+        -13.0,
+        0.14
+      ],
+      [
+        13.0,
+        0.14
+      ],
+      [
+        13.0,
+        -11.1
+      ]
+    ],
+    [
+      [
+        -13,
+        0
+      ],
+      [
+        -13,
+        0.51
+      ],
+      [
+        -7.8,
+        0.51
+      ],
+      [
+        -7.8,
+        0
+      ]
+    ],
+    [
+      [
+        7.8,
+        0
+      ],
+      [
+        7.8,
+        0.51
+      ],
+      [
+        13,
+        0.51
+      ],
+      [
+        13,
+        0
+      ]
+    ],
+    [
+      [
+        -5.788,
+        0
+      ],
+      [
+        -5.788,
+        0.951
+      ],
+      [
+        -4.612,
+        0.951
+      ],
+      [
+        -4.612,
+        0
+      ]
+    ]
+  ],
+  "sperre_welt_xz": [
+    [
+      [
+        926.72828,
+        -374.66584
+      ],
+      [
+        925.44969,
+        -385.83288
+      ],
+      [
+        899.61846,
+        -382.8753
+      ],
+      [
+        900.89704,
+        -371.70826
+      ]
+    ],
+    [
+      [
+        925.46562,
+        -385.69379
+      ],
+      [
+        925.4076,
+        -386.20048
+      ],
+      [
+        920.24136,
+        -385.60896
+      ],
+      [
+        920.29937,
+        -385.10228
+      ]
+    ],
+    [
+      [
+        904.80063,
+        -383.32772
+      ],
+      [
+        904.74262,
+        -383.83441
+      ],
+      [
+        899.57637,
+        -383.2429
+      ],
+      [
+        899.63438,
+        -382.73621
+      ]
+    ],
+    [
+      [
+        918.30043,
+        -384.8734
+      ],
+      [
+        918.19225,
+        -385.81823
+      ],
+      [
+        917.02388,
+        -385.68446
+      ],
+      [
+        917.13206,
+        -384.73963
+      ]
+    ]
+  ],
+  "quelle": {
+    "Projektregister mit Hausnummer und Nutzung": "https://github.com/syptqw9jty-netizen/explorer/blob/41ab6a218c0a5ed15ca5cc56990e6832037e9622/daemmerungsrand/w/gk/reg.json",
+    "Klaus Hohmann · Am Busdorf · S. 147–148": "https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=147",
+    "Vinzentinerinnen · Geschichte": "https://www.barmherzige-schwestern.de/unsere-geschichte/"
+  },
+  "lizenz": "Eigene Anteile CC0 1.0 · siehe LIZENZ.txt",
+  "belegt": "Gelber Klinker, Rundbögen, Bogenfries, zwei vorspringende Fassadenteile, östlicher Staffelgiebel, westlicher Dreieckgiebel und ein Turm mit achteckigem Aufsatz und welscher Haube nach Hohmann, S. 147–148. Die Modellnummer folgt dem Projekt.",
+  "vorschlag": "Fassadenstudie im Format des bisherigen BU2. Form der gekuppelten Fenster, Turmhöhe, Profilierung und Lage des Turms sind Annäherungen. Der gesamte Klosterkomplex ist nicht Teil dieses Modells.",
+  "offen": [
+    "Grundstücksgrenzen und historische Zuordnung vor Einbau abgleichen. Platzierung, Farben, Geometrie im Detail und Hofseiten sind Modellannahmen.",
+    "Gehweg, Übergänge, Kollision, Figurenwege und mögliche Spielfunktionen vor Ort prüfen. Alte Sperren und betroffene Blockteile nur nach Prüfung ändern.",
+    "Mobile Detailstufen gesondert beurteilen. Beim Entfernungswechsel denselben Bezugspunkt verwenden."
+  ],
+  "projekt": {
+    "revision": "41ab6a218c0a5ed15ca5cc56990e6832037e9622",
+    "bestand_key": "P05b/BU2",
+    "nahmodell_bisher": "P05b/modelle_BU2_LOD0.glb",
+    "bisherige_masse_wand_m": [
+      26,
+      11.1
+    ],
+    "oeffnungen_als_referenz": {
+      "Front": {
+        "door": 1,
+        "win": 29
+      },
+      "Hof": {
+        "door": 1,
+        "win": 14
+      },
+      "links": {
+        "win": 3
+      },
+      "rechts": {
+        "win": 3
+      }
+    },
+    "hinweis": "Öffnungspositionen aus den Glas- und Türflächen des bisherigen Projektmodells abgeleitet. Die Zählung bezieht sich auf Öffnungen vor der Sprossenteilung."
+  },
+  "lageprobe": {
+    "status": "Platzierungsvorschlag für die Spielstraße. Kein vermessener historischer Lageplan. Projektstand vor Integration der fünf neuen Modelle.",
+    "register_matrix_3x4": [
+      -0.977416,
+      0,
+      0.211325,
+      873.0,
+      0,
+      1,
+      0,
+      0.0,
+      -0.211325,
+      0,
+      -0.977416,
+      -354.0
+    ],
+    "register_front_xz": [
+      [
+        885.7064,
+        -351.2528
+      ],
+      [
+        860.2936,
+        -356.7472
+      ]
+    ],
+    "register_schnitt_fahrweg_m2": 0.0,
+    "vorschlag_front_xz": [
+      [
+        925.4656,
+        -385.6938
+      ],
+      [
+        899.6344,
+        -382.7362
+      ]
+    ],
+    "vorschlag_fahrweg_abstand_m": 2.849,
+    "vorschlag_schnitt_fahrweg_m2": 0.0,
+    "vorschlag_schnitt_gehwegplatten_m2": 184.982,
+    "abstand_neu_m": {
+      "BU3": 10.433,
+      "BU4": 10.389,
+      "BU4a": 2.788,
+      "BU7_9": 12.794
+    },
+    "abstand_bisherige_zulieferungen_unter_40m": {
+      "MOD-BUSDORF-FACHWERK-01": 32.161,
+      "MOD-VINCENZ-WEST-01": 1.259,
+      "MOD-SYNAGOGE-MAUER-01": 29.445
+    },
+    "vergleich": "Grundkörper und Fassadenvorsprünge im Grundriss gegen Fahrweg und Gehwegplatten aus t000. Kleine Gesimse und Dachüberstände ausgenommen. Kachelprüfung anhand der konvexen Grundfläche zusammenhängender Rohkörper, vor Laufzeitfiltern.",
+    "kacheln_geprueft": [
+      "t000",
+      "t033",
+      "t034",
+      "t045",
+      "t046",
+      "t057"
+    ],
+    "betroffene_rohkoerper": [
+      {
+        "kachel": "t046.glb",
+        "zentrum_xz": [
+          912.827,
+          -374.41
+        ],
+        "flaeche_m2": 600.84,
+        "schnitt_m2": 296.866,
+        "anteil_prozent": 49.41,
+        "pruefbereiche": [
+          {
+            "primitive": 0,
+            "material": "Werkstein",
+            "intervalle": [
+              [
+                0,
+                11
+              ]
+            ]
+          },
+          {
+            "primitive": 1,
+            "material": "Ziegel",
+            "intervalle": [
+              [
+                0,
+                9
+              ]
+            ]
+          },
+          {
+            "primitive": 2,
+            "material": "Putz hell",
+            "intervalle": [
+              [
+                0,
+                11
+              ]
+            ]
+          },
+          {
+            "primitive": 3,
+            "material": "Schiefer",
+            "intervalle": [
+              [
+                0,
+                3
+              ]
+            ]
+          },
+          {
+            "primitive": 4,
+            "material": "Putz sand",
+            "intervalle": [
+              [
+                0,
+                17
+              ]
+            ]
+          },
+          {
+            "primitive": 5,
+            "material": "Putz grau",
+            "intervalle": [
+              [
+                206,
+                229
+              ]
+            ]
+          },
+          {
+            "primitive": 6,
+            "material": "Ziegel dunkel",
+            "intervalle": [
+              [
+                64,
+                70
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "lesart": "Dreiecksintervalle je Primitive ab 0, inklusive Endwert, für den jeweiligen ganzen Rohkörper als Suchhilfe. Teilüberschneidungen lokal zuschneiden. Mehrfach erfasste Körper gemeinsam prüfen. Keine pauschale Löschliste."
+  },
+  "einbau": "Nur eine Nahfassung je Registereintrag anzeigen. Vorige Lage und bisherige LOD-Wechsel, Fußwege, Bodentexturen und Spiellogik abgleichen. Das Paket ändert den Spielstand nicht.",
+  "pruefung": {
+    "sha256": "a12f71818f7bcefe0ce4403df2533c3a64c8da0a2f700fd437002a73fed63060",
+    "bytes": 4843964,
+    "dreiecke": 41908,
+    "primitives": 60,
+    "max_textur_px": 1520,
+    "gltf_validator": {
+      "Version": "2.0.0-dev.3.10",
+      "Fehler": 0,
+      "Warnungen": 0,
+      "Info": 23
+    },
+    "bestand_dreiecke": 6480,
+    "faktor_geometrie": 6.467,
+    "studio": "Blender, Cycles · vorschau.jpg",
+    "spiellicht": {
+      "bild": "spiellicht.jpg",
+      "szene": "Isoliertes GLB · Three.js r128 · Sonne und Himmelslicht · WebGL-Fehlercode 0",
+      "fov_grad": 60,
+      "auge_lokal": [
+        -8.75,
+        1.7,
+        21.64
+      ],
+      "ziel_lokal": [
+        0,
+        6.54,
+        0
+      ],
+      "auge_welt": [
+        918.7816,
+        1.7,
+        -406.7099
+      ],
+      "ziel_welt": [
+        912.55,
+        6.54,
+        -384.215
+      ]
+    },
+    "ao": "Eckenschatten auf Flächen im Rotkanal der ORM-Textur, glTF occlusionTexture mit zweitem UV-Satz. 32 Strahlen je Probe. Glas und kleine Beschläge ausgenommen.",
+    "materialien": {
+      "Ziegel · Ockerbrand": {
+        "helligkeit_0_255": 143.9,
+        "ao_px": 1520,
+        "ao_texel_m": 34.0
+      },
+      "Schattenfuge": {
+        "helligkeit_0_255": 35.7,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Eiche · Balkenwerk": {
+        "helligkeit_0_255": 63.5,
+        "ao_px": 928,
+        "ao_texel_m": 34.2
+      },
+      "Eiche · gestrichen": {
+        "helligkeit_0_255": 82.1,
+        "ao_px": 192,
+        "ao_texel_m": 32.8
+      },
+      "Schmiedeeisen · brüniert": {
+        "helligkeit_0_255": 56.8,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Messing · angelaufen": {
+        "helligkeit_0_255": 149.3,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Historisches Glas · Kastenfenster": {
+        "helligkeit_0_255": 81.7,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Werkstein · Sandstein": {
+        "helligkeit_0_255": 166.7,
+        "ao_px": 784,
+        "ao_texel_m": 34.3
+      },
+      "Eiche · Profilholz": {
+        "helligkeit_0_255": 100.2,
+        "ao_px": 192,
+        "ao_texel_m": 98.2
+      },
+      "Eiche · Schattenkante": {
+        "helligkeit_0_255": 47.7,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Eisen · Kantenabrieb": {
+        "helligkeit_0_255": 97.6,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Holz · Dübel": {
+        "helligkeit_0_255": 87.6,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Werkstein · Stoßfuge": {
+        "helligkeit_0_255": 131.3,
+        "ao_px": 368,
+        "ao_texel_m": 34.7
+      },
+      "Fensterholz · Leinöl": {
+        "helligkeit_0_255": 212.3,
+        "ao_px": 480,
+        "ao_texel_m": 33.9
+      },
+      "Historisches Glas · Hof": {
+        "helligkeit_0_255": 56.8,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Einfassung · Rotsandstein": {
+        "helligkeit_0_255": 106.0,
+        "ao_px": 320,
+        "ao_texel_m": 33.8
+      },
+      "Glas · Leinen": {
+        "helligkeit_0_255": 126.8,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Glas · Webkante": {
+        "helligkeit_0_255": 151.3,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Eiche · Dunkelbraun": {
+        "helligkeit_0_255": 57.0,
+        "ao_px": 352,
+        "ao_texel_m": 33.6
+      },
+      "Ziegel · Rollschicht": {
+        "helligkeit_0_255": 105.6,
+        "ao_px": 256,
+        "ao_texel_m": 34.9
+      },
+      "Zink · patiniert": {
+        "helligkeit_0_255": 119.1,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Sockel · Kalkbruchstein": {
+        "helligkeit_0_255": 131.2,
+        "ao_px": 368,
+        "ao_texel_m": 34.3
+      },
+      "Glas · Rollo": {
+        "helligkeit_0_255": 119.4,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Schiefer · Altdeutsche Deckung": {
+        "helligkeit_0_255": 79.4,
+        "ao_px": 944,
+        "ao_texel_m": 33.7
+      },
+      "Ziegel · Handstrich": {
+        "helligkeit_0_255": 93.1,
+        "ao_px": 192,
+        "ao_texel_m": 57.7
+      },
+      "Schiefer · Haube": {
+        "helligkeit_0_255": 83.0,
+        "ao_px": 240,
+        "ao_texel_m": 35.1
+      },
+      "Schiefer · Grat": {
+        "helligkeit_0_255": 108.7,
+        "ao_px": 240,
+        "ao_texel_m": 33.8
+      }
+    }
+  }
+}

@@ -1,0 +1,522 @@
+{
+  "id": "MOD-BUSDORF-04-DIENSTTRAKT-01",
+  "zweck": "Am Busdorf 4 · Krankenhaus- und Diensttrakt · eigenständiges Nahmodell als Ersatz für die Detailstufe LOD0 von P05b/BU4",
+  "einsatzort": "Paderborn 1933 · Am Busdorf 4 · Krankenhaus- und Diensttrakt",
+  "stand": "14.12.2026",
+  "masse_m": [
+    31.45,
+    15.1455,
+    12.6167
+  ],
+  "min_xyz": [
+    -15.725,
+    -0.154,
+    -12.303
+  ],
+  "max_xyz": [
+    15.725,
+    14.9915,
+    0.3137
+  ],
+  "pivot": [
+    908.46,
+    0,
+    -361.914
+  ],
+  "lokaler_pivot": "[0, 0, 0] an der Mitte der Hauptwand, +Z nach außen. Y=0 ist der Gehwegbezug. Fundament reicht unter die Nulllinie.",
+  "ausrichtung": {
+    "rotation_y_rad": 3.259592654,
+    "bezug": "Three.js · Meter · X Ost, Y oben, Z Süd. Alle Weltwerte beschreiben eine mögliche Aufstellung im Spiel. Höhe an den Boden anschließen."
+  },
+  "sperre_xz": [
+    [
+      [
+        -15.5,
+        -12
+      ],
+      [
+        -15.5,
+        0.14
+      ],
+      [
+        15.5,
+        0.14
+      ],
+      [
+        15.5,
+        -12
+      ]
+    ]
+  ],
+  "sperre_welt_xz": [
+    [
+      [
+        925.26493,
+        -351.82221
+      ],
+      [
+        923.83573,
+        -363.87778
+      ],
+      [
+        893.0513,
+        -360.22827
+      ],
+      [
+        894.4805,
+        -348.17269
+      ]
+    ]
+  ],
+  "quelle": {
+    "Projektregister mit Hausnummer und Nutzung": "https://github.com/syptqw9jty-netizen/explorer/blob/41ab6a218c0a5ed15ca5cc56990e6832037e9622/daemmerungsrand/w/gk/reg.json",
+    "Klaus Hohmann · Am Busdorf · S. 147–148": "https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=147",
+    "Vinzentinerinnen · Geschichte": "https://www.barmherzige-schwestern.de/unsere-geschichte/"
+  },
+  "lizenz": "Eigene Anteile CC0 1.0 · siehe LIZENZ.txt",
+  "belegt": "Hohmann, S. 148, beschreibt das Krankenhaus von 1900/01 in gelbem Klinker mit Bruchsteinsockel und Segmentbögen. Diese Angaben beziehen sich auf den Krankenhausbau insgesamt. Die Zuordnung des Diensttrakts zu Nr. 4 folgt dem Projekt.",
+  "vorschlag": "Zurückgesetzter Hoftrakt mit drei Geschossen, segmentförmigen Fensterstürzen, Lisenen, Dachtrennwänden und verglaster Tür. Ergänzt den Westbau MOD-VINCENZ-WEST-01. Die genaue Zuordnung der Flügel bleibt offen.",
+  "offen": [
+    "Grundstücksgrenzen und historische Zuordnung vor Einbau abgleichen. Platzierung, Farben, Geometrie im Detail und Hofseiten sind Modellannahmen.",
+    "Gehweg, Übergänge, Kollision, Figurenwege und mögliche Spielfunktionen vor Ort prüfen. Alte Sperren und betroffene Blockteile nur nach Prüfung ändern.",
+    "Mobile Detailstufen gesondert beurteilen. Beim Entfernungswechsel denselben Bezugspunkt verwenden."
+  ],
+  "projekt": {
+    "revision": "41ab6a218c0a5ed15ca5cc56990e6832037e9622",
+    "bestand_key": "P05b/BU4",
+    "nahmodell_bisher": "P05b/modelle_BU4_LOD0.glb",
+    "bisherige_masse_wand_m": [
+      31,
+      12
+    ],
+    "oeffnungen_als_referenz": {
+      "Front": {
+        "door": 1,
+        "win": 32
+      },
+      "Hof": {
+        "door": 1,
+        "win": 14
+      },
+      "links": {
+        "win": 6
+      },
+      "rechts": {
+        "win": 6
+      }
+    },
+    "hinweis": "Öffnungspositionen aus den Glas- und Türflächen des bisherigen Projektmodells abgeleitet. Die Zählung bezieht sich auf Öffnungen vor der Sprossenteilung."
+  },
+  "lageprobe": {
+    "status": "Platzierungsvorschlag für die Spielstraße. Kein vermessener historischer Lageplan. Projektstand vor Integration der fünf neuen Modelle.",
+    "register_matrix_3x4": [
+      -0.979575,
+      0,
+      0.201078,
+      907.0,
+      0,
+      1,
+      0,
+      0.0,
+      -0.201078,
+      0,
+      -0.979575,
+      -360.0
+    ],
+    "register_front_xz": [
+      [
+        922.1834,
+        -356.8833
+      ],
+      [
+        891.8166,
+        -363.1167
+      ]
+    ],
+    "register_schnitt_fahrweg_m2": 0.0,
+    "vorschlag_front_xz": [
+      [
+        923.8522,
+        -363.7388
+      ],
+      [
+        893.0678,
+        -360.0892
+      ]
+    ],
+    "vorschlag_fahrweg_abstand_m": 25.197,
+    "vorschlag_schnitt_fahrweg_m2": 0.0,
+    "vorschlag_schnitt_gehwegplatten_m2": 0.0,
+    "abstand_neu_m": {
+      "BU2": 10.389,
+      "BU3": 32.827,
+      "BU4a": 14.112,
+      "BU7_9": 33.814
+    },
+    "abstand_bisherige_zulieferungen_unter_40m": {
+      "MOD-BUSDORF-FACHWERK-01": 24.698,
+      "MOD-VINCENZ-WEST-01": 4.845,
+      "MOD-SYNAGOGE-MAUER-01": 36.89
+    },
+    "vergleich": "Grundkörper und Fassadenvorsprünge im Grundriss gegen Fahrweg und Gehwegplatten aus t000. Kleine Gesimse und Dachüberstände ausgenommen. Kachelprüfung anhand der konvexen Grundfläche zusammenhängender Rohkörper, vor Laufzeitfiltern.",
+    "kacheln_geprueft": [
+      "t000",
+      "t033",
+      "t034",
+      "t045",
+      "t046",
+      "t057"
+    ],
+    "betroffene_rohkoerper": [
+      {
+        "kachel": "t045.glb",
+        "zentrum_xz": [
+          908.435,
+          -349.261
+        ],
+        "flaeche_m2": 105.11,
+        "schnitt_m2": 46.007,
+        "anteil_prozent": 43.77,
+        "pruefbereiche": [
+          {
+            "primitive": 5,
+            "material": "Putz sand",
+            "intervalle": [
+              [
+                108,
+                119
+              ]
+            ]
+          },
+          {
+            "primitive": 6,
+            "material": "Ziegel",
+            "intervalle": [
+              [
+                78,
+                81
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kachel": "t045.glb",
+        "zentrum_xz": [
+          925.915,
+          -347.571
+        ],
+        "flaeche_m2": 54.98,
+        "schnitt_m2": 0.23,
+        "anteil_prozent": 0.42,
+        "pruefbereiche": [
+          {
+            "primitive": 5,
+            "material": "Putz sand",
+            "intervalle": [
+              [
+                120,
+                131
+              ]
+            ]
+          },
+          {
+            "primitive": 6,
+            "material": "Ziegel",
+            "intervalle": [
+              [
+                86,
+                89
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kachel": "t046.glb",
+        "zentrum_xz": [
+          912.827,
+          -374.41
+        ],
+        "flaeche_m2": 600.84,
+        "schnitt_m2": 20.112,
+        "anteil_prozent": 3.35,
+        "pruefbereiche": [
+          {
+            "primitive": 0,
+            "material": "Werkstein",
+            "intervalle": [
+              [
+                0,
+                11
+              ]
+            ]
+          },
+          {
+            "primitive": 1,
+            "material": "Ziegel",
+            "intervalle": [
+              [
+                0,
+                9
+              ]
+            ]
+          },
+          {
+            "primitive": 2,
+            "material": "Putz hell",
+            "intervalle": [
+              [
+                0,
+                11
+              ]
+            ]
+          },
+          {
+            "primitive": 3,
+            "material": "Schiefer",
+            "intervalle": [
+              [
+                0,
+                3
+              ]
+            ]
+          },
+          {
+            "primitive": 4,
+            "material": "Putz sand",
+            "intervalle": [
+              [
+                0,
+                17
+              ]
+            ]
+          },
+          {
+            "primitive": 5,
+            "material": "Putz grau",
+            "intervalle": [
+              [
+                206,
+                229
+              ]
+            ]
+          },
+          {
+            "primitive": 6,
+            "material": "Ziegel dunkel",
+            "intervalle": [
+              [
+                64,
+                70
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kachel": "t046.glb",
+        "zentrum_xz": [
+          925.139,
+          -362.838
+        ],
+        "flaeche_m2": 62.66,
+        "schnitt_m2": 14.035,
+        "anteil_prozent": 22.4,
+        "pruefbereiche": [
+          {
+            "primitive": 5,
+            "material": "Putz grau",
+            "intervalle": [
+              [
+                242,
+                253
+              ]
+            ]
+          },
+          {
+            "primitive": 6,
+            "material": "Ziegel dunkel",
+            "intervalle": [
+              [
+                75,
+                78
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "lesart": "Dreiecksintervalle je Primitive ab 0, inklusive Endwert, für den jeweiligen ganzen Rohkörper als Suchhilfe. Teilüberschneidungen lokal zuschneiden. Mehrfach erfasste Körper gemeinsam prüfen. Keine pauschale Löschliste."
+  },
+  "einbau": "Nur eine Nahfassung je Registereintrag anzeigen. Vorige Lage und bisherige LOD-Wechsel, Fußwege, Bodentexturen und Spiellogik abgleichen. Das Paket ändert den Spielstand nicht.",
+  "pruefung": {
+    "sha256": "cf4221953ebeaf866d4a6d793b1e0eb172617ebade894d63435696bf49f6f053",
+    "bytes": 4956372,
+    "dreiecke": 38108,
+    "primitives": 50,
+    "max_textur_px": 2048,
+    "gltf_validator": {
+      "Version": "2.0.0-dev.3.10",
+      "Fehler": 0,
+      "Warnungen": 0,
+      "Info": 9
+    },
+    "bestand_dreiecke": 7524,
+    "faktor_geometrie": 5.065,
+    "studio": "Blender, Cycles · vorschau.jpg",
+    "spiellicht": {
+      "bild": "spiellicht.jpg",
+      "szene": "Isoliertes GLB · Three.js r128 · Sonne und Himmelslicht · WebGL-Fehlercode 0",
+      "fov_grad": 60,
+      "auge_lokal": [
+        8.431,
+        1.7,
+        21.95
+      ],
+      "ziel_lokal": [
+        0,
+        5.47,
+        0
+      ],
+      "auge_welt": [
+        897.5035,
+        1.7,
+        -382.7188
+      ],
+      "ziel_welt": [
+        908.46,
+        5.47,
+        -361.914
+      ]
+    },
+    "ao": "Eckenschatten auf Flächen im Rotkanal der ORM-Textur, glTF occlusionTexture mit zweitem UV-Satz. 32 Strahlen je Probe. Glas und kleine Beschläge ausgenommen.",
+    "materialien": {
+      "Ziegel · Ockerbrand": {
+        "helligkeit_0_255": 143.9,
+        "ao_px": 2048,
+        "ao_texel_m": 46.1
+      },
+      "Schattenfuge": {
+        "helligkeit_0_255": 35.7,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Eiche · Balkenwerk": {
+        "helligkeit_0_255": 63.3,
+        "ao_px": 2048,
+        "ao_texel_m": 67.2
+      },
+      "Eiche · gestrichen": {
+        "helligkeit_0_255": 81.9,
+        "ao_px": 256,
+        "ao_texel_m": 43.3
+      },
+      "Schmiedeeisen · brüniert": {
+        "helligkeit_0_255": 56.8,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Messing · angelaufen": {
+        "helligkeit_0_255": 149.3,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Historisches Glas · Kastenfenster": {
+        "helligkeit_0_255": 81.8,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Werkstein · Sandstein": {
+        "helligkeit_0_255": 166.7,
+        "ao_px": 1024,
+        "ao_texel_m": 44.9
+      },
+      "Eiche · Profilholz": {
+        "helligkeit_0_255": 99.9,
+        "ao_px": 256,
+        "ao_texel_m": 113.5
+      },
+      "Eiche · Schattenkante": {
+        "helligkeit_0_255": 47.6,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Eisen · Kantenabrieb": {
+        "helligkeit_0_255": 97.6,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Holz · Dübel": {
+        "helligkeit_0_255": 87.6,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Werkstein · Stoßfuge": {
+        "helligkeit_0_255": 131.3,
+        "ao_px": 512,
+        "ao_texel_m": 40.0
+      },
+      "Historisches Glas · Hof": {
+        "helligkeit_0_255": 56.9,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Fensterholz · Leinöl": {
+        "helligkeit_0_255": 212.3,
+        "ao_px": 1024,
+        "ao_texel_m": 57.8
+      },
+      "Glas · Leinen": {
+        "helligkeit_0_255": 126.8,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Glas · Webkante": {
+        "helligkeit_0_255": 151.3,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Ziegel · Rollschicht": {
+        "helligkeit_0_255": 105.6,
+        "ao_px": 512,
+        "ao_texel_m": 46.8
+      },
+      "Zink · patiniert": {
+        "helligkeit_0_255": 119.1,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Sockel · Kalkbruchstein": {
+        "helligkeit_0_255": 131.2,
+        "ao_px": 512,
+        "ao_texel_m": 46.2
+      },
+      "Glas · Rollo": {
+        "helligkeit_0_255": 119.4,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Schiefer · Altdeutsche Deckung": {
+        "helligkeit_0_255": 79.5,
+        "ao_px": 1024,
+        "ao_texel_m": 36.9
+      },
+      "Eiche · Dunkelbraun": {
+        "helligkeit_0_255": 57.0,
+        "ao_px": 256,
+        "ao_texel_m": 45.0
+      },
+      "Einfassung · Rotsandstein": {
+        "helligkeit_0_255": 106.0,
+        "ao_px": 256,
+        "ao_texel_m": 39.2
+      },
+      "Ziegel · Handstrich": {
+        "helligkeit_0_255": 93.2,
+        "ao_px": 256,
+        "ao_texel_m": 76.9
+      }
+    }
+  }
+}

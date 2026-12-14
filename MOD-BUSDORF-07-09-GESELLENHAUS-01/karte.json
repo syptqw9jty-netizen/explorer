@@ -1,0 +1,639 @@
+{
+  "id": "MOD-BUSDORF-07-09-GESELLENHAUS-01",
+  "zweck": "Am Busdorf 7/9 · Gesellenhaus · eigenständiges Nahmodell als Ersatz für die Detailstufe LOD0 von P05b/BU7_9",
+  "einsatzort": "Paderborn 1933 · Am Busdorf 7/9 · Gesellenhaus",
+  "stand": "14.12.2026",
+  "masse_m": [
+    22.526,
+    12.2555,
+    15.6167
+  ],
+  "min_xyz": [
+    -11.263,
+    -0.154,
+    -15.303
+  ],
+  "max_xyz": [
+    11.263,
+    12.1015,
+    0.3137
+  ],
+  "pivot": [
+    944.15,
+    0,
+    -396.044
+  ],
+  "lokaler_pivot": "[0, 0, 0] an der Mitte der Hauptwand, +Z nach außen. Y=0 ist der Gehwegbezug. Fundament reicht unter die Nulllinie.",
+  "ausrichtung": {
+    "rotation_y_rad": -0.0435,
+    "bezug": "Three.js · Meter · X Ost, Y oben, Z Süd. Alle Weltwerte beschreiben eine mögliche Aufstellung im Spiel. Höhe an den Boden anschließen."
+  },
+  "sperre_xz": [
+    [
+      [
+        -11.0,
+        0
+      ],
+      [
+        0.9349999999999999,
+        0
+      ],
+      [
+        0.9349999999999999,
+        -1.635
+      ],
+      [
+        0.588,
+        -3.01
+      ],
+      [
+        -0.241,
+        -11.99
+      ],
+      [
+        -0.59,
+        -13.365
+      ],
+      [
+        -0.59,
+        -15
+      ],
+      [
+        -11.0,
+        -15
+      ]
+    ],
+    [
+      [
+        11.0,
+        0
+      ],
+      [
+        1.9649999999999999,
+        0
+      ],
+      [
+        1.9649999999999999,
+        -1.635
+      ],
+      [
+        1.6179999999999999,
+        -3.01
+      ],
+      [
+        0.789,
+        -11.99
+      ],
+      [
+        0.44,
+        -13.365
+      ],
+      [
+        0.44,
+        -15
+      ],
+      [
+        11.0,
+        -15
+      ]
+    ]
+  ],
+  "sperre_welt_xz": [
+    [
+      [
+        933.16041,
+        -396.52235
+      ],
+      [
+        945.08412,
+        -396.00334
+      ],
+      [
+        945.15522,
+        -397.63679
+      ],
+      [
+        944.86834,
+        -399.02558
+      ],
+      [
+        944.43063,
+        -408.03314
+      ],
+      [
+        944.14175,
+        -409.42201
+      ],
+      [
+        944.21285,
+        -411.05547
+      ],
+      [
+        933.8127,
+        -411.50816
+      ]
+    ],
+    [
+      [
+        955.13959,
+        -395.56565
+      ],
+      [
+        946.11314,
+        -395.95855
+      ],
+      [
+        946.18424,
+        -397.592
+      ],
+      [
+        945.89736,
+        -398.98079
+      ],
+      [
+        945.45965,
+        -407.98835
+      ],
+      [
+        945.17078,
+        -409.37722
+      ],
+      [
+        945.24188,
+        -411.01068
+      ],
+      [
+        955.79189,
+        -410.55146
+      ]
+    ]
+  ],
+  "quelle": {
+    "Projektregister mit Hausnummer und Nutzung": "https://github.com/syptqw9jty-netizen/explorer/blob/41ab6a218c0a5ed15ca5cc56990e6832037e9622/daemmerungsrand/w/gk/reg.json",
+    "Klaus Hohmann · Am Busdorf · S. 147–148": "https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=147"
+  },
+  "lizenz": "Eigene Anteile CC0 1.0 · siehe LIZENZ.txt",
+  "belegt": "Hohmann, S. 147, nennt Am Busdorf 7/9 und beschreibt das langgestreckte Gesellenhaus von Arnold Güldenpfennig, errichtet 1887 und bis 1945 erhalten.",
+  "vorschlag": "Breite Segmentbogenfenster, heller Putz, roter Werkstein, Schieferwalmdach und ein mit Holz verkleideter Durchgang zwischen den versetzten Türpositionen des Spielmodells. Ein solcher Durchgang ist für 1933 nicht nachgewiesen.",
+  "offen": [
+    "Grundstücksgrenzen und historische Zuordnung vor Einbau abgleichen. Platzierung, Farben, Geometrie im Detail und Hofseiten sind Modellannahmen.",
+    "Gehweg, Übergänge, Kollision, Figurenwege und mögliche Spielfunktionen vor Ort prüfen. Alte Sperren und betroffene Blockteile nur nach Prüfung ändern.",
+    "Mobile Detailstufen gesondert beurteilen. Beim Entfernungswechsel denselben Bezugspunkt verwenden."
+  ],
+  "projekt": {
+    "revision": "41ab6a218c0a5ed15ca5cc56990e6832037e9622",
+    "bestand_key": "P05b/BU7_9",
+    "nahmodell_bisher": "P05b/modelle_BU7_9_LOD0.glb",
+    "bisherige_masse_wand_m": [
+      22,
+      15
+    ],
+    "oeffnungen_als_referenz": {
+      "Front": {
+        "win": 15,
+        "pass": 1
+      },
+      "Hof": {
+        "win": 9,
+        "pass": 1
+      },
+      "links": {
+        "win": 4
+      },
+      "rechts": {
+        "win": 4
+      }
+    },
+    "hinweis": "Öffnungspositionen aus den Glas- und Türflächen des bisherigen Projektmodells abgeleitet. Die Zählung bezieht sich auf Öffnungen vor der Sprossenteilung."
+  },
+  "lageprobe": {
+    "status": "Platzierungsvorschlag für die Spielstraße. Kein vermessener historischer Lageplan. Projektstand vor Integration der fünf neuen Modelle.",
+    "register_matrix_3x4": [
+      0.994522,
+      0,
+      0.104528,
+      945.0,
+      0,
+      1,
+      0,
+      0.0,
+      -0.104528,
+      0,
+      0.994522,
+      -395.0
+    ],
+    "register_front_xz": [
+      [
+        934.0603,
+        -393.8502
+      ],
+      [
+        955.9397,
+        -396.1498
+      ]
+    ],
+    "register_schnitt_fahrweg_m2": 0.0,
+    "vorschlag_front_xz": [
+      [
+        933.1604,
+        -396.5223
+      ],
+      [
+        955.1396,
+        -395.5657
+      ]
+    ],
+    "vorschlag_fahrweg_abstand_m": 2.76,
+    "vorschlag_schnitt_fahrweg_m2": 0.0,
+    "vorschlag_schnitt_gehwegplatten_m2": 171.364,
+    "abstand_neu_m": {
+      "BU2": 12.794,
+      "BU3": 12.239,
+      "BU4": 33.814,
+      "BU4a": 10.495
+    },
+    "abstand_bisherige_zulieferungen_unter_40m": {
+      "MOD-VINCENZ-WEST-01": 38.048
+    },
+    "vergleich": "Grundkörper und Fassadenvorsprünge im Grundriss gegen Fahrweg und Gehwegplatten aus t000. Kleine Gesimse und Dachüberstände ausgenommen. Kachelprüfung anhand der konvexen Grundfläche zusammenhängender Rohkörper, vor Laufzeitfiltern.",
+    "kacheln_geprueft": [
+      "t000",
+      "t033",
+      "t034",
+      "t045",
+      "t046",
+      "t057"
+    ],
+    "betroffene_rohkoerper": [
+      {
+        "kachel": "t046.glb",
+        "zentrum_xz": [
+          941.266,
+          -400.902
+        ],
+        "flaeche_m2": 65.73,
+        "schnitt_m2": 65.731,
+        "anteil_prozent": 100.0,
+        "pruefbereiche": [
+          {
+            "primitive": 0,
+            "material": "Werkstein",
+            "intervalle": [
+              [
+                36,
+                47
+              ]
+            ]
+          },
+          {
+            "primitive": 1,
+            "material": "Ziegel",
+            "intervalle": [
+              [
+                22,
+                25
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kachel": "t046.glb",
+        "zentrum_xz": [
+          957.676,
+          -406.704
+        ],
+        "flaeche_m2": 228.29,
+        "schnitt_m2": 40.48,
+        "anteil_prozent": 17.73,
+        "pruefbereiche": [
+          {
+            "primitive": 1,
+            "material": "Ziegel",
+            "intervalle": [
+              [
+                26,
+                29
+              ],
+              [
+                184,
+                189
+              ]
+            ]
+          },
+          {
+            "primitive": 4,
+            "material": "Putz sand",
+            "intervalle": [
+              [
+                30,
+                41
+              ],
+              [
+                238,
+                257
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kachel": "t046.glb",
+        "zentrum_xz": [
+          949.736,
+          -400.334
+        ],
+        "flaeche_m2": 94.14,
+        "schnitt_m2": 93.538,
+        "anteil_prozent": 99.37,
+        "pruefbereiche": [
+          {
+            "primitive": 2,
+            "material": "Putz hell",
+            "intervalle": [
+              [
+                36,
+                47
+              ]
+            ]
+          },
+          {
+            "primitive": 3,
+            "material": "Schiefer",
+            "intervalle": [
+              [
+                12,
+                15
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kachel": "t046.glb",
+        "zentrum_xz": [
+          931.819,
+          -401.333
+        ],
+        "flaeche_m2": 107.95,
+        "schnitt_m2": 39.959,
+        "anteil_prozent": 37.02,
+        "pruefbereiche": [
+          {
+            "primitive": 5,
+            "material": "Putz grau",
+            "intervalle": [
+              [
+                14,
+                25
+              ]
+            ]
+          },
+          {
+            "primitive": 6,
+            "material": "Ziegel dunkel",
+            "intervalle": [
+              [
+                4,
+                7
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kachel": "t046.glb",
+        "zentrum_xz": [
+          941.402,
+          -416.194
+        ],
+        "flaeche_m2": 81.95,
+        "schnitt_m2": 3.937,
+        "anteil_prozent": 4.8,
+        "pruefbereiche": [
+          {
+            "primitive": 5,
+            "material": "Putz grau",
+            "intervalle": [
+              [
+                266,
+                277
+              ]
+            ]
+          },
+          {
+            "primitive": 6,
+            "material": "Ziegel dunkel",
+            "intervalle": [
+              [
+                83,
+                86
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "lesart": "Dreiecksintervalle je Primitive ab 0, inklusive Endwert, für den jeweiligen ganzen Rohkörper als Suchhilfe. Teilüberschneidungen lokal zuschneiden. Mehrfach erfasste Körper gemeinsam prüfen. Keine pauschale Löschliste."
+  },
+  "einbau": "Nur eine Nahfassung je Registereintrag anzeigen. Vorige Lage und bisherige LOD-Wechsel, Fußwege, Bodentexturen und Spiellogik abgleichen. Das Paket ändert den Spielstand nicht.",
+  "pruefung": {
+    "sha256": "586d19dcb91e5928e3346923a02af7e8815ea10c4eced5537d90551a8d43205f",
+    "bytes": 4584824,
+    "dreiecke": 20774,
+    "primitives": 52,
+    "max_textur_px": 2048,
+    "gltf_validator": {
+      "Version": "2.0.0-dev.3.10",
+      "Fehler": 0,
+      "Warnungen": 0,
+      "Info": 7
+    },
+    "bestand_dreiecke": 4320,
+    "faktor_geometrie": 4.809,
+    "studio": "Blender, Cycles · vorschau.jpg",
+    "spiellicht": {
+      "bild": "spiellicht.jpg",
+      "szene": "Isoliertes GLB · Three.js r128 · Sonne und Himmelslicht · WebGL-Fehlercode 0",
+      "fov_grad": 60,
+      "auge_lokal": [
+        -8.674,
+        1.7,
+        17.1
+      ],
+      "ziel_lokal": [
+        0,
+        4.224,
+        0
+      ],
+      "auge_welt": [
+        934.7406,
+        1.7,
+        -379.3374
+      ],
+      "ziel_welt": [
+        944.15,
+        4.224,
+        -396.044
+      ]
+    },
+    "ao": "Eckenschatten auf Flächen im Rotkanal der ORM-Textur, glTF occlusionTexture mit zweitem UV-Satz. 32 Strahlen je Probe. Glas und kleine Beschläge ausgenommen.",
+    "materialien": {
+      "Putz · elfenbein": {
+        "helligkeit_0_255": 186.2,
+        "ao_px": 2048,
+        "ao_texel_m": 67.2
+      },
+      "Historisches Glas · Kastenfenster": {
+        "helligkeit_0_255": 81.7,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Eiche · Dunkelbraun": {
+        "helligkeit_0_255": 57.0,
+        "ao_px": 512,
+        "ao_texel_m": 38.8
+      },
+      "Schmiedeeisen · brüniert": {
+        "helligkeit_0_255": 56.8,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Historisches Glas · Hof": {
+        "helligkeit_0_255": 56.8,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Werkstein · Sandstein": {
+        "helligkeit_0_255": 166.7,
+        "ao_px": 1024,
+        "ao_texel_m": 60.2
+      },
+      "Sandstein · braunrot": {
+        "helligkeit_0_255": 89.8,
+        "ao_px": 256,
+        "ao_texel_m": 36.2
+      },
+      "Werkstein · Stoßfuge": {
+        "helligkeit_0_255": 131.3,
+        "ao_px": 1024,
+        "ao_texel_m": 56.1
+      },
+      "Einfassung · Rotsandstein": {
+        "helligkeit_0_255": 106.0,
+        "ao_px": 256,
+        "ao_texel_m": 38.5
+      },
+      "Eiche · gestrichen": {
+        "helligkeit_0_255": 82.1,
+        "ao_px": 512,
+        "ao_texel_m": 48.6
+      },
+      "Eiche · Profilholz": {
+        "helligkeit_0_255": 100.1,
+        "ao_px": 256,
+        "ao_texel_m": 59.8
+      },
+      "Eiche · Balkenwerk": {
+        "helligkeit_0_255": 63.5,
+        "ao_px": 1024,
+        "ao_texel_m": 35.5
+      },
+      "Messing · angelaufen": {
+        "helligkeit_0_255": 149.3,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Glas · Leinen": {
+        "helligkeit_0_255": 126.8,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Glas · Webkante": {
+        "helligkeit_0_255": 151.3,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Glas · Rollo": {
+        "helligkeit_0_255": 119.4,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Zink · patiniert": {
+        "helligkeit_0_255": 119.1,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Eisen · Kantenabrieb": {
+        "helligkeit_0_255": 97.6,
+        "ao_px": null,
+        "ao_texel_m": null
+      },
+      "Sockel · Kalkbruchstein": {
+        "helligkeit_0_255": 131.2,
+        "ao_px": 512,
+        "ao_texel_m": 51.6
+      },
+      "Kalk · Durchgang": {
+        "helligkeit_0_255": 199.6,
+        "ao_px": 2048,
+        "ao_texel_m": 67.6
+      },
+      "Schiefer · Altdeutsche Deckung": {
+        "helligkeit_0_255": 79.4,
+        "ao_px": 1024,
+        "ao_texel_m": 38.2
+      },
+      "Ziegel · Handstrich": {
+        "helligkeit_0_255": 93.2,
+        "ao_px": 256,
+        "ao_texel_m": 76.9
+      },
+      "Ziegel · Rollschicht": {
+        "helligkeit_0_255": 105.6,
+        "ao_px": 256,
+        "ao_texel_m": 83.7
+      },
+      "Schattenfuge": {
+        "helligkeit_0_255": 35.7,
+        "ao_px": null,
+        "ao_texel_m": null
+      }
+    }
+  },
+  "durchgang": {
+    "weglinie_xz": [
+      [
+        1.45,
+        0.15
+      ],
+      [
+        1.45,
+        -1.635
+      ],
+      [
+        1.103,
+        -3.01
+      ],
+      [
+        0.274,
+        -11.99
+      ],
+      [
+        -0.075,
+        -13.365
+      ],
+      [
+        -0.075,
+        -15.15
+      ]
+    ],
+    "pruefhoehe_y_m": [
+      0.04,
+      2.12
+    ],
+    "mindestabstand_achse_zur_geometrie_m": 0.542,
+    "sperren_lassen_m_frei": 1.03,
+    "pruefung": "Dreiecke des fertigen GLB auf das Höhenband beschnitten und auf XZ projiziert. Engste Stelle am Türgriff. Spielphysik, Boden und Rollenwechsel im Zielsystem noch prüfen."
+  }
+}

@@ -1,0 +1,11 @@
+MOD-BUSDORF-07-09-GESELLENHAUS-01 · Am Busdorf 7/9 · Gesellenhaus · 14.12.2026
+
+MOD-BUSDORF-07-09-GESELLENHAUS-01.glb enthält selbst erzeugte Geometrie und prozedurale Materialkarten. Bezug für Maße und Öffnungspositionen ist der Eintrag P05b/BU7_9 des Projekts Paderborn 1933.
+vorschau.jpg und spiellicht.jpg sind eigene Renderings des Modells. karte.json enthält Einbauangaben, Prüfung und Quellennachweise.
+
+Freigabe unter CC0 1.0, soweit eigene Rechte bestehen.
+https://creativecommons.org/publicdomain/zero/1.0/deed.de
+Für Projektbestand und verlinkte Quellen gelten ihre jeweiligen Rechte. Keine Archivfotos eingebettet.
+
+Projektregister mit Hausnummer und Nutzung · https://github.com/syptqw9jty-netizen/explorer/blob/41ab6a218c0a5ed15ca5cc56990e6832037e9622/daemmerungsrand/w/gk/reg.json
+Klaus Hohmann · Am Busdorf · S. 147–148 · https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=147

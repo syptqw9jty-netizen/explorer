@@ -1,0 +1,10 @@
+MOD-BUSDORF-03-WOHNHAUS-01 · Am Busdorf 3 · Wohnhaus des Metropolitankapitels · 14.12.2026
+
+MOD-BUSDORF-03-WOHNHAUS-01.glb enthält selbst erzeugte Geometrie und prozedurale Materialkarten. Bezug für Maße und Öffnungspositionen ist der Eintrag P05b/BU3 des Projekts Paderborn 1933.
+vorschau.jpg und spiellicht.jpg sind eigene Renderings des Modells. karte.json enthält Einbauangaben, Prüfung und Quellennachweise.
+
+Freigabe unter CC0 1.0, soweit eigene Rechte bestehen.
+https://creativecommons.org/publicdomain/zero/1.0/deed.de
+Für Projektbestand und verlinkte Quellen gelten ihre jeweiligen Rechte. Keine Archivfotos eingebettet.
+
+Projektregister mit Hausnummer und Nutzung · https://github.com/syptqw9jty-netizen/explorer/blob/41ab6a218c0a5ed15ca5cc56990e6832037e9622/daemmerungsrand/w/gk/reg.json
