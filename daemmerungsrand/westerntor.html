@@ -1309,7 +1309,11 @@ function rhWeg(o){scene.remove(o);o.traverse(function(m){if(!m.isMesh)return;m.g
 /* Rechner: Nahfassung des Rathauses aus MOD-RATHAUS-1933-01 (gleiche Geometrie wie v/m/rh_nah.glb, dazu eingebackene Eckenschatten, in zwei Modulen).
    Schlägt das Laden fehl, gilt wieder die bisherige Datei. ?rh=0 schaltet ab. Die Innenräume der Lieferung sind noch nicht eingebaut. */
 function rhNeuAn(){try{return QS.an&&HD.an&&RH.neu!==0&&!/[?&]rh=0/.test(location.search)}catch(e){return false}}
-function rhNeu(){var G=new THREE.Group(),n=0,ab=0;['w/zu/rathaus_aussen_korpus.glb','w/zu/rathaus_aussen_details.glb'].forEach(function(u){LD0(u,function(g){if(ab)return;try{wxAn(g.scene);abdFenster(g.scene)}catch(e){}G.add(g.scene);if(++n===2){RH.n=G;RH.s=2;rhSetz(G);if(RH.f)RH.f.visible=false;window.__rh='neu'}},undefined,function(){if(ab)return;ab=1;RH.neu=0;RH.s=0})})}
+/* Außenhülle 03 (MOD-RATHAUS-03, elf Module am selben Rathauspunkt, Drehung in den Punkten): ersetzt am Rechner die Module aus Lieferung 01. ?rh=1 zeigt die Module aus 01, ?rh=0 die alte Datei.
+   Schlägt ein Modul fehl, gelten wieder die beiden Module aus 01. Abendwerte der Scheiben stehen in den Material-Extras und laufen über MP2.em. */
+var RH3=['arkaden','dach','erker','markt','nord','ost','ostgiebel','portal_hd','schaugiebel','sued','westgiebel'];
+function rhNeu(){var G=new THREE.Group(),n=0,ab=0,d3=RH.d3!==0&&!/[?&]rh=1/.test(location.search),L=d3?RH3.map(function(k){return 'w/zu/rh3/'+k+'.glb'}):['w/zu/rathaus_aussen_korpus.glb','w/zu/rathaus_aussen_details.glb'];
+  L.forEach(function(u){LD0(u,function(g){if(ab)return;try{wxAn(g.scene);if(d3)g.scene.traverse(function(c){if(!c.isMesh)return;var m=c.material,a=m.userData&&m.userData.abend_emissive_linear;if(a&&a.length===3&&MP2.em.indexOf(m)<0){m.emissive.setRGB(a[0],a[1],a[2]);m.emissiveIntensity=0;MP2.em.push(m)}});else abdFenster(g.scene)}catch(e){}G.add(g.scene);if(++n===L.length){RH.n=G;RH.s=2;rhSetz(G);if(RH.f)RH.f.visible=false;window.__rh=d3?'03':'neu'}},undefined,function(){if(ab)return;ab=1;if(d3)RH.d3=0;else RH.neu=0;RH.s=0})})}
 function rhTick(){var d=Math.hypot(me.x-RH.x,me.z-RH.z);
   if(!RH.fs&&d<(MOB?300:440)){RH.fs=1;LD.load('v/m/rh_fern.glb?v=32',function(g){RH.f=g.scene;rhSetz(RH.f);if(RH.n)RH.f.visible=false})}
   if(RH.s===0&&d<(MOB?80:120)){RH.s=1;if(rhNeuAn())rhNeu();else LD.load('v/m/rh_nah.glb?v=32',function(g){RH.n=g.scene;RH.s=2;rhSetz(RH.n);if(RH.f)RH.f.visible=false},undefined,function(){RH.s=0})}
