@@ -145,7 +145,7 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
   anstelle von `v/m/rh_nah.glb` (`rhNeu`; `?rh=0` oder ein Ladefehler stellen die bisherige Datei her). Vergleich bei Tag: `pruef/r13-rathaus.jpg`.
 - Nicht eingebaut: die Innenräume derselben Lieferung (Erdgeschoss, Obergeschoss, Keller/Dach). Dafür braucht es Portalschnitt, Laufkarte und
   Übergang außen/innen – eigene Runde, nicht nebenbei.
-- Nicht geprüft: Rathaus in der Dämmerung mit dem neuen Modell (Fensterlicht läuft über dieselbe Funktion wie bisher).
+- Nachgeprüft 06:08: Rathaus in der Dämmerung mit Figuren in Stufe Hoch – Fenster leuchten, keine Fehler.
 
 ## Auswertung der Nacht (Stand 03:20)
 **Schneller als gedacht**
