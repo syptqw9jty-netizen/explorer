@@ -1,0 +1,408 @@
+{
+  "id": "MOD-VINCENZ-WEST-01",
+  "zweck": "St.-Vincenz-Krankenhaus · Straßenflügel",
+  "einsatzort": "Am Busdorf · gegenüber der Synagoge",
+  "datei": "MOD-VINCENZ-WEST-01.glb",
+  "massstab": "Meter, Y oben, lokale Front +Z",
+  "masse_m": [
+    32.6084,
+    23.0796,
+    16.6786
+  ],
+  "achse_masse": [
+    "Breite X",
+    "Höhe Y",
+    "Tiefe Z"
+  ],
+  "min_xyz": [
+    -16.809,
+    -0.223,
+    -16.11
+  ],
+  "max_xyz": [
+    15.7994,
+    22.8566,
+    0.5686
+  ],
+  "pivot": [
+    882.56386,
+    0.12,
+    -379.49977
+  ],
+  "ausrichtung": {
+    "rotation_y_rad": 3.31548898,
+    "bezug": "Welt, Three.js · x Ost, z Süd. Y wie SYB, bei Südfassaden +0,12 m. Vor Ort Höhe prüfen."
+  },
+  "sperre_xz": [
+    [
+      [
+        3.97,
+        -15.95
+      ],
+      [
+        15.45,
+        -15.95
+      ],
+      [
+        15.45,
+        0.36
+      ],
+      [
+        3.97,
+        0.36
+      ]
+    ],
+    [
+      [
+        -15.45,
+        -15.95
+      ],
+      [
+        -5.73,
+        -15.95
+      ],
+      [
+        -5.73,
+        0.36
+      ],
+      [
+        -15.45,
+        0.36
+      ]
+    ],
+    [
+      [
+        -5.73,
+        -14.47
+      ],
+      [
+        3.97,
+        -14.47
+      ],
+      [
+        3.97,
+        -1.276
+      ],
+      [
+        -5.73,
+        -1.276
+      ]
+    ]
+  ],
+  "sperre_welt_xz": [
+    [
+      [
+        881.41342,
+        -363.10343
+      ],
+      [
+        870.10656,
+        -361.11715
+      ],
+      [
+        867.28459,
+        -377.18116
+      ],
+      [
+        878.59145,
+        -379.16745
+      ]
+    ],
+    [
+      [
+        900.54053,
+        -366.4635
+      ],
+      [
+        890.96713,
+        -364.78174
+      ],
+      [
+        888.14515,
+        -380.84575
+      ],
+      [
+        897.71856,
+        -382.52752
+      ]
+    ],
+    [
+      [
+        890.71106,
+        -366.23942
+      ],
+      [
+        881.15735,
+        -364.56111
+      ],
+      [
+        878.87451,
+        -377.55612
+      ],
+      [
+        888.42822,
+        -379.23443
+      ]
+    ]
+  ],
+  "system_sperre": "sperre_xz in lokalen GLB-Koordinaten. Außenbau ohne Eintritt. Polygonreihenfolge wie gezeichnet.",
+  "lageprobe": {
+    "kachel": "t034.glb",
+    "git_blob": "3244da737908418d7962ff9bc79c08a0ae26d76b",
+    "bestand_huellen_welt_xz": [
+      [
+        [
+          870.141,
+          -360.0807
+        ],
+        [
+          867.243,
+          -378.488
+        ],
+        [
+          879.4466,
+          -380.639
+        ],
+        [
+          888.7521,
+          -381.8616
+        ],
+        [
+          890.9709,
+          -366.1259
+        ],
+        [
+          876.5258,
+          -361.2128
+        ]
+      ],
+      [
+        [
+          888.82,
+          -381.5446
+        ],
+        [
+          897.7859,
+          -382.654
+        ],
+        [
+          899.4614,
+          -369.2052
+        ],
+        [
+          890.6992,
+          -368.1184
+        ]
+      ]
+    ],
+    "ausblenden": {
+      "Schiefer": [
+        [
+          66,
+          69
+        ]
+      ],
+      "Putz hell": [
+        [
+          172,
+          183
+        ]
+      ],
+      "Putz sand": [
+        [
+          166,
+          185
+        ],
+        [
+          406,
+          423
+        ]
+      ],
+      "Ziegel": [
+        [
+          99,
+          104
+        ],
+        [
+          220,
+          224
+        ]
+      ],
+      "Putz grau": [
+        [
+          176,
+          189
+        ]
+      ],
+      "Ziegel dunkel": [
+        [
+          56,
+          59
+        ]
+      ]
+    },
+    "indices": "Nullbasiert, je Material im Rohmesh C_3_2 vor Filtern, Intervalle inklusive Ende. Zusammenhängende Gruppen mit Dach. Bestehende Durchgänge und ihre Navigation beibehalten.",
+    "figuren_und_orte": {
+      "busdorf.pfeiler": {
+        "xz": [
+          846,
+          -398
+        ],
+        "in_neuer_sperre": false,
+        "Abstand_zum_Rand_m": 1.039
+      },
+      "busdorf.halt": {
+        "xz": [
+          872,
+          -374
+        ],
+        "in_neuer_sperre": true,
+        "Abstand_zum_Rand_m": 3.949
+      },
+      "busdorf.halt_vorschlag": {
+        "xz": [
+          870.56199,
+          -382.16336
+        ],
+        "in_neuer_sperre": false,
+        "Abstand_zum_Rand_m": 4.34
+      },
+      "gemeinde.haus": {
+        "xz": [
+          800,
+          -300
+        ],
+        "in_neuer_sperre": false,
+        "Abstand_zum_Rand_m": 75.307
+      },
+      "Ortsanker_14": {
+        "xz": [
+          857.3,
+          -398.4
+        ],
+        "in_neuer_sperre": false,
+        "Abstand_zum_Rand_m": 9.856
+      },
+      "Kameraziel_14": {
+        "xz": [
+          851,
+          -375
+        ],
+        "in_neuer_sperre": false,
+        "Abstand_zum_Rand_m": 0.264
+      }
+    },
+    "frontpunkte_welt_xz": [
+      [
+        897.78084,
+        -382.17295
+      ],
+      [
+        867.34688,
+        -376.82659
+      ]
+    ],
+    "abstimmung": "Gemeindehaus und Mauer paarweise laden, ebenso Fachwerk und Krankenhaus. Die sechs Bestandsausschnitte der Synagoge beibehalten. C_3_2 vor dem Ausblenden anhand der Git-Prüfsumme bestätigen. Die Ränder von Hof und Gehweg müssen an die Platzierung angepasst werden.",
+    "anschluss_ost": {
+      "kachel": "t046.glb",
+      "git_blob": "39015f96040c6c3722fbc46e2f74452753db6e6f",
+      "problem": "Die Westkante des nächsten Bestandsbaus reicht an der Hofseite etwa 0,55 m in die neue Wand.",
+      "welt_xz_alt": [
+        [
+          897.90529,
+          -382.79384
+        ],
+        [
+          899.82927,
+          -367.33356
+        ]
+      ],
+      "welt_xz_vorschlag": [
+        [
+          897.90529,
+          -382.79384
+        ],
+        [
+          900.39067,
+          -367.43218
+        ]
+      ],
+      "aktion": "Die hintere Ecke am Nachbarblock in Werkstein und Ziegel bis an die östliche Flanke schieben. Sperrfläche mitführen und Naht prüfen. Der Turm sitzt erst in 11,8 m Höhe. Keine ganze Kachel ausblenden."
+    },
+    "haltepunkt": "busdorf.halt vor Einbau aus dem Baukörper verlegen. Vorschlag in figuren_und_orte. Fahrzeug, Ausstieg, Figurenweg und beide Fahrtrichtungen im Spiel testen."
+  },
+  "hinweis_einbau": "Position und Kollisionsränder sind Vorschläge. Physische Fensterprofile vorhanden, keine zweite Sprossenlage erzeugen. Abendlicht über abend_emissive_linear, falls gesetzt.",
+  "belegt": "Der Bau von 1900/01 hatte gelbe Klinker, Bruchsteinsockel, Segmentbogenfenster, einen hohen westlichen Kapellengiebel mit Fialen und einen östlichen Turm.",
+  "vorschlag": "Drei Hauptachsen im Westflügel, Kapellenfenster, Giebelstaffelung, Verbindungsbau und Turm folgen der Bildauswertung und Typologie. Der verdeckte Ostabschluss ist verkürzt und die Hofseite vereinfacht.",
+  "offen": "Keine gesicherte Hausnummer für den einzelnen Flügel. Östliches Walmdach und genaue Trennung zum Mutterhaus noch offen. Die Modelle für Am Busdorf 2 und 4 separat kontrollieren.",
+  "quelle": {
+    "1908": "https://commons.wikimedia.org/wiki/File:Paderborn._Synagoge.jpg",
+    "1930": "https://commons.wikimedia.org/wiki/File:1930-um-Synagoge-Busdorfkirche.jpg",
+    "Hohmann": "https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=148",
+    "Chronik": "https://www.barmherzige-schwestern.de/unsere-geschichte/"
+  },
+  "lizenz": "CC0-1.0 für die eigene Modellarbeit, Herkunft der Kulisse in LIZENZ.txt",
+  "pruefung": {
+    "sha256": "6afabac958a137f5e4dd259e81e286fe81bdbeaff090b05a2ab5aff48601b514",
+    "bytes": 4865996,
+    "dreiecke": 36482,
+    "primitives": 48,
+    "max_textur_px": 2048,
+    "gltf_validator": {
+      "Version": "2.0.0-dev.3.10",
+      "Fehler": 0,
+      "Warnungen": 0,
+      "Info": 6
+    },
+    "AO": "Rotkanal ORM, TEXCOORD_1, 32 Strahlen, Radius 1,15 m, große Flächen. Kleinteile teils ausgenommen.",
+    "texel_pro_m_schaetzung": {
+      "Sockel · Kalkbruchstein": 48.2,
+      "Werkstein · Sandstein": 70.5,
+      "Ziegel · Ockerbrand": 34.7,
+      "Eiche · Balkenwerk": 53.3,
+      "Schiefer · Altdeutsche Deckung": 56.4,
+      "Ziegel · Handstrich": 66.4
+    },
+    "mittlere_helligkeit_0_255": {
+      "Sockel · Kalkbruchstein": 131.2,
+      "Historisches Glas · Kastenfenster": 81.8,
+      "Fensterholz · Leinöl": 212.3,
+      "Werkstein · Sandstein": 166.7,
+      "Historisches Glas · Hof": 56.9,
+      "Schmiedeeisen · brüniert": 56.8,
+      "Ziegel · Ockerbrand": 143.9,
+      "Ziegel · Rollschicht": 105.6,
+      "Eiche · Balkenwerk": 63.3,
+      "Zink · patiniert": 119.1,
+      "Schiefer · Altdeutsche Deckung": 79.5,
+      "Schattenfuge": 35.7,
+      "Ziegel · Handstrich": 93.2
+    },
+    "spiellicht": {
+      "renderer": "Three.js r128 · Chromium 143 mit SwiftShader · separater Modelltest, keine vollständige Spielszene",
+      "fov_y_grad": 60,
+      "auge_m": 1.7,
+      "kamera_xyz_welt": [
+        [
+          858.25011,
+          1.7,
+          -406.35804
+        ],
+        [
+          882.81993,
+          8.93,
+          -378.04209
+        ]
+      ],
+      "sonne_und_hemisphaere": [
+        1.08,
+        0.93
+      ],
+      "abend": [
+        0.48,
+        0.75
+      ],
+      "schatten_px": 2048
+    }
+  }
+}

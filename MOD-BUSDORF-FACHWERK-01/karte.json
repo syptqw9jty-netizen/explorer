@@ -1,0 +1,345 @@
+{
+  "id": "MOD-BUSDORF-FACHWERK-01",
+  "zweck": "Fachwerkhaus mit Freitreppe",
+  "einsatzort": "Am Busdorf · südliche Straßenseite westlich des Krankenhausgiebels",
+  "datei": "MOD-BUSDORF-FACHWERK-01.glb",
+  "massstab": "Meter, Y oben, lokale Front +Z",
+  "masse_m": [
+    27.059,
+    14.703,
+    11.883
+  ],
+  "achse_masse": [
+    "Breite X",
+    "Höhe Y",
+    "Tiefe Z"
+  ],
+  "min_xyz": [
+    -13.5295,
+    -0.22,
+    -10.025
+  ],
+  "max_xyz": [
+    13.5295,
+    14.483,
+    1.858
+  ],
+  "pivot": [
+    854.36991,
+    0.12,
+    -373.6839
+  ],
+  "ausrichtung": {
+    "rotation_y_rad": 3.31548898,
+    "bezug": "Welt, Three.js · x Ost, z Süd. Y wie SYB, bei Südfassaden +0,12 m. Vor Ort Höhe prüfen."
+  },
+  "sperre_xz": [
+    [
+      [
+        -13.325,
+        -9.64
+      ],
+      [
+        13.325,
+        -9.64
+      ],
+      [
+        13.325,
+        0.12
+      ],
+      [
+        -13.325,
+        0.12
+      ]
+    ],
+    [
+      [
+        3.355,
+        0
+      ],
+      [
+        11.185,
+        0
+      ],
+      [
+        11.185,
+        1.87
+      ],
+      [
+        3.355,
+        1.87
+      ]
+    ]
+  ],
+  "sperre_welt_xz": [
+    [
+      [
+        869.16187,
+        -366.4948
+      ],
+      [
+        842.9138,
+        -361.88378
+      ],
+      [
+        841.22511,
+        -371.49658
+      ],
+      [
+        867.47318,
+        -376.1076
+      ]
+    ],
+    [
+      [
+        851.06551,
+        -373.10341
+      ],
+      [
+        843.3536,
+        -371.74866
+      ],
+      [
+        843.03005,
+        -373.59045
+      ],
+      [
+        850.74196,
+        -374.94521
+      ]
+    ]
+  ],
+  "system_sperre": "sperre_xz in lokalen GLB-Koordinaten. Außenbau ohne Eintritt. Polygonreihenfolge wie gezeichnet.",
+  "lageprobe": {
+    "kachel": "t034.glb",
+    "git_blob": "3244da737908418d7962ff9bc79c08a0ae26d76b",
+    "bestand_huellen_welt_xz": [
+      [
+        [
+          842.4452,
+          -364.5637
+        ],
+        [
+          840.7697,
+          -373.9598
+        ],
+        [
+          849.147,
+          -375.4541
+        ],
+        [
+          850.8224,
+          -366.058
+        ]
+      ],
+      [
+        [
+          851.8413,
+          -360.8958
+        ],
+        [
+          849.3281,
+          -375.2051
+        ],
+        [
+          856.9582,
+          -376.5635
+        ],
+        [
+          859.477,
+          -362.2543
+        ]
+      ],
+      [
+        [
+          859.0242,
+          -365.4694
+        ],
+        [
+          857.1167,
+          -376.3371
+        ],
+        [
+          867.1977,
+          -378.1031
+        ],
+        [
+          869.0995,
+          -367.258
+        ]
+      ]
+    ],
+    "ausblenden": {
+      "Putz sand": [
+        [
+          154,
+          165
+        ]
+      ],
+      "Ziegel": [
+        [
+          91,
+          98
+        ]
+      ],
+      "Putz grau": [
+        [
+          164,
+          175
+        ]
+      ],
+      "Ziegel dunkel": [
+        [
+          52,
+          55
+        ]
+      ],
+      "Werkstein": [
+        [
+          134,
+          145
+        ]
+      ]
+    },
+    "indices": "Nullbasiert, je Material im Rohmesh C_3_2 vor Filtern, Intervalle inklusive Ende. Zusammenhängende Gruppen mit Dach. Bestehende Durchgänge und ihre Navigation beibehalten.",
+    "figuren_und_orte": {
+      "busdorf.pfeiler": {
+        "xz": [
+          846,
+          -398
+        ],
+        "in_neuer_sperre": false,
+        "Abstand_zum_Rand_m": 1.039
+      },
+      "busdorf.halt": {
+        "xz": [
+          872,
+          -374
+        ],
+        "in_neuer_sperre": true,
+        "Abstand_zum_Rand_m": 3.949
+      },
+      "busdorf.halt_vorschlag": {
+        "xz": [
+          870.56199,
+          -382.16336
+        ],
+        "in_neuer_sperre": false,
+        "Abstand_zum_Rand_m": 4.34
+      },
+      "gemeinde.haus": {
+        "xz": [
+          800,
+          -300
+        ],
+        "in_neuer_sperre": false,
+        "Abstand_zum_Rand_m": 75.307
+      },
+      "Ortsanker_14": {
+        "xz": [
+          857.3,
+          -398.4
+        ],
+        "in_neuer_sperre": false,
+        "Abstand_zum_Rand_m": 9.856
+      },
+      "Kameraziel_14": {
+        "xz": [
+          851,
+          -375
+        ],
+        "in_neuer_sperre": false,
+        "Abstand_zum_Rand_m": 0.264
+      }
+    },
+    "frontpunkte_welt_xz": [
+      [
+        867.49394,
+        -375.98941
+      ],
+      [
+        841.24588,
+        -371.37839
+      ]
+    ],
+    "abstimmung": "Gemeindehaus und Mauer paarweise laden, ebenso Fachwerk und Krankenhaus. Die sechs Bestandsausschnitte der Synagoge beibehalten. C_3_2 vor dem Ausblenden anhand der Git-Prüfsumme bestätigen. Die Ränder von Hof und Gehweg müssen an die Platzierung angepasst werden."
+  },
+  "hinweis_einbau": "Position und Kollisionsränder sind Vorschläge. Physische Fensterprofile vorhanden, keine zweite Sprossenlage erzeugen. Abendlicht über abend_emissive_linear, falls gesetzt.",
+  "belegt": "Die Karte von 1908 zeigt ein zweigeschossiges Haus mit sichtbarem Balkenraster, hohem Sockel, Freitreppe, Eisengeländer und Gauben. Die Ansicht um 1930 zeigt den Vordergrund nur teilweise.",
+  "vorschlag": "Die Studie ergänzt das Ende der Front auf elf Achsen, den zweiten Treppenlauf, die Haustür, das Dach und die Rückseite.",
+  "offen": "Hausnummer und Nutzer bleiben offen. Den Bau keinem bestimmten Waisenhaus und keinem Orden fest zuordnen.",
+  "quelle": {
+    "1908": "https://commons.wikimedia.org/wiki/File:Paderborn._Synagoge.jpg",
+    "1930": "https://commons.wikimedia.org/wiki/File:1930-um-Synagoge-Busdorfkirche.jpg",
+    "Hohmann": "https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=148"
+  },
+  "lizenz": "CC0-1.0 für die eigene Modellarbeit, Herkunft der Kulisse in LIZENZ.txt",
+  "pruefung": {
+    "sha256": "9a0fd54379dbcc23d4a526dc7526fdefb3343792cbc15f8620bb587775abfd0c",
+    "bytes": 4737856,
+    "dreiecke": 21370,
+    "primitives": 46,
+    "max_textur_px": 2048,
+    "gltf_validator": {
+      "Version": "2.0.0-dev.3.10",
+      "Fehler": 0,
+      "Warnungen": 0,
+      "Info": 6
+    },
+    "AO": "Rotkanal ORM, TEXCOORD_1, 32 Strahlen, Radius 1,15 m, große Flächen. Kleinteile teils ausgenommen.",
+    "texel_pro_m_schaetzung": {
+      "Sockel · Kalkbruchstein": 47.7,
+      "Eiche · Balkenwerk": 50.8,
+      "Werkstein · Sandstein": 57.3,
+      "Kalkputz · Füllung": 66.9,
+      "Eiche · gestrichen": 63.7,
+      "Kalkputz · warm": 37.2,
+      "Schiefer · Altdeutsche Deckung": 69.1,
+      "Ziegel · Handstrich": 37.1
+    },
+    "mittlere_helligkeit_0_255": {
+      "Sockel · Kalkbruchstein": 131.2,
+      "Historisches Glas · Hof": 56.8,
+      "Eiche · Balkenwerk": 63.5,
+      "Werkstein · Sandstein": 166.7,
+      "Schmiedeeisen · brüniert": 56.8,
+      "Kalkputz · Füllung": 208.7,
+      "Historisches Glas · Kastenfenster": 81.7,
+      "Fensterholz · Leinöl": 212.3,
+      "Schattenfuge": 35.7,
+      "Eiche · gestrichen": 82.1,
+      "Messing · angelaufen": 149.3,
+      "Kalkputz · warm": 204.8,
+      "Zink · patiniert": 119.1,
+      "Schiefer · Altdeutsche Deckung": 79.4,
+      "Ziegel · Handstrich": 93.2,
+      "Ziegel · Rollschicht": 105.6
+    },
+    "spiellicht": {
+      "renderer": "Three.js r128 · Chromium 143 mit SwiftShader · separater Modelltest, keine vollständige Spielszene",
+      "fov_y_grad": 60,
+      "auge_m": 1.7,
+      "kamera_xyz_welt": [
+        [
+          840.3541,
+          1.7,
+          -392.6956
+        ],
+        [
+          854.64674,
+          6.06,
+          -372.10803
+        ]
+      ],
+      "sonne_und_hemisphaere": [
+        1.08,
+        0.93
+      ],
+      "abend": [
+        0.48,
+        0.75
+      ],
+      "schatten_px": 2048
+    }
+  }
+}

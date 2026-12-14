@@ -1,0 +1,354 @@
+{
+  "id": "MOD-SYNAGOGE-MAUER-01",
+  "zweck": "Gartenmauer und Eisengitter",
+  "einsatzort": "Am Busdorf 1",
+  "datei": "MOD-SYNAGOGE-MAUER-01.glb",
+  "massstab": "Meter, Y oben, lokale Front +Z",
+  "masse_m": [
+    36.4,
+    2.689,
+    3.8585
+  ],
+  "achse_masse": [
+    "Breite X",
+    "Höhe Y",
+    "Tiefe Z"
+  ],
+  "min_xyz": [
+    -12.95,
+    -0.245,
+    -3.6035
+  ],
+  "max_xyz": [
+    23.45,
+    2.444,
+    0.255
+  ],
+  "pivot": [
+    847.9334,
+    0,
+    -385.90456
+  ],
+  "ausrichtung": {
+    "rotation_y_rad": 0.173896327,
+    "bezug": "Welt, Three.js · x Ost, z Süd. Y wie SYB, bei Südfassaden +0,12 m. Vor Ort Höhe prüfen."
+  },
+  "sperre_xz": [
+    [
+      [
+        -12.72,
+        -0.24
+      ],
+      [
+        -2.84,
+        -0.24
+      ],
+      [
+        -2.84,
+        0.24
+      ],
+      [
+        -12.72,
+        0.24
+      ]
+    ],
+    [
+      [
+        -0.26,
+        -0.24
+      ],
+      [
+        2.2,
+        -0.24
+      ],
+      [
+        2.2,
+        0.24
+      ],
+      [
+        -0.26,
+        0.24
+      ]
+    ],
+    [
+      [
+        5.6,
+        -0.24
+      ],
+      [
+        23.22,
+        -0.24
+      ],
+      [
+        23.22,
+        0.24
+      ],
+      [
+        5.6,
+        0.24
+      ]
+    ],
+    [
+      [
+        -12.82,
+        -3.56
+      ],
+      [
+        -2.84,
+        -3.56
+      ],
+      [
+        -2.84,
+        -0.24
+      ],
+      [
+        -12.82,
+        -0.24
+      ]
+    ],
+    [
+      [
+        5.6,
+        -0.83
+      ],
+      [
+        23.22,
+        -0.83
+      ],
+      [
+        23.22,
+        -0.24
+      ],
+      [
+        5.6,
+        -0.24
+      ]
+    ]
+  ],
+  "sperre_welt_xz": [
+    [
+      [
+        835.36372,
+        -383.94011
+      ],
+      [
+        845.09471,
+        -385.64956
+      ],
+      [
+        845.17776,
+        -385.1768
+      ],
+      [
+        835.44677,
+        -383.46735
+      ]
+    ],
+    [
+      [
+        847.6358,
+        -386.09595
+      ],
+      [
+        850.05869,
+        -386.52159
+      ],
+      [
+        850.14174,
+        -386.04883
+      ],
+      [
+        847.71885,
+        -385.62319
+      ]
+    ],
+    [
+      [
+        853.40742,
+        -387.10986
+      ],
+      [
+        870.76167,
+        -390.15849
+      ],
+      [
+        870.84472,
+        -389.68573
+      ],
+      [
+        853.49047,
+        -386.6371
+      ]
+    ],
+    [
+      [
+        834.69079,
+        -387.19274
+      ],
+      [
+        844.52028,
+        -388.91949
+      ],
+      [
+        845.09471,
+        -385.64956
+      ],
+      [
+        835.26522,
+        -383.92281
+      ]
+    ],
+    [
+      [
+        853.30533,
+        -387.69096
+      ],
+      [
+        870.65959,
+        -390.73959
+      ],
+      [
+        870.76167,
+        -390.15849
+      ],
+      [
+        853.40742,
+        -387.10986
+      ]
+    ]
+  ],
+  "system_sperre": "sperre_xz in lokalen GLB-Koordinaten. Außenbau ohne Eintritt. Polygonreihenfolge wie gezeichnet.",
+  "lageprobe": {
+    "kachel": "t034.glb",
+    "git_blob": "3244da737908418d7962ff9bc79c08a0ae26d76b",
+    "bestand_huellen_welt_xz": [],
+    "ausblenden": {},
+    "indices": "Nullbasiert, je Material im Rohmesh C_3_2 vor Filtern, Intervalle inklusive Ende. Zusammenhängende Gruppen mit Dach. Bestehende Durchgänge und ihre Navigation beibehalten.",
+    "figuren_und_orte": {
+      "busdorf.pfeiler": {
+        "xz": [
+          846,
+          -398
+        ],
+        "in_neuer_sperre": false,
+        "Abstand_zum_Rand_m": 1.039
+      },
+      "busdorf.halt": {
+        "xz": [
+          872,
+          -374
+        ],
+        "in_neuer_sperre": true,
+        "Abstand_zum_Rand_m": 3.949
+      },
+      "busdorf.halt_vorschlag": {
+        "xz": [
+          870.56199,
+          -382.16336
+        ],
+        "in_neuer_sperre": false,
+        "Abstand_zum_Rand_m": 4.34
+      },
+      "gemeinde.haus": {
+        "xz": [
+          800,
+          -300
+        ],
+        "in_neuer_sperre": false,
+        "Abstand_zum_Rand_m": 75.307
+      },
+      "Ortsanker_14": {
+        "xz": [
+          857.3,
+          -398.4
+        ],
+        "in_neuer_sperre": false,
+        "Abstand_zum_Rand_m": 9.856
+      },
+      "Kameraziel_14": {
+        "xz": [
+          851,
+          -375
+        ],
+        "in_neuer_sperre": false,
+        "Abstand_zum_Rand_m": 0.264
+      }
+    },
+    "frontpunkte_welt_xz": [
+      [
+        835.40524,
+        -383.70373
+      ],
+      [
+        870.8032,
+        -389.92211
+      ]
+    ],
+    "abstimmung": "Gemeindehaus und Mauer paarweise laden, ebenso Fachwerk und Krankenhaus. Die sechs Bestandsausschnitte der Synagoge beibehalten. C_3_2 vor dem Ausblenden anhand der Git-Prüfsumme bestätigen. Die Ränder von Hof und Gehweg müssen an die Platzierung angepasst werden."
+  },
+  "hinweis_einbau": "Mauer als Kind von SYB mit Translation [-2.35,0,0] und Drehung +π/2 oder die Welttransformation einzeln verwenden. Gleiche Basishöhe wie SYB. Die Durchgänge liegen lokal bei x −2.84 bis −0.26 und 2.2 bis 5.6 m vor Abzug der vorhandenen Torpfeiler.",
+  "belegt": "Erhöhter Sockel, Backsteinband und Eisengitter erscheinen auf beiden Karten. Die beiden Öffnungen richten sich nach den Stufen im Spiel.",
+  "vorschlag": "Teilung der Gitter, Zierkreise, Pfostenprofile, Höhen und Beetkanten folgen dem perspektivischen Eindruck.",
+  "offen": "Nur mit ausgeblendetem Am_Busdorf_Strassenraum laden. Bestehende Stufen und Geländer behalten.",
+  "quelle": {
+    "1908": "https://commons.wikimedia.org/wiki/File:Paderborn._Synagoge.jpg",
+    "1930": "https://commons.wikimedia.org/wiki/File:1930-um-Synagoge-Busdorfkirche.jpg"
+  },
+  "lizenz": "CC0-1.0 für die eigene Modellarbeit, Herkunft der Kulisse in LIZENZ.txt",
+  "pruefung": {
+    "sha256": "a23aa150c5e1712ee2b405e6eba40147c459880a4e263f5d992812f7fcbe9ee8",
+    "bytes": 1757804,
+    "dreiecke": 12600,
+    "primitives": 20,
+    "max_textur_px": 1024,
+    "gltf_validator": {
+      "Version": "2.0.0-dev.3.10",
+      "Fehler": 0,
+      "Warnungen": 0,
+      "Info": 2
+    },
+    "AO": "Rotkanal ORM, TEXCOORD_1, 32 Strahlen, Radius 1,15 m, große Flächen. Kleinteile teils ausgenommen.",
+    "texel_pro_m_schaetzung": {
+      "Kalkputz · warm": 43.2,
+      "Sockel · Kalkbruchstein": 54.1,
+      "Werkstein · Sandstein": 45.5,
+      "Ziegel · Handstrich": 50.4,
+      "Garten · Oberboden": 70.3
+    },
+    "mittlere_helligkeit_0_255": {
+      "Kalkputz · warm": 204.8,
+      "Sockel · Kalkbruchstein": 131.2,
+      "Werkstein · Sandstein": 166.7,
+      "Ziegel · Handstrich": 93.2,
+      "Ziegel · Rollschicht": 105.6,
+      "Schmiedeeisen · brüniert": 56.8,
+      "Garten · Oberboden": 73.5
+    },
+    "spiellicht": {
+      "renderer": "Three.js r128 · Chromium 143 mit SwiftShader · separater Modelltest, keine vollständige Spielszene",
+      "fov_y_grad": 60,
+      "auge_m": 1.7,
+      "kamera_xyz_welt": [
+        [
+          850.63603,
+          1.7,
+          -378.03346
+        ],
+        [
+          851.28039,
+          1.42,
+          -386.50268
+        ]
+      ],
+      "sonne_und_hemisphaere": [
+        1.08,
+        0.93
+      ],
+      "abend": [
+        0.48,
+        0.75
+      ],
+      "schatten_px": 2048
+    }
+  }
+}
