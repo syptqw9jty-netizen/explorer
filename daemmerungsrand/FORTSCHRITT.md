@@ -132,6 +132,14 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Schalter geprüft (04:30): `?zeile=0&zb=0&lb=0` stellt am Marienplatz die alte Lage her (Bank am alten Platz, keine Sparkasse), keine Fehler.
 - Abschlusslauf v13-129 (04:00–04:13): Strecke Bahnhof bis Westernstraße in der Dämmerung mit Figuren, zehn Kameras, keine Fehler (`pruef/r11-strecke-daemmerung.jpg`).
 
+## Runde 12 (05:10–05:50) · v13-130 · Wunsch von Nils: Tiefenschatten in Stufe Hoch
+- Umgebungsschatten jetzt auch in Stufe Hoch (bisher nur Ultra). Erster Versuch über das ungeglättete Zeichenziel zeigte Streifen auf den
+  modellierten Dachpfannen des Bürgerhauses (die Kantenglättung fehlte). Lösung: Das geglättete Ziel bekommt eine lesbare Tiefe (`QS.rM.depthTexture`),
+  die Schatten lesen daraus; Kantenglättung bleibt. Vergleich ohne/mit: `pruef/r12-tiefenschatten-hoch.jpg`.
+- Zusätzlich für Hoch und Ultra: flach gesehene und fein gerippte Flächen sind vom Schatten ausgenommen.
+- Geprüft: Hoch bei Tag (Eckhaus, Bürgerhaus, Westerntor) und in der Dämmerung mit Figuren, HD ohne Schatten: keine Fehler. `?ao=0` schaltet ab.
+- Nicht messbar von hier: Kosten in Bildern je Sekunde. Fällt die Bildrate, schaltet die Automatik wie bisher auf HD zurück (dort kein Schattendurchgang).
+
 ## Auswertung der Nacht (Stand 03:20)
 **Schneller als gedacht**
 - Einbau fertiger Modelle: 10 bis 25 Minuten je Haus, sobald Pivot, Drehung und Ausblendliste in der Karte stehen. Die Aufbereitung
