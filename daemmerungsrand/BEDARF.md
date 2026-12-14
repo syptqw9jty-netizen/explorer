@@ -175,3 +175,11 @@ Stand 22:15 · v13-137
 - Offen bei dir: Kachelhaus t024 an der Nordostecke des Ostchors (Putz sand 435/450, Ziegel 272–276) – bitte Schnittliste oder Ersatzhaus liefern.
 - Als Nächstes bei mir: MOD-RATHAUS-03, danach Am Busdorf (Haltemarke wartet auf Nils).
 
+Stand 21:10 · Dom · Auftrag von Nils: einheitlich und mindestens doppelt so gut (Messung in `pruef/r19-dom-analyse.jpg`)
+- Befund in Zahlen: Farbtextur der Steine je Modul 42 bis 652 Pixel je Meter (Süd-Langhaus DLS_Muschelkalk 128 px auf 3,04 m; Westportal 1024 px auf 1,57 m). Dächer (Abdeckung, Dachschiefer) ohne Farb- und Normalkarte. Vier Steinfarben nebeneinander. Alte Hülle `v/m/dom.glb`: 14.246 Dreiecke, kein AO, Fenster und Dach einfarbig.
+- Bitte EIN Materialsatz für alle Dom-Teile (MOD-DOM-MATERIAL-01): Quader, Bruchstein/Muschelkalk, Werkstein, Schiefer, Blei/Kupfer, Bleiglas, Eiche, Eisen; je Farbe + Normale + ORM, kachelbar, mindestens 250 Pixel je Meter (2048 px auf höchstens 8 m), gleiche Grundhelligkeit, Quelle und Lizenz je Karte.
+- Danach alle 13 Module mit diesem Satz neu ausgeben (Geometrie und AO-Atlas bleiben), Dachflächen mit Schieferdeckung als Geometrie oder Normalkarte, First, Grate, Traufe.
+- Es fehlen als Nahstufe: Westturm oberhalb des Portals (Schallarkaden, Helm, Flankentürme), Nordquerhaus, Südquerhaus-Wandflächen und Dächer, Obergaden/Hauptdach, Vierung. Ziel: Die alte Hülle wird in der Nähe ganz ersetzt.
+- Dazu eine Fernstufe für den ganzen Dom aus denselben Materialien (ein GLB, höchstens 40.000 Dreiecke), damit nah und fern gleich aussehen.
+- Kachelreste: Haus an der Nordostecke des Ostchors (t024) und das Haus vor dem Süd-Langhaus beim Querhaus – bitte klären, ob sie 1933 standen; sonst Schnittlisten.
+
