@@ -1,0 +1,63 @@
+{
+  "id": "MOD-BUSDORF-APOSTELPORTAL-01",
+  "datei": "MOD-BUSDORF-APOSTELPORTAL-01.glb",
+  "zweck": "Gotisches Apostelportal der Busdorfkirche an der Nordwestseite · additives Detailmodul",
+  "einsatzort": "Am Busdorf · Busdorfkirche St. Petrus und Andreas · westliches Ende des nördlichen Seitenschiffs",
+  "stand": "15.12.2026",
+  "massstab": "Meter, Y oben",
+  "min_xyz": [-11.8900, -0.0100, -15.7994],
+  "max_xyz": [-10.8300, 5.8001, -11.3642],
+  "masse_m": [1.0600, 5.8101, 4.4352],
+  "pivot": [963.6971, 0, -375.2194],
+  "ausrichtung": {
+    "rotation_y_rad": -1.48365,
+    "bezug": "Gleicher registrierter Kirchenpivot wie P05a/Busdorf, MOD-BUSDORF-WESTPORTAL-01 und MOD-BUSDORF-WESTTURM-01. Der Asset-Root selbst liegt bei 0/0/0."
+  },
+  "quelle": {
+    "Dioezesanmuseum_Paderborn": "https://dioezesanmuseum-paderborn.de/wp-content/uploads/2019/01/pilgerflyer_pb_busdorf.pdf#page=2",
+    "K_D_Wupper": "https://www.kdwupper.de/busdorfkirche-paderborn.html",
+    "Wikimedia_Commons_Kategorie": "https://commons.wikimedia.org/wiki/Category:Apostelportal_(Busdorfkirche)",
+    "Bildindex_Kunst_Architektur": "https://www.bildindex.de/document/obj20720152"
+  },
+  "belegt": [
+    "Das sogenannte Apostelportal befindet sich an der Nordwestseite beziehungsweise am westlichen Ende des nördlichen Seitenschiffs.",
+    "Das Portal wird in das frühe 15. Jahrhundert beziehungsweise vor die Mitte des 15. Jahrhunderts datiert.",
+    "Der Figurenbestand ist ikonografisch belegt: Maria mit Kind in der Mitte, Petrus links mit Schlüssel und Andreas rechts mit Schrägkreuz.",
+    "Ansichten belegen gestufte Spitzbogenarchivolten, ein rot gefasstes Tympanon, eine zweiflügelige dunkle Holztür und schmiedeeiserne Beschläge."
+  ],
+  "ableitung": [
+    "Portalbreite, Höhen, Archivoltenstaffelung, Laibungstiefen und Türfelder wurden aus Bildproportionen in Meter übertragen.",
+    "Die Lage wurde aus dem vorhandenen Kirchenmodell abgeleitet: Nordwand x etwa -10,77 m; westliches Seitenschiff zwischen z etwa -12,20 und -14,95 m.",
+    "Werksteinfarben, Patina und Putzspuren dienen der Spiellicht-Lesbarkeit; sie sind keine Farbrekonstruktion für 1933.",
+    "Die Figuren sind bewusst schematische Geometrie mit belegten Attributen, keine behauptete bildhauerische Kopie."
+  ],
+  "offen": [
+    "Exakte Bauaufnahme mit Portalmaßen, Steinlagen und Profilquerschnitten fehlt.",
+    "Der genaue Zustand von Tür, Eisenbeschlägen, Rotfassung und Skulpturen im Jahr 1933 bleibt zu prüfen.",
+    "Die Lage in der Bestandsbucht ist eine Modellableitung; vor endgültiger Integration mit Bauaufnahme oder Grundriss kontrollieren.",
+    "Die im vereinfachten Kirchenbestand vorhandenen generischen Fenster- und Wanddreiecke im Portalbereich müssen bei Integration visuell geprüft und teilweise entfernt werden."
+  ],
+  "integration": {
+    "bezug": "Am_Busdorf_05.glb · eingebetteter Kirchenbestand",
+    "ersatzbereich_lokal": {"x": [-11.90, -10.75], "y": [-0.05, 5.82], "z": [-15.81, -11.35]},
+    "alte_dreiecke_kandidaten": 52,
+    "alte_primitive": [
+      {"primitive": 0, "bereiche": [[138,141],[172,175],[409,412]], "dreiecke": 12},
+      {"primitive": 1, "bereiche": [[466,467],[508,511],[514,519],[660,667],[670,671]], "dreiecke": 22},
+      {"primitive": 2, "bereiche": [[60,65],[88,89]], "dreiecke": 8},
+      {"primitive": 3, "bereiche": [[108,115],[118,119]], "dreiecke": 10}
+    ],
+    "nicht_entfernen": "Primitive 5/Boden schneidet das Prüfvolumen mit 8 Dreiecken, bleibt aber unverändert.",
+    "hinweis": "Kandidaten wurden über Dreieck-AABB gegen das Portalvolumen ermittelt. Vor Löschung im Original-GLB visuell kontrollieren; das Liefermodul selbst ist additiv."
+  },
+  "pruefung": {
+    "sha256": "95faa6285e8a14361fc8dee5b1c542a54d072563109aa591061869e93c9e0964",
+    "bytes": 734624,
+    "dreiecke": 14189,
+    "primitives": 9,
+    "materialien": 9,
+    "rendering": "vorschau.jpg und spiellicht.jpg wurden aus dem gelieferten GLB in Blender Eevee gerendert.",
+    "lageprobe": "spiellicht.jpg zeigt die Nordwestlage im unveränderten Am_Busdorf_05-Bestand; das Modul liegt an der nördlichen Außenwand."
+  },
+  "lizenz": "Eigene Anteile CC0 1.0, siehe LIZENZ.txt"
+}
