@@ -13,7 +13,7 @@ glbs = [(l.split()[2], l.split('\t')[1]) for l in files if l.endswith('.glb')]
 neu = []
 for blob, path in glbs:
     d = path.split('/')[0]
-    if not d.startswith('MOD-') or done.get(path) == blob: continue
+    if not d.startswith('MOD-') or done.get(path) == blob or not re.search(os.environ.get('NUR', '.'), path): continue
     os.makedirs(f'{Z}/{d}', exist_ok=True)
     for l in files:
         p = l.split('\t')[1]
@@ -63,5 +63,5 @@ for d, path, blob in neu:
           [[B + 'vor_ao.jpg', B + 'nach_ao.jpg', B + 'vor_tag.jpg', B + 'nach_tag.jpg']], f'{O}/pruef/zu-{bereit[:-4]}.jpg', breite=1600)
     out.append(dict(ordner=d, datei=name, bereit=bereit, blob=blob, arbeit=arbeit, validator=val, vergleich=cmp_, mb=round(os.path.getsize(ziel) / 1e6, 2)))
     print(d, name, arbeit, '|', val.split('|')[0].strip(), '|', cmp_[:60], flush=True)
-json.dump(out, open(O + '/neu.json', 'w'), ensure_ascii=False, indent=1)
+json.dump(out, open(O + '/neu' + os.environ.get('TAG', '') + '.json', 'w'), ensure_ascii=False, indent=1)
 print(len(out), 'neue Modelle')

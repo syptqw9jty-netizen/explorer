@@ -13,7 +13,7 @@ for (const t of doc.getRoot().listTextures()) {
   if (t.getMimeType() === 'image/ktx2') continue;
   const s = slots(t); const farbe = s.some(n => /baseColor|emissive/.test(n)); const normal = s.some(n => /normal/.test(n));
   const img = t.getImage(); a += img.byteLength;
-  const k = await encodeToKTX2(img, { isUASTC: true, generateMipmap: true, isInputSRGB: farbe, isSetKTX2SRGBTransferFunc: farbe, isNormalMap: normal, needSupercompression: true, enableRDO: !normal, rdoQualityLevel: 1.0, uastcLDRQualityLevel: 2, imageDecoder: dec });
+  const k = await encodeToKTX2(img, { isUASTC: true, generateMipmap: true, isInputSRGB: farbe, isSetKTX2SRGBTransferFunc: farbe, isNormalMap: normal, needSupercompression: true, enableRDO: !normal, rdoQualityLevel: Number(process.env.RDO || 1.0), uastcLDRQualityLevel: 2, imageDecoder: dec });
   t.setImage(k); t.setMimeType('image/ktx2'); b += k.byteLength;
 }
 doc.createExtension(KHRTextureBasisu).setRequired(true);

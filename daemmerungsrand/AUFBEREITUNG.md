@@ -16,6 +16,45 @@ Damit sich die Sitzungen nicht in die Quere kommen: Ich ändere am Spielcode nur
 2. Am Busdorf (fünf Modelle), Kamp 17, Theodorianum 05, Rathaus 03: prüfen, Lageprobe gegen **alle** Kacheln im Umkreis, KTX2,
    Einbauzahlen im Format von `ZB` hier in dieser Datei. Einbau selbst bleibt bei der Runden-Sitzung.
 
+## Am Busdorf · einbaufertig, im Spiel geprüft (Aufbereitung 14.12., 23:50) · nicht live
+Fünf Lieferungen von ChatGPT (MOD-BUSDORF-FACHWERK-01, MOD-KASSELER5-01, MOD-VINCENZ-WEST-01, MOD-SYNAGOGE-MAUER-01, MOD-SYNAGOGE-DACHRING-01).
+Validator 0/0, Eckenschatten hat ChatGPT selbst gebacken (256–2048 px, ohne Flecken), Dateien unverändert.
+**Bild im Spiel:** `pruef/zu-busdorf-spiel.jpg` (lokale Kopie von v13-138 mit den Einträgen unten, Prüfmodus, Tag, ohne Figuren; keine Seitenfehler, 186 Dreiecke ausgeblendet).
+**Lage gegen alle Kacheln im Umkreis** (t033, t034, t045, t046, Synagogenschnitte berücksichtigt): `pruef/zu-busdorf-lage.jpg`, Werkzeug `tools/zulieferung/kachelprobe.py` + `ausblendprobe.py`.
+- ChatGPTs Ausblendlisten (C_3_2 in t034) treffen jeweils ganze Bestandsblöcke, nichts bleibt halb stehen.
+- Verbleibende Überschneidung: Block in **t046** (C_4_2, Werkstein 0–11, Ziegel 0–3) ragt bis 1,1 m in die Hülle von St. Vincenz (Karte: 55 cm bis zur Wand). Im Bild nicht auffällig; sauber wäre die hintere Ecke zurücknehmen.
+- Hinter Fachwerkhaus und St. Vincenz werden die alten Blöcke länger als die neuen Häuser (bis 4,3 m): dort entsteht ein freier Hof (Luftbild). Westlich vom Gemeindehaus bleibt an der Ecke eine Lücke bis 4 m.
+- Boden: Gehweg 0,125, Fahrbahn 0,015 (aus t000). Fachwerk und Vincenz stehen auf 0,12, Gemeindehaus/Mauer/Dachring in der Probe auf 0,125 (Karte: „wie SYB“, also `hAt`).
+- **Haltemarke** `busdorf.halt` (872 / −374) läge im Krankenhaus. ChatGPT schlägt 870,562 / −382,163 auf der Fahrbahn vor: **Frage an Nils gestellt**.
+
+**Einbausatz** (so in der Testkopie gelaufen):
+1. Neue Funktion `kaAus(f,o)` vor `lbVersatz` und Aufruf direkt vor `var FWo=fensterOrte(g.scene);`:
+```js
+function kaAus(f,o){var i,q,L=null;for(i=0;i<ZB.length;i++)if(ZB[i].ka&&ZB[i].ka[f]){var t=ZB[i].ka[f],nm=o.name,pn=o.parent&&o.parent.name,k;for(k in t)if(nm===k||pn===k||nm.indexOf(k+'_')===0){var r=t[k][o.material&&o.material.name];if(r)(L=L||[]).push.apply(L,r)}}
+  if(!L)return;var g=o.geometry,ix=g.index,n=(ix?ix.count:g.attributes.position.count)/3,w=new Uint8Array(n),K=[];L.forEach(function(a){for(i=a[0];i<=a[1]&&i<n;i++)w[i]=1});for(i=0;i<n;i++)if(!w[i])for(q=0;q<3;q++)K.push(ix?ix.getX(i*3+q):i*3+q);g.setIndex(K);window.__kaus=(window.__kaus||0)+(n-K.length/3)}
+/* Aufruf: */ if(ZBan)g.scene.traverse(function(o){if(o.isMesh)try{kaAus(best.f,o)}catch(x){window.__hdErr='kaus '+x}});
+```
+2. `ZB`-Einträge (ohne `G` braucht ein Eintrag `cx`/`cz`, sonst lädt er nie):
+```js
+{f:'w/zu/busdorf_fachwerk.glb',x:854.36991,y:0.12,z:-373.6839,r:3.31548898,cx:854.36991,cz:-373.6839,weit:150,hy:10,ka:{'t034.glb':{C_3_2:{'Putz sand':[[154,165]],'Ziegel':[[91,98]],'Putz grau':[[164,175]],'Ziegel dunkel':[[52,55]],'Werkstein':[[134,145]]}}}},
+{f:'w/zu/busdorf_gemeindehaus.glb',x:840.84334,y:0.125,z:-388.2634,r:0.173896327,cx:840.84334,cz:-388.2634,weit:150,hy:10,ka:{'t034.glb':{C_3_2:{'Putz sand':[[0,11],[186,215]],'Ziegel':[[0,3],[105,113]]}}}},
+{f:'w/zu/busdorf_vincenz.glb',x:882.56386,y:0.12,z:-379.49977,r:3.31548898,cx:882.56386,cz:-379.49977,weit:150,hy:10,ka:{'t034.glb':{C_3_2:{'Schiefer':[[66,69]],'Putz hell':[[172,183]],'Putz sand':[[166,185],[406,423]],'Ziegel':[[99,104],[220,224]],'Putz grau':[[176,189]],'Ziegel dunkel':[[56,59]]}}}},
+{f:'w/zu/busdorf_mauer.glb',x:847.9334,y:0.125,z:-385.90456,r:0.173896327,cx:847.9334,cz:-385.90456,weit:150,hy:10},
+{f:'w/zu/busdorf_dachring.glb',x:857.90974,y:0.125,z:-398.47019,r:-1.3969,cx:857.90974,cz:-398.47019,weit:150,hy:10}
+```
+3. Sperrflächen (12 Vielecke aus den Karten, für `ZBK` oder eine eigene Liste): `[[[869.162,-366.495],[842.914,-361.884],[841.225,-371.497],[867.473,-376.108]],[[851.066,-373.103],[843.354,-371.749],[843.03,-373.59],[850.742,-374.945]],[[833.604,-396.383],[844.882,-398.364],[846.482,-389.254],[835.205,-387.273]],[[832.969,-392.546],[834.239,-392.769],[834.57,-390.887],[833.299,-390.664]],[[881.413,-363.103],[870.107,-361.117],[867.285,-377.181],[878.591,-379.167]],[[900.541,-366.464],[890.967,-364.782],[888.145,-380.846],[897.719,-382.528]],[[890.711,-366.239],[881.157,-364.561],[878.875,-377.556],[888.428,-379.234]],[[835.364,-383.94],[845.095,-385.65],[845.178,-385.177],[835.447,-383.467]],[[847.636,-386.096],[850.059,-386.522],[850.142,-386.049],[847.719,-385.623]],[[853.407,-387.11],[870.762,-390.158],[870.845,-389.686],[853.49,-386.637]],[[834.691,-387.193],[844.52,-388.919],[845.095,-385.65],[835.265,-383.923]],[[853.305,-387.691],[870.66,-390.74],[870.762,-390.158],[853.407,-387.11]]]`
+4. Dateien: Zweig `aufbereitung`, `w/zu/bereit/busdorf_*.glb` (JPG-Texturen wie geliefert, zusammen 15 MB) und `w/zu/bereit/ktx2/busdorf_*.glb`
+   (KTX2, zusammen 56 MB, Grafikspeicher rund ein Viertel). ChatGPTs JPGs sind hier sehr stark gepackt; KTX2 lohnt sich erst, wenn der Grafikspeicher knapp wird.
+
+Nicht geprüft: Dämmerung, Kollision im Lauf, Figurenwege, Story-Punkte (`gemeinde.haus`, Pfeiler 1,04 m vor der neuen Sperre).
+
+## Kamp 17 (MOD-KAMP17-01) · Lage geprüft
+- Modell steht genau auf Lage und Drehung des Registerhauses P04/KAM17 (617,958 / −123,561, 0,17219 rad), das heute dort steht.
+  Einbau damit als Tausch: `ZB`-Eintrag mit `G` = Registerkasten, `P04/KAM17` aus der Ausnahme in `GK.reg` nehmen, Sperre aus der Karte.
+- Bestandsblöcke in t022: zwei ganz innen (Werkstein 78–89 + Ziegel 49–52, Putz hell 210–221 + Schiefer 139–142), fünf ragen 0,6–4,3 m hinein
+  (Putz grau 102–113/Ziegel dunkel 34–37, Putz sand 72–83/Ziegel 53–56, Putz hell 514–525 und 526–537, Putz sand 418–439). Vorschlag: diese Blöcke
+  an der Hauswand stauchen statt schneiden (`tools/zulieferung/klemm.py` rechnet die Ebenen).
+
 ## Was mit jedem Modell geschah
 Alle Dateien: Khronos-Validator 0 Fehler, 0 Warnungen. Positionen, Dreiecke, Knoten, Materialnamen und Extras
 (`abend_emissive_linear` usw.) sind gegen die Lieferung geprüft und **unverändert** (`tools/zulieferung/vergleich.py`).
