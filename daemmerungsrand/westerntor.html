@@ -1426,12 +1426,17 @@ var ZB=[{f:'w/zu/dom_west.glb?v=2',cx:608.5,cz:-381.9,weit:95},
         {f:'w/zu/dom_giebel_sued.glb?v=2',cx:685.53,cz:-365.2,weit:85,hy:10,vor:30},
         {f:'w/zu/dom_langhaus_sued.glb?v=2',cx:655.41,cz:-368.95,weit:85,hy:10,vor:30,aus0:{0:[[3641,4253],[4867,5479],[6093,6705],[7319,7931],[8545,9157],[9795,9806],[9819,9830],[9843,9854],[9867,9878]],1:[[210,230],[252,272],[294,314],[336,356],[378,398]],4:[[1848,1871],[1896,1919],[1944,1967],[1992,2015],[2040,2063]],5:[[56,56],[64,64],[72,72],[80,80],[88,88],[58,61],[66,69],[74,77],[82,85],[90,93]],6:[[126,146],[168,188],[210,230],[252,272],[294,314]]}},
         {f:'w/zu/kamp01.glb?v=2',x:539.5952,y:.16,z:-142.5523,r:-.9764105,weit:150,G:[[537.4,-145.8],[541.7904,-139.3046],[549.5451,-144.5462],[546.397,-149.2037]]},
-        {f:'w/zu/kamp03.glb?v=2',x:543.9828,y:.16,z:-136.0611,r:-.9764105,weit:150,G:[[541.7904,-139.3046],[546.1752,-132.8175],[550.6242,-135.8247],[546.2394,-142.3118]]}];
+        {f:'w/zu/kamp03.glb?v=2',x:543.9828,y:.16,z:-136.0611,r:-.9764105,weit:150,G:[[541.7904,-139.3046],[546.1752,-132.8175],[550.6242,-135.8247],[546.2394,-142.3118]]},
+        /* Kamp 15, Schuhmacher Störmann (MOD-KAMP15-03): steht auf einer in den Kacheln freien Hausstelle, deshalb ohne Schnitt; Sperrflächen in ZBK */
+        {f:'w/zu/kamp15.glb',x:599.173,y:.16,z:-120.699,r:.08314123,cx:599.0,cz:-122.8,weit:150,hy:10},
+        /* Kamp 11, Haus de Wolf (MOD-KAMP11-01, Lage ist Vorschlag): ersetzt den Kachelkörper im Grundriss */
+        {f:'w/zu/kamp11.glb',x:579.11697,y:.16,z:-119.92226,r:-.15660838,weit:150,hy:10,G:[[573.289176,-120.842473],[584.944767,-119.002039],[586.878782,-131.250287],[575.223191,-133.090721]]}];
 var ZBan=false;try{ZBan=HD.an&&!/[?&]zb=0/.test(location.search);ZB.forEach(function(h){if(h.G){var a=1e9,b=-1e9,c=1e9,d=-1e9;h.G.forEach(function(q){a=Math.min(a,q[0]);b=Math.max(b,q[0]);c=Math.min(c,q[1]);d=Math.max(d,q[1])});h.bb=[a,b,c,d];h.cx=(a+b)/2;h.cz=(c+d)/2}})}catch(e){}
 /* Sperrflächen der Dom-Nahstufen (Kapellen, Strebepfeiler, Mittelsäule der Vorhalle) aus den Karten der Lieferungen; gelten unabhängig von der Sichtweite */
 var ZBS=[[[634.259,-367.09623],[644.24087,-367.96953],[644.7211,-362.48049],[634.73923,-361.60719]],[[644.24087,-367.96953],[666.68514,-369.93315],[667.07124,-365.52],[644.62697,-363.55638]],[[646.95052,-368.20659],[652.64876,-368.70512],[653.2972,-361.29343],[647.59896,-360.7949]],[[658.22745,-369.19319],[663.80614,-369.68127],[664.44935,-362.32935],[658.87066,-361.84128]],[[666.68514,-369.93315],[676.46777,-370.78902],[676.93493,-365.44941],[667.15229,-364.59354]],
   [[680.0209,-366.66299],[676.66372,-366.36928],[677.06203,-361.81667],[680.4192,-362.11038]],[[690.70011,-367.5973],[694.05728,-367.89101],[694.45558,-363.3384],[691.09841,-363.04469]],[[627.03262,-356.75706],[628.44722,-356.88082],[628.59713,-355.16737],[627.18253,-355.04361]]];
-function zbSperre(x,z){if(!ZBan||x<626||x>695||z<-371||z>-354)return false;for(var i=0;i<ZBS.length;i++)if(imP(ZBS[i],x,z))return true;return false}
+var ZBK=[[[596.434991,-120.199897],[601.955854,-120.659969],[601.539796,-125.652663],[596.018933,-125.192591]]];/* Kamp 15 samt dem schmalen Spalt zum Hinterhaus */
+function zbSperre(x,z){if(!ZBan)return false;var i;if(x>596&&x<602&&z>-125.7&&z<-120.1){for(i=0;i<ZBK.length;i++)if(imP(ZBK[i],x,z))return true;return false}if(x<626||x>695||z<-371||z>-354)return false;for(i=0;i<ZBS.length;i++)if(imP(ZBS[i],x,z))return true;return false}
 function zbSchnitt(x,z){if(!ZBan)return false;for(var i=0;i<ZB.length;i++){var h=ZB[i],b=h.bb;if(b&&!h.aus&&x>=b[0]&&x<=b[1]&&z>=b[2]&&z<=b[3]&&imP(h.G,x,z))return true}return false}
 function zbTick(){if(!ZBan)return;for(var i=0;i<ZB.length;i++){var h=ZB[i],d=Math.hypot(camera.position.x-h.cx,camera.position.z-h.cz);
     if(h.o){var v=h.o.visible?d<h.weit+(h.hy||0):d<h.weit;if(h.aus0&&!(DOM&&DOM.userData.m0))v=false;h.o.visible=v}else if(!h.s&&d<h.weit+(h.vor||15)){h.s=1;zbLaden(h)}}
@@ -1446,7 +1451,7 @@ function domHuelle(){if(!DOM||!DOM.userData.m0)return;var m=DOM.userData.m0,c=m.
   for(p=0;p<c.length;p++){var R=[];for(i=0;i<ZB.length;i++){var h=ZB[i];if(h.aus0&&h.o&&h.o.visible&&h.aus0[p])R=R.concat(h.aus0[p])}
     var neu=U.zbI[p];if(R.length){neu=U.zbC[p][key];if(!neu){var A=U.zbA[p],nt=A.length/3,weg=new Uint8Array(nt),t,r,k=0;for(r=0;r<R.length;r++)for(t=R[r][0];t<=R[r][1]&&t<nt;t++)weg[t]=1;var B=new A.constructor(A.length);for(t=0;t<nt;t++)if(!weg[t]){B[k++]=A[t*3];B[k++]=A[t*3+1];B[k++]=A[t*3+2]}neu=U.zbC[p][key]=new THREE.BufferAttribute(B.subarray(0,k),1)}}
     if(c[p].geometry.index!==neu)c[p].geometry.setIndex(neu)}}
-function zbLaden(h){LD0(h.f,function(g){var o=g.scene;if(h.G){o.position.set(h.x,h.y,h.z);o.rotation.y=h.r}
+function zbLaden(h){LD0(h.f,function(g){var o=g.scene;if(h.x!==undefined){o.position.set(h.x,h.y,h.z);o.rotation.y=h.r}
     o.traverse(function(c){if(!c.isMesh)return;var m=c.material,n=m.name||'';c.castShadow=!m.transparent;c.receiveShadow=true;['map','normalMap','roughnessMap','emissiveMap','aoMap'].forEach(function(k){if(m[k])m[k].anisotropy=ANI});
       var ab=m.userData&&m.userData.abend_emissive_linear;if(ab&&ab.length===3&&MP2.em.indexOf(m)<0){m.emissive.setRGB(ab[0],ab[1],ab[2]);m.emissiveIntensity=0;MP2.em.push(m)}
       if(/Scheibe$|glas$|Glas dunkel$/.test(n)){m.roughness=Math.min(m.roughness,.2);m.envMapIntensity=1}});
