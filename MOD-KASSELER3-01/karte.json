@@ -1,0 +1,415 @@
+{
+  "id": "MOD-KASSELER3-01",
+  "zweck": "Kasseler Straße 3 · Studie · optionale Variante für die Lageprobe",
+  "einsatzort": "Kasseler Straße 3 bei Am Busdorf, Paderborn",
+  "stand": "14.12.2026",
+  "datei": "MOD-KASSELER3-01.glb",
+  "masse_m": [
+    8.152,
+    11.6475,
+    8.4345
+  ],
+  "min_xyz": [
+    -4.076,
+    -0.154,
+    -7.996
+  ],
+  "max_xyz": [
+    4.076,
+    11.4935,
+    0.4385
+  ],
+  "massstab": "Meter, Y oben, lokale +Z zur Straße",
+  "achse_masse": [
+    "Breite X",
+    "Höhe Y",
+    "Tiefe Z"
+  ],
+  "wandkoerper_breite_tiefe_traufe_m": [
+    7.46,
+    7.65,
+    7.23
+  ],
+  "pivot": [
+    819.033502,
+    0,
+    -388.944371
+  ],
+  "ausrichtung": {
+    "rotation_y_rad": -2.5411080354,
+    "bezug": "Three.js · X Ost und Z Süd. Höhe und Straßenkante vor Einbau prüfen."
+  },
+  "sperre_xz": [
+    [
+      [
+        -3.73,
+        -7.65
+      ],
+      [
+        -3.73,
+        0.14
+      ],
+      [
+        3.73,
+        0.14
+      ],
+      [
+        3.73,
+        -7.65
+      ]
+    ]
+  ],
+  "sperre_welt_xz": [
+    [
+      [
+        826.43356,
+        -384.74026
+      ],
+      [
+        822.03188,
+        -391.16749
+      ],
+      [
+        815.87692,
+        -386.95227
+      ],
+      [
+        820.2786,
+        -380.52504
+      ]
+    ]
+  ],
+  "quelle": {
+    "Westfalenhöfe · Kernstadt, Zeilen A, B und C unter Casseler Straße": "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_hoefe",
+    "Margit Naarmann · Paderborn, Religionsunterricht, PDF-Seite 27": "https://www.lwl.org/hiko-download/OA_DT/Paderborn_%28Naarmann%29_573-590.pdf#page=27",
+    "Blick Am Busdorf · 1908, Umfeld": "https://commons.wikimedia.org/wiki/File:Paderborn._Synagoge.jpg",
+    "Blick Am Busdorf · um 1930, Umfeld": "https://commons.wikimedia.org/wiki/File:1930-um-Synagoge-Busdorfkirche.jpg",
+    "Spielwelt · t000 und t034": "https://github.com/syptqw9jty-netizen/explorer/tree/6eac54ecd8974123de679a4fb16e9ee5c64685e6/daemmerungsrand/w/t",
+    "Quartier · vorherige Ergänzung 04": "https://github.com/syptqw9jty-netizen/explorer/commit/8ca22b384bd45fe4826f249c2b58da8a455d12a1"
+  },
+  "lizenz": "Eigene Anteile CC0 1.0, siehe LIZENZ.txt",
+  "belegt": "Westfalenhöfe unterscheidet zu Nr. 3 einen 1857 abgetragenen Bau und einen nach 1857 errichteten Bau. Die Kennung C140 der jüngeren Nr. 3 steht auch bei Nr. 1. Die Studie nimmt den jüngeren Eintrag als Ausgangspunkt. Naarmann nennt das jüdische Gemeindehaus in der Kasseler Straße 5.",
+  "vorschlag": "Vier Achsen, Ziegelmauerwerk mit Werksteinbändern, flache Segmentbögen und zurückliegende Fenster. Seitliche Tür mit Oberlicht, zwei Gauben und Schieferdeckung. Eigenständige typologische Studie. Geometrie, Farbgebung, Material, Reihenfolge und zwei getrennte Baukörper sind Annahmen.",
+  "offen": [
+    "Gleichzeitiger Bestand der beiden Häuser im Jahr 1933, historische Parzellen und Zuordnung C140.",
+    "Die Kontextansichten Am Busdorf belegen keine Fassaden von Nr. 1 und 3. Vor einer historischen Freigabe Adressbuch und Flurkarte oder datiertes Straßenfoto abgleichen.",
+    "Vorerst als getrennte Variante halten. Keine bestätigten Geschäftsnamen oder Innenräume. Kollision, Gebäudefunktionen, Wege und Figuren im Spiel prüfen."
+  ],
+  "zusammen_mit": [
+    "MOD-KASSELER1-01",
+    "MOD-KASSELER5-01"
+  ],
+  "lageprobe": {
+    "grundriss_fahrweg_abstand_m": 2.081,
+    "fahrweg_schnitt_m2": 0.0,
+    "ueberdeckung_gehwegplatten_m2": 58.113,
+    "abstand_fahrweg_bis_220cm_m": 1.981,
+    "abstand_nr5_sperrkoerper_m": 9.012,
+    "abstand_nr5_gesamthuellen_m": 8.187,
+    "abstand_nr5_bis_220cm_m": 8.722,
+    "abstand_synagoge_m": 18.671,
+    "abstand_einfriedung_m": 8.557,
+    "abstand_zwischen_beiden_hausmodellen_inkl_dach_m": 0.26,
+    "rohkoerper": [
+      {
+        "kachel": "t034.glb",
+        "zentrum_xz": [
+          827.659,
+          -386.779
+        ],
+        "flaeche_m2": 106.56,
+        "schnitt_m2": 18.828,
+        "anteil_prozent": 17.67,
+        "pruefbereiche": [
+          {
+            "primitive": 2,
+            "material": "Schiefer",
+            "intervalle": [
+              [
+                12,
+                15
+              ]
+            ]
+          },
+          {
+            "primitive": 3,
+            "material": "Putz hell",
+            "intervalle": [
+              [
+                0,
+                11
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "front_welt_xz": [
+      [
+        822.11098,
+        -391.05198
+      ],
+      [
+        815.95602,
+        -386.83676
+      ]
+    ],
+    "rohkoerper_polygone_welt_xz": [
+      [
+        [
+          820.37,
+          -388.8577
+        ],
+        [
+          828.3171,
+          -393.9746
+        ],
+        [
+          835.4943,
+          -382.8352
+        ],
+        [
+          825.3964,
+          -381.0465
+        ]
+      ]
+    ],
+    "grundlage": "t000, t033, t034, t045, t046 und t057 auf main · 6eac54ecd8974123de679a4fb16e9ee5c64685e6",
+    "testpfad": {
+      "linie_welt_xz": [
+        [
+          828.388,
+          -397.08
+        ],
+        [
+          829.328,
+          -395.85
+        ],
+        [
+          831.728,
+          -392.58
+        ],
+        [
+          832.278,
+          -391.45
+        ],
+        [
+          832.818,
+          -389.94
+        ],
+        [
+          833.278,
+          -388.47
+        ],
+        [
+          833.808,
+          -386.29
+        ],
+        [
+          834.188,
+          -384.82
+        ],
+        [
+          834.388,
+          -383.77
+        ]
+      ],
+      "abstand_von_mittellinie_m": {
+        "K1": 0.67,
+        "K3": 7.428,
+        "hausX": 0.67,
+        "sperre_5": 0.697,
+        "mauer_sperre": 0.89,
+        "fahrweg": 0.939
+      },
+      "lesart": "Vorgeschlagener Weg zwischen den Modellen hin zur Straße Am Busdorf. Hauskörper bis 2,20 m, konvexe Hüllen einschließlich aller bodennahen Details. Prüfung in der Aufstellprobe ohne die beiden überlagernden Rohkörper. Keine Aussage über die Laufzeit im Spiel oder die Wege im Jahr 1933."
+    },
+    "bezug": "Folge 04, gleicher Standort für Nr. 5. Koordinaten und Winkel sind Vorschläge. Der Spielbelag reicht unter die Gebäudefläche. Engen Spalt zwischen Nr. 1 und 3 für Figuren meiden. Zugang zu Nr. 5 im Spiel testen.",
+    "hinweis": "Beide Häuser schneiden Teile bereits modellierter Rohkörper auf t034. Zuerst Laufzeitfilter, sichtbaren Bestand und Schnitt mit Nr. 5 prüfen. Die Polygone sind konvexe Hüllen der Sockel, die Intervalle nullbasiert je Primitive inklusive beider Grenzen. Keine pauschale Löschung. Gleiche Rohkörper bei beiden Häusern nur einmal berücksichtigen."
+  },
+  "pruefung": {
+    "sha256": "859a2c02de2b7baa13a52ca93d203f9454991fa0fc2e8ccc922abf0d37aa0d76",
+    "bytes": 3454904,
+    "dreiecke": 23480,
+    "primitives": 76,
+    "max_textur_px": 1024,
+    "gltf_validator": {
+      "Version": "2.0.0-dev.3.10",
+      "Fehler": 0,
+      "Warnungen": 0,
+      "Info": 7
+    },
+    "studio": "vorschau.jpg · Blender Cycles",
+    "spiellicht": {
+      "bild": "spiellicht.jpg",
+      "szene": "Isoliertes GLB · Three.js r128, Sonne und Himmelslicht, WebGL-Fehlercode 0",
+      "fov_grad": 60,
+      "auge_lokal": [
+        3.44,
+        1.7,
+        10.72
+      ],
+      "ziel_lokal": [
+        0,
+        4.9,
+        -1.34
+      ]
+    },
+    "ao": "32 Strahlen je Probe auf den Hauptflächen im Rotkanal der ORM-Textur. Kleinteile ausgenommen.",
+    "materialien": {
+      "Handstrich · Rotbraun": {
+        "helligkeit_0_255": 77.9,
+        "ao_px": 1024
+      },
+      "Schattenfuge": {
+        "helligkeit_0_255": 35.7,
+        "ao_px": null
+      },
+      "Eiche · Balkenwerk": {
+        "helligkeit_0_255": 63.5,
+        "ao_px": 1024
+      },
+      "Eiche · gestrichen": {
+        "helligkeit_0_255": 82.1,
+        "ao_px": 256
+      },
+      "Schmiedeeisen · brüniert": {
+        "helligkeit_0_255": 56.8,
+        "ao_px": null
+      },
+      "Messing · angelaufen": {
+        "helligkeit_0_255": 149.3,
+        "ao_px": null
+      },
+      "Historisches Glas · Kastenfenster": {
+        "helligkeit_0_255": 81.7,
+        "ao_px": null
+      },
+      "Werkstein · Sandstein": {
+        "helligkeit_0_255": 166.7,
+        "ao_px": 512
+      },
+      "Eiche · Profilholz": {
+        "helligkeit_0_255": 100.1,
+        "ao_px": 256
+      },
+      "Eiche · Schattenkante": {
+        "helligkeit_0_255": 47.7,
+        "ao_px": null
+      },
+      "Eisen · Kantenabrieb": {
+        "helligkeit_0_255": 97.6,
+        "ao_px": null
+      },
+      "Holz · Dübel": {
+        "helligkeit_0_255": 87.6,
+        "ao_px": null
+      },
+      "Werkstein · Stoßfuge": {
+        "helligkeit_0_255": 131.3,
+        "ao_px": 256
+      },
+      "Fensterholz · Leinöl": {
+        "helligkeit_0_255": 212.3,
+        "ao_px": 512
+      },
+      "Historisches Glas · Hof": {
+        "helligkeit_0_255": 56.8,
+        "ao_px": null
+      },
+      "Ziegel · Rollschicht": {
+        "helligkeit_0_255": 105.6,
+        "ao_px": 256
+      },
+      "Glas · Leinen": {
+        "helligkeit_0_255": 126.8,
+        "ao_px": null
+      },
+      "Glas · Webkante": {
+        "helligkeit_0_255": 151.3,
+        "ao_px": null
+      },
+      "Leinöl · Kittfalz": {
+        "helligkeit_0_255": 170.7,
+        "ao_px": 256
+      },
+      "Leinöl · Deckleiste": {
+        "helligkeit_0_255": 241.7,
+        "ao_px": 256
+      },
+      "Einfassung · Rotsandstein": {
+        "helligkeit_0_255": 106.0,
+        "ao_px": 256
+      },
+      "Zink · patiniert": {
+        "helligkeit_0_255": 119.1,
+        "ao_px": null
+      },
+      "Sockel · Kalkbruchstein": {
+        "helligkeit_0_255": 131.2,
+        "ao_px": 256
+      },
+      "Schiefer · Altdeutsche Deckung": {
+        "helligkeit_0_255": 79.4,
+        "ao_px": 512
+      },
+      "Schiefer · Deckleisten": {
+        "helligkeit_0_255": 64.9,
+        "ao_px": 256
+      },
+      "Ziegel · Handstrich": {
+        "helligkeit_0_255": 93.2,
+        "ao_px": 256
+      }
+    }
+  },
+  "ferne": {
+    "datei": "MOD-KASSELER3-01_LOD1.glb",
+    "hinweis": "LOD1 ersetzt das Nahmodell am gleichen Pivot. Nicht gleichzeitig zeichnen. 12 Strahlen für die vereinfachten Schatten, Karten bis 256 px. Sichtweite im Spiel noch zu wählen.",
+    "masse_m": [
+      8.152,
+      11.512,
+      8.342
+    ],
+    "min_xyz": [
+      -4.076,
+      -0.154,
+      -7.996
+    ],
+    "max_xyz": [
+      4.076,
+      11.358,
+      0.346
+    ],
+    "sha256": "f1e8ad4518a6ecd974d5d8b6d8613305ef92bc702c12860090f2244c38033aad",
+    "bytes": 576980,
+    "dreiecke": 2853,
+    "primitives": 16,
+    "max_textur_px": 256,
+    "gltf_validator": {
+      "Version": "2.0.0-dev.3.10",
+      "Fehler": 0,
+      "Warnungen": 0,
+      "Info": 0
+    },
+    "helligkeit_0_255": {
+      "Handstrich · Rotbraun": 77.9,
+      "Eiche · Balkenwerk": 63.5,
+      "Werkstein · Sandstein": 166.7,
+      "Eiche · gestrichen": 82.1,
+      "Historisches Glas · Kastenfenster": 81.7,
+      "Historisches Glas · Hof": 56.8,
+      "Einfassung · Rotsandstein": 106.0,
+      "Fensterholz · Leinöl": 212.3,
+      "Sockel · Kalkbruchstein": 131.2,
+      "Zink · patiniert": 119.1,
+      "Schiefer · Altdeutsche Deckung": 79.4,
+      "Schiefer · Deckleisten": 64.8,
+      "Leinöl · Kittfalz": 170.7,
+      "Ziegel · Handstrich": 93.2,
+      "Ziegel · Rollschicht": 105.6,
+      "Schattenfuge": 35.7
+    }
+  },
+  "status": "Optionale Geometrie- und Materialstudie. Nicht als belegte Fassade einbauen."
+}

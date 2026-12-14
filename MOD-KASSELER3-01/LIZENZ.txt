@@ -1,0 +1,14 @@
+MOD-KASSELER3-01 · Kasseler Straße 3 · Studie · 14.12.2026
+
+MOD-KASSELER3-01.glb und MOD-KASSELER3-01_LOD1.glb enthalten selbst erzeugte Geometrie, prozedurale Oberflächen und Materialkarten. vorschau.jpg und spiellicht.jpg sind eigene Renderings. karte.json enthält Einbauvorschläge, Prüfungen und Quellennachweise.
+
+Freigabe unter CC0 1.0, soweit eigene Rechte bestehen.
+https://creativecommons.org/publicdomain/zero/1.0/deed.de
+Für verlinkte Unterlagen gelten die jeweiligen Rechte. Keine historischen Bilddateien eingebettet.
+
+Westfalenhöfe · Kernstadt, Zeilen A, B und C unter Casseler Straße · https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_hoefe
+Margit Naarmann · Paderborn, Religionsunterricht, PDF-Seite 27 · https://www.lwl.org/hiko-download/OA_DT/Paderborn_%28Naarmann%29_573-590.pdf#page=27
+Blick Am Busdorf · 1908, Umfeld · https://commons.wikimedia.org/wiki/File:Paderborn._Synagoge.jpg
+Blick Am Busdorf · um 1930, Umfeld · https://commons.wikimedia.org/wiki/File:1930-um-Synagoge-Busdorfkirche.jpg
+Spielwelt · t000 und t034 · https://github.com/syptqw9jty-netizen/explorer/tree/6eac54ecd8974123de679a4fb16e9ee5c64685e6/daemmerungsrand/w/t
+Quartier · vorherige Ergänzung 04 · https://github.com/syptqw9jty-netizen/explorer/commit/8ca22b384bd45fe4826f249c2b58da8a455d12a1
