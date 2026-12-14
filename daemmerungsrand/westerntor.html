@@ -1425,7 +1425,7 @@ function lbLaden(){if(!LBan)return;LBH.forEach(function(h){if(h.ld)return;var d=
     HD.frei=0;HD.hell=0;HD.L2=alt;h.o=o;scene.add(o)},undefined,function(){h.aus=1})})}
 /* Zubauten abseits der Strecke (Modelle von ChatGPT, Eckenschatten aus der Aufbereitung): Sie laden erst in der Nähe.
    Mit Grundriss G ersetzen sie Kachelkörper und sperren die Fläche; ohne G ergänzen sie ein vorhandenes Modell (Dom) nur aus der Nähe. ?zb=0 schaltet ab. */
-var ZB=[{f:'w/zu/dom_west.glb?v=2',cx:608.5,cz:-381.9,weit:95},
+var ZB=[{f:'w/zu/dom_west.glb?v=2',cx:608.5,cz:-381.9,weit:95,nicht:'dom_turm'},
         {f:'w/zu/dom_paradies.glb?v=2',cx:627.8,cz:-358,weit:95},
         {f:'w/zu/dom_querhaus_sued.glb?v=2',cx:685.55,cz:-364.98,weit:65},
         /* Paradiesportal: nur ganz nah (26 m, zurück ab 33 m); solange es steht, weichen die alten Türplatten der Domhülle (domHuelle) */
@@ -1442,6 +1442,9 @@ var ZB=[{f:'w/zu/dom_west.glb?v=2',cx:608.5,cz:-381.9,weit:95},
         {f:'w/zu/dom_ostchor.glb?v=2',fn:'w/zu/dom_ostchor_fern.glb?v=2',/* K: Kachelhaus (t024), das in der Nordostecke des Chors steckte */K:[[706.77,-404.11],[711.36,-404.19],[716.01,-403.76],[715.42,-392.79],[707.9,-393.08]],cx:693,cz:-401,weit:70,hy:10,vor:30,fw:150,aus0:{0:[[1863,2690]],1:[[126,188]],6:[[42,104]]}},
         {f:'w/zu/dom_hasenkamp.glb?v=2',fn:'w/zu/dom_hasenkamp_fern.glb?v=2',cx:693,cz:-401,weit:70,hy:10,vor:30,fw:150,aus0:{0:[[1237,1849]],1:[[81,101]],4:[[1776,1799]],5:[[1,1]],6:[[21,41]]}},
         {f:'w/zu/dom_dachreiter.glb?v=2',fn:'w/zu/dom_dachreiter_fern.glb?v=2',cx:693,cz:-401,weit:70,hy:10,vor:30,fw:150,aus0:{5:[[8,39]],7:[[0,23]]}},
+        /* Westturm aus der Domstudie 03 (27 Dateien um die Turmmitte, +5°; Schattenkarten auf 1024 px verkleinert): Schallöffnungen mit Laibungen und Lamellen, Uhr, Treppentürme, gegliederter Helm.
+           Ersetzt aus der Nähe alle Turmteile der alten Hülle; das frühere Westrelief (dom_west) weicht solange. ?turm=0 schaltet ab. */
+        {f:'w/zu/domt/dom_turm',fb:'w/zu/domt/',F:['THelm_aaa','THelm_aab','THelm_aba','THelm_abb','THelm_ba','THelm_bba','THelm_bbb','TNord_aa','TNord_ab','TNord_ba','TNord_bb','TOst_a','TOst_b','TSchaftN','TSchaftS','TSockel','TSued_aa','TSued_ab','TSued_ba','TSued_bb','TTreppeN','TTreppeS','TUhr','TWest_aa','TWest_ab','TWest_ba','TWest_bb'],x:608.523500421962,y:0,z:-381.86944619097557,r:.08726646259971647,cx:608.5,cz:-381.9,weit:150,hy:15,vor:40,aus0:{0:[[0,601]],1:[[0,23],[26,27]],2:[[0,203]],3:[[0,911]],4:[[0,1751]]}},
         {f:'w/zu/kamp01.glb?v=2',x:539.5952,y:.16,z:-142.5523,r:-.9764105,weit:150,G:[[537.4,-145.8],[541.7904,-139.3046],[549.5451,-144.5462],[546.397,-149.2037]]},
         {f:'w/zu/kamp03.glb?v=2',x:543.9828,y:.16,z:-136.0611,r:-.9764105,weit:150,G:[[541.7904,-139.3046],[546.1752,-132.8175],[550.6242,-135.8247],[546.2394,-142.3118]]},
         /* Kamp 15, Schuhmacher Störmann (MOD-KAMP15-03): Schnitt im Grundriss, Sperrflächen samt Spalt zum Hinterhaus in ZBK */
@@ -1460,7 +1463,8 @@ ZB.push({f:'w/zu/bd/kasseler5.glb',x:840.84334,y:0,z:-388.2634,r:.173896327,yh:1
         {f:'w/zu/bd/fachwerk_02.glb',x:854.36991,y:.12,z:-373.6839,r:3.31548898,yh:1,weit:60,hy:10,cx:854.37,cz:-373.68,dep:'bd/fachwerk.glb'},
         {f:'w/zu/bd/kasseler5_02.glb',x:840.84334,y:0,z:-388.2634,r:.173896327,yh:1,weit:60,hy:10,cx:840.84,cz:-388.26,dep:'bd/kasseler5.glb'},
         {f:'w/zu/bd/mauer_02.glb',x:847.9334,y:0,z:-385.90456,r:.173896327,yh:1,weit:60,hy:10,cx:852,cz:-387,dep:'bd/mauer.glb'});
-var ZBan=false;try{ZBan=HD.an&&!/[?&]zb=0/.test(location.search);ZB.forEach(function(h){if(h.G){var a=1e9,b=-1e9,c=1e9,d=-1e9;h.G.forEach(function(q){a=Math.min(a,q[0]);b=Math.max(b,q[0]);c=Math.min(c,q[1]);d=Math.max(d,q[1])});h.bb=[a,b,c,d];h.cx=(a+b)/2;h.cz=(c+d)/2}function su(n){for(var i=0;i<ZB.length;i++)if(ZB[i].f.indexOf(n)>=0)return ZB[i];return null}/* Dom: eine Schaltung für alle Nahstufen um die Dommitte (bis 150 m, zurück ab 165 m), darüber die Fernstufen bis 330 m; ?domnah=0 lässt die Einzelweiten */if(/dom_/.test(h.f)&&!/[?&]domnah=0/.test(location.search)){h.cx=658;h.cz=-384;h.weit=150;h.hy=15;h.vor=40;if(h.fn)h.fw=330}if(typeof h.dep==='string')h.dep=su(h.dep);if(h.zf&&typeof h.zf.by==='string')h.zf.by=su(h.zf.by)})}catch(e){}
+try{if(/[?&]turm=0/.test(location.search))ZB=ZB.filter(function(h){if(h.nicht)h.nicht=null;return !h.F})}catch(e){}
+var ZBan=false;try{ZBan=HD.an&&!/[?&]zb=0/.test(location.search);ZB.forEach(function(h){if(h.G){var a=1e9,b=-1e9,c=1e9,d=-1e9;h.G.forEach(function(q){a=Math.min(a,q[0]);b=Math.max(b,q[0]);c=Math.min(c,q[1]);d=Math.max(d,q[1])});h.bb=[a,b,c,d];h.cx=(a+b)/2;h.cz=(c+d)/2}function su(n){for(var i=0;i<ZB.length;i++)if(ZB[i].f.indexOf(n)>=0)return ZB[i];return null}/* Dom: eine Schaltung für alle Nahstufen um die Dommitte (bis 150 m, zurück ab 165 m), darüber die Fernstufen bis 330 m; ?domnah=0 lässt die Einzelweiten */if(/dom_/.test(h.f)&&!/[?&]domnah=0/.test(location.search)){h.cx=658;h.cz=-384;h.weit=150;h.hy=15;h.vor=40;if(h.fn)h.fw=330}if(typeof h.dep==='string')h.dep=su(h.dep);if(typeof h.nicht==='string')h.nicht=su(h.nicht);if(h.zf&&typeof h.zf.by==='string')h.zf.by=su(h.zf.by)})}catch(e){}
 /* Sperrflächen der Dom-Nahstufen (Kapellen, Strebepfeiler, Mittelsäule der Vorhalle) aus den Karten der Lieferungen; gelten unabhängig von der Sichtweite */
 var ZBS=[[[634.259,-367.09623],[644.24087,-367.96953],[644.7211,-362.48049],[634.73923,-361.60719]],[[644.24087,-367.96953],[666.68514,-369.93315],[667.07124,-365.52],[644.62697,-363.55638]],[[646.95052,-368.20659],[652.64876,-368.70512],[653.2972,-361.29343],[647.59896,-360.7949]],[[658.22745,-369.19319],[663.80614,-369.68127],[664.44935,-362.32935],[658.87066,-361.84128]],[[666.68514,-369.93315],[676.46777,-370.78902],[676.93493,-365.44941],[667.15229,-364.59354]],
   [[680.0209,-366.66299],[676.66372,-366.36928],[677.06203,-361.81667],[680.4192,-362.11038]],[[690.70011,-367.5973],[694.05728,-367.89101],[694.45558,-363.3384],[691.09841,-363.04469]],[[627.03262,-356.75706],[628.44722,-356.88082],[628.59713,-355.16737],[627.18253,-355.04361]]];
@@ -1491,7 +1495,7 @@ function zbSchnitt(x,z){if(!ZBan)return false;for(var i=0;i<ZB.length;i++){var h
 function zbTick(){if(!ZBan)return;var dm=DOM&&DOM.userData.m0;for(var i=0;i<ZB.length;i++){var h=ZB[i],d=Math.hypot(camera.position.x-h.cx,camera.position.z-h.cz),q=h.q||0;
     if(!h.s&&d<h.weit+(h.vor||15)){h.s=1;zbLaden(h)}if(h.fn&&!h.sf&&d<h.fw+30){h.sf=1;zbLaden(h,1)}
     /* Zustand q: 1 Nahstufe, 2 Fernstufe, 0 nichts (dann gilt die alte Hülle). Fehlt die Nahstufe noch, steht solange die Fernstufe. */
-    var n=d<h.weit+(q===1?(h.hy||0):0),f=!!h.fn&&d<h.fw+(q?10:0);if(h.aus0&&!dm)n=f=false;if(h.dep&&h.dep.q!==1)n=false;
+    var n=d<h.weit+(q===1?(h.hy||0):0),f=!!h.fn&&d<h.fw+(q?10:0);if(h.aus0&&!dm)n=f=false;if(h.dep&&h.dep.q!==1)n=false;if(h.nicht&&h.nicht.q===1)n=false;
     q=n&&h.o?1:(n||f)&&h.of?2:0;if(h.o)h.o.visible=q===1;if(h.of)h.of.visible=q===2;h.q=q;
     if(h.zf&&h.zf.a){var an=q===1&&h.zf.by&&h.zf.by.q===1;if(h.zf.an!==an){h.zf.an=an;h.zf.g.setIndex(an?h.zf.b:h.zf.a)}}}
   domHuelle()}
@@ -1503,7 +1507,7 @@ function zbTick(){if(!ZBan)return;var dm=DOM&&DOM.userData.m0;for(var i=0;i<ZB.l
    überall gleich (Mauer 366, Dach 341, Körnung 640 Pixel je Meter). Eckenschatten, Rauheit und Abendlicht der Module bleiben; die Verwitterung (schmutz) gilt jetzt auch für die Module. */
 var DST={an:false,t:{}};try{DST.an=HD.an&&!/[?&]domstein=0/.test(location.search)}catch(e){}
 function dstTex(u){if(DST.t[u])return DST.t[u];var t=new THREE.TextureLoader().load(u);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.anisotropy=ANI;return DST.t[u]=t}
-function domEinheit(o){if(!DST.an)return;try{schmutz(o)}catch(e){}o.traverse(function(q){if(!q.isMesh)return;(Array.isArray(q.material)?q.material:[q.material]).forEach(function(m){if(!m||m._dst||!m.isMeshStandardMaterial)return;var n=m.name||'',art=/Quader$|Schichtkalk$|^Material_[01]$/.test(n)?1:/Abdeckung$|Dachschiefer$|Deckblech$|^Material_112$/.test(n)?2:/Muschelkalk$|Werkstein$/.test(n)?3:0;if(!art)return;m._dst=art;
+function domEinheit(o){if(!DST.an)return;try{schmutz(o)}catch(e){}o.traverse(function(q){if(!q.isMesh)return;(Array.isArray(q.material)?q.material:[q.material]).forEach(function(m){if(!m||m._dst||!m.isMeshStandardMaterial)return;var n=m.name||'',art=/^PB03_T/.test(n)?(/_(Feld|Sockel)$/.test(n)?1:/_(Laibung|Stufe|Profil|Quader)$/.test(n)?3:0):/Quader$|Schichtkalk$|^Material_[01]$/.test(n)?1:/Abdeckung$|Dachschiefer$|Deckblech$|^Material_112$/.test(n)?2:/Muschelkalk$|Werkstein$/.test(n)?3:0;if(!art)return;m._dst=art;
     var C,N=null,P;if(art===1){C=dstTex('v/bruch2_d.jpg');N=dstTex('v/bruch2_n.jpg');P=[2.8,1,1,1];m.map=null;m.normalMap=null;m.color.setRGB(.72,.68,.61);m.roughness=Math.max(m.roughness,.9);m.metalness=0}
     else if(art===2){C=dstTex('v/dach_d.jpg');N=dstTex('v/dach_n.jpg');P=[3,1,1,1];m.map=null;m.normalMap=null;m.color.setRGB(.56,.60,.72);m.roughnessMap=null;m.metalnessMap=null;m.roughness=.78;m.metalness=0}
     else{C=dstTex('v/grain.jpg');P=[.8,0,3,4.7];m.color.setRGB(.95,.90,.78)}
@@ -1523,14 +1527,16 @@ function domHuelle(){if(!DOM||!DOM.userData.m0)return;var m=DOM.userData.m0,c=m.
   for(p=0;p<c.length;p++){var R=[];for(i=0;i<ZB.length;i++){var h=ZB[i];if(h.aus0&&h.q&&h.aus0[p])R=R.concat(h.aus0[p])}
     var neu=U.zbI[p];if(R.length){neu=U.zbC[p][key];if(!neu){var A=U.zbA[p],nt=A.length/3,weg=new Uint8Array(nt),t,r,k=0;for(r=0;r<R.length;r++)for(t=R[r][0];t<=R[r][1]&&t<nt;t++)weg[t]=1;var B=new A.constructor(A.length);for(t=0;t<nt;t++)if(!weg[t]){B[k++]=A[t*3];B[k++]=A[t*3+1];B[k++]=A[t*3+2]}neu=U.zbC[p][key]=new THREE.BufferAttribute(B.subarray(0,k),1)}}
     if(c[p].geometry.index!==neu)c[p].geometry.setIndex(neu)}}
-function zbLaden(h,fe){LD0(fe?h.fn:h.f,function(g){var o=g.scene;if(h.x!==undefined){o.position.set(h.x,h.y+(h.yh?hAt(857.3,-398.4):0),h.z);o.rotation.y=h.r}
+function zbLaden(h,fe){if(h.F&&!fe){var G=new THREE.Group(),n=0,ab=0;h.F.forEach(function(k){LD0(h.fb+k+'.glb',function(g){if(ab)return;G.add(g.scene);if(++n===h.F.length)zbFertig(h,fe,{scene:G})},undefined,function(){ab=1;h.aus=1})});return}
+  LD0(fe?h.fn:h.f,function(g){zbFertig(h,fe,g)},undefined,function(){if(!fe)h.aus=1})}
+function zbFertig(h,fe,g){var o=g.scene;if(h.x!==undefined){o.position.set(h.x,h.y+(h.yh?hAt(857.3,-398.4):0),h.z);o.rotation.y=h.r}
     o.traverse(function(c){if(!c.isMesh)return;var m=c.material,n=m.name||'';c.castShadow=!m.transparent;c.receiveShadow=true;['map','normalMap','roughnessMap','emissiveMap','aoMap'].forEach(function(k){if(m[k])m[k].anisotropy=ANI});
       var ab=m.userData&&m.userData.abend_emissive_linear;if(ab&&ab.length===3&&MP2.em.indexOf(m)<0){/* hell: Abendwert der Domfenster auf den Stand der Südseite begrenzen */var hk=h.hell&&ab[0]>h.hell?h.hell/ab[0]:1;m.emissive.setRGB(ab[0]*hk,ab[1]*hk,ab[2]*hk);m.emissiveIntensity=0;MP2.em.push(m)}
       if(/Scheibe$|glas$|Glas dunkel$/.test(n)){m.roughness=Math.min(m.roughness,.2);m.envMapIntensity=1}
       /* Zusatzfilter: Dreiecke dieses Teils weichen, solange das Nachbarmodul steht (beide Indexlisten gleich beim Laden bauen) */
       var z=h.zf;if(z&&!fe&&!z.a&&n===z.mat&&c.geometry.index&&c.geometry.index.count===z.n*3){var A=c.geometry.index.array,B=new A.constructor(A.length),k=0,t,r,w;for(t=0;t<z.n;t++){w=0;for(r=0;r<z.r.length;r++)if(t>=z.r[r][0]&&t<=z.r[r][1])w=1;if(!w){B[k++]=A[t*3];B[k++]=A[t*3+1];B[k++]=A[t*3+2]}}z.g=c.geometry;z.a=c.geometry.index;z.b=new THREE.BufferAttribute(B.subarray(0,k),1);z.an=false}});
     if(/dom_/.test(h.f))try{domEinheit(o)}catch(e){window.__hdErr='dst '+e}
-    o.updateMatrixWorld(true);o.visible=false;if(fe)h.of=o;else h.o=o;scene.add(o);window.__zb=(window.__zb||0)+1},undefined,function(){if(!fe)h.aus=1})}
+    o.updateMatrixWorld(true);o.visible=false;if(fe)h.of=o;else h.o=o;scene.add(o);window.__zb=(window.__zb||0)+1}
 function lbPfl(G,P,nr,n0){if(!HD.wi){if(nr<60)setTimeout(function(){lbPfl(G,P,nr+1,HD.Z.length)},1500);return}var fr=HD.frei;HD.frei=1;n0=HD.Z.length;try{hdPflaster(G,P,0)}catch(e){window.__hdErr='lbpfl '+e}HD.frei=fr;for(var i=n0;i<HD.Z.length;i++)HD.Z[i][5]=2}
 function hdIn(P,s,y){for(var i=0;i<P.length;i+=6){var x1=P[i],y1=P[i+1],x2=P[i+2],y2=P[i+3],x3=P[i+4],y3=P[i+5],d=(y2-y3)*(x1-x3)+(x3-x2)*(y1-y3);if(Math.abs(d)<1e-9)continue;var u=((y2-y3)*(s-x3)+(x3-x2)*(y-y3))/d,v=((y3-y1)*(s-x3)+(x1-x3)*(y-y3))/d;if(u>=-.001&&v>=-.001&&u+v<=1.001)return i}return -1}
 function hdHat(q,P,i){var sa=Math.min(P[i],P[i+2],P[i+4]),sb=Math.max(P[i],P[i+2],P[i+4]);for(var k=0;k<q.w.length;k++)if(q.w[k]>sa-1.2&&q.w[k]<sb+1.2)return 1;return 0}
