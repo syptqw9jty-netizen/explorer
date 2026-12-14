@@ -30,6 +30,7 @@ Eckhaus, Bürgerhaus, Heising, Sparkasse und Heinrichsdorff sind damit reiner Da
 | `kamp01.glb`, `kamp03.glb`, `kamp15.glb` | MOD-KAMP01/03/15-01 | Eckenschatten **neu** gebacken: die gelieferten Karten hatten 4–64 px für ganze Fassaden (Flecken je Wandfeld) | – | außerhalb der Strecke, Einbau offen |
 | `dom_west.glb` | MOD-DOM-WEST-01 | Eckenschatten neu (Werkstein 2048 px) mit `v/m/dom.glb` als Verdecker | Ergänzung zu `v/m/dom.glb` | außerhalb der Strecke |
 | `dom_paradies.glb` | MOD-DOM-PARADIES-01 (23:4x) | Eckenschatten neu (geliefert 16–512 px), Verdecker `dom.glb` + Westbau | Ergänzung zu `v/m/dom.glb` | außerhalb der Strecke |
+| `dom_portal.glb`, `dom_querhaus_sued.glb` | MOD-DOM-PORTAL-01, MOD-DOM-QUERHAUS-SUED-01 (00:27/00:33) | geprüft, unverändert: Eckenschatten von ChatGPT jetzt 256–2048 px, sauber | Ergänzung zu `v/m/dom.glb` | außerhalb der Strecke |
 
 Eckenschatten wie bei ChatGPT (Regel 10): Rotkanal der Rauheits-/Metallkarte, glTF `occlusionTexture`, `texCoord 1`, Stärke 0,96,
 Reichweite 1,15 m, 48 Strahlen je Texel, Boden als Verdecker, etwa 35–60 Texel je Meter. Die Eckfarben (`COLOR_0`) bleiben.
