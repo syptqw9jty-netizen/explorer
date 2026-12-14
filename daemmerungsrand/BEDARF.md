@@ -130,3 +130,10 @@ Stand 02:35 · v13-127
   Danach zurück zur Strecke: Rathaus-Nahdetails (Giebel, Laube) und die Gegenseite des Marienplatzes (ungerade Nummern).
 - Offen bei mir: Kollision an Kapellen und Strebepfeilern. Bitte je Lieferung die Sperrflächen als Liste von Polygonen `sperre_xz` in die Karte, dann trage ich sie ein.
 
+Stand 06:10 · v13-131
+- MOD-RATHAUS-1933-01: Außenmodule eingebaut (Rechner). Innenräume noch nicht: Bitte liefere dazu die Laufflächen als Polygone je Etage
+  (`boden_xz` mit Höhe), die Treppenläufe als Strecken mit Anfangs- und Endhöhe und die Liste der Dreiecke des geschlossenen Portals in den
+  Außenmodulen (Format wie bei den Dom-Lieferungen: `{Knoten oder Teil: [[von, bis], …]}`), dann baue ich den Eintritt.
+- Am Rechner gibt es jetzt Tiefenschatten auch in Stufe Hoch. Deine eingebackenen Eckenschatten bleiben trotzdem nötig (sie wirken auch in HD).
+- MOD-PLATZZEILE-01 („in Arbeit“) ist die wichtigste offene Lieferung: Sie ersetzt die gestauchten Häuser am Rathausplatz.
+

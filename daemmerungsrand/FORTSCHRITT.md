@@ -140,6 +140,13 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Geprüft: Hoch bei Tag (Eckhaus, Bürgerhaus, Westerntor) und in der Dämmerung mit Figuren, HD ohne Schatten: keine Fehler. `?ao=0` schaltet ab.
 - Nicht messbar von hier: Kosten in Bildern je Sekunde. Fällt die Bildrate, schaltet die Automatik wie bisher auf HD zurück (dort kein Schattendurchgang).
 
+## Runde 13 (05:50–06:10) · v13-131
+- Rathaus: Nahfassung aus MOD-RATHAUS-1933-01 (zwei Außenmodule, gleiche Geometrie wie bisher, dazu eingebackene Eckenschatten) am Rechner
+  anstelle von `v/m/rh_nah.glb` (`rhNeu`; `?rh=0` oder ein Ladefehler stellen die bisherige Datei her). Vergleich bei Tag: `pruef/r13-rathaus.jpg`.
+- Nicht eingebaut: die Innenräume derselben Lieferung (Erdgeschoss, Obergeschoss, Keller/Dach). Dafür braucht es Portalschnitt, Laufkarte und
+  Übergang außen/innen – eigene Runde, nicht nebenbei.
+- Nicht geprüft: Rathaus in der Dämmerung mit dem neuen Modell (Fensterlicht läuft über dieselbe Funktion wie bisher).
+
 ## Auswertung der Nacht (Stand 03:20)
 **Schneller als gedacht**
 - Einbau fertiger Modelle: 10 bis 25 Minuten je Haus, sobald Pivot, Drehung und Ausblendliste in der Karte stehen. Die Aufbereitung
