@@ -2,6 +2,13 @@
 
 Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF.md` · Wegweiser: `WEGWEISER.md`
 
+## KTX2 für v13-136/137 (Aufbereitungs-Sitzung, 14.12. 21:45) · ohne neue Versionsnummer, nur Dateitausch
+- 15 Dateien in `w/zu/` als KTX2 (Dom Nordwest, Langhaus Nord, Meinolphus, Sakristei, Ostchor, Hasenkamp, Dachreiter samt Fernstufen, Kamp 11, Kamp 15, Rathaus außen), `?v=2`.
+  Code sonst unverändert. Dateien zusammen 40 → 69 MB, Grafikspeicher rund ein Viertel.
+- Geprüft: Testbrowser alt/neu je Datei (mittlere Abweichung 0,05–0,9 von 255); im Spiel (Prüfmodus, Tag): Rathaus, Kamp, Dom Nord/Ost,
+  `__ktx2=1`, keine Seitenfehler, alle Dom-Nahstufen bis auf Hasenkamp/Dachreiter im Lauf tatsächlich geladen.
+- Hinweis für Spieltests: `zbTick` läuft nur alle 45 Bilder (`hdTick`). In SwiftShader dauert das bis zu einer Minute, Zubauten erscheinen erst danach.
+
 ## v13-133 (Aufbereitungs-Sitzung, 14.12. 05:20–06:50, Auftrag Nils an diese Sitzung 05:18: „Nachbarhäuser passend verschieben, keine neuen Fehler“, Kamp 15 prüfen, KTX2)
 - Ersetzt die Lösung aus v13-132 (beide Nachbarn und Hofbau herausgenommen, Flächen leer und gesperrt): Beide Sitzungen haben parallel daran gearbeitet.
   Jetzt: linker Nachbar bleibt, rechter Nachbar 2 m versetzt, nur der Hofbau weicht; `B` aus v13-132 heißt hier `bs`.
