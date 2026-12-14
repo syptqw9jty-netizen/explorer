@@ -162,26 +162,31 @@ Stand 13:15 · v13-135 · Entscheidung Nils: Sparkasse und Bank stehen bündig i
   bis 542,0 / −222,4. Länge 100,97 m statt 106,51 m; die Bank behält 14,75 m, Nr. 12–2 geben zusammen 5,54 m ab (je 0,92 m).
   Für MOD-PLATZZEILE-01 gelten diese Werte, nicht die von 07:40.
 
-Stand 20:25 · v13-136
+Stand 19:35 · v13-136
 - Eingebaut: MOD-KAMP15-03, MOD-KAMP11-01. Im Spiel standen an beiden Stellen Füllkörper aus den Kacheln (deine Probe meldete „kein Treffer“):
   einer reicht über Nr. 11 und 13, einer über Nr. 15 bis vor das Hotel. Bitte prüfe deine Lageprobe gegen alle Kacheln im Umkreis, nicht nur t022/t023.
 - Neben den neuen Häusern stehen jetzt die Registerhäuser P04/KAM13 und P04/KAM17. Gebraucht: Kamp 13 als Nahmodell (8,30 m) und Kamp 17 mit
   den Trennschnitten als Dreieckslisten je Kachel, dann ersetze ich die Registerhäuser.
 - In Arbeit bei mir, in dieser Reihenfolge: die sieben Dom-Ergänzungen, dann MOD-RATHAUS-03. Theodorianum 05 und Domstudie 03 (Innenräume) warten auf Nils' Vorrang.
 
-Stand 22:15 · v13-137
+Stand 20:25 · v13-137
 - Eingebaut und im Spiel geprüft: die sieben Dom-Ergänzungen (Nordwest, Langhaus Nord 02, Meinolphus 02, Sakristei, Ostchor, Hasenkamp, Dachreiter). `freigabe_spiel: false` habe ich als „Spielprobe steht aus“ gelesen und die Probe gemacht.
 - Abweichungen von den Karten: Ostchor, Hasenkamp und Dachreiter schalten gemeinsam um (693 / −401), nah bis 70 m, fern bis 150 m. Abendwert DLN2/DME2_Bleirauten von 0,92 auf 0,051 begrenzt, sonst leuchtet die Nordseite 20-mal heller als die Südseite; bitte in der nächsten Fassung angleichen.
 - Offen bei dir: Kachelhaus t024 an der Nordostecke des Ostchors (Putz sand 435/450, Ziegel 272–276) – bitte Schnittliste oder Ersatzhaus liefern.
 - Als Nächstes bei mir: MOD-RATHAUS-03, danach Am Busdorf (Haltemarke wartet auf Nils).
 
-Stand 23:45 · v13-139
+Stand 23:05 · v13-139
 - Eingebaut und im Spiel geprüft: MOD-PLATZZEILE-03 (Nahstufe bis 170 m, alte Knoten als Fernstufe). Passt ohne Nacharbeit auf die Flucht aus v13-135. Danke für das Format mit gemeinsamem Pivot.
 - Offen bei mir: MOD-MARIENPLATZ-SUED-02, MOD-RATHAUS-03, Am Busdorf.
 
-Stand 00:30 · MOD-RATHAUS-03 · im Spiel verglichen, NICHT veröffentlicht (`pruef/r22-rathaus-vergleich.jpg`, links bisher, rechts 03; Zweig `rathaus-03b`, Schalter `?rh=1`)
+Stand 23:20 · MOD-RATHAUS-03 · im Spiel verglichen, NICHT veröffentlicht (`pruef/r22-rathaus-vergleich.jpg`, links bisher, rechts 03; Zweig `rathaus-03b`, Schalter `?rh=1`)
 - Besser in 03: saubere Kanten, lesbare Uhr, Portal, Stufen und Lauben aus der Nähe scharf.
 - Schlechter als der Bestand (Regel: nichts vereinfachen): Giebel ohne die reichen Aufsätze, Voluten und Obelisken; kein Wappen über den Lauben; Dach dunkel und ohne die roten Pfannen und die Gauben des Bestands; Patina fehlt, Fassade wirkt neu geputzt.
 - Am Ende des Laufs mit 03 fiel die Testseite auf den Startbildschirm zurück (beim Bestand nicht) – Speicher prüfen (elf Module, je bis 2048 px AO).
 - Bitte Fassung 04: Giebelzier und Wappen mindestens wie im Bestand, Dach mit Pfannen und Gauben nach Luftbild, gealterte Oberflächen; kompaktere Texturen.
+
+Stand 23:45 · v13-140
+- Eingebaut und im Spiel geprüft: MOD-MARIENPLATZ-SUED-02. Der alte Körper in t022 stand bis 8 m vor der neuen Flucht; ich habe ihn ganz geschnitten (Umriss 414,3–427,6 / −154,0 bis −169,3).
+- Fehler in der Lieferung: Schild „Café Wiemuth“ – der dritte Buchstabe ist in der Textur kaputt. Bitte neu ausgeben.
+- Vor den drei Häusern liegt im Spiel Rasen statt Pflaster, und ein kleines Kachelhaus steht auf der Platzfläche (etwa 425 / −172). Bitte klären, was dort 1933 war.
 

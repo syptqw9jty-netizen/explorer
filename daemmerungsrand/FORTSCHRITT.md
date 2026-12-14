@@ -190,7 +190,7 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Geprüft (Tag, ohne Figuren, `pruef/r16-zeile-buendig.jpg`): bündiger Anschluss, durchgehendes Pflaster, keine Fehler; gemessen: Sparkasse und Bank gesperrt, Fläche davor frei.
 - Nicht geprüft: Dämmerung, Figuren und Fahrzeuge an der gedrehten Zeile; Rückseite der Zeile (rückt am Bankende 6 m nach hinten, dort können sich Baukörper überschneiden).
 
-## Runde 17 (19:00–20:25) · v13-136 · Kamp 11, 13, 15, 17
+## Runde 17 (19:00–19:35) · v13-136 · Kamp 11, 13, 15, 17
 - Kamp 15 (MOD-KAMP15-03, Schuhmacher Störmann) und Kamp 11 (MOD-KAMP11-01, Haus de Wolf, Lage ist Vorschlag) als Zubauten ab 165 m.
 - Befund im ersten Bildvergleich: Kamp 11 ersetzt einen Füllkörper, der auch die Hausstelle Nr. 13 abdeckte (Lücke), und Kamp 15 steckte in einem
   zweiten Füllkörper. Lösung: Die Registerhäuser Kamp 13 und Kamp 17 stehen am Rechner trotz Schutzzone Rathausplatz; sie schließen die Lücke.
@@ -199,7 +199,7 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Nicht eingebaut: MOD-KAMP17-01 (Karte: `einbau_freigegeben: false`, Füllblöcke müssen einzeln getrennt werden); dort steht das Registerhaus.
 - Nicht geprüft: Dämmerung, Figuren.
 
-## Runde 18 (20:30–22:15) · v13-137 · Dom Nordseite und Ostteile
+## Runde 18 (19:35–20:25) · v13-137 · Dom Nordseite und Ostteile
 - Sieben Lieferungen als Zubauten: Nordwestportal mit Freitreppe (bis 52 m), vier Nordjoche (schalten mit der Südseite, bis 85 m), Meinolphuskapelle (nur mit den Nordjochen, bis 50 m),
   Sakristei (nah bis 52 m, Fernstufe bis 150 m), Ostchor, Hasenkamp und beide Dachreiter (nah bis 70 m um einen gemeinsamen Punkt, Fernstufe bis 150 m).
 - Neu im Code: Fernstufe je Zubau (`fn`, `fw`), Abhängigkeit (`dep`), Zusatzfilter am Süd-Langhaus (30 Dachdreiecke weichen, solange die Nordjoche stehen), 15 Sperrflächen (`ZBN`).
@@ -208,7 +208,7 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Befund: An der Nordostecke des Ostchors steht ein Kachelhaus (t024) sehr dicht am neuen Modell (in der Karte als Schnitt angekündigt); nicht verändert.
 - Nicht geprüft: Fernstufen von Ostchor, Hasenkamp und Dachreitern im Bild (nur Sakristei), Ostseite in der Dämmerung, Figuren, Umschalten im Gehen, Speicher auf echter Grafikkarte (alle Dom-Nahstufen zusammen rund 180 MB Texturen zusätzlich).
 
-## Runde 19–20 (20:45–22:40) · v13-138 · Dom einheitlich (Auftrag: „mindestens doppelt so gut“)
+## Runde 19–20 (20:45–22:15) · v13-138 · Dom einheitlich (Auftrag: „mindestens doppelt so gut“)
 - Analyse (`pruef/r19-dom-analyse.jpg`): alte Hülle 14.246 Dreiecke ohne Eckenschatten; Steintexturen der 13 Module 42 bis 652 Pixel je Meter; Dächer ohne Karten; vier Steinfarben; jede Nahstufe mit eigener Sichtweite.
 - Umbau im Spiel (`domEinheit`, `?domstein=0` schaltet ab): ein Bruchsteinmauerwerk (`v/bruch2`) in Weltmetern auf allen Mauerflächen von Hülle und Modulen (366 Pixel je Meter),
   eine Schieferdeckung (`v/dach`) auf allen Dachflächen, Werkstein mit gleichem Ton und feiner Körnung, Verwitterung auch auf den Modulen.
@@ -217,12 +217,19 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Offen: Hausfenster am Sockel des Ostchors und Hauskörper an dessen Nordostecke stehen noch; Körnung des Werksteins zeigt schwache Risslinien; Nordseite mit dem neuen Steinsatz nicht im Bild geprüft.
 - Nur auf Vagon prüfbar: Bildrate und Laderuckeln, wenn alle 13 Nahstufen gleichzeitig stehen (rund 300 MB Texturen unkomprimiert).
 
-## Runde 21 (22:45–23:45) · v13-139 · Rathausplatz 12 bis 2 mit Erdgeschossen
+## Runde 21 (22:20–23:05) · v13-139 · Rathausplatz 12 bis 2 mit Erdgeschossen
 - MOD-PLATZZEILE-03 (sechs Dateien, 70 gemeinsame Texturen in `w/zu/pz3/`) als Nahstufe bis 170 m (zurück ab 190 m); die sechs Knoten des Platzrings bleiben als Fernstufe. `?pz=0` schaltet ab.
 - Lage: Pivot des Platzrings, keine zweite Transformation; Bank Nr. 14 behält ihre. Belegung und Pflaster unverändert (gemessen: Häuser gesperrt, Gehweg davor frei).
 - Geprüft (`pruef/r21-platzzeile.jpg`, oben links vorher): Tag und Dämmerung ohne Figuren, Fuge zur Bank, Nr. 12, Nr. 8, Nr. 4, Übersicht. Keine Fehler. Erster Versuch blieb aus, weil der Schalter vor den Zeilendaten ausgewertet wurde; behoben.
 - Erledigt damit aus der 2-do-Liste: Ersatz der gestauchten Häuser der Zeile.
 - Nicht geprüft: Umschalten nah/fern im Gehen, Figuren und Fahrzeuge vor der Zeile, Rückseiten und die in der Lieferung genannten Dachschnitte t023 (Ziegel dunkel 10–11).
+
+## Runde 22 (23:05–23:45) · v13-140 · Marienplatz Südseite; Rathaus 03 verglichen
+- MOD-MARIENPLATZ-SUED-02: Rathausplatz 19 (Café Wiemuth) ersetzt aus der Nähe den Knoten im Platzring (gleiche Schaltung wie die Zeile); Marienplatz 1 (Hirsch-Apotheke) und 3/5 als Zubauten bis 170 m.
+- Der alte Kachelkörper an dieser Stelle ragte bis 8 m vor die neue Flucht: reiner Schnitt `K` ohne Sperre (`zbKap`), die Fläche davor ist wieder begehbar (gemessen).
+- Geprüft (`pruef/r23-marienplatz-sued.jpg`, links vorher): Tag mit/ohne, Dämmerung; keine Fehler; Belegung Häuser gesperrt, Vorfläche frei.
+- Befund Lieferung: Schild „Café Wiemuth“ mit fehlerhaftem Buchstaben in der Textur. Das kleine Kachelhaus auf der Platzfläche davor steht unverändert.
+- MOD-RATHAUS-03 verglichen (`pruef/r22-rathaus-vergleich.jpg`) und nicht veröffentlicht: aus der Nähe schärfer, aber Giebelzier, Wappen, Pfannendach, Gauben und Patina fehlen gegenüber dem Bestand; Testseite fiel am Ende auf den Startbildschirm zurück. Liegt auf Zweig `rathaus-03b`.
 
 ## Offene Liste (2-do)
 1. **Nachbarhäuser Westernstraße 24 und 28** neu, passend zur vollen Breite von Nr. 26 (bei ChatGPT angefragt: MOD-SCHLECHTENDAHL-NACHBARN-01); bis dahin freie Flächen. Hofbau hinter Nr. 26 ebenfalls neu.
