@@ -1,0 +1,509 @@
+{
+  "id": "MOD-BUSDORF-GARTENSAUM-01",
+  "zweck": "Gartenboden, Gehölze und zweiter Baum · Ergänzung Am Busdorf",
+  "einsatzort": "Nordseite zwischen der Synagoge Am Busdorf 1 und dem Vorschlag für Haus 3",
+  "stand": "14.12.2026",
+  "datei": "MOD-BUSDORF-GARTENSAUM-01.glb",
+  "masse_m": [
+    36.0401,
+    11.2939,
+    13.7041
+  ],
+  "min_xyz": [
+    -18.1886,
+    -0.2024,
+    -12.86
+  ],
+  "max_xyz": [
+    17.8514,
+    11.0915,
+    0.8441
+  ],
+  "massstab": "Meter, Y oben, lokale +Z zur Straße",
+  "pivot": [
+    888.186771,
+    0,
+    -392.440759
+  ],
+  "ausrichtung": {
+    "rotation_y_rad": 0.1435,
+    "bezug": "Three.js · Y-Winkel relativ zur Spielwelt, vor Ort Höhenangleichung prüfen."
+  },
+  "sperre_xz": [
+    [
+      [
+        7.830000000000002,
+        -4.9
+      ],
+      [
+        7.7630127018922215,
+        -4.65
+      ],
+      [
+        7.580000000000002,
+        -4.466987298107781
+      ],
+      [
+        7.330000000000002,
+        -4.4
+      ],
+      [
+        7.080000000000002,
+        -4.466987298107781
+      ],
+      [
+        6.896987298107782,
+        -4.65
+      ],
+      [
+        6.830000000000002,
+        -4.9
+      ],
+      [
+        6.896987298107782,
+        -5.15
+      ],
+      [
+        7.080000000000002,
+        -5.333012701892219
+      ],
+      [
+        7.330000000000002,
+        -5.4
+      ],
+      [
+        7.580000000000002,
+        -5.33301270189222
+      ],
+      [
+        7.763012701892221,
+        -5.15
+      ]
+    ]
+  ],
+  "sperre_welt_xz": [
+    [
+      [
+        895.23555,
+        -398.41015
+      ],
+      [
+        895.205,
+        -398.15314
+      ],
+      [
+        895.05005,
+        -397.94583
+      ],
+      [
+        894.81219,
+        -397.84378
+      ],
+      [
+        894.55518,
+        -397.87433
+      ],
+      [
+        894.34788,
+        -398.02929
+      ],
+      [
+        894.24583,
+        -398.26714
+      ],
+      [
+        894.27638,
+        -398.52415
+      ],
+      [
+        894.43134,
+        -398.73145
+      ],
+      [
+        894.66919,
+        -398.8335
+      ],
+      [
+        894.9262,
+        -398.80296
+      ],
+      [
+        895.1335,
+        -398.648
+      ]
+    ]
+  ],
+  "quelle": {
+    "1908 · Straßenansicht, unbekannter Urheber": "https://commons.wikimedia.org/wiki/File:Paderborn._Synagoge.jpg",
+    "Um 1930 · Kolorierte Karte, unbekannter Urheber": "https://commons.wikimedia.org/wiki/File:1930-um-Synagoge-Busdorfkirche.jpg",
+    "Klaus Hohmann · S. 149, Absatz Am Bogen": "https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=149",
+    "Margit Naarmann · S. 587, Abschnitt 3.1": "https://www.lwl.org/hiko-download/OA_DT/Paderborn_%28Naarmann%29_573-590.pdf#page=30",
+    "Altertumsverein · K 56 und K 302, Nachweise im Verzeichnis": "https://altertumsverein-paderborn.de/karten/",
+    "Projekt · Boden und Rohkörper": "https://github.com/syptqw9jty-netizen/explorer/tree/3f9b5ccb98575089cedce6f96b56a7c7fb259ef9/daemmerungsrand/w/t",
+    "Haus Nr. 3 · bisheriger Vorschlag": "https://github.com/syptqw9jty-netizen/explorer/commit/e3fc1b7afa07ef42c80623047b87604c77a57831"
+  },
+  "lizenz": "Eigene Anteile CC0 1.0, siehe LIZENZ.txt",
+  "belegt": "Nach Naarmann entstand die Synagoge auf einem früheren Gartengrundstück. Die Straßenansichten zeigen Gehölze. Zuschnitt, Eigentum und Nutzung der östlich angrenzenden Fläche im Jahr 1933 sind ungeklärt.",
+  "vorschlag": "Einfacher Bodenstreifen mit zweitem Laubbaum, Strauchgruppen, trockenen Halmen und Bodenlaub. Die Tiefe des Streifens ist eine Modellgrenze. Im Norden liegt keine rekonstruierte Parzellengrenze.",
+  "offen": [
+    "K 56 und K 302 sind als Stadtpläne im Maßstab 1 zu 10.000 verzeichnet. Eine zeitnahe vermessene Flurkarte konnte nicht ausgewertet werden.",
+    "Das Erscheinungsbild im Einzelnen, die Parzellierung und die Lage der Mauer im Jahr 1933 bleiben offen.",
+    "Die drei Module als eine Variante einbauen. Bestehende Häuser und Wege, Bodenniveau, Haltepunkt und Figurenkollision im Spiel prüfen. Kein Umbau der mobilen Fassung."
+  ],
+  "zusammen_mit": [
+    "MOD-BUSDORF-NORDMAUER-01",
+    "MOD-BUSDORF-KRONENBAUM-01"
+  ],
+  "lageprobe": {
+    "inklusive_flacher_randsteine_abstand_m": 2.3076,
+    "grundriss_fahrweg_abstand_m": 7.0112,
+    "huelle_4_bis_220_cm_abstand_zur_fahrbahn_m": 2.1521,
+    "schnitt_fahrweg_m2": 0.0,
+    "schnitt_sperrflaeche_gehwegbelag_m2": 0.75,
+    "abstand_sperre_zu_nr_3_m": 10.271,
+    "abstand_sperre_zur_synagoge_m": 25.827,
+    "rohkoerper_an_sperrflaechen": [
+      {
+        "kachel": "t034.glb",
+        "zentrum_xz": [
+          890.52,
+          -399.406
+        ],
+        "flaeche_m2": 148.58,
+        "schnitt_m2": 0.75,
+        "anteil_prozent": 0.5,
+        "pruefbereiche": [
+          {
+            "primitive": 6,
+            "material": "Putz grau",
+            "intervalle": [
+              [
+                202,
+                213
+              ]
+            ]
+          },
+          {
+            "primitive": 7,
+            "material": "Ziegel dunkel",
+            "intervalle": [
+              [
+                64,
+                67
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "achsenenden_mauer_xz": [
+      [
+        871.025,
+        -389.961
+      ],
+      [
+        905.34854,
+        -394.92052
+      ]
+    ],
+    "vorschlag_prueffeld_xz": [
+      [
+        869.18592,
+        -402.68882
+      ],
+      [
+        903.50946,
+        -407.64834
+      ],
+      [
+        905.38801,
+        -394.64735
+      ],
+      [
+        871.06447,
+        -389.68784
+      ]
+    ],
+    "bezug": "Aufstellung Am Busdorf 03, Weltkoordinaten X Ost und Z Süd. Alle neuen Module verwenden denselben Winkel und unterschiedliche Ursprünge. Bezug sind die Einfriedung von Nr. 1 und der Lagevorschlag für Nr. 3, nicht die ursprüngliche Registerposition.",
+    "grundlage": "t000, t033, t034, t045, t046 und t057 auf main · 3f9b5ccb98575089cedce6f96b56a7c7fb259ef9",
+    "messung": "Die einzelnen Sperrflächen sind grobe Vorschläge für die Spiellogik. Zusätzlich sind die auf Y 0,04 bis 2,20 m beschnittenen GLB-Dreiecke als konvexe XZ-Hülle gegen Fahrweg geprüft. Die tiefere Messung schließt auch flach liegende Pflastersteine ein. Die vorhandene Belagfläche Gehwegplatten reicht weit in den Hof.",
+    "prueffeld_ueberlagerungen": [
+      {
+        "kachel": "t034.glb",
+        "zentrum_xz": [
+          865.817,
+          -394.96
+        ],
+        "flaeche_m2": 100.26,
+        "schnitt_m2": 5.601,
+        "anteil_prozent": 5.59,
+        "pruefbereiche": [
+          {
+            "primitive": 2,
+            "material": "Schiefer",
+            "intervalle": [
+              [
+                70,
+                73
+              ]
+            ]
+          },
+          {
+            "primitive": 3,
+            "material": "Putz hell",
+            "intervalle": [
+              [
+                184,
+                195
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kachel": "t034.glb",
+        "zentrum_xz": [
+          877.122,
+          -399.076
+        ],
+        "flaeche_m2": 197.85,
+        "schnitt_m2": 160.345,
+        "anteil_prozent": 81.05,
+        "pruefbereiche": [
+          {
+            "primitive": 4,
+            "material": "Putz sand",
+            "intervalle": [
+              [
+                216,
+                227
+              ]
+            ]
+          },
+          {
+            "primitive": 5,
+            "material": "Ziegel",
+            "intervalle": [
+              [
+                118,
+                121
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kachel": "t034.glb",
+        "zentrum_xz": [
+          890.52,
+          -399.406
+        ],
+        "flaeche_m2": 148.58,
+        "schnitt_m2": 148.584,
+        "anteil_prozent": 100.0,
+        "pruefbereiche": [
+          {
+            "primitive": 6,
+            "material": "Putz grau",
+            "intervalle": [
+              [
+                202,
+                213
+              ]
+            ]
+          },
+          {
+            "primitive": 7,
+            "material": "Ziegel dunkel",
+            "intervalle": [
+              [
+                64,
+                67
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kachel": "t046.glb",
+        "zentrum_xz": [
+          900.037,
+          -401.901
+        ],
+        "flaeche_m2": 94.73,
+        "schnitt_m2": 82.548,
+        "anteil_prozent": 87.14,
+        "pruefbereiche": [
+          {
+            "primitive": 0,
+            "material": "Werkstein",
+            "intervalle": [
+              [
+                24,
+                35
+              ]
+            ]
+          },
+          {
+            "primitive": 1,
+            "material": "Ziegel",
+            "intervalle": [
+              [
+                14,
+                17
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kachel": "t046.glb",
+        "zentrum_xz": [
+          916.23,
+          -407.93
+        ],
+        "flaeche_m2": 595.55,
+        "schnitt_m2": 9.815,
+        "anteil_prozent": 1.65,
+        "pruefbereiche": [
+          {
+            "primitive": 0,
+            "material": "Werkstein",
+            "intervalle": [
+              [
+                266,
+                293
+              ],
+              [
+                306,
+                325
+              ]
+            ]
+          },
+          {
+            "primitive": 1,
+            "material": "Ziegel",
+            "intervalle": [
+              [
+                18,
+                21
+              ],
+              [
+                145,
+                152
+              ],
+              [
+                161,
+                166
+              ]
+            ]
+          },
+          {
+            "primitive": 2,
+            "material": "Putz hell",
+            "intervalle": [
+              [
+                24,
+                35
+              ]
+            ]
+          },
+          {
+            "primitive": 3,
+            "material": "Schiefer",
+            "intervalle": [
+              [
+                8,
+                11
+              ]
+            ]
+          },
+          {
+            "primitive": 4,
+            "material": "Putz sand",
+            "intervalle": [
+              [
+                18,
+                29
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "lesart": "Gleiches Prüffeld für alle drei Module, Treffer nur einmal zählen. Konvexe Grundflächen der Rohkörper vor möglichen Laufzeitfiltern. Intervalle sind ganze Suchbereiche je Primitive, Dreieck ab 0, beide Enden inklusive. Grundstücke nicht daraus ableiten. Vor Verdrängung sichtbaren Bestand prüfen. Die beiden Randblöcke nur teilweise betroffen.",
+    "anschluss": "Die Mauer schließt mit einer kleinen konstruktiven Überdeckung am Endstein von MOD-SYNAGOGE-MAUER-01 an. Zu Nr. 3 lässt die gemeinsame Hülle knapp 0,39 m für den Gebäudeanschluss. Diesen schmalen Spalt für Figuren sperren."
+  },
+  "pruefung": {
+    "sha256": "cdf021eef995fc2d631e009a7457444198ea4210463f016fb2fcab55bf194c99",
+    "bytes": 3398624,
+    "dreiecke": 39822,
+    "primitives": 12,
+    "max_textur_px": 1024,
+    "gltf_validator": {
+      "Version": "2.0.0-dev.3.10",
+      "Fehler": 0,
+      "Warnungen": 0,
+      "Info": 4
+    },
+    "studio": "vorschau.jpg · Blender Cycles",
+    "spiellicht": {
+      "bild": "spiellicht.jpg",
+      "szene": "Isoliertes GLB · Three.js r128, Sonne und Himmelslicht, WebGL-Fehlercode 0",
+      "fov_grad": 60,
+      "auge_lokal": [
+        -2,
+        1.7,
+        21.32
+      ],
+      "ziel_lokal": [
+        0,
+        3.98,
+        -4.5
+      ]
+    },
+    "ao": "32 Strahlen je Probe auf den Hauptflächen im Rotkanal der ORM-Textur. Dünne Zweige und Kleinteile ausgenommen.",
+    "materialien": {
+      "Borke · Laubbaum": {
+        "helligkeit_0_255": 81.5,
+        "ao_px": 256
+      },
+      "Borke · Stammfuß": {
+        "helligkeit_0_255": 68.0,
+        "ao_px": 256
+      },
+      "Winterholz · Ast": {
+        "helligkeit_0_255": 72.4,
+        "ao_px": null
+      },
+      "Winterholz · Trieb": {
+        "helligkeit_0_255": 85.3,
+        "ao_px": null
+      },
+      "Boden · Lauberde": {
+        "helligkeit_0_255": 89.6,
+        "ao_px": 1024
+      },
+      "Bodenlaub · Trocken": {
+        "helligkeit_0_255": 116.9,
+        "ao_px": null
+      },
+      "Bodenlaub · Feucht": {
+        "helligkeit_0_255": 89.5,
+        "ao_px": null
+      },
+      "Bodenlaub · Erde": {
+        "helligkeit_0_255": 70.2,
+        "ao_px": null
+      },
+      "Winterholz · Unterwuchs": {
+        "helligkeit_0_255": 82.2,
+        "ao_px": null
+      },
+      "Gras · Winter": {
+        "helligkeit_0_255": 128.5,
+        "ao_px": null
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+MOD-BUSDORF-KRONENBAUM-01 · Großer Laubbaum im Winter · 14.12.2026
+
+MOD-BUSDORF-KRONENBAUM-01.glb enthält selbst erzeugte Geometrie, prozedurale Oberflächen und Materialkarten. vorschau.jpg und spiellicht.jpg sind eigene Renderings. karte.json enthält Einbauvorschläge, Prüfungen und Quellennachweise.
+
+Freigabe unter CC0 1.0, soweit eigene Rechte bestehen.
+https://creativecommons.org/publicdomain/zero/1.0/deed.de
+Für verlinkte Unterlagen gelten die jeweiligen Rechte. Keine historischen Bilddateien eingebettet.
+
+1908 · Straßenansicht, unbekannter Urheber · https://commons.wikimedia.org/wiki/File:Paderborn._Synagoge.jpg
+Um 1930 · Kolorierte Karte, unbekannter Urheber · https://commons.wikimedia.org/wiki/File:1930-um-Synagoge-Busdorfkirche.jpg
+Klaus Hohmann · S. 149, Absatz Am Bogen · https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=149
+Margit Naarmann · S. 587, Abschnitt 3.1 · https://www.lwl.org/hiko-download/OA_DT/Paderborn_%28Naarmann%29_573-590.pdf#page=30
+Altertumsverein · K 56 und K 302, Nachweise im Verzeichnis · https://altertumsverein-paderborn.de/karten/
+Projekt · Boden und Rohkörper · https://github.com/syptqw9jty-netizen/explorer/tree/3f9b5ccb98575089cedce6f96b56a7c7fb259ef9/daemmerungsrand/w/t
+Haus Nr. 3 · bisheriger Vorschlag · https://github.com/syptqw9jty-netizen/explorer/commit/e3fc1b7afa07ef42c80623047b87604c77a57831
