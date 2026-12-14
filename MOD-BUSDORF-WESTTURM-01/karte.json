@@ -1,0 +1,68 @@
+{
+  "id": "MOD-BUSDORF-WESTTURM-01",
+  "datei": "MOD-BUSDORF-WESTTURM-01.glb",
+  "zweck": "Oberer Westturm der Busdorfkirche mit vier Giebeln, Kreuzdach/Haube und Wetterfahne · Ersatzmodul",
+  "einsatzort": "Am Busdorf · Busdorfkirche St. Petrus und Andreas · Westturm",
+  "stand": "14.12.2026",
+  "massstab": "Meter, Y oben, Front +Z",
+  "min_xyz": [-4.1700, 13.0500, -13.0100],
+  "max_xyz": [4.1700, 35.4300, -4.5900],
+  "masse_m": [8.3400, 22.3800, 8.4200],
+  "pivot": [963.6971, 0, -375.2194],
+  "ausrichtung": {
+    "rotation_y_rad": -1.48365,
+    "bezug": "Gleicher Pivot und gleiche Drehung wie P05a/Busdorf und MOD-BUSDORF-WESTPORTAL-01."
+  },
+  "quelle": {
+    "Quartiersansicht_um_1930": "https://commons.wikimedia.org/wiki/File:1930-um-Synagoge-Busdorfkirche.jpg",
+    "Stadt_Paderborn": "https://www.paderborn.de/tourismus-kultur/sehenswuerdigkeiten/Busdorfkirche_Sehensw.php",
+    "Dioezesanmuseum_Paderborn": "https://dioezesanmuseum-paderborn.de/wp-content/uploads/2019/01/pilgerflyer_pb_busdorf.pdf#page=2",
+    "LWL_Kulturlandschaft": "https://www.lwl-dlbw.de/media/filer_public/2f/b0/2fb0fff1-96fa-4153-815b-49ceba5aeb00/lwl_kulareg_detmold_band_ii_web.pdf#page=115",
+    "Bildvergleich_K_D_Wupper": "https://www.kdwupper.de/busdorfkirche-paderborn.html"
+  },
+  "belegt": [
+    "Die Quartiersaufnahme um 1930 zeigt den hohen Westturm als Teil des Straßenbilds Am Busdorf.",
+    "Diözesanmuseum und LWL belegen vier Giebel sowie die Haube beziehungsweise das Kreuzdach von 1629/30.",
+    "Stadt Paderborn belegt, dass der untere Turmteil aus dem 12. Jahrhundert stammt und der heutige Dachabschluss 1629 entstand.",
+    "Neuere Ansichten belegen zwei übereinander liegende schlanke Rundbogenöffnungen, Eckquader, Gurtgesimse, Giebelschallöffnungen und Metallfalze."
+  ],
+  "ableitung": [
+    "Grundriss, Turmmittelpunkt und Ansatzhöhe wurden aus dem vorhandenen Kirchenmodell abgenommen.",
+    "Giebelhöhe, Öffnungsbreiten, Laibungstiefen und Quaderlagen sind aus Bildproportionen abgeleitet.",
+    "Der patinierte Metalldachton folgt neueren Aufnahmen; die exakte Farbe und Reparaturgeschichte um 1933 ist nicht belegt.",
+    "Nord-, Süd- und Ostseite folgen dem belegten Fassadensystem; Einzelmaße dieser Seiten sind eine symmetrische Arbeitsableitung."
+  ],
+  "offen": [
+    "Bauaufnahme mit exakten Turmmaßen und Steinlagen fehlt.",
+    "Exakte Form von Wetterfahne und Dachdeckung im Jahr 1933 ist aus der Fernaufnahme nicht sicher lesbar.",
+    "Fenster- und Schallladenstellung sowie Putzfarbton 1933 bleiben zu prüfen.",
+    "Vor endgültiger Integration muss die alte vereinfachte Turmgeometrie entfernt werden; bloße Überlagerung ist nur für die Vorschau."
+  ],
+  "integration": {
+    "bezug": "Am_Busdorf_05.glb · eingebetteter Kirchenbestand",
+    "ersatzbereich_lokal": {
+      "x": [-4.25, 4.25],
+      "y": [12.85, 35.58],
+      "z": [-13.10, -4.45]
+    },
+    "alte_dreiecke_entfernen": 1435,
+    "alte_primitive": [
+      {"primitive": 0, "material": "gk:kalk:88e80d5f", "bereiche": [[408,408],[902,1175],[1180,1181],[1192,1193]], "dreiecke": 279},
+      {"primitive": 1, "material": "gk:kalkstein:63608135", "bereiche": [[3016,3847],[3860,3883]], "dreiecke": 856},
+      {"primitive": 2, "material": "gk:glas:41ecf8e4", "bereiche": [[390,509]], "dreiecke": 120},
+      {"primitive": 3, "material": "gk:eisen:cb2942a0", "bereiche": [[588,755]], "dreiecke": 168},
+      {"primitive": 4, "material": "gk:schiefer:032aecbf", "bereiche": [[12,23]], "dreiecke": 12}
+    ],
+    "hinweis": "Die Bereiche wurden über Dreiecksmittelpunkte im Ersatzvolumen ermittelt. Vor Löschung im Original-GLB visuell gegenprüfen; Materialprimitive 5 (Boden) bleibt unverändert."
+  },
+  "pruefung": {
+    "sha256": "6bb640fd2f77de87e7250bfec745f2b084af5cfcd62f227d17f5f160870357ba",
+    "bytes": 2181896,
+    "dreiecke": 40382,
+    "primitives": 9,
+    "materialien": 9,
+    "rendering": "vorschau.jpg und spiellicht.jpg wurden aus dem gelieferten GLB in Blender Eevee gerendert.",
+    "lageprobe": "spiellicht.jpg zeigt die Überlagerungsprobe mit Am_Busdorf_05; der neue Turm liegt am registrierten Kirchenpivot."
+  },
+  "lizenz": "Eigene Anteile CC0 1.0, siehe LIZENZ.txt"
+}

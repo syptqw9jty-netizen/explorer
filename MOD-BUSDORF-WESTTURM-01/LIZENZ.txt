@@ -1,0 +1,13 @@
+MOD-BUSDORF-WESTTURM-01 · Busdorfkirche · oberer Westturm
+
+MOD-BUSDORF-WESTTURM-01.glb enthält ausschließlich selbst erzeugte Geometrie und selbst gesetzte Werkstoffe. vorschau.jpg und spiellicht.jpg sind eigene Renderings. Fremde Fotografien sind nicht im Asset enthalten; karte.json verlinkt nur die benutzten Belege.
+
+Eigene Anteile freigegeben unter CC0 1.0, soweit eigene Rechte bestehen.
+https://creativecommons.org/publicdomain/zero/1.0/deed.de
+Für verlinkte Unterlagen gelten die Rechte der jeweiligen Anbieter.
+
+Historische Quartiersansicht um 1930 · Public Domain · https://commons.wikimedia.org/wiki/File:1930-um-Synagoge-Busdorfkirche.jpg
+Stadt Paderborn · https://www.paderborn.de/tourismus-kultur/sehenswuerdigkeiten/Busdorfkirche_Sehensw.php
+Diözesanmuseum Paderborn · https://dioezesanmuseum-paderborn.de/wp-content/uploads/2019/01/pilgerflyer_pb_busdorf.pdf#page=2
+LWL Kulturlandschaft · https://www.lwl-dlbw.de/media/filer_public/2f/b0/2fb0fff1-96fa-4153-815b-49ceba5aeb00/lwl_kulareg_detmold_band_ii_web.pdf#page=115
+K. D. Wupper · Bildvergleich · https://www.kdwupper.de/busdorfkirche-paderborn.html
