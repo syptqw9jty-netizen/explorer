@@ -1481,7 +1481,7 @@ function zbTick(){if(!ZBan)return;var dm=DOM&&DOM.userData.m0;for(var i=0;i<ZB.l
 var DST={an:false,t:{}};try{DST.an=HD.an&&!/[?&]domstein=0/.test(location.search)}catch(e){}
 function dstTex(u){if(DST.t[u])return DST.t[u];var t=new THREE.TextureLoader().load(u);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.anisotropy=ANI;return DST.t[u]=t}
 function domEinheit(o){if(!DST.an)return;try{schmutz(o)}catch(e){}o.traverse(function(q){if(!q.isMesh)return;(Array.isArray(q.material)?q.material:[q.material]).forEach(function(m){if(!m||m._dst||!m.isMeshStandardMaterial)return;var n=m.name||'',art=/Quader$|Schichtkalk$|^Material_[01]$/.test(n)?1:/Abdeckung$|Dachschiefer$|Deckblech$|^Material_112$/.test(n)?2:/Muschelkalk$|Werkstein$/.test(n)?3:0;if(!art)return;m._dst=art;
-    var C,N=null,P;if(art===1){C=dstTex('v/bruch2_d.jpg');N=dstTex('v/bruch2_n.jpg');P=[2.8,1,1,1];m.map=null;m.normalMap=null;m.color.setRGB(.80,.76,.68);m.roughness=Math.max(m.roughness,.9);m.metalness=0}
+    var C,N=null,P;if(art===1){C=dstTex('v/bruch2_d.jpg');N=dstTex('v/bruch2_n.jpg');P=[2.8,1,1,1];m.map=null;m.normalMap=null;m.color.setRGB(.72,.68,.61);m.roughness=Math.max(m.roughness,.9);m.metalness=0}
     else if(art===2){C=dstTex('v/dach_d.jpg');N=dstTex('v/dach_n.jpg');P=[3,1,1,1];m.map=null;m.normalMap=null;m.color.setRGB(.56,.60,.72);m.roughnessMap=null;m.metalnessMap=null;m.roughness=.78;m.metalness=0}
     else{C=dstTex('v/grain.jpg');P=[.8,0,3,4.7];m.color.setRGB(.95,.90,.78)}
     var alt=m.onBeforeCompile,ak=m.customProgramCacheKey?m.customProgramCacheKey():'';m.customProgramCacheKey=function(){return ak+'|dst'+art};
@@ -1490,7 +1490,7 @@ function domEinheit(o){if(!DST.an)return;try{schmutz(o)}catch(e){}o.traverse(fun
       var k='varying vec3 vDsP;varying vec3 vDsN;uniform sampler2D uDsC;uniform sampler2D uDsN;uniform vec4 uDsP;\n';
       var uv='vec3 dsn=normalize(vDsN);float dss=sqrt(max(1.-dsn.y*dsn.y,0.));vec3 dst=dss<.25?vec3(1.,0.,0.):normalize(vec3(dsn.z,0.,-dsn.x));vec2 dsu=(dss<.25?vDsP.xz:vec2(dot(vDsP,dst),vDsP.y/max(dss,.25)))/uDsP.x;vec3 dsc=pow(texture2D(uDsC,dsu).rgb,vec3(2.2));';
       var fs=sh.fragmentShader;
-      if(art===3)fs=fs.replace('#include <map_fragment>','#include <map_fragment>\n'+uv+'diffuseColor.rgb*=mix(vec3(1.),dsc*uDsP.w,.55);');
+      if(art===3)fs=fs.replace('#include <map_fragment>','#include <map_fragment>\n'+uv+'diffuseColor.rgb*=mix(vec3(1.),dsc*uDsP.w,.35);');
       else fs=fs.replace('#include <map_fragment>',uv+'diffuseColor.rgb*=dsc;').replace('#include <normal_fragment_maps>','#include <normal_fragment_maps>\nvec3 dsm=texture2D(uDsN,dsu).xyz*2.-1.;dsm.xy*=uDsP.y;vec3 dsb=normalize(cross(dsn,dst));normal=normalize((viewMatrix*vec4(dst*dsm.x+dsb*dsm.y+dsn*dsm.z,0.)).xyz);');
       sh.fragmentShader=k+fs};m.needsUpdate=true})})}
 var DOMH={n:[9960,573,204,912,2088,104,336,24,21,24],key:null};
