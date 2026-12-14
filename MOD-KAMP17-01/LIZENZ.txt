@@ -1,0 +1,13 @@
+MOD-KAMP17-01 · CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+Eigene Modellgeometrie, Farbvarianten und Daten unter CC0. Keine Archivbilder eingebettet. Alle Materialquellen unter CC0, Details in den jeweiligen Lieferordnern.
+
+MAT-PUTZ-01 · Rob Tuytel · https://polyhaven.com/a/plastered_wall_04
+MAT-WERKSTEIN-01 · Rob Tuytel · https://polyhaven.com/a/sandstone_cracks
+MAT-HOLZ-LACK-01 · Rob Tuytel · https://polyhaven.com/a/fine_grained_wood
+MAT-DACHZIEGEL-01 · eigene Profile mit Feinkorn von Amal Kumar · https://polyhaven.com/a/clay_roof_tiles_02
+GRA-GARDINEN-01 · eigene Faltengeometrie mit Feinstruktur von colormass und Rico Cilliers · https://polyhaven.com/a/cotton_jersey
+https://polyhaven.com/license
+Schrift als eigener Raster-Neusatz in Liberation Serif Bold (SIL OFL). Die Browserbilder sind ausschließlich eigene GLB-Renderings vor neutralem Hintergrund. Keine Archivbilder eingebettet.
+
+Ergänzung zur Lageprobe. bestand.jpg, lage.jpg und strasse.jpg sind private Prüfaufnahmen mit Projektbestand t022/t023. Die Freigabe der eigenen Hotelgeometrie erstreckt sich nicht auf fremde Bestandsdaten. Die Bestandsmodelle sind nicht enthalten. bauflucht.jpg ist eine eigene Messzeichnung.

@@ -1,0 +1,383 @@
+{
+  "id": "MOD-KAMP17-01",
+  "zweck": "Hotel Löffelmann, Nahmodell für Rechner",
+  "einsatzort": "Kamp 17 • Paderborn • P04/KAM17",
+  "pivot": "Ungekürzte Frontmitte am Boden vor Abfasung",
+  "ausrichtung": "Meter, Y oben, +Z Straße, +X nach rechts bei Blick vom Kamp",
+  "position_xyz": [
+    617.958,
+    0.16,
+    -123.561
+  ],
+  "rotation_y_rad": 0.1721937273236659,
+  "frontpunkte_xz": [
+    [
+      608.75613,
+      -121.96065
+    ],
+    [
+      630.31255,
+      -125.70965
+    ]
+  ],
+  "eckfront_xz": [
+    [
+      605.05515,
+      -124.56502
+    ],
+    [
+      608.75613,
+      -121.96065
+    ]
+  ],
+  "sperre_xz": [
+    [
+      [
+        608.75613,
+        -121.96065
+      ],
+      [
+        630.31255,
+        -125.70965
+      ],
+      [
+        626.81199,
+        -145.83752
+      ],
+      [
+        602.10289,
+        -141.54021
+      ],
+      [
+        605.05515,
+        -124.56502
+      ]
+    ],
+    [
+      [
+        619.401977,
+        -123.837506
+      ],
+      [
+        622.12116,
+        -124.310416
+      ],
+      [
+        622.250525,
+        -123.566581
+      ],
+      [
+        619.531342,
+        -123.093672
+      ]
+    ],
+    [
+      [
+        608.749273,
+        -122.000055
+      ],
+      [
+        630.305695,
+        -125.749063
+      ],
+      [
+        630.367379,
+        -125.394387
+      ],
+      [
+        608.810957,
+        -121.645379
+      ]
+    ]
+  ],
+  "kachel_m": null,
+  "quelle": [
+    "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=25",
+    "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=171",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0065"
+  ],
+  "lizenz": "CC0-1.0 für eigenes GLB. Quellen und Abgrenzung siehe LIZENZ.txt.",
+  "belegt": "Hotel Löffelmann, Fritz Lönnig. Eckbau und Dach in Schrägaufnahmen. Portal und Erker in älteren Ansichten.",
+  "vorschlag": "Übertragung der älteren Aufnahmen auf 1933, Neusatz Schild, Farbgebung, Dachdetails, Hofflügel, Maße und Lage nach Register.",
+  "offen": [
+    "Bauflucht, Gehweg, Anschlüsse 15 und 19, Verschneidung t022, Bestand und Kollision vor Einbau prüfen. Keine freigegebene Platzierung."
+  ],
+  "einbau_freigegeben": false,
+  "ao": [
+    {
+      "aufloesung": [
+        2048,
+        2048
+      ],
+      "charts": 9170,
+      "texeldichte_min_px_m": 30.45033353461368,
+      "berechnete_texel": 2666775,
+      "strahlen_pro_texel": 32,
+      "strahlen_gesamt": 85336800,
+      "rand_px": [
+        1,
+        2
+      ],
+      "ao_wertebereich": [
+        0.30000001192092896,
+        1.0
+      ],
+      "auslastung": 0.6413724422454834,
+      "materialien": [
+        "KAMP17_Werkstein",
+        "KAMP17_Fensterholz",
+        "KAMP17_Eisen",
+        "KAMP17_Messing",
+        "KAMP17_Schrift"
+      ]
+    },
+    {
+      "aufloesung": [
+        2048,
+        1024
+      ],
+      "charts": 412,
+      "texeldichte_min_px_m": 30.458992771708964,
+      "berechnete_texel": 1420280,
+      "strahlen_pro_texel": 32,
+      "strahlen_gesamt": 45448960,
+      "rand_px": [
+        1,
+        2
+      ],
+      "ao_wertebereich": [
+        0.30000001192092896,
+        1.0
+      ],
+      "auslastung": 0.8511033058166504,
+      "materialien": [
+        "KAMP17_Kalkputz",
+        "KAMP17_Tonpfanne",
+        "KAMP17_Eiche",
+        "KAMP17_Zink"
+      ]
+    },
+    {
+      "aufloesung": [
+        1024,
+        512
+      ],
+      "charts": 95,
+      "texeldichte_min_px_m": 30.463571541352195,
+      "berechnete_texel": 444875,
+      "strahlen_pro_texel": 32,
+      "strahlen_gesamt": 14236000,
+      "rand_px": [
+        1
+      ],
+      "ao_wertebereich": [
+        0.30302393436431885,
+        0.9675257802009583
+      ],
+      "auslastung": 0.8485317230224609,
+      "materialien": [
+        "KAMP17_Gardine"
+      ]
+    }
+  ],
+  "ao_ausnahmen": [
+    "Scheibe transparent",
+    "Schatten als dunkler Verschluss hinter Gardinen sowie Boden- und Abschlussflächen"
+  ],
+  "pruefung": {
+    "browser": "Chromium offline / SwiftShader / Three.js r128",
+    "validator": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "webgl_fehler": 0,
+    "spiel": "ungeprüft",
+    "mobil": "ungeprüft",
+    "kameras_xyz_ziel_fov": {
+      "vorschau": [
+        4.1,
+        1.7,
+        21.5,
+        0,
+        7.99,
+        0,
+        60
+      ],
+      "portal": [
+        5.25,
+        1.7,
+        6.18,
+        3.01,
+        2.4,
+        0,
+        60
+      ],
+      "ecke": [
+        -25,
+        1.7,
+        17,
+        -4.4,
+        7.4,
+        -3.6,
+        60
+      ],
+      "studio": [
+        -21,
+        12.7,
+        29.3,
+        1,
+        7.6,
+        -7.0,
+        49
+      ],
+      "rueck": [
+        23,
+        16,
+        -45,
+        0,
+        8,
+        -11,
+        48
+      ],
+      "abend": [
+        4.1,
+        1.7,
+        21.5,
+        0,
+        7.99,
+        0,
+        60
+      ],
+      "ohneAO": [
+        5.25,
+        1.7,
+        6.18,
+        3.01,
+        2.4,
+        0,
+        60
+      ],
+      "portalabend": [
+        5.25,
+        1.7,
+        6.18,
+        3.01,
+        2.4,
+        0,
+        60
+      ],
+      "lage": [
+        11,
+        34,
+        14,
+        -4,
+        6,
+        -6.8,
+        53
+      ],
+      "bestand": [
+        11,
+        34,
+        14,
+        -4,
+        6,
+        -6.8,
+        53
+      ],
+      "strasse": [
+        -28,
+        1.7,
+        7,
+        0,
+        6.1,
+        -3,
+        61
+      ],
+      "schild": [
+        15.12,
+        2.18,
+        1.6,
+        12.08,
+        3.456,
+        0.73,
+        42
+      ],
+      "schild2": [
+        8.45,
+        2.4,
+        1.58,
+        12.08,
+        3.49,
+        0.65,
+        44
+      ]
+    },
+    "licht": "vorschau, abend, portal, portalabend, ecke und ohneAO mit einer Sonne und Himmelslicht. Ohne GI. Andere Ansichten Studio.",
+    "gehprobe_xz": [
+      [
+        608.902626,
+        -121.235017
+      ],
+      [
+        630.41964,
+        -124.977171
+      ],
+      [
+        630.676656,
+        -123.499354
+      ],
+      [
+        609.159642,
+        -119.7572
+      ]
+    ],
+    "hotel_dreiecke_im_pruefkorridor": 0,
+    "bestand_wandsegmente_im_pruefkorridor": 1
+  },
+  "datei": "kamp17.glb",
+  "sha256": "d811c50b95dd3bc2b9531a09567a497cf79b0cc1e33b58a7e74134c26ef263d0",
+  "dreiecke": 19652,
+  "nutzdaten_bytes": 4514308,
+  "materialien": 12,
+  "bilder": 13,
+  "max_textur_px": 2048,
+  "gpu_mit_mips_bytes": 39758507,
+  "masse_m": [
+    25.46872,
+    18.669,
+    21.96936
+  ],
+  "aabb_m": [
+    [
+      -12.73436,
+      0.0,
+      -20.624359
+    ],
+    [
+      12.73436,
+      18.669001,
+      1.345
+    ]
+  ],
+  "normalenfehler": 0,
+  "tangentenfehler": 0,
+  "mittlere_helligkeit_0_255": {
+    "KAMP17_Kalkputz": 151.67,
+    "KAMP17_Werkstein": 155.28,
+    "KAMP17_Tonpfanne": 45.07,
+    "KAMP17_Fensterholz": 115.58,
+    "KAMP17_Eiche": 63.52,
+    "KAMP17_Scheibe": 89.71,
+    "KAMP17_Zink": 170.87,
+    "KAMP17_Eisen": 39.63,
+    "KAMP17_Messing": 149.94,
+    "KAMP17_Gardine": 87.3,
+    "KAMP17_Schatten": 26.49,
+    "KAMP17_Schrift": 185.91
+  },
+  "ao_dreiecke": 19157,
+  "ao_min_px_m": 30.450333534309795,
+  "ao_unter_30": 0
+}
