@@ -1,0 +1,245 @@
+{
+  "zweck": "Fassadenmodell mit Schaufenster für die Rechnerfassung",
+  "einsatzort": "Kamp 15, Paderborn",
+  "pivot": "Mittig am Fuß der Straßenfront",
+  "ausrichtung": "Meter, Y oben, +Z Straße, +X nach rechts bei Blick vom Kamp",
+  "kachel_m": null,
+  "quelle": [
+    "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=25",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0064"
+  ],
+  "lizenz": "CC0-1.0",
+  "belegt_oder_vorschlag": "Vorschlag mit Bild- und Adressbelegen",
+  "belegt": "Störmann, Schuhmachermeister, Kamp 15. Straßenbild der 1930er mit heller Markise und schmalen Öffnungen.",
+  "vorschlag": "Ockerweißer Putz, einheitliche dunkle Fenster, Position der Haustür und Auslage, Schuhleisten und Kartons, Dach und Rückseite. Tiefe 4,22 m für den Anschluss an die Bestandskachel. Rückwand ohne Öffnungen.",
+  "id": "MOD-KAMP15-03",
+  "masse_m": [
+    5.54,
+    11.865,
+    4.22
+  ],
+  "frontpunkte_xz": [
+    [
+      596.4125682496617,
+      -120.46896402080513
+    ],
+    [
+      601.9334317503383,
+      -120.92903597919486
+    ]
+  ],
+  "position_xyz": [
+    599.173,
+    0.16,
+    -120.699
+  ],
+  "rotation_y_rad": 0.08314123188844463,
+  "dreiecke": 10964,
+  "nutzdaten_bytes": 2887152,
+  "materialien": 12,
+  "mittlere_helligkeit_0_255": {
+    "Kalkputz": 173.1,
+    "Werkstein": 163.4,
+    "Tonpfanne": 54.0,
+    "Holz": 145.1,
+    "Scheibe": 89.7,
+    "Metall": 200.5,
+    "Gardine": 88.2,
+    "Auslagenlicht": 41.0,
+    "Schaufensterglas": 132.4,
+    "Filz": 230.4,
+    "Opalglas": 246.3,
+    "Leder": 125.0
+  },
+  "aabb_m": [
+    [
+      -2.77,
+      0.0,
+      -4.5365
+    ],
+    [
+      2.77,
+      11.865,
+      1.569
+    ]
+  ],
+  "normalenfehler": 0,
+  "ao_materialien": 10,
+  "ohne_ao_deckend": [],
+  "abend_materialien": [
+    "K15C_Kalkputz",
+    "K15C_Werkstein",
+    "K15C_Tonpfanne",
+    "K15C_Holz",
+    "K15C_Scheibe",
+    "K15C_Metall",
+    "K15C_Gardine",
+    "K15C_Auslagenlicht",
+    "K15C_Schaufensterglas",
+    "K15C_Filz",
+    "K15C_Opalglas",
+    "K15C_Leder"
+  ],
+  "max_textur_px": 2048,
+  "bilder": 7,
+  "gpu_mit_mips_bytes": 28661077,
+  "ersetzt": "MOD-KAMP15-01",
+  "offen": "Aufmaß, Aufnahmejahr, tatsächliche Hofseite, Zwischenräume zu Nr. 13 und 17, Boden, Figurenwege und Laufprobe im Spiel",
+  "grundriss_xz": [
+    [
+      596.412568,
+      -120.468964
+    ],
+    [
+      601.933432,
+      -120.929036
+    ],
+    [
+      601.58298,
+      -125.134459
+    ],
+    [
+      596.062116,
+      -124.674387
+    ]
+  ],
+  "sperre_xz": [
+    [
+      [
+        596.434991,
+        -120.199897
+      ],
+      [
+        601.955854,
+        -120.659969
+      ],
+      [
+        601.58298,
+        -125.134459
+      ],
+      [
+        596.062116,
+        -124.674387
+      ]
+    ],
+    [
+      [
+        596.062116,
+        -124.674387
+      ],
+      [
+        601.58298,
+        -125.134459
+      ],
+      [
+        601.539796,
+        -125.652663
+      ],
+      [
+        596.018933,
+        -125.192591
+      ]
+    ]
+  ],
+  "einbau_freigegeben": true,
+  "lod": "Rechner bis 85 m, aus ab 95 m. Mobil aus. Nur als Ersatz für P04/KAM15. Keine 01 oder 02 gleichzeitig.",
+  "regelstand": 5,
+  "bestand": {
+    "kennung": "P04/KAM15",
+    "einbau_freigegeben": true,
+    "anschluss_links_m": 1.57377,
+    "anschluss_rechts_m": 3.7183,
+    "abstand_registerboxen_m": [
+      1.567,
+      3.295
+    ],
+    "t022_tiefenreserve_m": 0.2078,
+    "treffer_t022": 0,
+    "treffer_t023": 0
+  },
+  "test": {
+    "main": "58e92ae0764dd901c270185ff3f194a5ab7b9246",
+    "reg": "d1b7e8a66d1b46690fac9669128fefeb1d603c20",
+    "t022": "f843df3d27fe49546bbe0edd83e2fe0e05fbed25",
+    "t023": "28bc64a96dfd020a41747879266e06ee0a565a11",
+    "browser": "Chromium SwiftShader Three.js r128 1280 × 768",
+    "kamera_xyz_ziel_fov": {
+      "tag_abend": [
+        1.6,
+        1.7,
+        11.67,
+        0,
+        5.38,
+        0,
+        60
+      ],
+      "studio": [
+        7.7,
+        7.8,
+        16,
+        0,
+        5.75,
+        -1.7,
+        43
+      ],
+      "auslage": [
+        -0.78,
+        1.7,
+        3.54,
+        -0.48,
+        1.67,
+        -0.39,
+        60
+      ],
+      "lage": [
+        -2,
+        22,
+        -4.75,
+        0,
+        6,
+        -3.6,
+        49
+      ]
+    },
+    "webgl_fehler": 0,
+    "validator_fehler": 0,
+    "validator_warnungen": 0,
+    "validator_hinweise": 0,
+    "spiel": "ungeprüft"
+  },
+  "ao": {
+    "aufloesung": [
+      2048,
+      2048
+    ],
+    "charts": 7602,
+    "texeldichte_min_px_m": 36.0,
+    "berechnete_texel": 1547748,
+    "strahlen_pro_texel": 48,
+    "strahlen_gesamt": 74291904,
+    "rand_px": 4,
+    "ao_wertebereich": [
+      0.30000001192092896,
+      1.0
+    ],
+    "auslastung": 0.37811708450317383,
+    "nach_export_minimum": 35.99999999965384,
+    "unter_30": 0,
+    "dreiecke": 10946,
+    "reichweite_m": 1.35,
+    "staerke": 1
+  },
+  "messung_helligkeit": "Albedo sRGB vor Vertexfarben, AO und Licht, 0 bis 255",
+  "sha256": {
+    "abend.jpg": "add96394dec2116b877d2562d299d983f3cab2673965fe7c9493f2d9bdf8a279",
+    "kamp15.glb": "74f067f7680c5a3754b4a085f54ea6ba40fc4689c5163eaa6c56d59b2c668d3a",
+    "studio.jpg": "52a8e91f528a108ac56f3a98765a87a268b834f67007d9f8a9671f50d949b640",
+    "analyse.md": "49de09e66b71c1c26dcd83f618f29d0fee8bc9053ba86d65b40001c353e2b1b0",
+    "auslage_abend.jpg": "bceb3af2f14c0d1fc02ce6902c90d7e61fa1bf7a65d0e6a2123e006475ff1d46",
+    "lage.jpg": "d9674f556d618c46ab8dc84931f6eac1f2a4aedc10aad024125ad20968a1e696",
+    "LIZENZ.txt": "44d45610bfb591103e1eaf9ab0f01f0582fa3cb17e8c0fd1e2df95ad60526817",
+    "AO_Vergleich.jpg": "3f7c67b47ae706c1e77b3401df54d939432550b9c0cad4de4735bea23a8735c6",
+    "vorschau.jpg": "6d966ef825cbfb872c49bdac45f6996b0036838a1bf23c468a12d39ad4951626",
+    "auslage.jpg": "44e99f7aaa1dbb1e818e28d76bdee14f43a36d169fdf72a61ad93d8e218f8a2f"
+  }
+}

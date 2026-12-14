@@ -1,0 +1,10 @@
+MOD-KAMP15-03 · CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+Eigene Modellgeometrie, Farbvarianten und Daten unter CC0. Keine Archivbilder eingebettet. Alle Materialquellen unter CC0, Details in den jeweiligen Lieferordnern.
+
+MAT-PUTZ-01 · Rob Tuytel · https://polyhaven.com/a/plastered_wall_04
+MAT-HOLZ-LACK-01 · Rob Tuytel · https://polyhaven.com/a/fine_grained_wood
+MAT-DACHZIEGEL-01 · eigene Profile mit Feinkorn von Amal Kumar · https://polyhaven.com/a/clay_roof_tiles_02
+GRA-GARDINEN-01 · eigene Faltengeometrie mit Feinstruktur von colormass und Rico Cilliers · https://polyhaven.com/a/cotton_jersey
+https://polyhaven.com/license
+Eigene Browseransichten. lage.jpg enthält Projektbestand, dessen Rechte unberührt bleiben. Keine fremden Modelle oder historischen Bilder im GLB.
