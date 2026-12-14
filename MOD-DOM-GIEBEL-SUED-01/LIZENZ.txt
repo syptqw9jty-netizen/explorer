@@ -1,0 +1,7 @@
+MOD-DOM-GIEBEL-SUED-01 · CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+giebel.glb · eigene Modellierung einschließlich Figuren, Fünfpässen, Steinlagen und AO. Die freie Oberflächenstruktur stammt aus MAT-WERKSTEIN-01, Rob Tuytel, CC0.
+https://polyhaven.com/a/sandstone_cracks
+https://polyhaven.com/license
+analyse.md und karte.json · eigene Dokumentation und Messdaten unter CC0.
+studio.jpg, vorschau.jpg, abend.jpg und vergleich.jpg · eigene Aufnahmen aus dem lokalen Browser mit Projektbestand. Rechte an der Umgebung bleiben unberührt. Keine Archivbilder eingebettet.
