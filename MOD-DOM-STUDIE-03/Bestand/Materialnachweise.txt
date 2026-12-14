@@ -1,0 +1,143 @@
+Aus den jeweiligen CC0-Projektmodulen. Die Hinweise zu JPG beziehen sich auf die damaligen Lieferungen. Beim südlichen Langhaus ist die Dachüberschneidung bereits gekürzt.
+
+MOD-DOM-QUERHAUS-SUED-01 · CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+querhaus.glb · Eigene Geometrie, mathematisch erzeugtes Bleirautenmuster, Metallwerte, Farben und AO unter CC0.
+Stein aus MAT-WERKSTEIN-01 · Rob Tuytel · https://polyhaven.com/a/sandstone_cracks
+https://polyhaven.com/license
+analyse.md, karte.json · Eigene Dokumentation und Messdaten unter CC0.
+vorschau.jpg, abend.jpg, studio.jpg und vergleich.jpg · eigene Browseraufnahmen mit Projektbestand dom.glb, dom_west.glb, dom_paradies.glb, MOD-DOM-PORTAL-01 und Testboden MAT-GEHWEG-01. Rechte der Bestandsanteile bleiben unberührt.
+Keine Referenzbilder enthalten.
+
+
+MOD-DOM-PARADIES-01 · CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+Eigene Modellgeometrie, Farbvarianten und Daten unter CC0. Keine Archivbilder eingebettet. Alle Materialquellen unter CC0, Details in den jeweiligen Lieferordnern.
+
+MAT-WERKSTEIN-01 · Rob Tuytel · https://polyhaven.com/a/sandstone_cracks
+https://polyhaven.com/license
+JPGs sind eigene Browseransichten und zeigen zusätzlich dom.glb und MAT-GEHWEG-01 aus dem Projekt. Keine gesonderte Freigabe der Bestandsanteile.
+Eigene Steinschichtung, Fugen und Relief mit Oberflächendetail aus MAT-WERKSTEIN-01. Die Browseransichten zeigen außerdem MOD-DOM-WEST-01. Es sind keine Referenzbilder enthalten.
+
+
+MOD-DOM-LANGHAUS-SUED-01 · CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+langhaus.glb · eigene Modellierung einschließlich Maßwerk, Bleifeld, Steinlagen, Dachflächen und AO. Die freie Oberflächenstruktur stammt aus MAT-WERKSTEIN-01, Rob Tuytel, CC0.
+https://polyhaven.com/a/sandstone_cracks
+https://polyhaven.com/license
+analyse.md und karte.json · eigene Dokumentation und Messdaten unter CC0.
+studio.jpg, vorschau.jpg, abend.jpg und vergleich.jpg · eigene Aufnahmen aus dem lokalen Browser mit Projektbestand. Rechte an der Umgebung bleiben unberührt. Keine Archivbilder eingebettet.
+
+
+MOD-DOM-GIEBEL-SUED-01 · CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+giebel.glb · eigene Modellierung einschließlich Figuren, Fünfpässen, Steinlagen und AO. Die freie Oberflächenstruktur stammt aus MAT-WERKSTEIN-01, Rob Tuytel, CC0.
+https://polyhaven.com/a/sandstone_cracks
+https://polyhaven.com/license
+analyse.md und karte.json · eigene Dokumentation und Messdaten unter CC0.
+studio.jpg, vorschau.jpg, abend.jpg und vergleich.jpg · eigene Aufnahmen aus dem lokalen Browser mit Projektbestand. Rechte an der Umgebung bleiben unberührt. Keine Archivbilder eingebettet.
+
+
+MOD-DOM-PORTAL-01 · CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+
+portal.glb · Eigene Geometrie, Farbgebung, Eckenschatten und Materialbearbeitung unter CC0.
+Stein aus MAT-WERKSTEIN-01 · Rob Tuytel · https://polyhaven.com/a/sandstone_cracks
+Holz aus MAT-HOLZ-LACK-01 · Rob Tuytel · https://polyhaven.com/a/fine_grained_wood
+Beide Materialquellen CC0 · https://polyhaven.com/license
+Eisen über Materialwerte im Modell. Keine fremden Skulpturdaten, Archivbilder oder Fototexturen des Portals enthalten.
+analyse.md, karte.json · Eigene Dokumentation und Messdaten unter CC0.
+vorschau.jpg, abend.jpg, studio.jpg und vergleich.jpg · eigene Browseraufnahmen mit Projektbestand dom.glb, dom_west.glb, dom_paradies.glb und Testboden MAT-GEHWEG-01. Rechte des Projektbestands bleiben unberührt.
+
+
+MOD-DOM-OSTCHOR-01
+ostchor.glb, ostchor_fern.glb · eigene Geometrie, Farbgebung, Steinlagen, Glasraster und gebackene AO. CC0 1.0.
+Werkstein über MAT-WERKSTEIN-01, Rob Tuytel / Poly Haven, Sandstone Cracks, CC0.
+https://polyhaven.com/a/sandstone_cracks
+https://polyhaven.com/license
+karte.json und analyse.md · eigene Messungen und Dokumentation, CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+vorschau.jpg, abend.jpg, studio.jpg, suedost.jpg, masswerk.jpg, giebel.jpg, sockel.jpg, vergleich.jpg und lod.jpg · eigene Testaufnahmen im vorhandenen Projekt. Rechte am umgebenden Projektbestand bleiben unberührt.
+Keine historischen Fotos, Pläne oder fremden Modelle eingebettet.
+
+
+MOD-DOM-HASENKAMP-01
+hasenkamp.glb und hasenkamp_fern.glb · eigene Geometrie, Farbgebung, Steinlagen, Glasraster und gebackene AO. CC0 1.0.
+Werkstein über MAT-WERKSTEIN-01, Rob Tuytel / Poly Haven, Sandstone Cracks, CC0.
+https://polyhaven.com/a/sandstone_cracks
+https://polyhaven.com/license
+karte.json und analyse.md · eigene Messungen und Dokumentation, CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+Alle JPGs sind eigene Browseraufnahmen im vorhandenen Projekt. Rechte am umgebenden Projektbestand bleiben unberührt.
+Keine historischen Fotos, Pläne oder fremden Modelle eingebettet.
+
+
+MOD-DOM-SAKRISTEI-01
+sakristei.glb und sakristei_fern.glb – eigene Geometrie, Farbgebung, Steinlagen, Bleiraster und AO, CC0 1.0.
+Werksteinstruktur über MAT-WERKSTEIN-01, Rob Tuytel / Poly Haven, CC0.
+https://polyhaven.com/a/sandstone_cracks
+https://polyhaven.com/license
+analyse.md und karte.json – eigene Dokumentation und Messungen, CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+vorschau.jpg, abend.jpg, studio.jpg, vergleich.jpg, lod.jpg und detail.jpg – eigene Browseraufnahmen des Modells im Projektbestand. Rechte am umgebenden Projektbestand bleiben unberührt.
+Historische Fotografien und Pläne nur zur Analyse, keine Fremdbilder als Bilddatei oder Textur eingebettet.
+
+
+MOD-DOM-MEINOLPHUS-02 · Modell und eigene Bearbeitungen unter CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+Eigene Modellgeometrie, Materialanpassungen, Verglasung, AO, Messungen und Dokumentation.
+Externe Materialgrundlagen unter CC0 · https://polyhaven.com/license
+
+Rustic Stone Wall · Dimitrios Savva / Poly Haven
+https://polyhaven.com/a/rustic_stone_wall
+Feine Gesteinskörnung und Mikrorelief für Wand und Werkstein
+
+Rough Block Wall · Rob Tuytel / Poly Haven
+https://polyhaven.com/a/rough_block_wall
+Variation im Kalkstein, Rauheit und Mikrorelief
+
+Rusty Metal Sheet · Amal Kumar / Poly Haven
+https://polyhaven.com/a/rusty_metal_sheet
+Entsättigte Struktur, Rauheit und Relief für Falzblech und Eisen
+
+Sandstone Cracks · Rob Tuytel / Poly Haven
+https://polyhaven.com/a/sandstone_cracks
+Werkstein über die CC0-Projektfassung MAT-WERKSTEIN-01
+
+Eingabekarten und SHA-256 siehe materialquellen.json. Für Sandstone Cracks bezieht sich die Prüfsumme auf die im Projekt vorbearbeitete Eingabe.
+Alle Vergleichsbilder sind eigene Renderaufnahmen. Die Rechte am umgebenden Spielbestand bleiben unberührt. Für den Testboden wurde die Projektfassung MAT-GEHWEG-01 aus Cobblestone 04 von Charlotte Baglioni / Poly Haven verwendet (CC0, https://polyhaven.com/a/cobblestone_04). Der Testboden ist nur in den Vorschaubildern sichtbar. Keine Archivbilder oder fremden Modelle eingebettet.
+
+
+MOD-DOM-LANGHAUS-NORD-02 · Modell und eigene Bearbeitungen unter CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+Eigene Modellgeometrie, Materialanpassungen, Verglasung, AO, Messungen und Dokumentation.
+Externe Materialgrundlagen unter CC0 · https://polyhaven.com/license
+
+Rustic Stone Wall · Dimitrios Savva / Poly Haven
+https://polyhaven.com/a/rustic_stone_wall
+Feine Gesteinskörnung und Mikrorelief für Wand und Werkstein
+
+Rough Block Wall · Rob Tuytel / Poly Haven
+https://polyhaven.com/a/rough_block_wall
+Variation im Kalkstein, Rauheit und Mikrorelief
+
+Rusty Metal Sheet · Amal Kumar / Poly Haven
+https://polyhaven.com/a/rusty_metal_sheet
+Entsättigte Struktur, Rauheit und Relief für Falzblech und Eisen
+
+Sandstone Cracks · Rob Tuytel / Poly Haven
+https://polyhaven.com/a/sandstone_cracks
+Werkstein über die CC0-Projektfassung MAT-WERKSTEIN-01
+
+Eingabekarten und SHA-256 siehe materialquellen.json. Für Sandstone Cracks bezieht sich die Prüfsumme auf die im Projekt vorbearbeitete Eingabe.
+Alle Vergleichsbilder sind eigene Renderaufnahmen. Die Rechte am umgebenden Spielbestand bleiben unberührt. Für den Testboden wurde die Projektfassung MAT-GEHWEG-01 aus Cobblestone 04 von Charlotte Baglioni / Poly Haven verwendet (CC0, https://polyhaven.com/a/cobblestone_04). Der Testboden ist nur in den Vorschaubildern sichtbar. Keine Archivbilder oder fremden Modelle eingebettet.
+
+
+MOD-DOM-DACHREITER-01 · Eigene Geometrie, Materialbearbeitung, Messungen und Dokumentation unter CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+Dachreiter beider Detailstufen mit eingebetteten bearbeiteten Karten unter CC0.
+Rusty Metal Sheet · Amal Kumar · https://polyhaven.com/a/rusty_metal_sheet
+Fine Grained Wood · Rob Tuytel · Projektfassung MAT-HOLZ-LACK-01 · https://polyhaven.com/a/fine_grained_wood
+Testboden nur in Vorschauen · Cobblestone 04 · Charlotte Baglioni · https://polyhaven.com/a/cobblestone_04
+https://polyhaven.com/license
+Eigene Browserbilder des Projekts. Die Rechte der im Kontext dargestellten Umgebung bleiben unverändert. Keine Archivbilder eingebettet.

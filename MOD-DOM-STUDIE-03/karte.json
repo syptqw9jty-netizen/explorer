@@ -1,0 +1,1178 @@
+{
+  "id": "MOD-DOM-STUDIE-03",
+  "zweck": "Eigenständige Desktop-Nahstudie · Innenraum, Glocken und Westturm, Kernbau und Süd-Details",
+  "einsatzort": "Domplatz 1, Paderborn · PB255378538",
+  "einheit": "m",
+  "anker": {
+    "T": {
+      "position_xyz": [
+        608.523500421962,
+        0.0,
+        -381.86944619097557
+      ],
+      "rotation_y_rad": 0.08726646259971647,
+      "pivot": "Mitte des Westturms, Höhenbezug Gelände",
+      "achsen": "Y aufwärts, X in Richtung Ostchor, Z zum Markt"
+    },
+    "I": {
+      "position_xyz": [
+        604.6,
+        0,
+        -381.075
+      ],
+      "rotation_y_rad": 0.08552113334772216,
+      "pivot": "Westliche Turmmitte an der Außenwand, Y=0 Hallenboden",
+      "ausrichtung": "P02. Y nach oben, X ostwärts, Z südlich. Basis und Innen ohne weitere Offsets gemeinsam laden."
+    }
+  },
+  "szenen": {
+    "innen": {
+      "anker": "I",
+      "module": [
+        "Basis/Bankwerk.glb",
+        "Basis/Chor.glb",
+        "Basis/Fenster.glb",
+        "Basis/Gestuehl.glb",
+        "Basis/Gewoelbe.glb",
+        "Basis/Halle.glb",
+        "Basis/Hochaltar.glb",
+        "Basis/Krypta.glb",
+        "Basis/Paradies.glb",
+        "Basis/Westwerk.glb",
+        "Innen/IApostel1.glb",
+        "Innen/IApostel2.glb",
+        "Innen/IApostel3.glb",
+        "Innen/IApostel4.glb",
+        "Innen/IApostel5.glb",
+        "Innen/IApostel6.glb",
+        "Innen/IBaldachinL.glb",
+        "Innen/IBaldachinR.glb",
+        "Innen/IBankN.glb",
+        "Innen/IBankS.glb",
+        "Innen/IFugen_aa.glb",
+        "Innen/IFugen_ab.glb",
+        "Innen/IFugen_ba.glb",
+        "Innen/IFugen_bb.glb",
+        "Innen/IGesims.glb",
+        "Innen/IKanzel.glb",
+        "Innen/IKorb1.glb",
+        "Innen/IKorb4.glb",
+        "Innen/IKryptaN.glb",
+        "Innen/IKryptaS.glb",
+        "Innen/IMensa.glb",
+        "Innen/INebenChor2.glb",
+        "Innen/INebenN2.glb",
+        "Innen/INebenN5.glb",
+        "Innen/INebenS2.glb",
+        "Innen/INebenS5.glb",
+        "Innen/IOrgel.glb",
+        "Innen/IOstglas.glb",
+        "Innen/IPortalL1.glb",
+        "Innen/IPortalL3.glb",
+        "Innen/IPortalMitte.glb",
+        "Innen/IPortalR1.glb",
+        "Innen/IPortalR3.glb",
+        "Innen/IRankenN.glb",
+        "Innen/IRankenS.glb",
+        "Innen/ITafel.glb",
+        "Innen/IVaeterN.glb",
+        "Innen/IVaeterS.glb",
+        "Innen/IWestwand.glb"
+      ],
+      "dreiecke": 539233,
+      "nutzdaten_bytes": 96226604,
+      "gpu_obergrenze_mit_mips_bytes": 627747507,
+      "aabb_lokal_konservativ_m": [
+        [
+          11.3232,
+          -2.75,
+          -27.225
+        ],
+        [
+          103.74,
+          19.75,
+          27.225
+        ]
+      ],
+      "masse_m": [
+        92.4168,
+        22.5,
+        54.45
+      ]
+    },
+    "glocken": {
+      "anker": "T",
+      "module": [
+        "Turm/TNord_aa.glb",
+        "Turm/TNord_ab.glb",
+        "Turm/TNord_ba.glb",
+        "Turm/TNord_bb.glb",
+        "Turm/TOst_a.glb",
+        "Turm/TOst_b.glb",
+        "Turm/TSued_aa.glb",
+        "Turm/TSued_ab.glb",
+        "Turm/TSued_ba.glb",
+        "Turm/TSued_bb.glb",
+        "Turm/TWest_aa.glb",
+        "Turm/TWest_ab.glb",
+        "Turm/TWest_ba.glb",
+        "Turm/TWest_bb.glb",
+        "Turm/TBoden_a.glb",
+        "Turm/TBoden_b.glb",
+        "Turm/TGlockenN_a.glb",
+        "Turm/TGlockenN_b.glb",
+        "Turm/TGlockenS.glb",
+        "Turm/TStiege.glb",
+        "Turm/TStuhl.glb"
+      ],
+      "dreiecke": 198668,
+      "nutzdaten_bytes": 46103544,
+      "gpu_obergrenze_mit_mips_bytes": 444596232,
+      "aabb_lokal_konservativ_m": [
+        [
+          -8.897,
+          -0.014,
+          -8.897
+        ],
+        [
+          8.897,
+          61.54997,
+          8.897
+        ]
+      ],
+      "masse_m": [
+        17.794,
+        61.56397,
+        17.794
+      ]
+    },
+    "turm": {
+      "anker": "T",
+      "module": [
+        "Turm/THelm_aaa.glb",
+        "Turm/THelm_aab.glb",
+        "Turm/THelm_aba.glb",
+        "Turm/THelm_abb.glb",
+        "Turm/THelm_ba.glb",
+        "Turm/THelm_bba.glb",
+        "Turm/THelm_bbb.glb",
+        "Turm/TNord_aa.glb",
+        "Turm/TNord_ab.glb",
+        "Turm/TNord_ba.glb",
+        "Turm/TNord_bb.glb",
+        "Turm/TOst_a.glb",
+        "Turm/TOst_b.glb",
+        "Turm/TSchaftN.glb",
+        "Turm/TSchaftS.glb",
+        "Turm/TSockel.glb",
+        "Turm/TSued_aa.glb",
+        "Turm/TSued_ab.glb",
+        "Turm/TSued_ba.glb",
+        "Turm/TSued_bb.glb",
+        "Turm/TTreppeN.glb",
+        "Turm/TTreppeS.glb",
+        "Turm/TUhr.glb",
+        "Turm/TWest_aa.glb",
+        "Turm/TWest_ab.glb",
+        "Turm/TWest_ba.glb",
+        "Turm/TWest_bb.glb"
+      ],
+      "aabb_lokal_konservativ_m": [
+        [
+          -9.152759,
+          -0.02,
+          -14.951274
+        ],
+        [
+          9.152759,
+          101.195999,
+          14.951274
+        ]
+      ],
+      "masse_m": [
+        18.30552,
+        101.216,
+        29.90255
+      ],
+      "dreiecke": 239316,
+      "nutzdaten_bytes": 57212024,
+      "gpu_obergrenze_mit_mips_bytes": 617261747
+    },
+    "kern": {
+      "anker": "T",
+      "module": [
+        "Kern/KDachOst_aaa.glb",
+        "Kern/KDachOst_aab.glb",
+        "Kern/KDachOst_aba.glb",
+        "Kern/KDachOst_abb.glb",
+        "Kern/KDachOst_baa.glb",
+        "Kern/KDachOst_bab.glb",
+        "Kern/KDachOst_bb.glb",
+        "Kern/KDachWest_aa.glb",
+        "Kern/KDachWest_ab.glb",
+        "Kern/KDachWest_baa.glb",
+        "Kern/KDachWest_bab.glb",
+        "Kern/KDachWest_bb.glb",
+        "Kern/KLanghaus_aa.glb",
+        "Kern/KLanghaus_ab.glb",
+        "Kern/KLanghaus_ba.glb",
+        "Kern/KLanghaus_bb.glb",
+        "Kern/KQuerhaus_aa.glb",
+        "Kern/KQuerhaus_ab.glb",
+        "Kern/KQuerhaus_ba.glb",
+        "Kern/KQuerhaus_bb.glb",
+        "Turm/THelm_aaa.glb",
+        "Turm/THelm_aab.glb",
+        "Turm/THelm_aba.glb",
+        "Turm/THelm_abb.glb",
+        "Turm/THelm_ba.glb",
+        "Turm/THelm_bba.glb",
+        "Turm/THelm_bbb.glb",
+        "Turm/TNord_aa.glb",
+        "Turm/TNord_ab.glb",
+        "Turm/TNord_ba.glb",
+        "Turm/TNord_bb.glb",
+        "Turm/TOst_a.glb",
+        "Turm/TOst_b.glb",
+        "Turm/TSchaftN.glb",
+        "Turm/TSchaftS.glb",
+        "Turm/TSockel.glb",
+        "Turm/TSued_aa.glb",
+        "Turm/TSued_ab.glb",
+        "Turm/TSued_ba.glb",
+        "Turm/TSued_bb.glb",
+        "Turm/TTreppeN.glb",
+        "Turm/TTreppeS.glb",
+        "Turm/TUhr.glb",
+        "Turm/TWest_aa.glb",
+        "Turm/TWest_ab.glb",
+        "Turm/TWest_ba.glb",
+        "Turm/TWest_bb.glb"
+      ],
+      "aabb_lokal_konservativ_m": [
+        [
+          -9.152759,
+          -0.02,
+          -23.568399
+        ],
+        [
+          101.973999,
+          101.195999,
+          28.816
+        ]
+      ],
+      "masse_m": [
+        111.12676,
+        101.216,
+        52.3844
+      ],
+      "dreiecke": 266720,
+      "nutzdaten_bytes": 71100116,
+      "gpu_obergrenze_mit_mips_bytes": 1106597215
+    },
+    "sued_details": {
+      "anker": "T",
+      "module": [
+        "Detail/DStreben1.glb",
+        "Detail/DStreben2.glb",
+        "Detail/DStreben3.glb",
+        "Detail/DSuedfenster1.glb",
+        "Detail/DSuedfenster2.glb",
+        "Detail/DSuedfenster3.glb",
+        "Detail/DSuedfenster4.glb"
+      ],
+      "aabb_lokal_konservativ_m": [
+        [
+          22.934971,
+          0.005,
+          16.948999
+        ],
+        [
+          68.226028,
+          27.623909,
+          20.210487
+        ]
+      ],
+      "masse_m": [
+        45.29106,
+        27.61891,
+        3.26149
+      ],
+      "dreiecke": 68644,
+      "nutzdaten_bytes": 14162504,
+      "gpu_obergrenze_mit_mips_bytes": 130722477
+    }
+  },
+  "position_xyz": [
+    608.523500421962,
+    0.0,
+    -381.86944619097557
+  ],
+  "rotation_y_rad": 0.08726646259971647,
+  "pivot": "Mitte des Westturms, Höhenbezug Gelände",
+  "ausrichtung": "Y aufwärts, X in Richtung Ostchor, Z zum Markt",
+  "masse_m": {
+    "innen": [
+      92.4168,
+      22.5,
+      54.45
+    ],
+    "glocken": [
+      17.794,
+      61.56397,
+      17.794
+    ],
+    "turm": [
+      18.30552,
+      101.216,
+      29.90255
+    ],
+    "kern": [
+      111.12676,
+      101.216,
+      52.3844
+    ],
+    "sued_details": [
+      45.29106,
+      27.61891,
+      3.26149
+    ]
+  },
+  "frontpunkte_xz": [
+    [
+      620.4388,
+      -355.1362
+    ],
+    [
+      635.22233,
+      -356.4296
+    ]
+  ],
+  "frontbezug": "Vorhalle der Außenstudie, Projektwelt. P02 weicht davon ab.",
+  "boden_xz": [
+    [
+      615.49307,
+      -399.50399
+    ],
+    [
+      693.63458,
+      -406.34049
+    ],
+    [
+      696.5909,
+      -372.54956
+    ],
+    [
+      618.44939,
+      -365.71306
+    ]
+  ],
+  "sperre_xz": [
+    [
+      [
+        599.04418,
+        -389.82354
+      ],
+      [
+        616.47759,
+        -391.34876
+      ],
+      [
+        618.00282,
+        -373.91536
+      ],
+      [
+        600.56941,
+        -372.39013
+      ]
+    ],
+    [
+      [
+        611.90645,
+        -393.22751
+      ],
+      [
+        611.86284,
+        -392.22863
+      ],
+      [
+        611.56219,
+        -391.27508
+      ],
+      [
+        611.02498,
+        -390.43183
+      ],
+      [
+        610.28783,
+        -389.75635
+      ],
+      [
+        609.40096,
+        -389.29468
+      ],
+      [
+        608.42483,
+        -389.07828
+      ],
+      [
+        607.42595,
+        -389.12189
+      ],
+      [
+        606.4724,
+        -389.42255
+      ],
+      [
+        605.62915,
+        -389.95975
+      ],
+      [
+        604.95367,
+        -390.69691
+      ],
+      [
+        604.492,
+        -391.58377
+      ],
+      [
+        604.2756,
+        -392.5599
+      ],
+      [
+        604.31921,
+        -393.55878
+      ],
+      [
+        604.61987,
+        -394.51233
+      ],
+      [
+        605.15708,
+        -395.35558
+      ],
+      [
+        605.89423,
+        -396.03106
+      ],
+      [
+        606.78109,
+        -396.49273
+      ],
+      [
+        607.75722,
+        -396.70913
+      ],
+      [
+        608.7561,
+        -396.66552
+      ],
+      [
+        609.70966,
+        -396.36486
+      ],
+      [
+        610.5529,
+        -395.82765
+      ],
+      [
+        611.22838,
+        -395.0905
+      ],
+      [
+        611.69005,
+        -394.20364
+      ]
+    ],
+    [
+      [
+        613.82737,
+        -371.27138
+      ],
+      [
+        613.78375,
+        -370.2725
+      ],
+      [
+        613.4831,
+        -369.31895
+      ],
+      [
+        612.94589,
+        -368.4757
+      ],
+      [
+        612.20874,
+        -367.80022
+      ],
+      [
+        611.32188,
+        -367.33855
+      ],
+      [
+        610.34575,
+        -367.12215
+      ],
+      [
+        609.34687,
+        -367.16576
+      ],
+      [
+        608.39331,
+        -367.46641
+      ],
+      [
+        607.55006,
+        -368.00362
+      ],
+      [
+        606.87459,
+        -368.74078
+      ],
+      [
+        606.41292,
+        -369.62764
+      ],
+      [
+        606.19651,
+        -370.60377
+      ],
+      [
+        606.24013,
+        -371.60265
+      ],
+      [
+        606.54078,
+        -372.5562
+      ],
+      [
+        607.07799,
+        -373.39945
+      ],
+      [
+        607.81514,
+        -374.07493
+      ],
+      [
+        608.702,
+        -374.5366
+      ],
+      [
+        609.67813,
+        -374.753
+      ],
+      [
+        610.67701,
+        -374.70939
+      ],
+      [
+        611.63057,
+        -374.40873
+      ],
+      [
+        612.47382,
+        -373.87152
+      ],
+      [
+        613.14929,
+        -373.13437
+      ],
+      [
+        613.61096,
+        -372.24751
+      ]
+    ]
+  ],
+  "sperrhinweis": "Nur Westbau am Boden. Keine Übernahme als Kollision im Turmraum. Restliche Domkontur separat abgleichen.",
+  "innen_p02": {
+    "boden_xz": [
+      {
+        "id": "Halle",
+        "xz": [
+          [
+            615.63786,
+            -396.32355
+          ],
+          [
+            673.62515,
+            -401.29481
+          ],
+          [
+            676.05953,
+            -372.89897
+          ],
+          [
+            618.07224,
+            -367.92771
+          ],
+          [
+            615.63786,
+            -396.32355
+          ]
+        ],
+        "y": 0
+      },
+      {
+        "id": "Chor",
+        "xz": [
+          [
+            674.33411,
+            -393.02515
+          ],
+          [
+            707.01424,
+            -395.82682
+          ],
+          [
+            708.0307,
+            -383.97031
+          ],
+          [
+            675.35057,
+            -381.16864
+          ],
+          [
+            674.33411,
+            -393.02515
+          ]
+        ],
+        "y": 1.65
+      },
+      {
+        "id": "Sued",
+        "xz": [
+          [
+            675.35057,
+            -381.16864
+          ],
+          [
+            687.80489,
+            -382.23635
+          ],
+          [
+            689.60292,
+            -361.26328
+          ],
+          [
+            677.1486,
+            -360.19557
+          ],
+          [
+            675.35057,
+            -381.16864
+          ]
+        ],
+        "y": 0
+      },
+      {
+        "id": "Hasenkamp",
+        "xz": [
+          [
+            674.33411,
+            -393.02515
+          ],
+          [
+            686.78843,
+            -394.09286
+          ],
+          [
+            685.52853,
+            -408.78895
+          ],
+          [
+            685.52853,
+            -408.78895
+          ],
+          [
+            685.17817,
+            -410.38247
+          ],
+          [
+            684.42732,
+            -411.83101
+          ],
+          [
+            683.32714,
+            -413.03586
+          ],
+          [
+            681.95262,
+            -413.9149
+          ],
+          [
+            680.39741,
+            -414.40824
+          ],
+          [
+            678.76752,
+            -414.48225
+          ],
+          [
+            677.174,
+            -414.1319
+          ],
+          [
+            675.72546,
+            -413.38105
+          ],
+          [
+            674.52061,
+            -412.28087
+          ],
+          [
+            673.64157,
+            -410.90634
+          ],
+          [
+            673.14823,
+            -409.35114
+          ],
+          [
+            673.07421,
+            -407.72124
+          ],
+          [
+            674.33411,
+            -393.02515
+          ]
+        ],
+        "y": 0
+      },
+      {
+        "id": "Paradies",
+        "xz": [
+          [
+            626.57106,
+            -368.65631
+          ],
+          [
+            636.7039,
+            -369.525
+          ],
+          [
+            637.61786,
+            -358.86411
+          ],
+          [
+            627.48502,
+            -357.99542
+          ],
+          [
+            626.57106,
+            -368.65631
+          ]
+        ],
+        "y": 0
+      },
+      {
+        "id": "Krypta",
+        "xz": [
+          [
+            673.53533,
+            -392.97674
+          ],
+          [
+            706.81326,
+            -395.82967
+          ],
+          [
+            707.83314,
+            -383.9333
+          ],
+          [
+            674.55521,
+            -381.08038
+          ],
+          [
+            673.53533,
+            -392.97674
+          ]
+        ],
+        "y": -2.66
+      }
+    ],
+    "frontpunkte_xz": [
+      [
+        627.48502,
+        -357.99542
+      ],
+      [
+        637.61786,
+        -358.86411
+      ]
+    ],
+    "sperre_xz": [
+      [
+        [
+          636.42923,
+          -385.13861
+        ],
+        [
+          664.38667,
+          -387.5354
+        ],
+        [
+          664.07405,
+          -391.18203
+        ],
+        [
+          636.1166,
+          -388.78523
+        ]
+      ],
+      [
+        [
+          636.65643,
+          -382.48833
+        ],
+        [
+          664.61388,
+          -384.88513
+        ],
+        [
+          664.92651,
+          -381.2385
+        ],
+        [
+          636.96906,
+          -378.8417
+        ]
+      ]
+    ],
+    "wege": [
+      {
+        "id": "Portal_Plats",
+        "name": "Vom Domplatz in das Hauptschiff",
+        "lokal_xz": [
+          [
+            27.3,
+            26.01
+          ],
+          [
+            27.3,
+            20
+          ],
+          [
+            27.3,
+            14.25
+          ],
+          [
+            27.3,
+            7
+          ],
+          [
+            27.3,
+            0
+          ],
+          [
+            60.5,
+            0
+          ]
+        ],
+        "projekt_xz": [
+          [
+            634.0219,
+            -357.4919
+          ],
+          [
+            633.5086,
+            -363.48
+          ],
+          [
+            633.0174,
+            -369.209
+          ],
+          [
+            632.3981,
+            -376.4325
+          ],
+          [
+            631.8002,
+            -383.4069
+          ],
+          [
+            664.8789,
+            -386.2427
+          ]
+        ],
+        "zielebene_y": 0
+      },
+      {
+        "id": "Chortreppe",
+        "name": "Hauptschiff zum Hochchor",
+        "lokal_xz": [
+          [
+            60.5,
+            0
+          ],
+          [
+            63.5,
+            0
+          ],
+          [
+            70.5,
+            0
+          ],
+          [
+            88,
+            0
+          ]
+        ],
+        "projekt_xz": [
+          [
+            664.8789,
+            -386.2427
+          ],
+          [
+            667.8679,
+            -386.499
+          ],
+          [
+            674.8423,
+            -387.0969
+          ],
+          [
+            692.2784,
+            -388.5917
+          ]
+        ],
+        "zielebene_y": 0
+      },
+      {
+        "id": "Krypta_S",
+        "name": "Südlicher Abgang",
+        "lokal_xz": [
+          [
+            68.7,
+            12.0
+          ],
+          [
+            68.7,
+            14.5
+          ],
+          [
+            73.23,
+            14.5
+          ],
+          [
+            73.23,
+            13.65
+          ],
+          [
+            73.23,
+            5.9
+          ],
+          [
+            73.23,
+            3.8
+          ],
+          [
+            98.0,
+            3.8
+          ]
+        ],
+        "projekt_xz": [
+          [
+            674.0739,
+            -374.987
+          ],
+          [
+            674.2875,
+            -372.4961
+          ],
+          [
+            678.8009,
+            -372.8831
+          ],
+          [
+            678.7283,
+            -373.73
+          ],
+          [
+            678.0663,
+            -381.4516
+          ],
+          [
+            677.887,
+            -383.544
+          ],
+          [
+            702.5664,
+            -385.6597
+          ]
+        ],
+        "zielebene_y": -2.66
+      },
+      {
+        "id": "Krypta_N",
+        "name": "Nördlicher Abgang",
+        "lokal_xz": [
+          [
+            68.7,
+            -12.0
+          ],
+          [
+            68.7,
+            -14.5
+          ],
+          [
+            73.23,
+            -14.5
+          ],
+          [
+            73.23,
+            -13.65
+          ],
+          [
+            73.23,
+            -5.9
+          ],
+          [
+            73.23,
+            -3.8
+          ],
+          [
+            98.0,
+            -3.8
+          ]
+        ],
+        "projekt_xz": [
+          [
+            672.0239,
+            -398.8993
+          ],
+          [
+            671.8104,
+            -401.3901
+          ],
+          [
+            676.3238,
+            -401.7771
+          ],
+          [
+            676.3964,
+            -400.9302
+          ],
+          [
+            677.0584,
+            -393.2085
+          ],
+          [
+            677.2378,
+            -391.1162
+          ],
+          [
+            701.9173,
+            -393.232
+          ]
+        ],
+        "zielebene_y": -2.66
+      }
+    ],
+    "stufen": [
+      {
+        "treppe": "Hochchor",
+        "anzahl_modell": 10,
+        "steigung_m": 0.165,
+        "auftritt_m": 0.7
+      },
+      {
+        "treppe": "Krypta, beide Seiten",
+        "anzahl_modell": 14,
+        "steigung_m": 0.19,
+        "auftritt_m": 0.548
+      }
+    ],
+    "sperrhinweis": "Nur die zwei Bankblöcke. Grundflächen sind Bruttoflächen, Treppen, Säulen und übrige Ausstattung separat behandeln."
+  },
+  "glocken": {
+    "hoehe_boden_lokal": [
+      34.014,
+      40.452
+    ],
+    "hoehe_auge_lokal": [
+      35.714,
+      42.152
+    ],
+    "aussicht_lokal": [
+      1.593,
+      42.152,
+      7.88
+    ],
+    "oeffnung_oben_xz": [
+      [
+        -6.96,
+        -6.159
+      ],
+      [
+        -3.86,
+        -6.159
+      ],
+      [
+        -3.86,
+        -4.617
+      ],
+      [
+        -6.96,
+        -4.617
+      ]
+    ],
+    "podest_y": 38.239,
+    "stufen_je_lauf": [
+      11,
+      21
+    ],
+    "bewegung": "Kamerastationen. Kein Spielercontroller. Auf dem Boden Abstand von der Öffnung halten."
+  },
+  "quelle": [
+    "https://digital.ub.uni-paderborn.de/ihd/content/pageview/429714",
+    "https://digital.ub.uni-paderborn.de/ihd/content/pageview/429716",
+    "https://digital.ub.uni-paderborn.de/ihd/content/pageview/429722",
+    "https://digital.ub.uni-paderborn.de/ihd/content/pageview/429724",
+    "https://digital.ub.uni-paderborn.de/ihd/content/pageview/429726",
+    "https://www.paderborn.de/rathaus-service/download/Flyer_Bombenangriff.pdf#page=19",
+    "https://de.wikipedia.org/wiki/Paderborner_Dom#Apostelfiguren",
+    "P02 / einbau / Objekte.json",
+    "https://www.dom-paderborn.de/hoher-dom/glocken/",
+    "https://www.paderborn.de/rathaus-service/download/Flyer_Bombenangriff.pdf#page=14",
+    "https://dioezesanmuseum-paderborn.de/anbetung-der-hirten/",
+    "https://de.dehio.org/ausstattungsobjekt/paderborn-kath-dom-st-maria-st-liborius-und-kilian-dreikoenigsrelief",
+    "https://de.dehio.org/ausstattungsobjekt/paderborn-kath-dom-st-maria-st-liborius-und-kilian-rokokoaltar",
+    "https://www.orgel-owl.de/pb_dom_t.htm",
+    "https://www.lwl.org/westfaelische-geschichte/txt/wz-5699.pdf#page=33"
+  ],
+  "lizenz": "CC0 1.0 für die Modellarbeiten. Siehe LIZENZ.txt und Bestand/Materialnachweise.txt.",
+  "belegt": [
+    "Spitzhelm und Ecktürme vor dem Krieg",
+    "Paradies mit mittlerer Mariengruppe",
+    "Barockaltar nach Wiederaufstellung 1931",
+    "Feith-Orgel und Hallenkrypta"
+  ],
+  "vorschlag": [
+    "Sichtachsen und Höhen des Turms nach der Projektgeometrie",
+    "Fünf Glocken als Beispiel, Stuhl und Treppe frei entwickelt",
+    "Farben, Glas, Skulpturen, Uhrzeit und Altarbild angenähert"
+  ],
+  "offen": [
+    "Durchgängiger Aufstieg und Übergang ins Schiff",
+    "Turmaufmaß, historische Belegung, Altarbild und künstlerische Details",
+    "Anschluss beider Portalachsen sowie Spielflächen und Kollisionen",
+    "Domplatz, Nachbarschaft und Kreuzgang sind hier nicht vollständig modelliert"
+  ],
+  "einbau_freigegeben": false,
+  "dreiecke": 931529,
+  "nutzdaten_bytes": 194342144,
+  "modulwerte": "Messung/Modellwerte.json",
+  "pruefung": {
+    "glb": 110,
+    "validator_fehler_warnungen_infos_hinweise": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "browser": "Chromium, Three r128, WebGL mit SwiftShader. Einzelne Standorte und Lichtwechsel geprüft. Kein vollständiges Spiel."
+  },
+  "lod_vorschlag": "Lokal nach Raumzustand umschalten. Keine gleichzeitige Vollbelegung. In der Ferne die vorhandene Projektfassung. Keine eigene durchgehende LOD-Kette.",
+  "lieferumfang": "Die Zahlen in den Szeneneinträgen gelten für die einzeln ladbaren Bereiche. Weltlage, Sperrflächen, Frontpunkte, Quellen und offene Fragen aus dem Gesamtentwurf dienen der Orientierung. Kein freigegebener Einbau. Die Außenstudie ist nur in Teilen verfügbar. Die Ansicht turm nutzt 27 GLBs für den Westturm unter anderem mit Helm, Treppen und Uhr. Die GLBs für die vier Schallwände sind bereits in glocken enthalten. Szenen einzeln anzeigen. Die Gruppe kern enthält bereits den Westturm. Die Gruppe sued_details enthält sieben separate Aufsätze für Fenster und Pfeiler. Sie ist ohne die südliche Bestandsfassade unvollständig und nur zur Weiterbearbeitung vorgesehen."
+}

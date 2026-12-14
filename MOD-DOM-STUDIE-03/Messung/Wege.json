@@ -1,0 +1,121 @@
+{
+  "Tritt_Detail": "Bei tritt zählt frei als fehlende Stufenfläche bis 25 mm unter dem Start.",
+  "unten": {
+    "anzahl": 16,
+    "frei": 0,
+    "erstkontakt_min_m": 1.3088,
+    "testlaenge_m": 2.4
+  },
+  "unten_geneigt_6grad": {
+    "anzahl": 16,
+    "frei": 16,
+    "erstkontakt_min_m": null,
+    "testlaenge_m": 2.4
+  },
+  "oben": {
+    "anzahl": 16,
+    "frei": 16,
+    "erstkontakt_min_m": null,
+    "testlaenge_m": 2.4
+  },
+  "Markt": {
+    "anzahl": 1,
+    "frei": 1,
+    "erstkontakt_min_m": null,
+    "testlaenge_m": 20
+  },
+  "Lamellen": {
+    "anzahl": 1,
+    "frei": 1,
+    "erstkontakt_min_m": null,
+    "testlaenge_m": 20
+  },
+  "Turm_Suedgang": {
+    "anzahl": 147,
+    "frei": 147,
+    "erstkontakt_min_m": 11.35,
+    "testlaenge_m": 8.96
+  },
+  "Turm_Fenster": {
+    "anzahl": 147,
+    "frei": 147,
+    "erstkontakt_min_m": 1.99,
+    "testlaenge_m": 1.8499999999999996
+  },
+  "Turm_Westgang": {
+    "anzahl": 147,
+    "frei": 147,
+    "erstkontakt_min_m": 9.451,
+    "testlaenge_m": 8.98
+  },
+  "Lauf_oben": {
+    "oben": {
+      "anzahl": 77,
+      "frei": 77,
+      "erstkontakt_min_m": 7.4005,
+      "testlaenge_m": 1.9
+    },
+    "tritt": {
+      "anzahl": 77,
+      "frei": 0,
+      "erstkontakt_min_m": 0.007,
+      "testlaenge_m": 0.025
+    }
+  },
+  "Lauf_unten": {
+    "oben": {
+      "anzahl": 147,
+      "frei": 147,
+      "erstkontakt_min_m": 2.3132,
+      "testlaenge_m": 1.9
+    },
+    "tritt": {
+      "anzahl": 147,
+      "frei": 0,
+      "erstkontakt_min_m": 0.0068,
+      "testlaenge_m": 0.025
+    }
+  },
+  "Mittelgang": {
+    "anzahl": 147,
+    "frei": 147,
+    "erstkontakt_min_m": 41.38,
+    "testlaenge_m": 41.08
+  },
+  "Hochchor": {
+    "anzahl": 147,
+    "frei": 147,
+    "erstkontakt_min_m": 21.18,
+    "testlaenge_m": 20.805000000000007
+  },
+  "Krypta": {
+    "anzahl": 147,
+    "frei": 147,
+    "erstkontakt_min_m": 24.92,
+    "testlaenge_m": 21.0
+  },
+  "Paradies_-1": {
+    "anzahl": 147,
+    "frei": 147,
+    "erstkontakt_min_m": 36.51,
+    "testlaenge_m": 10.88
+  },
+  "Seitenschiff_-1": {
+    "anzahl": 147,
+    "frei": 147,
+    "erstkontakt_min_m": 48.915,
+    "testlaenge_m": 47.33
+  },
+  "Paradies_1": {
+    "anzahl": 147,
+    "frei": 147,
+    "erstkontakt_min_m": 36.51,
+    "testlaenge_m": 10.88
+  },
+  "Seitenschiff_1": {
+    "anzahl": 147,
+    "frei": 147,
+    "erstkontakt_min_m": 48.915,
+    "testlaenge_m": 47.33
+  }
+}

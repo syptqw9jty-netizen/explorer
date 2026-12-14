@@ -1,0 +1,25 @@
+{
+  "spalten": [
+    "Three",
+    "Dreiecke Szene",
+    "Dreiecke Frustum",
+    "Texturinstanzen geladen",
+    "WebGL Fehlercode"
+  ],
+  "messung": {
+    "innen": [
+      "128",
+      539233,
+      430739,
+      88,
+      0
+    ],
+    "glocken": [
+      "128",
+      198668,
+      197948,
+      31,
+      0
+    ]
+  }
+}

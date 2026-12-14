@@ -1,0 +1,19 @@
+Paderborn 1933 · Domstudie 03 · private Projektübergabe
+
+Die neu erstellten Geometrien, Materialbearbeitungen und das Lademodul stehen, soweit eigene Rechte entstehen, unter CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Grundlage der Innenfassung sind die CC0-Eigenmodelle von P02 und Dom innen 02. Der Hintergrund im separaten Glockenturm-Rundgang verwendet den CC0-Marktausschnitt aus P03. Die älteren Projektmodule unter Bestand sind CC0-Zulieferungen. Ihr Materialnachweis liegt in Bestand/Materialnachweise.txt. Die A-Varianten wurden hier für die Nahansicht mit neu berechneter AO, aufgeteilten Meshes und angepassten PBR-Materialien abgeleitet. Domkern und Turm wurden für diese Fassung neu konstruiert. Die ursprüngliche Spielhülle und fremde Archivbilder sind nicht enthalten.
+
+Materialgrundlagen von Poly Haven, CC0 · https://polyhaven.com/license
+Rustic Stone Wall · Dimitrios Savva · https://polyhaven.com/a/rustic_stone_wall
+Rusty Metal Sheet · Amal Kumar · https://polyhaven.com/a/rusty_metal_sheet
+Rough Block Wall · Rob Tuytel · https://polyhaven.com/a/rough_block_wall
+Sandstone Cracks · Rob Tuytel · https://polyhaven.com/a/sandstone_cracks
+Fine Grained Wood · Rob Tuytel · https://polyhaven.com/a/fine_grained_wood
+Testboden Cobblestone 04 · Charlotte Baglioni · https://polyhaven.com/a/cobblestone_04
+
+Datenbezug der Ausgangsmodelle unter anderem Land NRW, Geobasis NRW, LoD2-Gebäudemodell, Datenlizenz Deutschland – Zero – Version 2.0.
+https://www.govdata.de/dl-de/zero-2-0
+Quellen und Beleggrenzen siehe analyse.md und karte.json. Keine Übernahme von historischen Fotos als Textur. Die Bilder sind eigene Browseraufnahmen. Rechte am Kontext der Spielwelt bleiben unberührt.
+Three.js und GLTFLoader der separat bereitgestellten 3D-Ansichten stehen unter MIT. Wortlaut in Three-MIT.txt.

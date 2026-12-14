@@ -1,0 +1,4708 @@
+{
+  "Basis/Bankwerk.glb": {
+    "datei": "Bankwerk.glb",
+    "sha256": "2c7eaa1157ec1630f61c24cf616512cfe031173c7662cb0be43b985092845893",
+    "dreiecke": 21160,
+    "nutzdaten_bytes": 3295432,
+    "materialien": 2,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 25165824,
+    "masse_m": [
+      28.0075,
+      1.03465,
+      9.961
+    ],
+    "aabb_m": [
+      [
+        32.079498,
+        0.0,
+        -4.9805
+      ],
+      [
+        60.087002,
+        1.03465,
+        4.9805
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "DI33_Bankwerk_Nussbaum": 87.63,
+      "DI33_Bankwerk_Holzlicht": 106.75
+    },
+    "ao_dreiecke": 21160,
+    "ao_min_px_m": 31.50304758793786,
+    "ao_unter_30": 0
+  },
+  "Basis/Chor.glb": {
+    "datei": "Chor.glb",
+    "sha256": "20625ce9ca890f03281c1556481ca6898c0b4b35fce19f2fb296da76d5b1caeb",
+    "dreiecke": 25914,
+    "nutzdaten_bytes": 3189340,
+    "materialien": 9,
+    "bilder": 9,
+    "max_textur_px": 1024,
+    "gpu_mit_mips_bytes": 14680064,
+    "masse_m": [
+      40.02071,
+      19.3,
+      54.16324
+    ],
+    "aabb_m": [
+      [
+        63.474998,
+        -0.09,
+        -26.971859
+      ],
+      [
+        103.495705,
+        19.209999,
+        27.191378
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "DI33_Chor_stein": 153.16,
+      "DI33_Chor_kalk": 182.33,
+      "DI33_Chor_hellglas": 152.99,
+      "DI33_Chor_blauglas": 135.08,
+      "DI33_Chor_honigglas": 142.72,
+      "DI33_Chor_roseton": 118.21,
+      "DI33_Chor_steinsand": 155.61,
+      "DI33_Chor_hellstein": 175.23,
+      "DI33_Chor_eisen": 58.38
+    },
+    "ao_dreiecke": 0,
+    "ao_min_px_m": null,
+    "ao_unter_30": 0
+  },
+  "Basis/Fenster.glb": {
+    "datei": "Fenster.glb",
+    "sha256": "0e58d437ab7348921ece1dcbf548a64253fd7342212960134180d9535f94cc32",
+    "dreiecke": 5004,
+    "nutzdaten_bytes": 1403756,
+    "materialien": 3,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 25864875,
+    "masse_m": [
+      45.23,
+      12.1982,
+      28.528
+    ],
+    "aabb_m": [
+      [
+        23.135,
+        4.51,
+        -14.264
+      ],
+      [
+        68.364998,
+        16.708197,
+        14.264
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "DI33_Fenster_Fassung": 53.89,
+      "DI33_Fenster_Profil": 164.87,
+      "DI33_Fenster_Rippenstein": 137.62
+    },
+    "ao_dreiecke": 5004,
+    "ao_min_px_m": 39.06063793625234,
+    "ao_unter_30": 0
+  },
+  "Basis/Gestuehl.glb": {
+    "datei": "Gestuehl.glb",
+    "sha256": "1f5d8d2fea6ec0d16904e51770ed8f69b13b0b0783f6203f75de91a28270f506",
+    "dreiecke": 9895,
+    "nutzdaten_bytes": 1223376,
+    "materialien": 7,
+    "bilder": 6,
+    "max_textur_px": 512,
+    "gpu_mit_mips_bytes": 6291456,
+    "masse_m": [
+      27.9663,
+      6.79,
+      28.1694
+    ],
+    "aabb_m": [
+      [
+        32.1287,
+        0.0,
+        -14.0847
+      ],
+      [
+        60.095001,
+        6.79,
+        14.0847
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "DI33_Gestuehl_holz": 89.62,
+      "DI33_Gestuehl_dunkelholz": 68.59,
+      "DI33_Gestuehl_eiche": 89.82,
+      "DI33_Gestuehl_eisen": 58.38,
+      "DI33_Gestuehl_messing": 118.99,
+      "DI33_Gestuehl_rotmarmor": 93.61,
+      "DI33_Gestuehl_gold": 151.34
+    },
+    "ao_dreiecke": 0,
+    "ao_min_px_m": null,
+    "ao_unter_30": 0
+  },
+  "Basis/Gewoelbe.glb": {
+    "datei": "Gewoelbe.glb",
+    "sha256": "e4f328bf8d2147edc370f95b0420663230b316dc06f3aa1e1e92e1d8bf0c00a5",
+    "dreiecke": 26024,
+    "nutzdaten_bytes": 3366236,
+    "materialien": 2,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 25165824,
+    "masse_m": [
+      58.6122,
+      8.88597,
+      13.944
+    ],
+    "aabb_m": [
+      [
+        12.098324,
+        10.244,
+        -6.972
+      ],
+      [
+        70.710526,
+        19.129971,
+        6.972
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "DI33_Gewoelbe_Rippenstein": 137.62,
+      "DI33_Gewoelbe_Profil": 164.87
+    },
+    "ao_dreiecke": 26024,
+    "ao_min_px_m": 30.727261728046525,
+    "ao_unter_30": 0
+  },
+  "Basis/Halle.glb": {
+    "datei": "Halle.glb",
+    "sha256": "a51eff0a42b13e3a6c22bccdfaa79ef5f9fcc0bc560303ab4e672538e0b31cca",
+    "dreiecke": 44360,
+    "nutzdaten_bytes": 4922048,
+    "materialien": 10,
+    "bilder": 10,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 25864875,
+    "masse_m": [
+      60.1536,
+      19.25,
+      30.2336
+    ],
+    "aabb_m": [
+      [
+        11.3232,
+        -0.09,
+        -15.1168
+      ],
+      [
+        71.476799,
+        19.16,
+        15.1168
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "DI33_Halle_stein": 153.16,
+      "DI33_Halle_kalk": 182.33,
+      "DI33_Halle_steinsand": 155.61,
+      "DI33_Halle_hellstein": 175.23,
+      "DI33_Halle_hellglas": 152.99,
+      "DI33_Halle_blauglas": 135.08,
+      "DI33_Halle_honigglas": 142.72,
+      "DI33_Halle_roseton": 118.21,
+      "DI33_Halle_eisen": 58.38,
+      "DI33_Halle_Pfeilerfuss": 153.16
+    },
+    "ao_dreiecke": 8,
+    "ao_min_px_m": 34.481940192145274,
+    "ao_unter_30": 0
+  },
+  "Basis/Hochaltar.glb": {
+    "datei": "Hochaltar.glb",
+    "sha256": "3709dc99b65b803e5791ca1cff1ebeae2f618427f2f3f8c0775363f4fb204b8b",
+    "dreiecke": 5940,
+    "nutzdaten_bytes": 906632,
+    "materialien": 6,
+    "bilder": 6,
+    "max_textur_px": 512,
+    "gpu_mit_mips_bytes": 6291456,
+    "masse_m": [
+      11.07,
+      13.44,
+      7.51
+    ],
+    "aabb_m": [
+      [
+        91.900002,
+        1.67,
+        -3.755
+      ],
+      [
+        102.970001,
+        15.11,
+        3.755
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "DI33_Hochaltar_rotmarmor": 93.61,
+      "DI33_Hochaltar_hellstein": 175.23,
+      "DI33_Hochaltar_steinsand": 155.61,
+      "DI33_Hochaltar_gold": 151.34,
+      "DI33_Hochaltar_dunkelholz": 68.59,
+      "DI33_Hochaltar_nacht": 63.74
+    },
+    "ao_dreiecke": 0,
+    "ao_min_px_m": null,
+    "ao_unter_30": 0
+  },
+  "Basis/Krypta.glb": {
+    "datei": "Krypta.glb",
+    "sha256": "221472101b1dfc5f87775f343fa204af2f0463c1c368f2c74268130190664df0",
+    "dreiecke": 25544,
+    "nutzdaten_bytes": 3211480,
+    "materialien": 5,
+    "bilder": 7,
+    "max_textur_px": 1024,
+    "gpu_mit_mips_bytes": 13981014,
+    "masse_m": [
+      33.59297,
+      3.99,
+      27.345
+    ],
+    "aabb_m": [
+      [
+        69.603516,
+        -2.75,
+        -13.6725
+      ],
+      [
+        103.196487,
+        1.24,
+        13.6725
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "DI33_Krypta_stein": 153.16,
+      "DI33_Krypta_kalk": 182.33,
+      "DI33_Krypta_steinsand": 155.61,
+      "DI33_Krypta_hellstein": 175.23,
+      "DI33_Krypta_hellglas": 152.99
+    },
+    "ao_dreiecke": 0,
+    "ao_min_px_m": null,
+    "ao_unter_30": 0
+  },
+  "Basis/Paradies.glb": {
+    "datei": "Paradies.glb",
+    "sha256": "0b279d325bcaaf22bf1f126bb0513ddc7095075bcaac6d204c36a30a4b16e7f2",
+    "dreiecke": 7214,
+    "nutzdaten_bytes": 1133636,
+    "materialien": 6,
+    "bilder": 8,
+    "max_textur_px": 512,
+    "gpu_mit_mips_bytes": 11184811,
+    "masse_m": [
+      11.6836,
+      18.14,
+      13.365
+    ],
+    "aabb_m": [
+      [
+        20.0732,
+        -0.09,
+        12.835
+      ],
+      [
+        31.7568,
+        18.049999,
+        26.200001
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "DI33_Paradies_stein": 153.16,
+      "DI33_Paradies_kalk": 182.33,
+      "DI33_Paradies_steinsand": 155.61,
+      "DI33_Paradies_hellstein": 175.23,
+      "DI33_Paradies_dunkelholz": 68.59,
+      "DI33_Paradies_eiche": 89.82
+    },
+    "ao_dreiecke": 0,
+    "ao_min_px_m": null,
+    "ao_unter_30": 0
+  },
+  "Basis/Westwerk.glb": {
+    "datei": "Westwerk.glb",
+    "sha256": "d0bdfffc2742e9ba9689d553dfb1517150eaa2e077fb5bb71dd50e096eaf8da7",
+    "dreiecke": 2228,
+    "nutzdaten_bytes": 477044,
+    "materialien": 8,
+    "bilder": 6,
+    "max_textur_px": 512,
+    "gpu_mit_mips_bytes": 6291456,
+    "masse_m": [
+      1.56585,
+      14.95,
+      17.75
+    ],
+    "aabb_m": [
+      [
+        12.155,
+        0.0,
+        -12.64
+      ],
+      [
+        13.72085,
+        14.95,
+        5.11
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "DI33_Westwerk_dunkelholz": 68.59,
+      "DI33_Westwerk_eiche": 89.82,
+      "DI33_Westwerk_orgel": 124.3,
+      "DI33_Westwerk_ocker": 133.78,
+      "DI33_Westwerk_grabstein": 117.8,
+      "DI33_Westwerk_rotmarmor": 93.61,
+      "DI33_Westwerk_steinsand": 155.61,
+      "DI33_Westwerk_hellstein": 175.23
+    },
+    "ao_dreiecke": 0,
+    "ao_min_px_m": null,
+    "ao_unter_30": 0
+  },
+  "Detail/DStreben1.glb": {
+    "datei": "DStreben1.glb",
+    "sha256": "908db1629e88a78fb89db8a79e5fa9f590b07def774f5ffd9a82b24709a8f9f7",
+    "dreiecke": 6812,
+    "nutzdaten_bytes": 1351596,
+    "materialien": 5,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 9087659,
+    "masse_m": [
+      2.241,
+      19.76,
+      3.11949
+    ],
+    "aabb_m": [
+      [
+        33.037899,
+        0.005,
+        17.091
+      ],
+      [
+        35.2789,
+        19.764999,
+        20.210487
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_DStreben1_Laibung": 178.06,
+      "PB03_DStreben1_Grat": 100.58,
+      "PB03_DStreben1_Blei": 75.1,
+      "PB03_DStreben1_Guss": 69.54,
+      "PB03_DStreben1_Zinn": 151.13
+    },
+    "ao_dreiecke": 6812,
+    "ao_min_px_m": 34.989592302242414,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 93219,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Detail/DStreben2.glb": {
+    "datei": "DStreben2.glb",
+    "sha256": "5918c1ca983ba6038b956860c007a24ec9b8d320c4ae8bc4c7b8aa8786bd7734",
+    "dreiecke": 6812,
+    "nutzdaten_bytes": 1351564,
+    "materialien": 5,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 9087659,
+    "masse_m": [
+      2.241,
+      19.76,
+      3.11949
+    ],
+    "aabb_m": [
+      [
+        44.3004,
+        0.005,
+        17.091
+      ],
+      [
+        46.541401,
+        19.764999,
+        20.210487
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_DStreben2_Laibung": 178.06,
+      "PB03_DStreben2_Grat": 100.58,
+      "PB03_DStreben2_Blei": 75.1,
+      "PB03_DStreben2_Guss": 69.54,
+      "PB03_DStreben2_Zinn": 151.13
+    },
+    "ao_dreiecke": 6812,
+    "ao_min_px_m": 34.990683192303955,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 93219,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Detail/DStreben3.glb": {
+    "datei": "DStreben3.glb",
+    "sha256": "72087969adc3ecfee3dccebce3289abfa3615bf97127564affb3df16247f9ca2",
+    "dreiecke": 6812,
+    "nutzdaten_bytes": 1351536,
+    "materialien": 5,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 9087659,
+    "masse_m": [
+      2.241,
+      19.76,
+      3.11949
+    ],
+    "aabb_m": [
+      [
+        55.562901,
+        0.005,
+        17.091
+      ],
+      [
+        57.803902,
+        19.764999,
+        20.210487
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_DStreben3_Laibung": 178.06,
+      "PB03_DStreben3_Grat": 100.58,
+      "PB03_DStreben3_Blei": 75.1,
+      "PB03_DStreben3_Guss": 69.54,
+      "PB03_DStreben3_Zinn": 151.13
+    },
+    "ao_dreiecke": 6812,
+    "ao_min_px_m": 34.989592302242414,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 93219,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Detail/DSuedfenster1.glb": {
+    "datei": "DSuedfenster1.glb",
+    "sha256": "3be8ee8a96467ece8e75ba50e71e7cad7143d96f6abeda2ac502a3c4f0bdf356",
+    "dreiecke": 11940,
+    "nutzdaten_bytes": 2511184,
+    "materialien": 8,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 25864875,
+    "masse_m": [
+      11.50406,
+      20.10641,
+      0.713
+    ],
+    "aabb_m": [
+      [
+        22.934971,
+        7.5175,
+        16.948999
+      ],
+      [
+        34.43903,
+        27.623909,
+        17.662001
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_DSuedfenster1_Blei": 75.1,
+      "PB03_DSuedfenster1_Profil": 164.87,
+      "PB03_DSuedfenster1_Konsole": 130.22,
+      "PB03_DSuedfenster1_Guss": 69.54,
+      "PB03_DSuedfenster1_Zinn": 151.13,
+      "PB03_DSuedfenster1_Laibung": 178.06,
+      "PB03_DSuedfenster1_Stufe": 164.49,
+      "PB03_DSuedfenster1_Grat": 100.58
+    },
+    "ao_dreiecke": 11940,
+    "ao_min_px_m": 34.97091340083491,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 184343,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Detail/DSuedfenster2.glb": {
+    "datei": "DSuedfenster2.glb",
+    "sha256": "b3d3c256372a705aac17e21c03bf718b429086d935a5f5562809c88964d80d08",
+    "dreiecke": 12612,
+    "nutzdaten_bytes": 2611600,
+    "materialien": 8,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 25864875,
+    "masse_m": [
+      11.50406,
+      20.10641,
+      0.713
+    ],
+    "aabb_m": [
+      [
+        34.196972,
+        7.5175,
+        16.948999
+      ],
+      [
+        45.701031,
+        27.623909,
+        17.662001
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_DSuedfenster2_Blei": 75.1,
+      "PB03_DSuedfenster2_Profil": 164.87,
+      "PB03_DSuedfenster2_Konsole": 130.22,
+      "PB03_DSuedfenster2_Guss": 69.54,
+      "PB03_DSuedfenster2_Zinn": 151.13,
+      "PB03_DSuedfenster2_Laibung": 178.06,
+      "PB03_DSuedfenster2_Stufe": 164.49,
+      "PB03_DSuedfenster2_Grat": 100.58
+    },
+    "ao_dreiecke": 12612,
+    "ao_min_px_m": 34.97091340083491,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 190834,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Detail/DSuedfenster3.glb": {
+    "datei": "DSuedfenster3.glb",
+    "sha256": "265c20a9a89ac3d12a347ed3fd616041b82741fa227341ccfee3c00d06d51354",
+    "dreiecke": 11044,
+    "nutzdaten_bytes": 2371596,
+    "materialien": 7,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 25864875,
+    "masse_m": [
+      11.50406,
+      20.10641,
+      0.713
+    ],
+    "aabb_m": [
+      [
+        45.459972,
+        7.5175,
+        16.948999
+      ],
+      [
+        56.964027,
+        27.623909,
+        17.662001
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_DSuedfenster3_Blei": 75.1,
+      "PB03_DSuedfenster3_Profil": 164.87,
+      "PB03_DSuedfenster3_Konsole": 130.22,
+      "PB03_DSuedfenster3_Guss": 69.54,
+      "PB03_DSuedfenster3_Zinn": 151.13,
+      "PB03_DSuedfenster3_Stufe": 164.49,
+      "PB03_DSuedfenster3_Grat": 100.58
+    },
+    "ao_dreiecke": 11044,
+    "ao_min_px_m": 34.97091340083491,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 175168,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Detail/DSuedfenster4.glb": {
+    "datei": "DSuedfenster4.glb",
+    "sha256": "50f1e215e2b4ea8ccc489646f518f511788b3b9e6fb1b442f33a0e09d7dc08c3",
+    "dreiecke": 12612,
+    "nutzdaten_bytes": 2613428,
+    "materialien": 8,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 25864875,
+    "masse_m": [
+      11.50406,
+      20.10641,
+      0.713
+    ],
+    "aabb_m": [
+      [
+        56.72197,
+        7.5175,
+        16.948999
+      ],
+      [
+        68.226028,
+        27.623909,
+        17.662001
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_DSuedfenster4_Blei": 75.1,
+      "PB03_DSuedfenster4_Profil": 164.87,
+      "PB03_DSuedfenster4_Konsole": 130.22,
+      "PB03_DSuedfenster4_Guss": 69.54,
+      "PB03_DSuedfenster4_Zinn": 151.13,
+      "PB03_DSuedfenster4_Laibung": 178.06,
+      "PB03_DSuedfenster4_Stufe": 164.49,
+      "PB03_DSuedfenster4_Grat": 100.58
+    },
+    "ao_dreiecke": 12612,
+    "ao_min_px_m": 34.97091340083491,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 191154,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IApostel1.glb": {
+    "datei": "IApostel1.glb",
+    "sha256": "a69a6fa1f664d8f38309b5defcce9bfea2432b4cc5c874b2bd7f210202dc1da7",
+    "dreiecke": 13392,
+    "nutzdaten_bytes": 2483976,
+    "materialien": 4,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 8388608,
+    "masse_m": [
+      1.09363,
+      3.2731,
+      11.20736
+    ],
+    "aabb_m": [
+      [
+        20.35828,
+        2.895725,
+        -5.603678
+      ],
+      [
+        21.451914,
+        6.16883,
+        5.603678
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IApostel1_Konsole": 130.22,
+      "PB03_IApostel1_Lichtkante": 190.45,
+      "PB03_IApostel1_Figurenstein": 191.4,
+      "PB03_IApostel1_Patina": 148.65
+    },
+    "ao_dreiecke": 13392,
+    "ao_min_px_m": 34.917025450363994,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 183101,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IApostel2.glb": {
+    "datei": "IApostel2.glb",
+    "sha256": "7d313878481494cd631cf31c5b2384f79bc856230b581f11d4a6facdcd8988f0",
+    "dreiecke": 13936,
+    "nutzdaten_bytes": 2577196,
+    "materialien": 4,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 8388608,
+    "masse_m": [
+      1.0782,
+      3.2731,
+      11.20736
+    ],
+    "aabb_m": [
+      [
+        30.473715,
+        2.895725,
+        -5.603678
+      ],
+      [
+        31.551914,
+        6.16883,
+        5.603678
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IApostel2_Konsole": 130.22,
+      "PB03_IApostel2_Lichtkante": 190.45,
+      "PB03_IApostel2_Figurenstein": 191.4,
+      "PB03_IApostel2_Patina": 148.65
+    },
+    "ao_dreiecke": 13936,
+    "ao_min_px_m": 34.95106023756461,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 188989,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IApostel3.glb": {
+    "datei": "IApostel3.glb",
+    "sha256": "0013a23377f4707814d81ab4c731f0ee8b3e426555546a3e4d1ddbd3a725997d",
+    "dreiecke": 13936,
+    "nutzdaten_bytes": 2575512,
+    "materialien": 4,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 8388608,
+    "masse_m": [
+      1.97072,
+      3.2731,
+      11.20736
+    ],
+    "aabb_m": [
+      [
+        39.581192,
+        2.895725,
+        -5.603678
+      ],
+      [
+        41.551914,
+        6.16883,
+        5.603678
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IApostel3_Konsole": 130.22,
+      "PB03_IApostel3_Lichtkante": 190.45,
+      "PB03_IApostel3_Figurenstein": 191.4,
+      "PB03_IApostel3_Patina": 148.65
+    },
+    "ao_dreiecke": 13936,
+    "ao_min_px_m": 34.95877471035278,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 189287,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IApostel4.glb": {
+    "datei": "IApostel4.glb",
+    "sha256": "2ea6ea64b039909bcfe0667bc879b3789e6f6a20ea8225f548a03ec97f5780e0",
+    "dreiecke": 13392,
+    "nutzdaten_bytes": 2484164,
+    "materialien": 4,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 8388608,
+    "masse_m": [
+      1.10407,
+      3.2731,
+      11.20736
+    ],
+    "aabb_m": [
+      [
+        50.147846,
+        2.895725,
+        -5.603678
+      ],
+      [
+        51.251915,
+        6.16883,
+        5.603678
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IApostel4_Konsole": 130.22,
+      "PB03_IApostel4_Lichtkante": 190.45,
+      "PB03_IApostel4_Figurenstein": 191.4,
+      "PB03_IApostel4_Patina": 148.65
+    },
+    "ao_dreiecke": 13392,
+    "ao_min_px_m": 34.96135075259459,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 183481,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IApostel5.glb": {
+    "datei": "IApostel5.glb",
+    "sha256": "5bb13ce3210e9c11b3e67aa8ccce4eebcad9cbf74c3c3039511ba6bf0c22e809",
+    "dreiecke": 13936,
+    "nutzdaten_bytes": 2573320,
+    "materialien": 4,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 8388608,
+    "masse_m": [
+      1.10326,
+      3.2731,
+      11.20736
+    ],
+    "aabb_m": [
+      [
+        60.048656,
+        2.895725,
+        -5.603678
+      ],
+      [
+        61.151913,
+        6.16883,
+        5.603678
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IApostel5_Konsole": 130.22,
+      "PB03_IApostel5_Lichtkante": 190.45,
+      "PB03_IApostel5_Figurenstein": 191.4,
+      "PB03_IApostel5_Patina": 148.65
+    },
+    "ao_dreiecke": 13936,
+    "ao_min_px_m": 34.95106023756461,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 188756,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IApostel6.glb": {
+    "datei": "IApostel6.glb",
+    "sha256": "a3193987561a2c75cf37d248f98eed2d5b511c6098dd446463d4a37494fd105e",
+    "dreiecke": 13476,
+    "nutzdaten_bytes": 2500068,
+    "materialien": 4,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 8388608,
+    "masse_m": [
+      1.07819,
+      3.2731,
+      11.20736
+    ],
+    "aabb_m": [
+      [
+        69.973717,
+        2.895725,
+        -5.603678
+      ],
+      [
+        71.05191,
+        6.16883,
+        5.603678
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IApostel6_Konsole": 130.22,
+      "PB03_IApostel6_Lichtkante": 190.45,
+      "PB03_IApostel6_Figurenstein": 191.4,
+      "PB03_IApostel6_Patina": 148.65
+    },
+    "ao_dreiecke": 13476,
+    "ao_min_px_m": 34.95877471035278,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 185123,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IBaldachinL.glb": {
+    "datei": "IBaldachinL.glb",
+    "sha256": "0ea3a0f50dee3d12f382856121e5e9eb1df39a6de16af56161096ed0659113da",
+    "dreiecke": 3884,
+    "nutzdaten_bytes": 908568,
+    "materialien": 4,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 8388608,
+    "masse_m": [
+      4.92412,
+      3.974,
+      1.33222
+    ],
+    "aabb_m": [
+      [
+        21.707876,
+        0.0,
+        13.876445
+      ],
+      [
+        26.632,
+        3.974,
+        15.208664
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IBaldachinL_Konsole": 130.22,
+      "PB03_IBaldachinL_Profil": 164.87,
+      "PB03_IBaldachinL_Rippenstein": 137.61,
+      "PB03_IBaldachinL_Laibung": 178.06
+    },
+    "ao_dreiecke": 3884,
+    "ao_min_px_m": 34.99717477082897,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 70547,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IBaldachinR.glb": {
+    "datei": "IBaldachinR.glb",
+    "sha256": "133100a03d27b1503897623b62cd226a5b72a982681e362b868d17d88113a079",
+    "dreiecke": 3632,
+    "nutzdaten_bytes": 846916,
+    "materialien": 4,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 8388608,
+    "masse_m": [
+      2.53978,
+      3.392,
+      1.33222
+    ],
+    "aabb_m": [
+      [
+        28.212341,
+        0.582,
+        13.876445
+      ],
+      [
+        30.752123,
+        3.974,
+        15.208664
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IBaldachinR_Konsole": 130.22,
+      "PB03_IBaldachinR_Profil": 164.87,
+      "PB03_IBaldachinR_Rippenstein": 137.61,
+      "PB03_IBaldachinR_Laibung": 178.06
+    },
+    "ao_dreiecke": 3632,
+    "ao_min_px_m": 34.9973388725283,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 63427,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IBankN.glb": {
+    "datei": "IBankN.glb",
+    "sha256": "46630fb39af077f79fbd0496a9ccb912477902d1fe2c092e4416d2c8a1a484e0",
+    "dreiecke": 10488,
+    "nutzdaten_bytes": 2059936,
+    "materialien": 2,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 8388608,
+    "masse_m": [
+      27.64402,
+      0.73488,
+      3.664
+    ],
+    "aabb_m": [
+      [
+        32.119339,
+        0.2,
+        -4.992
+      ],
+      [
+        59.763363,
+        0.934875,
+        -1.328
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IBankN_Holzlicht": 106.75,
+      "PB03_IBankN_Nussbaum": 87.63
+    },
+    "ao_dreiecke": 10488,
+    "ao_min_px_m": 34.99586307618362,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 78280,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IBankS.glb": {
+    "datei": "IBankS.glb",
+    "sha256": "97fffcf91f24b8fb74140192f4f54e14c181e50f16fde45b7753b328df39800b",
+    "dreiecke": 10488,
+    "nutzdaten_bytes": 2060360,
+    "materialien": 2,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 8388608,
+    "masse_m": [
+      27.64402,
+      0.73488,
+      3.664
+    ],
+    "aabb_m": [
+      [
+        32.119339,
+        0.2,
+        1.328
+      ],
+      [
+        59.763363,
+        0.934875,
+        4.992
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IBankS_Holzlicht": 106.75,
+      "PB03_IBankS_Nussbaum": 87.63
+    },
+    "ao_dreiecke": 10488,
+    "ao_min_px_m": 34.99586307618362,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 78280,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IFugen_aa.glb": {
+    "datei": "IFugen_aa.glb",
+    "sha256": "3014d25d6dd4bd0da1a89578df4cfb504a40aed50d90e3adc5312a39070bed68",
+    "dreiecke": 10,
+    "nutzdaten_bytes": 166304,
+    "materialien": 1,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 23068672,
+    "masse_m": [
+      45.75,
+      0.0,
+      30.2
+    ],
+    "aabb_m": [
+      [
+        12.24,
+        19.360001,
+        -15.1
+      ],
+      [
+        57.990002,
+        19.360001,
+        15.1
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IFugen_aa_kalk": 182.39
+    },
+    "ao_dreiecke": 10,
+    "ao_min_px_m": 34.999996822136346,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 1428270,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IFugen_ab.glb": {
+    "datei": "IFugen_ab.glb",
+    "sha256": "8df537c02ba9028843ed7c6f0063a20b4b168cb22add055d38a8f329fa4a1c6f",
+    "dreiecke": 9,
+    "nutzdaten_bytes": 142480,
+    "materialien": 1,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 23068672,
+    "masse_m": [
+      45.75,
+      0.0,
+      30.2
+    ],
+    "aabb_m": [
+      [
+        42.740002,
+        19.360001,
+        -15.1
+      ],
+      [
+        88.489998,
+        19.360001,
+        15.1
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IFugen_ab_kalk": 182.39
+    },
+    "ao_dreiecke": 9,
+    "ao_min_px_m": 34.999996822136346,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 1285443,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IFugen_ba.glb": {
+    "datei": "IFugen_ba.glb",
+    "sha256": "856d1b72cdb1a2ada295c1f5b0418a7255bda7312bd4bf43c97e86cddffd180e",
+    "dreiecke": 19,
+    "nutzdaten_bytes": 144704,
+    "materialien": 1,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 23068672,
+    "masse_m": [
+      82.925,
+      2.6775,
+      42.325
+    ],
+    "aabb_m": [
+      [
+        20.815001,
+        16.771999,
+        -27.225
+      ],
+      [
+        103.739998,
+        19.449499,
+        15.1
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IFugen_ba_kalk": 182.39
+    },
+    "ao_dreiecke": 19,
+    "ao_min_px_m": 34.999758082628404,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 1316731,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IFugen_bb.glb": {
+    "datei": "IFugen_bb.glb",
+    "sha256": "0ba861232c7ff948adf8b8cae6c0ab04fa24409fca782e8795c935c24464ee88",
+    "dreiecke": 82,
+    "nutzdaten_bytes": 218548,
+    "materialien": 1,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 23068672,
+    "masse_m": [
+      82.6985,
+      2.6775,
+      54.376
+    ],
+    "aabb_m": [
+      [
+        20.815001,
+        16.771999,
+        -27.150999
+      ],
+      [
+        103.513496,
+        19.449499,
+        27.225
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IFugen_bb_kalk": 182.39
+    },
+    "ao_dreiecke": 82,
+    "ao_min_px_m": 34.9994125165797,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 1134516,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IGesims.glb": {
+    "datei": "IGesims.glb",
+    "sha256": "4ec5c7aa698815e5c33259cd3724815d0f0e91db065c01fef8b54364e440e325",
+    "dreiecke": 5536,
+    "nutzdaten_bytes": 1293260,
+    "materialien": 6,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 14680064,
+    "masse_m": [
+      9.874,
+      4.9005,
+      7.68
+    ],
+    "aabb_m": [
+      [
+        92.742996,
+        4.366,
+        -3.84
+      ],
+      [
+        102.616997,
+        9.2665,
+        3.84
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IGesims_gold": 151.34,
+      "PB03_IGesims_Kreide": 189.42,
+      "PB03_IGesims_Konsole": 130.22,
+      "PB03_IGesims_Patina": 148.65,
+      "PB03_IGesims_Schwarz": 77.65,
+      "PB03_IGesims_Weinrot": 92.48
+    },
+    "ao_dreiecke": 5536,
+    "ao_min_px_m": 34.98968433627233,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 536736,
+      "strahlen": 24,
+      "hoehe": 1024,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IKanzel.glb": {
+    "datei": "IKanzel.glb",
+    "sha256": "7708ed235254500cc30f1d7ee51b18ca8c3f3d511c2a93c0a420904e66bc9337",
+    "dreiecke": 6464,
+    "nutzdaten_bytes": 1596444,
+    "materialien": 4,
+    "bilder": 7,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 11883862,
+    "masse_m": [
+      3.532,
+      5.42184,
+      3.532
+    ],
+    "aabb_m": [
+      [
+        39.914001,
+        1.881159,
+        -7.936
+      ],
+      [
+        43.445999,
+        7.303,
+        -4.404
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IKanzel_gold": 151.34,
+      "PB03_IKanzel_Kreide": 189.42,
+      "PB03_IKanzel_Konsole": 130.22,
+      "PB03_IKanzel_Nussbaum": 87.63
+    },
+    "ao_dreiecke": 6464,
+    "ao_min_px_m": 34.98960171388235,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 163069,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IKorb1.glb": {
+    "datei": "IKorb1.glb",
+    "sha256": "92d57e05f9fa7ef378b019da4d32a6c57b090fc50419d2ab20e45101f961cd25",
+    "dreiecke": 13416,
+    "nutzdaten_bytes": 2350908,
+    "materialien": 4,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 8388608,
+    "masse_m": [
+      0.22511,
+      0.56411,
+      1.25157
+    ],
+    "aabb_m": [
+      [
+        40.337669,
+        2.611983,
+        -6.791681
+      ],
+      [
+        40.562775,
+        3.176096,
+        -5.540114
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IKorb1_Figurenstein": 191.4,
+      "PB03_IKorb1_Lichtkante": 190.45,
+      "PB03_IKorb1_Patina": 148.65,
+      "PB03_IKorb1_Konsole": 130.22
+    },
+    "ao_dreiecke": 13416,
+    "ao_min_px_m": 34.50187691744923,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 78490,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IKorb4.glb": {
+    "datei": "IKorb4.glb",
+    "sha256": "08a04841289a5e2d3caa90c5973378d72c321991a6c567e29c0fa62fbafd2ed2",
+    "dreiecke": 19766,
+    "nutzdaten_bytes": 3345676,
+    "materialien": 4,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 8388608,
+    "masse_m": [
+      1.96415,
+      0.62585,
+      0.942
+    ],
+    "aabb_m": [
+      [
+        41.059124,
+        2.611983,
+        -5.789254
+      ],
+      [
+        43.023273,
+        3.237835,
+        -4.847253
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IKorb4_Figurenstein": 191.4,
+      "PB03_IKorb4_Lichtkante": 190.45,
+      "PB03_IKorb4_Patina": 148.65,
+      "PB03_IKorb4_Konsole": 130.22
+    },
+    "ao_dreiecke": 19766,
+    "ao_min_px_m": 34.82022512514933,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 115853,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IKryptaN.glb": {
+    "datei": "IKryptaN.glb",
+    "sha256": "a258cfa329afa1c27ce8bdb4acfd09f59a412fe325133ef9afb0d47e61221458",
+    "dreiecke": 12348,
+    "nutzdaten_bytes": 2333020,
+    "materialien": 3,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 8388608,
+    "masse_m": [
+      25.96,
+      2.109,
+      0.91
+    ],
+    "aabb_m": [
+      [
+        73.419998,
+        -2.6005,
+        -2.475
+      ],
+      [
+        99.379997,
+        -0.4915,
+        -1.565
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IKryptaN_Rippenstein": 137.61,
+      "PB03_IKryptaN_Profil": 164.87,
+      "PB03_IKryptaN_Konsole": 130.22
+    },
+    "ao_dreiecke": 12348,
+    "ao_min_px_m": 34.99715411604954,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 217070,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IKryptaS.glb": {
+    "datei": "IKryptaS.glb",
+    "sha256": "cc978f5d0aab9d5eb59b1001d1cf3fcb4a370670da3021755cee98918e7463aa",
+    "dreiecke": 12348,
+    "nutzdaten_bytes": 2333012,
+    "materialien": 3,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 8388608,
+    "masse_m": [
+      25.96,
+      2.109,
+      0.91
+    ],
+    "aabb_m": [
+      [
+        73.419998,
+        -2.6005,
+        1.565
+      ],
+      [
+        99.379997,
+        -0.4915,
+        2.475
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IKryptaS_Rippenstein": 137.61,
+      "PB03_IKryptaS_Profil": 164.87,
+      "PB03_IKryptaS_Konsole": 130.22
+    },
+    "ao_dreiecke": 12348,
+    "ao_min_px_m": 34.996946556029776,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 217070,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IMensa.glb": {
+    "datei": "IMensa.glb",
+    "sha256": "2d4767f39c3bbb22fbc4777f4db6f1ac97e55da047e2301dc535e816b93bd880",
+    "dreiecke": 3148,
+    "nutzdaten_bytes": 803616,
+    "materialien": 5,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 9087659,
+    "masse_m": [
+      2.4455,
+      1.43,
+      2.467
+    ],
+    "aabb_m": [
+      [
+        93.771004,
+        2.6105,
+        -1.2335
+      ],
+      [
+        96.216499,
+        4.0405,
+        1.2335
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IMensa_Kreide": 189.42,
+      "PB03_IMensa_gold": 151.34,
+      "PB03_IMensa_Licht": 189.09,
+      "PB03_IMensa_Blei": 75.1,
+      "PB03_IMensa_Weinrot": 92.48
+    },
+    "ao_dreiecke": 3148,
+    "ao_min_px_m": 34.994347531019066,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 57744,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/INebenChor2.glb": {
+    "datei": "INebenChor2.glb",
+    "sha256": "b36c0f008bb44a92cd0140bb6a9afc4b9fc939f349f0c5ce624caeb79fdb1f3a",
+    "dreiecke": 10224,
+    "nutzdaten_bytes": 2343352,
+    "materialien": 2,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 13981014,
+    "masse_m": [
+      33.01299,
+      8.06656,
+      12.11438
+    ],
+    "aabb_m": [
+      [
+        70.398788,
+        11.148445,
+        -6.057189
+      ],
+      [
+        103.411774,
+        19.215,
+        6.057189
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_INebenChor2_Rippenstein": 137.61,
+      "PB03_INebenChor2_Profil": 164.87
+    },
+    "ao_dreiecke": 10224,
+    "ao_min_px_m": 34.99806582750067,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 427106,
+      "strahlen": 24,
+      "hoehe": 1024,
+      "aufloesung": 35
+    }
+  },
+  "Innen/INebenN2.glb": {
+    "datei": "INebenN2.glb",
+    "sha256": "377dde19204d6d8d02256139aca69a97c18eaa8a0af8f75c2c585d5bc2c2549f",
+    "dreiecke": 10224,
+    "nutzdaten_bytes": 2319360,
+    "materialien": 2,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 13981014,
+    "masse_m": [
+      28.90902,
+      9.30705,
+      8.54218
+    ],
+    "aabb_m": [
+      [
+        12.19048,
+        8.907947,
+        -14.371092
+      ],
+      [
+        41.099503,
+        18.215,
+        -5.828908
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_INebenN2_Rippenstein": 137.61,
+      "PB03_INebenN2_Profil": 164.87
+    },
+    "ao_dreiecke": 10224,
+    "ao_min_px_m": 34.997726381449,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 389501,
+      "strahlen": 24,
+      "hoehe": 1024,
+      "aufloesung": 35
+    }
+  },
+  "Innen/INebenN5.glb": {
+    "datei": "INebenN5.glb",
+    "sha256": "b5bdfffac3e2c2cb453fd6d71006521d449c705e03a4b0c40be5a0fdf8c9e30d",
+    "dreiecke": 10224,
+    "nutzdaten_bytes": 2335600,
+    "materialien": 2,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 13981014,
+    "masse_m": [
+      29.70167,
+      7.07299,
+      8.54055
+    ],
+    "aabb_m": [
+      [
+        40.898418,
+        11.142006,
+        -14.370273
+      ],
+      [
+        70.60009,
+        18.215,
+        -5.829727
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_INebenN5_Rippenstein": 137.61,
+      "PB03_INebenN5_Profil": 164.87
+    },
+    "ao_dreiecke": 10224,
+    "ao_min_px_m": 34.99807218093198,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 402818,
+      "strahlen": 24,
+      "hoehe": 1024,
+      "aufloesung": 35
+    }
+  },
+  "Innen/INebenS2.glb": {
+    "datei": "INebenS2.glb",
+    "sha256": "118b19b08e352cc3e4da8e4693bfd7525b61fd37c02ae43876a2bd87fd1247e0",
+    "dreiecke": 10224,
+    "nutzdaten_bytes": 2319684,
+    "materialien": 2,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 13981014,
+    "masse_m": [
+      28.90902,
+      9.30705,
+      8.54218
+    ],
+    "aabb_m": [
+      [
+        12.19048,
+        8.907947,
+        5.828908
+      ],
+      [
+        41.099503,
+        18.215,
+        14.371092
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_INebenS2_Rippenstein": 137.61,
+      "PB03_INebenS2_Profil": 164.87
+    },
+    "ao_dreiecke": 10224,
+    "ao_min_px_m": 34.997726381449,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 389503,
+      "strahlen": 24,
+      "hoehe": 1024,
+      "aufloesung": 35
+    }
+  },
+  "Innen/INebenS5.glb": {
+    "datei": "INebenS5.glb",
+    "sha256": "caf3e775c4637a4cee4c8fbcceeeb076919b75886508fd000666704dad91c6b9",
+    "dreiecke": 10224,
+    "nutzdaten_bytes": 2335836,
+    "materialien": 2,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 13981014,
+    "masse_m": [
+      29.70167,
+      7.07299,
+      8.54055
+    ],
+    "aabb_m": [
+      [
+        40.898418,
+        11.142006,
+        5.829727
+      ],
+      [
+        70.60009,
+        18.215,
+        14.370273
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_INebenS5_Rippenstein": 137.61,
+      "PB03_INebenS5_Profil": 164.87
+    },
+    "ao_dreiecke": 10224,
+    "ao_min_px_m": 34.99805952362634,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 402818,
+      "strahlen": 24,
+      "hoehe": 1024,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IOrgel.glb": {
+    "datei": "IOrgel.glb",
+    "sha256": "423a005fc85c50d32e67f8ad29036a0d862b89e88cc7dec9fa49bba28bc9b5ce",
+    "dreiecke": 15856,
+    "nutzdaten_bytes": 3371580,
+    "materialien": 5,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 25864875,
+    "masse_m": [
+      0.2905,
+      14.638,
+      10.19
+    ],
+    "aabb_m": [
+      [
+        12.735,
+        0.086,
+        -5.095
+      ],
+      [
+        13.0255,
+        14.724,
+        5.095
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IOrgel_dunkelholz": 68.58,
+      "PB03_IOrgel_eiche": 89.82,
+      "PB03_IOrgel_messing": 118.99,
+      "PB03_IOrgel_Nussbaum": 87.63,
+      "PB03_IOrgel_Holzlicht": 106.75
+    },
+    "ao_dreiecke": 15856,
+    "ao_min_px_m": 30.994510485707988,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 566766,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 31
+    }
+  },
+  "Innen/IOstglas.glb": {
+    "datei": "IOstglas.glb",
+    "sha256": "4d96c603e7dd07b2775ae10301c857fe7c82900f2d8e9c0ebc9422fe33444cf5",
+    "dreiecke": 1560,
+    "nutzdaten_bytes": 542308,
+    "materialien": 4,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 9087659,
+    "masse_m": [
+      0.7225,
+      18.807,
+      7.18
+    ],
+    "aabb_m": [
+      [
+        102.500504,
+        -1.2775,
+        -3.59
+      ],
+      [
+        103.223,
+        17.529499,
+        3.59
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IOstglas_Fassung": 53.89,
+      "PB03_IOstglas_Blei": 75.1,
+      "PB03_IOstglas_Laibung": 178.06,
+      "PB03_IOstglas_Profil": 164.87
+    },
+    "ao_dreiecke": 1560,
+    "ao_min_px_m": 34.99736062193126,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 40052,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IPortalL1.glb": {
+    "datei": "IPortalL1.glb",
+    "sha256": "1490886e111b1252ecf5db56a1f3c7e6a14724a5d514633b1b5bf525d589c09d",
+    "dreiecke": 13172,
+    "nutzdaten_bytes": 2329588,
+    "materialien": 4,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 8388608,
+    "masse_m": [
+      1.20002,
+      1.89864,
+      1.00616
+    ],
+    "aabb_m": [
+      [
+        23.129103,
+        1.36247,
+        14.082971
+      ],
+      [
+        24.329121,
+        3.261111,
+        15.089129
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IPortalL1_Konsole": 130.22,
+      "PB03_IPortalL1_Figurenstein": 191.4,
+      "PB03_IPortalL1_Lichtkante": 190.45,
+      "PB03_IPortalL1_Patina": 148.65
+    },
+    "ao_dreiecke": 13172,
+    "ao_min_px_m": 34.95038563078527,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 136231,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IPortalL3.glb": {
+    "datei": "IPortalL3.glb",
+    "sha256": "c97ad41a5a46e6e4c5019053db9b8ef4d4ccc2dc432fcc1f52f5d1e39d4127b7",
+    "dreiecke": 13776,
+    "nutzdaten_bytes": 2473192,
+    "materialien": 4,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 8388608,
+    "masse_m": [
+      1.75799,
+      2.22781,
+      1.12191
+    ],
+    "aabb_m": [
+      [
+        21.684355,
+        1.0333,
+        14.135118
+      ],
+      [
+        23.442341,
+        3.261111,
+        15.257029
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IPortalL3_Konsole": 130.22,
+      "PB03_IPortalL3_Figurenstein": 191.4,
+      "PB03_IPortalL3_Lichtkante": 190.45,
+      "PB03_IPortalL3_Patina": 148.65
+    },
+    "ao_dreiecke": 13776,
+    "ao_min_px_m": 34.9414310863432,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 144400,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IPortalMitte.glb": {
+    "datei": "IPortalMitte.glb",
+    "sha256": "ff131de8d188a9c10e54d5b57011bf97ca72ebc9bea4830572c456e782c589d6",
+    "dreiecke": 7764,
+    "nutzdaten_bytes": 1498008,
+    "materialien": 3,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 8388608,
+    "masse_m": [
+      1.07559,
+      2.24147,
+      0.92029
+    ],
+    "aabb_m": [
+      [
+        25.701054,
+        0.637186,
+        14.236159
+      ],
+      [
+        26.776648,
+        2.878654,
+        15.156454
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IPortalMitte_Figurenstein": 191.4,
+      "PB03_IPortalMitte_Lichtkante": 190.45,
+      "PB03_IPortalMitte_Patina": 148.65
+    },
+    "ao_dreiecke": 7764,
+    "ao_min_px_m": 34.95289055941965,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 91862,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IPortalR1.glb": {
+    "datei": "IPortalR1.glb",
+    "sha256": "e7ced8a3817c43641027fe673e12004a2c6f1398bf6361b2da58187ffc88d360",
+    "dreiecke": 13632,
+    "nutzdaten_bytes": 2396772,
+    "materialien": 4,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 8388608,
+    "masse_m": [
+      1.19575,
+      1.89864,
+      0.95866
+    ],
+    "aabb_m": [
+      [
+        28.138454,
+        1.36247,
+        14.082971
+      ],
+      [
+        29.334206,
+        3.261111,
+        15.041626
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IPortalR1_Konsole": 130.22,
+      "PB03_IPortalR1_Figurenstein": 191.4,
+      "PB03_IPortalR1_Lichtkante": 190.45,
+      "PB03_IPortalR1_Patina": 148.65
+    },
+    "ao_dreiecke": 13632,
+    "ao_min_px_m": 34.61682547177333,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 139897,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IPortalR3.glb": {
+    "datei": "IPortalR3.glb",
+    "sha256": "cc0c92c9062238957898816f42c39719f9ead3070b08070b3906c3a65fb65961",
+    "dreiecke": 13828,
+    "nutzdaten_bytes": 2444784,
+    "materialien": 4,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 8388608,
+    "masse_m": [
+      1.6087,
+      2.22781,
+      1.12191
+    ],
+    "aabb_m": [
+      [
+        29.122849,
+        1.0333,
+        14.135118
+      ],
+      [
+        30.731544,
+        3.261111,
+        15.257029
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IPortalR3_Konsole": 130.22,
+      "PB03_IPortalR3_Figurenstein": 191.4,
+      "PB03_IPortalR3_Lichtkante": 190.45,
+      "PB03_IPortalR3_Patina": 148.65
+    },
+    "ao_dreiecke": 13828,
+    "ao_min_px_m": 34.9457843161125,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 144622,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IRankenN.glb": {
+    "datei": "IRankenN.glb",
+    "sha256": "3647b8b107028c20621954d79ebe8abb8f1044b41377e528064cbe60131f711f",
+    "dreiecke": 9536,
+    "nutzdaten_bytes": 1871392,
+    "materialien": 3,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 9087659,
+    "masse_m": [
+      3.581,
+      6.8055,
+      1.502
+    ],
+    "aabb_m": [
+      [
+        92.7995,
+        1.7365,
+        -3.721
+      ],
+      [
+        96.380501,
+        8.542,
+        -2.219
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IRankenN_Weinrot": 92.48,
+      "PB03_IRankenN_gold": 151.34,
+      "PB03_IRankenN_Konsole": 130.22
+    },
+    "ao_dreiecke": 9536,
+    "ao_min_px_m": 34.99410580214845,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 210369,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IRankenS.glb": {
+    "datei": "IRankenS.glb",
+    "sha256": "bb18c87bb6ab4b25da410cc11da71ec272b7bc80557f6645f1512da3a92a6ce0",
+    "dreiecke": 9536,
+    "nutzdaten_bytes": 1872260,
+    "materialien": 3,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 9087659,
+    "masse_m": [
+      3.581,
+      6.8055,
+      1.502
+    ],
+    "aabb_m": [
+      [
+        92.7995,
+        1.7365,
+        2.219
+      ],
+      [
+        96.380501,
+        8.542,
+        3.721
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IRankenS_Weinrot": 92.48,
+      "PB03_IRankenS_gold": 151.34,
+      "PB03_IRankenS_Konsole": 130.22
+    },
+    "ao_dreiecke": 9536,
+    "ao_min_px_m": 34.99481760441693,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 210358,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/ITafel.glb": {
+    "datei": "ITafel.glb",
+    "sha256": "93cccf4e6dfbeca11469bae612e6f5fc9a1f1ef94d0d025bd7a49ab87ac2259a",
+    "dreiecke": 5688,
+    "nutzdaten_bytes": 1535872,
+    "materialien": 8,
+    "bilder": 7,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 13981014,
+    "masse_m": [
+      0.05035,
+      3.53822,
+      3.5591
+    ],
+    "aabb_m": [
+      [
+        102.54406,
+        4.803,
+        -1.763024
+      ],
+      [
+        102.594406,
+        8.341224,
+        1.796075
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_ITafel_Weinrot": 92.48,
+      "PB03_ITafel_Inkarnat": 149.66,
+      "PB03_ITafel_Nussbaum": 87.63,
+      "PB03_ITafel_Feld": 150.97,
+      "PB03_ITafel_Tafel": 78.95,
+      "PB03_ITafel_Nachtblau": 71.07,
+      "PB03_ITafel_Konsole": 130.22,
+      "PB03_ITafel_Licht": 189.09
+    },
+    "ao_dreiecke": 5688,
+    "ao_min_px_m": 34.91329267660617,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 71472,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IVaeterN.glb": {
+    "datei": "IVaeterN.glb",
+    "sha256": "08b109c7c954e9db5c594bbd32456e29a0dc18a5f7bfc23247df4b3f9b8dd17e",
+    "dreiecke": 13100,
+    "nutzdaten_bytes": 2432060,
+    "materialien": 4,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 8388608,
+    "masse_m": [
+      3.09104,
+      2.05796,
+      1.03225
+    ],
+    "aabb_m": [
+      [
+        93.058975,
+        9.193332,
+        -3.459567
+      ],
+      [
+        96.150017,
+        11.251294,
+        -2.427317
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IVaeterN_Figurenstein": 191.4,
+      "PB03_IVaeterN_Lichtkante": 190.45,
+      "PB03_IVaeterN_Patina": 148.65,
+      "PB03_IVaeterN_Konsole": 130.22
+    },
+    "ao_dreiecke": 13100,
+    "ao_min_px_m": 34.93926592503561,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 136976,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IVaeterS.glb": {
+    "datei": "IVaeterS.glb",
+    "sha256": "65fbb207cf0a0d6c80992a39101c6ebb1f6454fe72a8babceafa338dc08cb179",
+    "dreiecke": 13560,
+    "nutzdaten_bytes": 2501876,
+    "materialien": 4,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 8388608,
+    "masse_m": [
+      3.17693,
+      2.05796,
+      1.02321
+    ],
+    "aabb_m": [
+      [
+        92.99173,
+        9.193332,
+        2.436358
+      ],
+      [
+        96.168663,
+        11.251294,
+        3.459567
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IVaeterS_Figurenstein": 191.4,
+      "PB03_IVaeterS_Lichtkante": 190.45,
+      "PB03_IVaeterS_Patina": 148.65,
+      "PB03_IVaeterS_Konsole": 130.22
+    },
+    "ao_dreiecke": 13560,
+    "ao_min_px_m": 34.6274253744394,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 140541,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Innen/IWestwand.glb": {
+    "datei": "IWestwand.glb",
+    "sha256": "31c7d750f1545c908f6980ab8b4e650960e3cbb4ced91297b161eaa10189d765",
+    "dreiecke": 116,
+    "nutzdaten_bytes": 376112,
+    "materialien": 2,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 25864875,
+    "masse_m": [
+      8.98,
+      19.575,
+      29.1
+    ],
+    "aabb_m": [
+      [
+        11.97,
+        0.175,
+        -14.55
+      ],
+      [
+        20.950001,
+        19.75,
+        14.55
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_IWestwand_kalk": 182.39,
+      "PB03_IWestwand_Konsole": 130.22
+    },
+    "ao_dreiecke": 116,
+    "ao_min_px_m": 30.998845645771496,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 1114172,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 31
+    }
+  },
+  "Kern/KDachOst_aaa.glb": {
+    "datei": "KDachOst_aaa.glb",
+    "sha256": "0a1f9e4f87c71cc85c5f2c32be0a7baec5c30bb7038b7d7f9bb354d636946f71",
+    "dreiecke": 18,
+    "nutzdaten_bytes": 823640,
+    "materialien": 2,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 25864875,
+    "masse_m": [
+      34.52,
+      13.254,
+      47.06
+    ],
+    "aabb_m": [
+      [
+        67.454002,
+        20.106001,
+        -23.530001
+      ],
+      [
+        101.973999,
+        33.360001,
+        23.530001
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_KDachOst_aaa_Feld": 150.97,
+      "PB03_KDachOst_aaa_Blei": 75.1
+    },
+    "ao_dreiecke": 18,
+    "ao_min_px_m": 34.99637972639895,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 1255896,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Kern/KDachOst_aab.glb": {
+    "datei": "KDachOst_aab.glb",
+    "sha256": "a615ca1a4c01c988bd4bd9882d537342cb8abf36fbbe6a230483c8f9f5cb157e",
+    "dreiecke": 2053,
+    "nutzdaten_bytes": 1203468,
+    "materialien": 1,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 23068672,
+    "masse_m": [
+      15.612,
+      11.33972,
+      47.076
+    ],
+    "aabb_m": [
+      [
+        67.454002,
+        22.1495,
+        -23.546
+      ],
+      [
+        83.066002,
+        33.489216,
+        23.530001
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_KDachOst_aab_Blei": 75.1
+    },
+    "ao_dreiecke": 2053,
+    "ao_min_px_m": 34.99602351800839,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 877193,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Kern/KDachOst_aba.glb": {
+    "datei": "KDachOst_aba.glb",
+    "sha256": "bfc61e757a9e380b85ec89937d05d857ceb85a4a1bc3c186a8a08a527a6edaba",
+    "dreiecke": 5383,
+    "nutzdaten_bytes": 1605320,
+    "materialien": 2,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 23068672,
+    "masse_m": [
+      27.29335,
+      13.46172,
+      47.06
+    ],
+    "aabb_m": [
+      [
+        74.680649,
+        20.0275,
+        -23.530001
+      ],
+      [
+        101.973999,
+        33.489216,
+        23.530001
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_KDachOst_aba_Blei": 75.1,
+      "PB03_KDachOst_aba_Grat": 100.58
+    },
+    "ao_dreiecke": 5383,
+    "ao_min_px_m": 34.992798608161834,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 613916,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Kern/KDachOst_abb.glb": {
+    "datei": "KDachOst_abb.glb",
+    "sha256": "e29c2d7df1a2b2110f0860b100d271288d75c24ca939c75cd966d551ea1a833a",
+    "dreiecke": 579,
+    "nutzdaten_bytes": 501800,
+    "materialien": 1,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 23068672,
+    "masse_m": [
+      4.31702,
+      6.17152,
+      47.06
+    ],
+    "aabb_m": [
+      [
+        70.401627,
+        26.413376,
+        -23.530001
+      ],
+      [
+        74.718651,
+        32.584896,
+        23.530001
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_KDachOst_abb_Grat": 100.58
+    },
+    "ao_dreiecke": 579,
+    "ao_min_px_m": 34.99204482171074,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 19487,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Kern/KDachOst_baa.glb": {
+    "datei": "KDachOst_baa.glb",
+    "sha256": "107f3a8387f7ff4f38d1ae4d3b2b8b2fa4fa588e8e4ae2d3a12aff855f79d05b",
+    "dreiecke": 569,
+    "nutzdaten_bytes": 566156,
+    "materialien": 1,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 23068672,
+    "masse_m": [
+      8.9017,
+      10.86405,
+      47.06
+    ],
+    "aabb_m": [
+      [
+        67.548943,
+        22.306738,
+        -23.530001
+      ],
+      [
+        76.450638,
+        33.170788,
+        23.530001
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_KDachOst_baa_Grat": 100.58
+    },
+    "ao_dreiecke": 569,
+    "ao_min_px_m": 34.99115263755774,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 19504,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Kern/KDachOst_bab.glb": {
+    "datei": "KDachOst_bab.glb",
+    "sha256": "1991fb88fee5cd3b2dc813db8c2b2fef0555e06783feaf08659a95f4fa4ae391",
+    "dreiecke": 579,
+    "nutzdaten_bytes": 522688,
+    "materialien": 1,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 23068672,
+    "masse_m": [
+      4.27903,
+      6.17152,
+      47.06
+    ],
+    "aabb_m": [
+      [
+        76.412636,
+        25.534533,
+        -23.530001
+      ],
+      [
+        80.691666,
+        31.706053,
+        23.530001
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_KDachOst_bab_Grat": 100.58
+    },
+    "ao_dreiecke": 579,
+    "ao_min_px_m": 34.99204482171074,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 19487,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Kern/KDachOst_bb.glb": {
+    "datei": "KDachOst_bb.glb",
+    "sha256": "f09ecb673775c24705e7bc0ee2995bdbad44b0a131b92a08b62805bd4ccf6d8a",
+    "dreiecke": 3775,
+    "nutzdaten_bytes": 957128,
+    "materialien": 1,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 23068672,
+    "masse_m": [
+      26.81747,
+      13.28936,
+      47.06
+    ],
+    "aabb_m": [
+      [
+        75.156525,
+        20.17411,
+        -23.530001
+      ],
+      [
+        101.973999,
+        33.463474,
+        23.530001
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_KDachOst_bb_Grat": 100.58
+    },
+    "ao_dreiecke": 3775,
+    "ao_min_px_m": 30.987479902512607,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 121482,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 31
+    }
+  },
+  "Kern/KDachWest_aa.glb": {
+    "datei": "KDachWest_aa.glb",
+    "sha256": "b2657e8b0302b139f97e1a7d838452af5e51690a6c2668fbf78931232d71d87d",
+    "dreiecke": 3051,
+    "nutzdaten_bytes": 1477272,
+    "materialien": 2,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 25864875,
+    "masse_m": [
+      15.464,
+      17.09722,
+      46.037
+    ],
+    "aabb_m": [
+      [
+        9.228,
+        10.56,
+        -17.221001
+      ],
+      [
+        24.691999,
+        27.657217,
+        28.816
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_KDachWest_aa_Feld": 150.97,
+      "PB03_KDachWest_aa_Blei": 75.1
+    },
+    "ao_dreiecke": 3051,
+    "ao_min_px_m": 34.992798608161834,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 1072831,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Kern/KDachWest_ab.glb": {
+    "datei": "KDachWest_ab.glb",
+    "sha256": "f8fa966dcc5108c4d47f2af21450ed80bb8f5db09a1da038dd91034584c5f72b",
+    "dreiecke": 2987,
+    "nutzdaten_bytes": 1081572,
+    "materialien": 2,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 23068672,
+    "masse_m": [
+      15.59,
+      17.17572,
+      46.021
+    ],
+    "aabb_m": [
+      [
+        9.165,
+        10.4815,
+        -17.205
+      ],
+      [
+        24.754999,
+        27.657217,
+        28.816
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_KDachWest_ab_Blei": 75.1,
+      "PB03_KDachWest_ab_Grat": 100.58
+    },
+    "ao_dreiecke": 2987,
+    "ao_min_px_m": 30.989367741137297,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 325593,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 31
+    }
+  },
+  "Kern/KDachWest_baa.glb": {
+    "datei": "KDachWest_baa.glb",
+    "sha256": "8c1b30fbe4c950beb42209901392ecb32a693600a6c1ad644a9025cf7c8c0ba2",
+    "dreiecke": 452,
+    "nutzdaten_bytes": 355824,
+    "materialien": 1,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 23068672,
+    "masse_m": [
+      5.79056,
+      7.17307,
+      34.41
+    ],
+    "aabb_m": [
+      [
+        14.074685,
+        20.179232,
+        -17.205
+      ],
+      [
+        19.86524,
+        27.352306,
+        17.205
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_KDachWest_baa_Grat": 100.58
+    },
+    "ao_dreiecke": 452,
+    "ao_min_px_m": 34.985160420438106,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 13874,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Kern/KDachWest_bab.glb": {
+    "datei": "KDachWest_bab.glb",
+    "sha256": "862758127d7a8930d41a80913f68c80966de63b8a6b4b010341990b308114e1e",
+    "dreiecke": 451,
+    "nutzdaten_bytes": 355280,
+    "materialien": 1,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 23068672,
+    "masse_m": [
+      2.70585,
+      4.42381,
+      34.41
+    ],
+    "aabb_m": [
+      [
+        19.827242,
+        21.004009,
+        -17.205
+      ],
+      [
+        22.533092,
+        25.427824,
+        17.205
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_KDachWest_bab_Grat": 100.58
+    },
+    "ao_dreiecke": 451,
+    "ao_min_px_m": 34.987410888173144,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 13832,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Kern/KDachWest_bb.glb": {
+    "datei": "KDachWest_bb.glb",
+    "sha256": "bbb684c6f48f3c7290c207ebdd42e7cd5443185d85a9b07fad0dd9a7b9964fc5",
+    "dreiecke": 3003,
+    "nutzdaten_bytes": 890668,
+    "materialien": 1,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 23068672,
+    "masse_m": [
+      15.38485,
+      17.00011,
+      46.021
+    ],
+    "aabb_m": [
+      [
+        9.267576,
+        10.631364,
+        -17.205
+      ],
+      [
+        24.652424,
+        27.631475,
+        28.816
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_KDachWest_bb_Grat": 100.58
+    },
+    "ao_dreiecke": 3003,
+    "ao_min_px_m": 34.98555123474076,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 117841,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Kern/KLanghaus_aa.glb": {
+    "datei": "KLanghaus_aa.glb",
+    "sha256": "74f58daa0479f194f4c43ee1d359272a76999afb529e14d793aa526ed416456a",
+    "dreiecke": 39,
+    "nutzdaten_bytes": 225492,
+    "materialien": 1,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 25165824,
+    "masse_m": [
+      78.44,
+      20.119,
+      33.92
+    ],
+    "aabb_m": [
+      [
+        8.48,
+        -0.013,
+        -16.959999
+      ],
+      [
+        86.919998,
+        20.106001,
+        16.959999
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_KLanghaus_aa_Feld": 150.97
+    },
+    "ao_dreiecke": 39,
+    "ao_min_px_m": 30.999991170138195,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 1591711,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 31
+    }
+  },
+  "Kern/KLanghaus_ab.glb": {
+    "datei": "KLanghaus_ab.glb",
+    "sha256": "fb16f4d1277988b7eef991929d9e500fbd12640fd8ac44e1d1c90f19e92fafb6",
+    "dreiecke": 44,
+    "nutzdaten_bytes": 293360,
+    "materialien": 1,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 25165824,
+    "masse_m": [
+      78.44,
+      20.119,
+      33.92
+    ],
+    "aabb_m": [
+      [
+        8.48,
+        -0.013,
+        -16.959999
+      ],
+      [
+        86.919998,
+        20.106001,
+        16.959999
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_KLanghaus_ab_Feld": 150.97
+    },
+    "ao_dreiecke": 44,
+    "ao_min_px_m": 30.99998934874428,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 1559254,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 31
+    }
+  },
+  "Kern/KLanghaus_ba.glb": {
+    "datei": "KLanghaus_ba.glb",
+    "sha256": "47e4de789ae9205e21ef7f7f610ba773154e3dac9c5f8e56a709896a4bb854e8",
+    "dreiecke": 59,
+    "nutzdaten_bytes": 318632,
+    "materialien": 1,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 25165824,
+    "masse_m": [
+      71.30909,
+      20.1195,
+      38.781
+    ],
+    "aabb_m": [
+      [
+        15.610909,
+        -0.0135,
+        -19.390499
+      ],
+      [
+        86.919998,
+        20.106001,
+        19.390499
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_KLanghaus_ba_Feld": 150.97
+    },
+    "ao_dreiecke": 59,
+    "ao_min_px_m": 30.999984552128897,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 1568597,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 31
+    }
+  },
+  "Kern/KLanghaus_bb.glb": {
+    "datei": "KLanghaus_bb.glb",
+    "sha256": "a45e49acee7360d8a09fc88f680fb466aacae9ae298fb6ceabb48c5af706ebe3",
+    "dreiecke": 1514,
+    "nutzdaten_bytes": 922704,
+    "materialien": 3,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 27962027,
+    "masse_m": [
+      78.44,
+      18.049,
+      39.034
+    ],
+    "aabb_m": [
+      [
+        8.48,
+        -0.0135,
+        -19.517
+      ],
+      [
+        86.919998,
+        18.0355,
+        19.517
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_KLanghaus_bb_Feld": 150.97,
+      "PB03_KLanghaus_bb_Sockel": 152.66,
+      "PB03_KLanghaus_bb_Stufe": 164.49
+    },
+    "ao_dreiecke": 1514,
+    "ao_min_px_m": 30.997787665843987,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 1063152,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 31
+    }
+  },
+  "Kern/KQuerhaus_aa.glb": {
+    "datei": "KQuerhaus_aa.glb",
+    "sha256": "3dd0becd42f0603a9164c24fec23bc9a532c4e9ad644b3a5d1192b0d38d2185e",
+    "dreiecke": 47,
+    "nutzdaten_bytes": 258776,
+    "materialien": 1,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 25165824,
+    "masse_m": [
+      14.84,
+      22.241,
+      46.64
+    ],
+    "aabb_m": [
+      [
+        67.839996,
+        -0.013,
+        -23.32
+      ],
+      [
+        82.68,
+        22.228001,
+        23.32
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_KQuerhaus_aa_Feld": 150.97
+    },
+    "ao_dreiecke": 47,
+    "ao_min_px_m": 34.999989934866655,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 1697217,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Kern/KQuerhaus_ab.glb": {
+    "datei": "KQuerhaus_ab.glb",
+    "sha256": "f157b40a4d374940a323b41adbfee9d0a00b659c0fe2c59da5f2582cbb08472a",
+    "dreiecke": 46,
+    "nutzdaten_bytes": 248716,
+    "materialien": 1,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 25165824,
+    "masse_m": [
+      14.84,
+      22.241,
+      46.64
+    ],
+    "aabb_m": [
+      [
+        67.839996,
+        -0.013,
+        -23.32
+      ],
+      [
+        82.68,
+        22.228001,
+        23.32
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_KQuerhaus_ab_Feld": 150.97
+    },
+    "ao_dreiecke": 46,
+    "ao_min_px_m": 34.99998993486666,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 1627737,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Kern/KQuerhaus_ba.glb": {
+    "datei": "KQuerhaus_ba.glb",
+    "sha256": "1cd0090efd492827f153779dee7a29fff22a143fe1a960bdc701a5b9f43acba0",
+    "dreiecke": 38,
+    "nutzdaten_bytes": 241948,
+    "materialien": 1,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 25165824,
+    "masse_m": [
+      26.5,
+      22.241,
+      33.92
+    ],
+    "aabb_m": [
+      [
+        75.260002,
+        -0.013,
+        -10.6
+      ],
+      [
+        101.760002,
+        22.228001,
+        23.32
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_KQuerhaus_ba_Feld": 150.97
+    },
+    "ao_dreiecke": 38,
+    "ao_min_px_m": 30.99999005103587,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 1328901,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 31
+    }
+  },
+  "Kern/KQuerhaus_bb.glb": {
+    "datei": "KQuerhaus_bb.glb",
+    "sha256": "d41b393ac830553e08ed89147e1a5ca42f8db94a74cbec2d70c919b6874160d9",
+    "dreiecke": 2717,
+    "nutzdaten_bytes": 1037648,
+    "materialien": 2,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 27962027,
+    "masse_m": [
+      92.2185,
+      20.115,
+      51.2319
+    ],
+    "aabb_m": [
+      [
+        9.5415,
+        -0.015,
+        -23.568399
+      ],
+      [
+        101.760002,
+        20.1,
+        27.6635
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_KQuerhaus_bb_Feld": 150.97,
+      "PB03_KQuerhaus_bb_Sockel": 152.66
+    },
+    "ao_dreiecke": 2717,
+    "ao_min_px_m": 34.99767639812888,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 1249150,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Turm/TBoden_a.glb": {
+    "datei": "TBoden_a.glb",
+    "sha256": "77960cfb6e061e05c027f029f890706bbee765281b4b66b753b1767d1724521e",
+    "dreiecke": 2315,
+    "nutzdaten_bytes": 1103788,
+    "materialien": 2,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 25165824,
+    "masse_m": [
+      14.01,
+      10.15763,
+      13.96
+    ],
+    "aabb_m": [
+      [
+        -7.005,
+        38.128368,
+        -6.98
+      ],
+      [
+        7.005,
+        48.285999,
+        6.98
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TBoden_a_eiche": 89.82,
+      "PB03_TBoden_a_dunkelholz": 68.58
+    },
+    "ao_dreiecke": 2315,
+    "ao_min_px_m": 30.992530311321293,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 893165,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 31
+    }
+  },
+  "Turm/TBoden_b.glb": {
+    "datei": "TBoden_b.glb",
+    "sha256": "ddb4f3c8053f90e742c761b8638bcad80eb352687b1c33b6c00360e8454e8246",
+    "dreiecke": 1913,
+    "nutzdaten_bytes": 1026216,
+    "materialien": 3,
+    "bilder": 7,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 28661078,
+    "masse_m": [
+      14.193,
+      14.444,
+      14.193
+    ],
+    "aabb_m": [
+      [
+        -7.0965,
+        33.841999,
+        -7.0965
+      ],
+      [
+        7.0965,
+        48.285999,
+        7.0965
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TBoden_b_dunkelholz": 68.58,
+      "PB03_TBoden_b_Quader": 138.43,
+      "PB03_TBoden_b_Guss": 69.54
+    },
+    "ao_dreiecke": 1913,
+    "ao_min_px_m": 30.99627982593673,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 1088137,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 31
+    }
+  },
+  "Turm/TGlockenN_a.glb": {
+    "datei": "TGlockenN_a.glb",
+    "sha256": "d9b5751169cb1ba0e641f67eb25c2aef5705aaa70796cd302d11cf66e2ebab31",
+    "dreiecke": 13696,
+    "nutzdaten_bytes": 2457012,
+    "materialien": 2,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 9087659,
+    "masse_m": [
+      7.2269,
+      1.53588,
+      1.87131
+    ],
+    "aabb_m": [
+      [
+        -3.975655,
+        42.423481,
+        -3.295655
+      ],
+      [
+        3.25124,
+        43.959358,
+        -1.424345
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TGlockenN_a_Bronze": 122.86,
+      "PB03_TGlockenN_a_messing": 118.99
+    },
+    "ao_dreiecke": 13696,
+    "ao_min_px_m": 34.64538276692927,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 179402,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Turm/TGlockenN_b.glb": {
+    "datei": "TGlockenN_b.glb",
+    "sha256": "5bb8e0a7c8e47c68566c4e04d931b199354f7237b065b69d868bd273d66e73b6",
+    "dreiecke": 13628,
+    "nutzdaten_bytes": 2703064,
+    "materialien": 7,
+    "bilder": 7,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 11883862,
+    "masse_m": [
+      8.74,
+      4.47842,
+      1.56053
+    ],
+    "aabb_m": [
+      [
+        -4.59,
+        40.459999,
+        -3.140267
+      ],
+      [
+        4.15,
+        44.938423,
+        -1.579733
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TGlockenN_b_messing": 118.99,
+      "PB03_TGlockenN_b_Guss": 69.54,
+      "PB03_TGlockenN_b_Patina3": 98.53,
+      "PB03_TGlockenN_b_eiche": 89.82,
+      "PB03_TGlockenN_b_Zinn": 151.13,
+      "PB03_TGlockenN_b_dunkelholz": 68.58,
+      "PB03_TGlockenN_b_Seil": 108.07
+    },
+    "ao_dreiecke": 13628,
+    "ao_min_px_m": 34.95051802246434,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 157885,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Turm/TGlockenS.glb": {
+    "datei": "TGlockenS.glb",
+    "sha256": "ed3c37a85421d14df5ebc5923af33bd37b67598ee2fab6def2c0e61a96641d38",
+    "dreiecke": 18216,
+    "nutzdaten_bytes": 3366300,
+    "materialien": 8,
+    "bilder": 7,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 11883862,
+    "masse_m": [
+      8.04,
+      4.68792,
+      2.47632
+    ],
+    "aabb_m": [
+      [
+        -4.35,
+        40.459999,
+        1.14184
+      ],
+      [
+        3.69,
+        45.147919,
+        3.61816
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TGlockenS_Bronze": 122.86,
+      "PB03_TGlockenS_messing": 118.99,
+      "PB03_TGlockenS_Guss": 69.54,
+      "PB03_TGlockenS_Patina3": 98.53,
+      "PB03_TGlockenS_eiche": 89.82,
+      "PB03_TGlockenS_Zinn": 151.13,
+      "PB03_TGlockenS_dunkelholz": 68.58,
+      "PB03_TGlockenS_Seil": 108.07
+    },
+    "ao_dreiecke": 18216,
+    "ao_min_px_m": 34.76879223540859,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 304384,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Turm/THelm_aaa.glb": {
+    "datei": "THelm_aaa.glb",
+    "sha256": "bef0fffb7553533a5732dc890716303224ae62039276a9a4e0abef06e25bac31",
+    "dreiecke": 7,
+    "nutzdaten_bytes": 559960,
+    "materialien": 1,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 23068672,
+    "masse_m": [
+      15.12077,
+      49.84,
+      15.12077
+    ],
+    "aabb_m": [
+      [
+        -7.560386,
+        48.709999,
+        -7.560386
+      ],
+      [
+        7.560386,
+        98.550003,
+        7.560386
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_THelm_aaa_Blech": 104.39
+    },
+    "ao_dreiecke": 7,
+    "ao_min_px_m": 34.99999243722307,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 1366201,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Turm/THelm_aab.glb": {
+    "datei": "THelm_aab.glb",
+    "sha256": "dd259c206f123cb05539560eb2b805ec93ba27543f5c8fa51c4240011fb185e2",
+    "dreiecke": 963,
+    "nutzdaten_bytes": 630296,
+    "materialien": 2,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 23068672,
+    "masse_m": [
+      18.276,
+      49.84523,
+      18.276
+    ],
+    "aabb_m": [
+      [
+        -9.138,
+        48.704769,
+        -9.138
+      ],
+      [
+        9.138,
+        98.550003,
+        9.138
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_THelm_aab_Blech": 104.39,
+      "PB03_THelm_aab_Falz": 123.7
+    },
+    "ao_dreiecke": 963,
+    "ao_min_px_m": 34.99175401825936,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 390349,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Turm/THelm_aba.glb": {
+    "datei": "THelm_aba.glb",
+    "sha256": "0509232b9b05431042ee8d913e1f9be6e2104a8e573d2ec25e539547706d5c0c",
+    "dreiecke": 2006,
+    "nutzdaten_bytes": 825620,
+    "materialien": 1,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 23068672,
+    "masse_m": [
+      7.58724,
+      49.24826,
+      14.49986
+    ],
+    "aabb_m": [
+      [
+        0.005855,
+        48.704769,
+        -7.587997
+      ],
+      [
+        7.593099,
+        97.953026,
+        6.911861
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_THelm_aba_Falz": 123.7
+    },
+    "ao_dreiecke": 2006,
+    "ao_min_px_m": 34.99175401825936,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 67972,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Turm/THelm_abb.glb": {
+    "datei": "THelm_abb.glb",
+    "sha256": "2095dabaa8aca8326306903cbc4ce823e51319ce52202fe3c1a7a4c3d46639ec",
+    "dreiecke": 1680,
+    "nutzdaten_bytes": 742344,
+    "materialien": 1,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 23068672,
+    "masse_m": [
+      10.65093,
+      49.24826,
+      10.65603
+    ],
+    "aabb_m": [
+      [
+        -7.587997,
+        48.704769,
+        -7.593099
+      ],
+      [
+        3.062935,
+        97.953026,
+        3.062935
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_THelm_abb_Falz": 123.7
+    },
+    "ao_dreiecke": 1680,
+    "ao_min_px_m": 34.99184983175403,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 56380,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Turm/THelm_ba.glb": {
+    "datei": "THelm_ba.glb",
+    "sha256": "e7f8ca200423a8e0da0508c21cfefae19b72d79bb93d8e0699883ebc7400cf54",
+    "dreiecke": 6764,
+    "nutzdaten_bytes": 2098016,
+    "materialien": 4,
+    "bilder": 7,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 28661078,
+    "masse_m": [
+      18.30552,
+      49.24826,
+      18.30552
+    ],
+    "aabb_m": [
+      [
+        -9.152759,
+        48.704769,
+        -9.152759
+      ],
+      [
+        9.152759,
+        97.953026,
+        9.152759
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_THelm_ba_Falz": 123.7,
+      "PB03_THelm_ba_Feld": 150.97,
+      "PB03_THelm_ba_Stufe": 164.49,
+      "PB03_THelm_ba_Profil": 164.87
+    },
+    "ao_dreiecke": 6764,
+    "ao_min_px_m": 30.991692337828976,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 956351,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 31
+    }
+  },
+  "Turm/THelm_bba.glb": {
+    "datei": "THelm_bba.glb",
+    "sha256": "8fa57102e829a1415d7a9e24b66f07f83b7c5493be46ed9e594dc897463b84b8",
+    "dreiecke": 12415,
+    "nutzdaten_bytes": 2434012,
+    "materialien": 2,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 13981014,
+    "masse_m": [
+      18.102,
+      7.9575,
+      18.102
+    ],
+    "aabb_m": [
+      [
+        -9.051,
+        49.067001,
+        -9.051
+      ],
+      [
+        9.051,
+        57.024502,
+        9.051
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_THelm_bba_Profil": 164.87,
+      "PB03_THelm_bba_Laibung": 178.06
+    },
+    "ao_dreiecke": 12415,
+    "ao_min_px_m": 34.994703734439824,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 268720,
+      "strahlen": 24,
+      "hoehe": 1024,
+      "aufloesung": 35
+    }
+  },
+  "Turm/THelm_bbb.glb": {
+    "datei": "THelm_bbb.glb",
+    "sha256": "d34a2f9bc5d01ddee640b5bbca6791890e0028af5861218d951d8553a7f6c56a",
+    "dreiecke": 12381,
+    "nutzdaten_bytes": 2376248,
+    "materialien": 2,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 14680064,
+    "masse_m": [
+      18.012,
+      13.484,
+      18.012
+    ],
+    "aabb_m": [
+      [
+        -9.006,
+        49.067001,
+        -9.006
+      ],
+      [
+        9.006,
+        62.550999,
+        9.006
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_THelm_bbb_Laibung": 178.06,
+      "PB03_THelm_bbb_Blatt": 152.46
+    },
+    "ao_dreiecke": 12381,
+    "ao_min_px_m": 34.992886459345286,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 264890,
+      "strahlen": 24,
+      "hoehe": 1024,
+      "aufloesung": 35
+    }
+  },
+  "Turm/TNord_aa.glb": {
+    "datei": "TNord_aa.glb",
+    "sha256": "45935397da98875090148e37d37ad0e40cc1650256ce9730840c549a08e4b916",
+    "dreiecke": 12179,
+    "nutzdaten_bytes": 2783288,
+    "materialien": 1,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 25165824,
+    "masse_m": [
+      11.226,
+      37.992,
+      1.63485
+    ],
+    "aabb_m": [
+      [
+        -5.613,
+        15.6696,
+        -8.594854
+      ],
+      [
+        5.613,
+        53.661598,
+        -6.96
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TNord_aa_Laibung": 178.06
+    },
+    "ao_dreiecke": 12179,
+    "ao_min_px_m": 34.99339820601272,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 626313,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Turm/TNord_ab.glb": {
+    "datei": "TNord_ab.glb",
+    "sha256": "3d43c5fa9a6248a54f624907f6bb748aab70a8ed15ee0f3e20325954f58349c2",
+    "dreiecke": 13361,
+    "nutzdaten_bytes": 2650424,
+    "materialien": 2,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 13981014,
+    "masse_m": [
+      16.97,
+      59.35644,
+      1.84
+    ],
+    "aabb_m": [
+      [
+        -8.485,
+        1.083,
+        -8.8
+      ],
+      [
+        8.485,
+        60.439438,
+        -6.96
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TNord_ab_Laibung": 178.06,
+      "PB03_TNord_ab_Stufe": 164.49
+    },
+    "ao_dreiecke": 13361,
+    "ao_min_px_m": 34.99248517053572,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 458455,
+      "strahlen": 24,
+      "hoehe": 1024,
+      "aufloesung": 35
+    }
+  },
+  "Turm/TNord_ba.glb": {
+    "datei": "TNord_ba.glb",
+    "sha256": "1765e88acc39f3bd9b6c8ff7a053a5a70c25b6068e577e08863fe286adc68cbc",
+    "dreiecke": 11953,
+    "nutzdaten_bytes": 2946616,
+    "materialien": 3,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 27962027,
+    "masse_m": [
+      16.972,
+      45.96837,
+      1.997
+    ],
+    "aabb_m": [
+      [
+        -8.486,
+        15.5816,
+        -8.897
+      ],
+      [
+        8.486,
+        61.549969,
+        -6.9
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TNord_ba_Stufe": 164.49,
+      "PB03_TNord_ba_Profil": 164.87,
+      "PB03_TNord_ba_dunkelholz": 68.58
+    },
+    "ao_dreiecke": 11953,
+    "ao_min_px_m": 34.99012615936335,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 491547,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Turm/TNord_bb.glb": {
+    "datei": "TNord_bb.glb",
+    "sha256": "e011effdb93be83762f214088f65440a4fb93baaf978dd861d3514f5c211a077",
+    "dreiecke": 1262,
+    "nutzdaten_bytes": 948828,
+    "materialien": 3,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 27962027,
+    "masse_m": [
+      16.96,
+      61.464,
+      1.52
+    ],
+    "aabb_m": [
+      [
+        -8.48,
+        -0.014,
+        -8.48
+      ],
+      [
+        8.48,
+        61.450001,
+        -6.96
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TNord_bb_dunkelholz": 68.58,
+      "PB03_TNord_bb_Feld": 150.97,
+      "PB03_TNord_bb_Quader": 138.43
+    },
+    "ao_dreiecke": 1262,
+    "ao_min_px_m": 34.99770719838312,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 1386541,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Turm/TOst_a.glb": {
+    "datei": "TOst_a.glb",
+    "sha256": "49dfdab5f8696f830c690eabdd33203a43db97b6654d87a89dd981e52577cc5c",
+    "dreiecke": 18047,
+    "nutzdaten_bytes": 3390636,
+    "materialien": 2,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 13981014,
+    "masse_m": [
+      1.84,
+      59.35644,
+      16.97
+    ],
+    "aabb_m": [
+      [
+        6.96,
+        1.083,
+        -8.485
+      ],
+      [
+        8.8,
+        60.439438,
+        8.485
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TOst_a_Laibung": 178.06,
+      "PB03_TOst_a_Stufe": 164.49
+    },
+    "ao_dreiecke": 18047,
+    "ao_min_px_m": 34.99248517053572,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 700081,
+      "strahlen": 24,
+      "hoehe": 1024,
+      "aufloesung": 35
+    }
+  },
+  "Turm/TOst_b.glb": {
+    "datei": "TOst_b.glb",
+    "sha256": "65adb20c0835e72267abea2f635676788eaa8376b22d6f769f93328bb19ee9fe",
+    "dreiecke": 6032,
+    "nutzdaten_bytes": 1880444,
+    "materialien": 5,
+    "bilder": 7,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 30758230,
+    "masse_m": [
+      1.997,
+      61.56397,
+      16.972
+    ],
+    "aabb_m": [
+      [
+        6.9,
+        -0.014,
+        -8.486
+      ],
+      [
+        8.897,
+        61.549969,
+        8.486
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TOst_b_Stufe": 164.49,
+      "PB03_TOst_b_Profil": 164.87,
+      "PB03_TOst_b_dunkelholz": 68.58,
+      "PB03_TOst_b_Feld": 150.97,
+      "PB03_TOst_b_Quader": 138.43
+    },
+    "ao_dreiecke": 6032,
+    "ao_min_px_m": 30.987332097666577,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 1286243,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 31
+    }
+  },
+  "Turm/TSchaftN.glb": {
+    "datei": "TSchaftN.glb",
+    "sha256": "2393ca48a03238eb734596f1d749454276bc9853410e4aedf67ee01fbebfa0e7",
+    "dreiecke": 7968,
+    "nutzdaten_bytes": 2029976,
+    "materialien": 3,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 27962027,
+    "masse_m": [
+      7.468,
+      23.3,
+      7.468
+    ],
+    "aabb_m": [
+      [
+        -3.204,
+        -0.02,
+        -14.754
+      ],
+      [
+        4.264,
+        23.280001,
+        -7.286
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TSchaftN_Feld": 150.97,
+      "PB03_TSchaftN_Sockel": 152.66,
+      "PB03_TSchaftN_Stufe": 164.49
+    },
+    "ao_dreiecke": 7968,
+    "ao_min_px_m": 34.984078318883306,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 822960,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Turm/TSchaftS.glb": {
+    "datei": "TSchaftS.glb",
+    "sha256": "7acc6702ab00c7078ee664296710ec901673ee8368c8ebd6241e0d3e560a0ec4",
+    "dreiecke": 7968,
+    "nutzdaten_bytes": 2033312,
+    "materialien": 3,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 27962027,
+    "masse_m": [
+      7.468,
+      23.3,
+      7.468
+    ],
+    "aabb_m": [
+      [
+        -3.204,
+        -0.02,
+        7.286
+      ],
+      [
+        4.264,
+        23.280001,
+        14.754
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TSchaftS_Feld": 150.97,
+      "PB03_TSchaftS_Sockel": 152.66,
+      "PB03_TSchaftS_Stufe": 164.49
+    },
+    "ao_dreiecke": 7968,
+    "ao_min_px_m": 34.984078318883306,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 822960,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Turm/TSockel.glb": {
+    "datei": "TSockel.glb",
+    "sha256": "7b9fcb6a635f2f5503f373db222290de7cab9175d129e25876f962bd8fb33741",
+    "dreiecke": 12768,
+    "nutzdaten_bytes": 2900644,
+    "materialien": 2,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 25165824,
+    "masse_m": [
+      17.465,
+      1.1315,
+      17.465
+    ],
+    "aabb_m": [
+      [
+        -8.7325,
+        -0.0025,
+        -8.7325
+      ],
+      [
+        8.7325,
+        1.129,
+        8.7325
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TSockel_Sockel": 152.66,
+      "PB03_TSockel_Stufe": 164.49
+    },
+    "ao_dreiecke": 12768,
+    "ao_min_px_m": 34.99103611248054,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 590436,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Turm/TStiege.glb": {
+    "datei": "TStiege.glb",
+    "sha256": "465d1b8cc21365fa9f7cacd1a4ccd60ccd0098bd3829ba9475d15572b8ae248c",
+    "dreiecke": 2560,
+    "nutzdaten_bytes": 895664,
+    "materialien": 4,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 14680064,
+    "masse_m": [
+      12.924,
+      6.62664,
+      13.95
+    ],
+    "aabb_m": [
+      [
+        -6.96,
+        33.662865,
+        -6.975
+      ],
+      [
+        5.964,
+        40.289501,
+        6.975
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TStiege_dunkelholz": 68.58,
+      "PB03_TStiege_eiche": 89.82,
+      "PB03_TStiege_Guss": 69.54,
+      "PB03_TStiege_Zinn": 151.13
+    },
+    "ao_dreiecke": 2560,
+    "ao_min_px_m": 34.99356398405683,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 299619,
+      "strahlen": 24,
+      "hoehe": 1024,
+      "aufloesung": 35
+    }
+  },
+  "Turm/TStuhl.glb": {
+    "datei": "TStuhl.glb",
+    "sha256": "aceb465886e88e7ba18a285ad6bcf5f50969089b7fb07bc7d3f0eed67f494c26",
+    "dreiecke": 4604,
+    "nutzdaten_bytes": 1300876,
+    "materialien": 4,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 14680064,
+    "masse_m": [
+      11.574,
+      7.468,
+      14.0
+    ],
+    "aabb_m": [
+      [
+        -5.787,
+        40.396,
+        -7.0
+      ],
+      [
+        5.787,
+        47.863998,
+        7.0
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TStuhl_dunkelholz": 68.58,
+      "PB03_TStuhl_eiche": 89.82,
+      "PB03_TStuhl_Guss": 69.54,
+      "PB03_TStuhl_Zinn": 151.13
+    },
+    "ao_dreiecke": 4604,
+    "ao_min_px_m": 34.9949277714448,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 480744,
+      "strahlen": 24,
+      "hoehe": 1024,
+      "aufloesung": 35
+    }
+  },
+  "Turm/TSued_aa.glb": {
+    "datei": "TSued_aa.glb",
+    "sha256": "00101252d3048c54abde9ef77db199d15e87f36f8dfb29d7ff3c8d588e466fcb",
+    "dreiecke": 12180,
+    "nutzdaten_bytes": 2801908,
+    "materialien": 1,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 25165824,
+    "masse_m": [
+      11.226,
+      37.992,
+      1.63498
+    ],
+    "aabb_m": [
+      [
+        -5.613,
+        15.6696,
+        6.96
+      ],
+      [
+        5.613,
+        53.661598,
+        8.594976
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TSued_aa_Laibung": 178.06
+    },
+    "ao_dreiecke": 12180,
+    "ao_min_px_m": 34.99339820601272,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 626342,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Turm/TSued_ab.glb": {
+    "datei": "TSued_ab.glb",
+    "sha256": "0e73f181c063987acb4169851babbd76739c50305b9ad66ad067686016819fbe",
+    "dreiecke": 13360,
+    "nutzdaten_bytes": 2651200,
+    "materialien": 2,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 13981014,
+    "masse_m": [
+      16.97,
+      59.35644,
+      1.84
+    ],
+    "aabb_m": [
+      [
+        -8.485,
+        1.083,
+        6.96
+      ],
+      [
+        8.485,
+        60.439438,
+        8.8
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TSued_ab_Laibung": 178.06,
+      "PB03_TSued_ab_Stufe": 164.49
+    },
+    "ao_dreiecke": 13360,
+    "ao_min_px_m": 34.99248517053572,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 458608,
+      "strahlen": 24,
+      "hoehe": 1024,
+      "aufloesung": 35
+    }
+  },
+  "Turm/TSued_ba.glb": {
+    "datei": "TSued_ba.glb",
+    "sha256": "7a26b0eb69f7c78abcb026080ec17ac72116751aef89d8cc1c645d3659ad63f0",
+    "dreiecke": 11953,
+    "nutzdaten_bytes": 2944280,
+    "materialien": 3,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 27962027,
+    "masse_m": [
+      16.972,
+      45.96837,
+      1.997
+    ],
+    "aabb_m": [
+      [
+        -8.486,
+        15.5816,
+        6.9
+      ],
+      [
+        8.486,
+        61.549969,
+        8.897
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TSued_ba_Stufe": 164.49,
+      "PB03_TSued_ba_Profil": 164.87,
+      "PB03_TSued_ba_dunkelholz": 68.58
+    },
+    "ao_dreiecke": 11953,
+    "ao_min_px_m": 34.99012615936335,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 491547,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Turm/TSued_bb.glb": {
+    "datei": "TSued_bb.glb",
+    "sha256": "6a8e68fde16efcd4ce8be362f9f7620bf7ee887106425f7fadefef74d9d09e92",
+    "dreiecke": 1262,
+    "nutzdaten_bytes": 948476,
+    "materialien": 3,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 27962027,
+    "masse_m": [
+      16.96,
+      61.464,
+      1.52
+    ],
+    "aabb_m": [
+      [
+        -8.48,
+        -0.014,
+        6.96
+      ],
+      [
+        8.48,
+        61.450001,
+        8.48
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TSued_bb_dunkelholz": 68.58,
+      "PB03_TSued_bb_Feld": 150.97,
+      "PB03_TSued_bb_Quader": 138.43
+    },
+    "ao_dreiecke": 1262,
+    "ao_min_px_m": 34.99770719838312,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 1386541,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Turm/TTreppeN.glb": {
+    "datei": "TTreppeN.glb",
+    "sha256": "56f5bfda011e41ccd14b67c0e4041ab96d4bbf7d52a2966e8800980c27dc24f0",
+    "dreiecke": 9760,
+    "nutzdaten_bytes": 2474128,
+    "materialien": 7,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 25864875,
+    "masse_m": [
+      7.86255,
+      31.983,
+      7.86255
+    ],
+    "aabb_m": [
+      [
+        -3.401274,
+        1.017,
+        -14.951274
+      ],
+      [
+        4.461274,
+        33.0,
+        -7.088726
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TTreppeN_Blech": 104.39,
+      "PB03_TTreppeN_Falz": 123.7,
+      "PB03_TTreppeN_Stufe": 164.49,
+      "PB03_TTreppeN_Dunkel": 57.75,
+      "PB03_TTreppeN_Laibung": 178.06,
+      "PB03_TTreppeN_Profil": 164.87,
+      "PB03_TTreppeN_Blatt": 152.46
+    },
+    "ao_dreiecke": 9760,
+    "ao_min_px_m": 34.99390081361822,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 463112,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Turm/TTreppeS.glb": {
+    "datei": "TTreppeS.glb",
+    "sha256": "52690a6de8af820eee1505d064ee0be3a958b701acd04a751d579f63a8ccb33f",
+    "dreiecke": 9760,
+    "nutzdaten_bytes": 2491216,
+    "materialien": 7,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 25864875,
+    "masse_m": [
+      7.86255,
+      31.983,
+      7.86255
+    ],
+    "aabb_m": [
+      [
+        -3.401274,
+        1.017,
+        7.088726
+      ],
+      [
+        4.461274,
+        33.0,
+        14.951274
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TTreppeS_Blech": 104.39,
+      "PB03_TTreppeS_Falz": 123.7,
+      "PB03_TTreppeS_Stufe": 164.49,
+      "PB03_TTreppeS_Dunkel": 57.75,
+      "PB03_TTreppeS_Laibung": 178.06,
+      "PB03_TTreppeS_Profil": 164.87,
+      "PB03_TTreppeS_Blatt": 152.46
+    },
+    "ao_dreiecke": 9760,
+    "ao_min_px_m": 34.99390081361822,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 463112,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Turm/TUhr.glb": {
+    "datei": "TUhr.glb",
+    "sha256": "d9c782bed2b6e2c52336ca91254d76c4865696fae3fd763031d6d18e2018276f",
+    "dreiecke": 13140,
+    "nutzdaten_bytes": 2365628,
+    "materialien": 3,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 6291456,
+    "masse_m": [
+      10.65759,
+      94.525,
+      11.137
+    ],
+    "aabb_m": [
+      [
+        -8.828,
+        6.671,
+        -2.309
+      ],
+      [
+        1.829585,
+        101.195999,
+        8.828
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TUhr_Blei": 75.1,
+      "PB03_TUhr_Guss": 69.54,
+      "PB03_TUhr_Blatt": 152.46
+    },
+    "ao_dreiecke": 13140,
+    "ao_min_px_m": 34.99226179938766,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 227422,
+      "strahlen": 24,
+      "hoehe": 512,
+      "aufloesung": 35
+    }
+  },
+  "Turm/TWest_aa.glb": {
+    "datei": "TWest_aa.glb",
+    "sha256": "5c30fba1620912fd856fc30227fb1dda64fae534ca724e8c178db83794d08671",
+    "dreiecke": 12720,
+    "nutzdaten_bytes": 2860652,
+    "materialien": 1,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 25165824,
+    "masse_m": [
+      1.63486,
+      37.992,
+      11.226
+    ],
+    "aabb_m": [
+      [
+        -8.594858,
+        15.6696,
+        -5.613
+      ],
+      [
+        -6.96,
+        53.661598,
+        5.613
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TWest_aa_Laibung": 178.06
+    },
+    "ao_dreiecke": 12720,
+    "ao_min_px_m": 34.99190243121059,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 655171,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Turm/TWest_ab.glb": {
+    "datei": "TWest_ab.glb",
+    "sha256": "0ecb874a6d247bbc7d838606a6f40bc080ac299987bf55399aa0c50cb78247a7",
+    "dreiecke": 14030,
+    "nutzdaten_bytes": 2755560,
+    "materialien": 2,
+    "bilder": 3,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 13981014,
+    "masse_m": [
+      0.515,
+      59.35644,
+      16.97
+    ],
+    "aabb_m": [
+      [
+        -8.8,
+        1.083,
+        -8.485
+      ],
+      [
+        -8.285,
+        60.439438,
+        8.485
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TWest_ab_Laibung": 178.06,
+      "PB03_TWest_ab_Stufe": 164.49
+    },
+    "ao_dreiecke": 14030,
+    "ao_min_px_m": 34.99248517053572,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 476155,
+      "strahlen": 24,
+      "hoehe": 1024,
+      "aufloesung": 35
+    }
+  },
+  "Turm/TWest_ba.glb": {
+    "datei": "TWest_ba.glb",
+    "sha256": "6b91320b873edfa82b7d23decff0190d8a87bcb729e6cdc94e7fbc14bf79b1b7",
+    "dreiecke": 12148,
+    "nutzdaten_bytes": 2924576,
+    "materialien": 4,
+    "bilder": 7,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 28661078,
+    "masse_m": [
+      1.997,
+      54.85283,
+      16.972
+    ],
+    "aabb_m": [
+      [
+        -8.897,
+        6.697136,
+        -8.486
+      ],
+      [
+        -6.9,
+        61.549969,
+        8.486
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TWest_ba_Stufe": 164.49,
+      "PB03_TWest_ba_Profil": 164.87,
+      "PB03_TWest_ba_dunkelholz": 68.58,
+      "PB03_TWest_ba_Blei": 75.1
+    },
+    "ao_dreiecke": 12148,
+    "ao_min_px_m": 34.98602246012616,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 524386,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 35
+    }
+  },
+  "Turm/TWest_bb.glb": {
+    "datei": "TWest_bb.glb",
+    "sha256": "9f5add17ad2d41b8bbba5df842c9cd239ceb49b2d667b3ce167938a24fd9dc70",
+    "dreiecke": 1249,
+    "nutzdaten_bytes": 763736,
+    "materialien": 4,
+    "bilder": 5,
+    "max_textur_px": 2048,
+    "gpu_mit_mips_bytes": 25864875,
+    "masse_m": [
+      1.647,
+      61.464,
+      16.96
+    ],
+    "aabb_m": [
+      [
+        -8.607,
+        -0.014,
+        -8.48
+      ],
+      [
+        -6.96,
+        61.450001,
+        8.48
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "PB03_TWest_bb_Blei": 75.1,
+      "PB03_TWest_bb_Guss": 69.54,
+      "PB03_TWest_bb_Feld": 150.97,
+      "PB03_TWest_bb_Quader": 138.43
+    },
+    "ao_dreiecke": 1249,
+    "ao_min_px_m": 30.994314760886816,
+    "ao_unter_30": 0,
+    "ao_bake": {
+      "texel": 1087970,
+      "strahlen": 24,
+      "hoehe": 2048,
+      "aufloesung": 31
+    }
+  }
+}
