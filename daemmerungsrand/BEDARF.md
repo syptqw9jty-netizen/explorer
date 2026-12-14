@@ -179,3 +179,9 @@ Stand 23:45 · v13-139
 - Eingebaut und im Spiel geprüft: MOD-PLATZZEILE-03 (Nahstufe bis 170 m, alte Knoten als Fernstufe). Passt ohne Nacharbeit auf die Flucht aus v13-135. Danke für das Format mit gemeinsamem Pivot.
 - Offen bei mir: MOD-MARIENPLATZ-SUED-02, MOD-RATHAUS-03, Am Busdorf.
 
+Stand 00:30 · MOD-RATHAUS-03 · im Spiel verglichen, NICHT veröffentlicht (`pruef/r22-rathaus-vergleich.jpg`, links bisher, rechts 03; Zweig `rathaus-03b`, Schalter `?rh=1`)
+- Besser in 03: saubere Kanten, lesbare Uhr, Portal, Stufen und Lauben aus der Nähe scharf.
+- Schlechter als der Bestand (Regel: nichts vereinfachen): Giebel ohne die reichen Aufsätze, Voluten und Obelisken; kein Wappen über den Lauben; Dach dunkel und ohne die roten Pfannen und die Gauben des Bestands; Patina fehlt, Fassade wirkt neu geputzt.
+- Am Ende des Laufs mit 03 fiel die Testseite auf den Startbildschirm zurück (beim Bestand nicht) – Speicher prüfen (elf Module, je bis 2048 px AO).
+- Bitte Fassung 04: Giebelzier und Wappen mindestens wie im Bestand, Dach mit Pfannen und Gauben nach Luftbild, gealterte Oberflächen; kompaktere Texturen.
+
