@@ -1387,17 +1387,27 @@ var ZB=[{f:'w/zu/dom_west.glb',cx:608.5,cz:-381.9,weit:95},
         {f:'w/zu/dom_paradies.glb',cx:627.8,cz:-358,weit:95},
         {f:'w/zu/dom_querhaus_sued.glb',cx:685.55,cz:-364.98,weit:65},
         /* Paradiesportal: nur ganz nah (26 m, zurück ab 33 m); solange es steht, weichen die alten Türplatten der Domhülle (domHuelle) */
-        {f:'w/zu/dom_portal.glb',cx:627.33,cz:-366.08,weit:26,hy:7,vor:45,dom:1},
+        {f:'w/zu/dom_portal.glb',cx:627.33,cz:-366.08,weit:26,hy:7,vor:45,aus0:{0:[[9939,9959]],1:[[420,572]],8:[[0,20]],9:[[0,23]]}},
+        /* Südgiebel des Ostquerhauses und vier südliche Langhausjoche (bis 85 m, zurück ab 95 m); das Langhaus ersetzt 3.468 Dreiecke der alten Fenster, Pfeiler, Giebel und Dachflächen */
+        {f:'w/zu/dom_giebel_sued.glb',cx:685.53,cz:-365.2,weit:85,hy:10,vor:30},
+        {f:'w/zu/dom_langhaus_sued.glb',cx:655.41,cz:-368.95,weit:85,hy:10,vor:30,aus0:{0:[[3641,4253],[4867,5479],[6093,6705],[7319,7931],[8545,9157],[9795,9806],[9819,9830],[9843,9854],[9867,9878]],1:[[210,230],[252,272],[294,314],[336,356],[378,398]],4:[[1848,1871],[1896,1919],[1944,1967],[1992,2015],[2040,2063]],5:[[56,56],[64,64],[72,72],[80,80],[88,88],[58,61],[66,69],[74,77],[82,85],[90,93]],6:[[126,146],[168,188],[210,230],[252,272],[294,314]]}},
         {f:'w/zu/kamp01.glb',x:539.5952,y:.16,z:-142.5523,r:-.9764105,weit:150,G:[[537.4,-145.8],[541.7904,-139.3046],[549.5451,-144.5462],[546.397,-149.2037]]},
         {f:'w/zu/kamp03.glb',x:543.9828,y:.16,z:-136.0611,r:-.9764105,weit:150,G:[[541.7904,-139.3046],[546.1752,-132.8175],[550.6242,-135.8247],[546.2394,-142.3118]]}];
 var ZBan=false;try{ZBan=HD.an&&!/[?&]zb=0/.test(location.search);ZB.forEach(function(h){if(h.G){var a=1e9,b=-1e9,c=1e9,d=-1e9;h.G.forEach(function(q){a=Math.min(a,q[0]);b=Math.max(b,q[0]);c=Math.min(c,q[1]);d=Math.max(d,q[1])});h.bb=[a,b,c,d];h.cx=(a+b)/2;h.cz=(c+d)/2}})}catch(e){}
 function zbSchnitt(x,z){if(!ZBan)return false;for(var i=0;i<ZB.length;i++){var h=ZB[i],b=h.bb;if(b&&!h.aus&&x>=b[0]&&x<=b[1]&&z>=b[2]&&z<=b[3]&&imP(h.G,x,z))return true}return false}
 function zbTick(){if(!ZBan)return;for(var i=0;i<ZB.length;i++){var h=ZB[i],d=Math.hypot(camera.position.x-h.cx,camera.position.z-h.cz);
-    if(h.o){var v=h.o.visible?d<h.weit+(h.hy||0):d<h.weit;if(h.dom&&!(DOM&&DOM.userData.m0))v=false;h.o.visible=v;if(h.dom)domHuelle(v)}else{if(h.dom)domHuelle(false);if(!h.s&&d<h.weit+(h.vor||15)){h.s=1;zbLaden(h)}}}}
-/* Domhülle am Paradiesportal: Die letzten 21 Dreiecke von Teil 0, die letzten 153 von Teil 1 und die Teile 8 und 9 des ersten Netzes von v/m/dom.glb
-   sind die alten Türplatten und Gewände (Angabe aus MOD-DOM-PORTAL-01, gebunden an Git-Blob 4c25d0e0). Stimmen die Dreieckszahlen nicht, bleibt alles, wie es ist. */
-function domHuelle(nah){if(!DOM||!DOM.userData.m0)return;var m=DOM.userData.m0,c=m.children;if(m.userData.zbNah===nah)return;if(!c||c.length<10||!c[0].geometry.index||c[0].geometry.index.count!==9960*3||c[1].geometry.index.count!==573*3){m.userData.zbNah=nah;window.__domH='passt nicht';return}
-  c[0].geometry.setDrawRange(0,nah?9939*3:Infinity);c[1].geometry.setDrawRange(0,nah?420*3:Infinity);c[8].visible=!nah;c[9].visible=!nah;m.userData.zbNah=nah;window.__domH=nah?'nah':'fern'}
+    if(h.o){var v=h.o.visible?d<h.weit+(h.hy||0):d<h.weit;if(h.aus0&&!(DOM&&DOM.userData.m0))v=false;h.o.visible=v}else if(!h.s&&d<h.weit+(h.vor||15)){h.s=1;zbLaden(h)}}
+  domHuelle()}
+/* Domhülle: Solange eine Nahstufe steht, weichen die Dreiecke der alten Teile aus dem ersten Netz von v/m/dom.glb. Die Bereiche (je Teil, beide Enden
+   eingeschlossen) stammen aus den Karten der Lieferungen und sind an Git-Blob 4c25d0e0 gebunden; stimmen die Dreieckszahlen nicht, bleibt alles, wie es ist.
+   Je Zustand wird die Indexliste einmal gebaut und behalten; in der Ferne gilt wieder die ursprüngliche. */
+var DOMH={n:[9960,573,204,912,2088,104,336,24,21,24],key:null};
+function domHuelle(){if(!DOM||!DOM.userData.m0)return;var m=DOM.userData.m0,c=m.children,U=m.userData,i,p,key='';
+  if(U.zbOk===undefined){U.zbOk=0;if(c&&c.length===DOMH.n.length){U.zbOk=1;U.zbI=[];U.zbC=[];for(i=0;i<c.length;i++){var ix=c[i].geometry&&c[i].geometry.index;if(!ix||!U.zbA||!U.zbA[i]||ix.count!==DOMH.n[i]*3){U.zbOk=0;break}U.zbI.push(ix);U.zbC.push({})}}if(!U.zbOk)window.__domH='passt nicht'}
+  if(!U.zbOk)return;for(i=0;i<ZB.length;i++)if(ZB[i].aus0&&ZB[i].o&&ZB[i].o.visible)key+=i+'.';if(U.zbKey===key)return;U.zbKey=key;window.__domH=key||'fern';
+  for(p=0;p<c.length;p++){var R=[];for(i=0;i<ZB.length;i++){var h=ZB[i];if(h.aus0&&h.o&&h.o.visible&&h.aus0[p])R=R.concat(h.aus0[p])}
+    var neu=U.zbI[p];if(R.length){neu=U.zbC[p][key];if(!neu){var A=U.zbA[p],nt=A.length/3,weg=new Uint8Array(nt),t,r,k=0;for(r=0;r<R.length;r++)for(t=R[r][0];t<=R[r][1]&&t<nt;t++)weg[t]=1;var B=new A.constructor(A.length);for(t=0;t<nt;t++)if(!weg[t]){B[k++]=A[t*3];B[k++]=A[t*3+1];B[k++]=A[t*3+2]}neu=U.zbC[p][key]=new THREE.BufferAttribute(B.subarray(0,k),1)}}
+    if(c[p].geometry.index!==neu)c[p].geometry.setIndex(neu)}}
 function zbLaden(h){LD0(h.f,function(g){var o=g.scene;if(h.G){o.position.set(h.x,h.y,h.z);o.rotation.y=h.r}
     o.traverse(function(c){if(!c.isMesh)return;var m=c.material,n=m.name||'';c.castShadow=!m.transparent;c.receiveShadow=true;['map','normalMap','roughnessMap','emissiveMap','aoMap'].forEach(function(k){if(m[k])m[k].anisotropy=ANI});
       var ab=m.userData&&m.userData.abend_emissive_linear;if(ab&&ab.length===3&&MP2.em.indexOf(m)<0){m.emissive.setRGB(ab[0],ab[1],ab[2]);m.emissiveIntensity=0;MP2.em.push(m)}
@@ -1565,7 +1575,7 @@ function domLaden(){
     DOML=0;
     if(domAbstand()>sparD(900)){tiefFrei(g.scene);return}
     DOM=g.scene;
-    try{if(QS.an&&g.parser)g.parser.getDependency('mesh',0).then(function(m){if(DOM===g.scene)DOM.userData.m0=m})}catch(e){}
+    try{if(QS.an&&g.parser)g.parser.getDependency('mesh',0).then(function(m){if(DOM!==g.scene)return;/* Indexlisten sichern, bevor sie nach dem Hochladen freigegeben werden */try{m.userData.zbA=m.children.map(function(c){var a=c.geometry.index&&c.geometry.index.array;return a?a.slice():null})}catch(e){}DOM.userData.m0=m})}catch(e){}
     DOM.traverse(function(o){if(o.isMesh){o.castShadow=true;o.receiveShadow=true;o.material.envMapIntensity=0.5;if(o.material.map)o.material.map.anisotropy=ANI}});
     schmutz(DOM);scene.add(DOM)
   },undefined,function(){DOML=0;domWiederAb=performance.now()+5000})
@@ -4552,7 +4562,7 @@ try{var _dU=/[?&]diag=1/.test(location.search);if(_dU||QS.an&&!PRUEF){window.__D
     setInterval(function(){
       var D=window.__DIAG,n=D.f,dt=(Date.now()-D.t0)/1000;fps=n-letzte;letzte=n;
       var z=[];
-      z.push('v13-126  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf+(window.__qs?'  Stufe '+window.__qs.stufe+(window.__qs.wahl==='auto'?' (auto)':'')+' ×'+(+window.__qs.ss).toFixed(2):'')+(window.__vor&&window.__vor.dauer?'  Vorladen '+Math.round(window.__vor.dauer)+' s':''));
+      z.push('v13-127  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf+(window.__qs?'  Stufe '+window.__qs.stufe+(window.__qs.wahl==='auto'?' (auto)':'')+' ×'+(+window.__qs.ss).toFixed(2):'')+(window.__vor&&window.__vor.dauer?'  Vorladen '+Math.round(window.__vor.dauer)+' s':''));
       try{var E=window.__ex?window.__ex():null;
         if(!E){z.push('__ex fehlt — Skript nicht fertig')}
         else{

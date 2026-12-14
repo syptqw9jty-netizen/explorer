@@ -20,3 +20,5 @@ Rohdaten, Karten und Lizenzen liegen auf dem Zweig `zulieferung`. Hier liegt nur
 | dom_paradies.glb | MOD-DOM-PARADIES-01, Eckenschatten neu aus der Aufbereitung | Eigenbau von ChatGPT nach Bildvergleich (Vorhalle nach 1859–61) | CC0 | Paradiesvorhalle des Doms, bis 95 m (Rechner) |
 | dom_portal.glb | MOD-DOM-PORTAL-01 (geprüft in der Aufbereitung, unverändert) | Eigenbau von ChatGPT nach Ludorff 1899, Tafel 32 | CC0 | Paradiesportal des Doms, bis 26 m (Rechner) |
 | dom_querhaus_sued.glb | MOD-DOM-QUERHAUS-SUED-01 (geprüft in der Aufbereitung, unverändert) | Eigenbau von ChatGPT am Bestandsmodell | CC0 | Maßwerk am südlichen Querhaus des Doms, bis 65 m (Rechner) |
+| dom_langhaus_sued.glb | MOD-DOM-LANGHAUS-SUED-01 (direkt vom Zweig `zulieferung`) | Eigenbau von ChatGPT am Bestandsmodell, Nachweise in der Lieferung | CC0 | vier südliche Langhausjoche des Doms, bis 85 m (Rechner) |
+| dom_giebel_sued.glb | MOD-DOM-GIEBEL-SUED-01 (direkt vom Zweig `zulieferung`) | Eigenbau von ChatGPT am Bestandsmodell, Nachweise in der Lieferung | CC0 | Südgiebel des Ostquerhauses, bis 85 m (Rechner) |

@@ -107,6 +107,13 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Fehler im Bestand behoben, **betrifft auch das Handy**: Der Zugton am Bahnhof und die Zeitspuren teilten sich den Namen `ZT`. Bis `w/zeit.json`
   geladen war, brach am Bahnhof jedes Bild mit einem Fehler ab (im Prüfmodus ohne Figuren dauerhaft). Der Zugton heißt jetzt `ZTO`. Sonst keine Änderung am Handy.
 
+## Runde 9 (01:55–02:35) · v13-127
+- Dom Südseite: vier Langhausjoche mit Maßwerk, Kapellen und Strebepfeilern (MOD-DOM-LANGHAUS-SUED-01) und Südgiebel des Ostquerhauses
+  (MOD-DOM-GIEBEL-SUED-01), beide bis 85 m, zurück ab 95 m. Das Langhaus ersetzt in der Nähe 3.468 Dreiecke der alten Hülle.
+- `domHuelle` verallgemeinert: Jede Nahstufe nennt ihre Bereiche je Teil des Domnetzes; je Zustand eine Indexliste, in der Ferne die ursprüngliche.
+- Geprüft im Bild: Nahstufe Langhaus, Giebel, Portal. Fernzustand nur über den Zustandswert geprüft (Blick war verbaut), nicht im Bild.
+- Nicht nachgeführt: Kollision an den neuen Kapellen und Strebepfeilern (es gilt weiter der alte Domumriss).
+
 # Früherer Lauf · Vorzeige-Ausschnitt Rechner (13. Dez. 2026 nachmittags)
 
 Ziel: Bahnhof → Westerntor → Westernstraße → Marienplatz in der Abenddämmerung, flüssig am Rechner (Vagon),

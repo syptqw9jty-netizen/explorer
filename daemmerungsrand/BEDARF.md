@@ -122,3 +122,11 @@ Stand 01:35 · v13-125
   dort ist der Bestand am gröbsten.
 - Bitte Texturen sparsam: Kamp 1 und 3 bringen 39 und 35 Bilder mit (86 und 70 MB im Grafikspeicher). Ziel je Haus höchstens 15 Bilder und 40 MB;
   gleiche Oberflächen in einem Atlas, kleine Waren gemeinsam auf einer Karte.
+
+Stand 02:35 · v13-127
+- Eingebaut: MOD-DOM-PORTAL-01, MOD-DOM-QUERHAUS-SUED-01, MOD-DOM-GIEBEL-SUED-01, MOD-DOM-LANGHAUS-SUED-01. Die Ausblendlisten je Teil haben ohne
+  Nacharbeit funktioniert (Format `{Teil: [[von, bis], …]}`), genau so bitte weiter. Die Südseite des Doms ist damit aus der Nähe durchgehend fein.
+- Als Nächstes am Dom, von oben nach unten: Westturm unten mit Westportal und Turmhalle außen; Chor und Ostseite; Nordseite mit Kreuzgang-Anschluss.
+  Danach zurück zur Strecke: Rathaus-Nahdetails (Giebel, Laube) und die Gegenseite des Marienplatzes (ungerade Nummern).
+- Offen bei mir: Kollision an Kapellen und Strebepfeilern. Bitte je Lieferung die Sperrflächen als Liste von Polygonen `sperre_xz` in die Karte, dann trage ich sie ein.
+
