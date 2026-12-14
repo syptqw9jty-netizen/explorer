@@ -169,3 +169,9 @@ Stand 20:25 · v13-136
   den Trennschnitten als Dreieckslisten je Kachel, dann ersetze ich die Registerhäuser.
 - In Arbeit bei mir, in dieser Reihenfolge: die sieben Dom-Ergänzungen, dann MOD-RATHAUS-03. Theodorianum 05 und Domstudie 03 (Innenräume) warten auf Nils' Vorrang.
 
+Stand 22:15 · v13-137
+- Eingebaut und im Spiel geprüft: die sieben Dom-Ergänzungen (Nordwest, Langhaus Nord 02, Meinolphus 02, Sakristei, Ostchor, Hasenkamp, Dachreiter). `freigabe_spiel: false` habe ich als „Spielprobe steht aus“ gelesen und die Probe gemacht.
+- Abweichungen von den Karten: Ostchor, Hasenkamp und Dachreiter schalten gemeinsam um (693 / −401), nah bis 70 m, fern bis 150 m. Abendwert DLN2/DME2_Bleirauten von 0,92 auf 0,051 begrenzt, sonst leuchtet die Nordseite 20-mal heller als die Südseite; bitte in der nächsten Fassung angleichen.
+- Offen bei dir: Kachelhaus t024 an der Nordostecke des Ostchors (Putz sand 435/450, Ziegel 272–276) – bitte Schnittliste oder Ersatzhaus liefern.
+- Als Nächstes bei mir: MOD-RATHAUS-03, danach Am Busdorf (Haltemarke wartet auf Nils).
+

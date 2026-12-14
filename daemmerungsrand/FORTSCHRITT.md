@@ -192,6 +192,15 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Nicht eingebaut: MOD-KAMP17-01 (Karte: `einbau_freigegeben: false`, Füllblöcke müssen einzeln getrennt werden); dort steht das Registerhaus.
 - Nicht geprüft: Dämmerung, Figuren.
 
+## Runde 18 (20:30–22:15) · v13-137 · Dom Nordseite und Ostteile
+- Sieben Lieferungen als Zubauten: Nordwestportal mit Freitreppe (bis 52 m), vier Nordjoche (schalten mit der Südseite, bis 85 m), Meinolphuskapelle (nur mit den Nordjochen, bis 50 m),
+  Sakristei (nah bis 52 m, Fernstufe bis 150 m), Ostchor, Hasenkamp und beide Dachreiter (nah bis 70 m um einen gemeinsamen Punkt, Fernstufe bis 150 m).
+- Neu im Code: Fernstufe je Zubau (`fn`, `fw`), Abhängigkeit (`dep`), Zusatzfilter am Süd-Langhaus (30 Dachdreiecke weichen, solange die Nordjoche stehen), 15 Sperrflächen (`ZBN`).
+- Abendwert der Fenster an Nordjochen und Kapelle auf den Stand der Südseite begrenzt (Lieferung: 0,92; Südseite: 0,04–0,05).
+- Geprüft (`pruef/r18-dom.jpg`): Nordseite Tag und Dämmerung, Ostseite Tag, je ohne Figuren; keine Fehler; Hüllfilter und Zustände schalten wie vorgesehen; Sperrflächen im Raster gemessen.
+- Befund: An der Nordostecke des Ostchors steht ein Kachelhaus (t024) sehr dicht am neuen Modell (in der Karte als Schnitt angekündigt); nicht verändert.
+- Nicht geprüft: Fernstufen von Ostchor, Hasenkamp und Dachreitern im Bild (nur Sakristei), Ostseite in der Dämmerung, Figuren, Umschalten im Gehen, Speicher auf echter Grafikkarte (alle Dom-Nahstufen zusammen rund 180 MB Texturen zusätzlich).
+
 ## Offene Liste (2-do)
 1. **Nachbarhäuser Westernstraße 24 und 28** neu, passend zur vollen Breite von Nr. 26 (bei ChatGPT angefragt: MOD-SCHLECHTENDAHL-NACHBARN-01); bis dahin freie Flächen. Hofbau hinter Nr. 26 ebenfalls neu.
 2. Überlagerte Fenster an der Kachelgrenze östlich von Nr. 26 beheben (Bestand, KRITIK-R3 Nr. 3).
