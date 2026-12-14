@@ -1,0 +1,785 @@
+[
+  {
+    "id": "0-K1",
+    "name": "Klassenraum 01",
+    "geschoss": 0,
+    "bodenhoehe_m": 0.9,
+    "polygon_xz_m": [
+      [
+        24.752,
+        1.56
+      ],
+      [
+        34.528,
+        1.56
+      ],
+      [
+        34.528,
+        9.256
+      ],
+      [
+        24.752,
+        9.256
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.104/106/108. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "klasse"
+  },
+  {
+    "id": "0-K2",
+    "name": "Klassenraum 02",
+    "geschoss": 0,
+    "bodenhoehe_m": 0.9,
+    "polygon_xz_m": [
+      [
+        24.752,
+        9.256
+      ],
+      [
+        34.528,
+        9.256
+      ],
+      [
+        34.528,
+        17.368
+      ],
+      [
+        24.752,
+        17.368
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.104/106/108. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "klasse"
+  },
+  {
+    "id": "0-K3",
+    "name": "Klassenraum 03",
+    "geschoss": 0,
+    "bodenhoehe_m": 0.9,
+    "polygon_xz_m": [
+      [
+        24.752,
+        17.368
+      ],
+      [
+        34.528,
+        17.368
+      ],
+      [
+        34.528,
+        25.376
+      ],
+      [
+        24.752,
+        25.376
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.104/106/108. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "klasse"
+  },
+  {
+    "id": "0-K4",
+    "name": "Klassenraum 04",
+    "geschoss": 0,
+    "bodenhoehe_m": 0.9,
+    "polygon_xz_m": [
+      [
+        24.752,
+        25.376
+      ],
+      [
+        34.528,
+        25.376
+      ],
+      [
+        34.528,
+        33.904
+      ],
+      [
+        24.752,
+        33.904
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.104/106/108. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "klasse"
+  },
+  {
+    "id": "0-K5",
+    "name": "Klassenraum 05",
+    "geschoss": 0,
+    "bodenhoehe_m": 0.9,
+    "polygon_xz_m": [
+      [
+        10.4,
+        -7.904
+      ],
+      [
+        18.616,
+        -9.256
+      ],
+      [
+        19.76,
+        -1.56
+      ],
+      [
+        10.608,
+        -0.104
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.104/106/108. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "klasse"
+  },
+  {
+    "id": "0-K6",
+    "name": "Klassenraum 06",
+    "geschoss": 0,
+    "bodenhoehe_m": 0.9,
+    "polygon_xz_m": [
+      [
+        18.616,
+        -9.256
+      ],
+      [
+        33.8,
+        -11.752
+      ],
+      [
+        34.424,
+        -4.056
+      ],
+      [
+        19.76,
+        -1.56
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.104/106/108. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "klasse"
+  },
+  {
+    "id": "0-NA",
+    "name": "Naturwissenschaftliche Sammlung (Doppelraum)",
+    "geschoss": 0,
+    "bodenhoehe_m": 0.9,
+    "polygon_xz_m": [
+      [
+        -13.416,
+        -27.768
+      ],
+      [
+        -6.24,
+        -29.016
+      ],
+      [
+        -2.392,
+        -6.344
+      ],
+      [
+        -10.608,
+        -5.2
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.102 und 104. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "sammlung"
+  },
+  {
+    "id": "0-V0",
+    "name": "Direktor / Konferenz",
+    "geschoss": 0,
+    "bodenhoehe_m": 0.9,
+    "polygon_xz_m": [
+      [
+        -6.136,
+        -29.744
+      ],
+      [
+        0.208,
+        -30.784
+      ],
+      [
+        1.787,
+        -21.216
+      ],
+      [
+        -4.557,
+        -20.176
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.102 und 104. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "direktor"
+  },
+  {
+    "id": "0-V1",
+    "name": "Lehrerzimmer",
+    "geschoss": 0,
+    "bodenhoehe_m": 0.9,
+    "polygon_xz_m": [
+      [
+        -4.557,
+        -20.176
+      ],
+      [
+        1.787,
+        -21.216
+      ],
+      [
+        2.936,
+        -14.248
+      ],
+      [
+        -3.408,
+        -13.208
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.102 und 104. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "lehrer"
+  },
+  {
+    "id": "0-V2",
+    "name": "Schuldiener",
+    "geschoss": 0,
+    "bodenhoehe_m": 0.9,
+    "polygon_xz_m": [
+      [
+        -3.408,
+        -13.208
+      ],
+      [
+        2.936,
+        -14.248
+      ],
+      [
+        4.018,
+        -7.696
+      ],
+      [
+        -2.326,
+        -6.656
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.102 und 104. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "schuldiener"
+  },
+  {
+    "id": "0-UT",
+    "name": "Utensilienzimmer / Sammlungserweiterung",
+    "geschoss": 0,
+    "bodenhoehe_m": 0.9,
+    "polygon_xz_m": [
+      [
+        -15.496,
+        -3.432
+      ],
+      [
+        -5.928,
+        -5.096
+      ],
+      [
+        -4.368,
+        6.032
+      ],
+      [
+        -13.832,
+        8.112
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.102, Zuordnung des EG-Anbaus nicht eindeutig. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "sammlung"
+  },
+  {
+    "id": "1-K1",
+    "name": "Klassenraum 07",
+    "geschoss": 1,
+    "bodenhoehe_m": 5.3,
+    "polygon_xz_m": [
+      [
+        24.752,
+        1.56
+      ],
+      [
+        34.528,
+        1.56
+      ],
+      [
+        34.528,
+        9.256
+      ],
+      [
+        24.752,
+        9.256
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.104/106/108. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "klasse"
+  },
+  {
+    "id": "1-K2",
+    "name": "Klassenraum 08",
+    "geschoss": 1,
+    "bodenhoehe_m": 5.3,
+    "polygon_xz_m": [
+      [
+        24.752,
+        9.256
+      ],
+      [
+        34.528,
+        9.256
+      ],
+      [
+        34.528,
+        17.368
+      ],
+      [
+        24.752,
+        17.368
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.104/106/108. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "klasse"
+  },
+  {
+    "id": "1-K3",
+    "name": "Klassenraum 09",
+    "geschoss": 1,
+    "bodenhoehe_m": 5.3,
+    "polygon_xz_m": [
+      [
+        24.752,
+        17.368
+      ],
+      [
+        34.528,
+        17.368
+      ],
+      [
+        34.528,
+        25.376
+      ],
+      [
+        24.752,
+        25.376
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.104/106/108. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "klasse"
+  },
+  {
+    "id": "1-K4",
+    "name": "Klassenraum 10",
+    "geschoss": 1,
+    "bodenhoehe_m": 5.3,
+    "polygon_xz_m": [
+      [
+        24.752,
+        25.376
+      ],
+      [
+        34.528,
+        25.376
+      ],
+      [
+        34.528,
+        33.904
+      ],
+      [
+        24.752,
+        33.904
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.104/106/108. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "klasse"
+  },
+  {
+    "id": "1-K5",
+    "name": "Klassenraum 11",
+    "geschoss": 1,
+    "bodenhoehe_m": 5.3,
+    "polygon_xz_m": [
+      [
+        10.4,
+        -7.904
+      ],
+      [
+        18.616,
+        -9.256
+      ],
+      [
+        19.76,
+        -1.56
+      ],
+      [
+        10.608,
+        -0.104
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.104/106/108. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "klasse"
+  },
+  {
+    "id": "1-PH",
+    "name": "Physikalisches Lehrzimmer",
+    "geschoss": 1,
+    "bodenhoehe_m": 5.3,
+    "polygon_xz_m": [
+      [
+        18.616,
+        -9.256
+      ],
+      [
+        29.952,
+        -11.128
+      ],
+      [
+        30.888,
+        -3.328
+      ],
+      [
+        19.76,
+        -1.56
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.102 und 106. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "physik"
+  },
+  {
+    "id": "1-PH0",
+    "name": "Physik-Sammlung / Nebenraum 1",
+    "geschoss": 1,
+    "bodenhoehe_m": 5.3,
+    "polygon_xz_m": [
+      [
+        29.952,
+        -11.128
+      ],
+      [
+        33.8,
+        -11.752
+      ],
+      [
+        34.216,
+        -8.008
+      ],
+      [
+        30.472,
+        -7.384
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.102 und 106. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "sammlung"
+  },
+  {
+    "id": "1-PH1",
+    "name": "Physik-Sammlung / Nebenraum 2",
+    "geschoss": 1,
+    "bodenhoehe_m": 5.3,
+    "polygon_xz_m": [
+      [
+        29.952,
+        -7.592
+      ],
+      [
+        33.8,
+        -8.216
+      ],
+      [
+        34.216,
+        -4.264
+      ],
+      [
+        30.472,
+        -3.64
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.102 und 106. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "sammlung"
+  },
+  {
+    "id": "1-K6",
+    "name": "Klassenraum 12",
+    "geschoss": 1,
+    "bodenhoehe_m": 5.3,
+    "polygon_xz_m": [
+      [
+        -15.496,
+        -3.432
+      ],
+      [
+        -5.928,
+        -5.096
+      ],
+      [
+        -4.368,
+        6.032
+      ],
+      [
+        -13.832,
+        8.112
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.104/106/108. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "klasse"
+  },
+  {
+    "id": "1-BI",
+    "name": "Theodorianische Bibliothek",
+    "geschoss": 1,
+    "bodenhoehe_m": 5.3,
+    "polygon_xz_m": [
+      [
+        -13.832,
+        -27.976
+      ],
+      [
+        0.0,
+        -30.264
+      ],
+      [
+        3.848,
+        -7.176
+      ],
+      [
+        -10.712,
+        -4.888
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.102 und 106. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "bibliothek"
+  },
+  {
+    "id": "2-K1",
+    "name": "Klassenraum 13",
+    "geschoss": 2,
+    "bodenhoehe_m": 9.7,
+    "polygon_xz_m": [
+      [
+        24.752,
+        1.56
+      ],
+      [
+        34.528,
+        1.56
+      ],
+      [
+        34.528,
+        9.256
+      ],
+      [
+        24.752,
+        9.256
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.104/106/108. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "klasse"
+  },
+  {
+    "id": "2-K2",
+    "name": "Klassenraum 14",
+    "geschoss": 2,
+    "bodenhoehe_m": 9.7,
+    "polygon_xz_m": [
+      [
+        24.752,
+        9.256
+      ],
+      [
+        34.528,
+        9.256
+      ],
+      [
+        34.528,
+        17.368
+      ],
+      [
+        24.752,
+        17.368
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.104/106/108. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "klasse"
+  },
+  {
+    "id": "2-K3",
+    "name": "Klassenraum 15",
+    "geschoss": 2,
+    "bodenhoehe_m": 9.7,
+    "polygon_xz_m": [
+      [
+        24.752,
+        17.368
+      ],
+      [
+        34.528,
+        17.368
+      ],
+      [
+        34.528,
+        25.376
+      ],
+      [
+        24.752,
+        25.376
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.104/106/108. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "klasse"
+  },
+  {
+    "id": "2-K4",
+    "name": "Klassenraum 16",
+    "geschoss": 2,
+    "bodenhoehe_m": 9.7,
+    "polygon_xz_m": [
+      [
+        24.752,
+        25.376
+      ],
+      [
+        34.528,
+        25.376
+      ],
+      [
+        34.528,
+        33.904
+      ],
+      [
+        24.752,
+        33.904
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.104/106/108. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "klasse"
+  },
+  {
+    "id": "2-K5",
+    "name": "Klassenraum 17",
+    "geschoss": 2,
+    "bodenhoehe_m": 9.7,
+    "polygon_xz_m": [
+      [
+        10.4,
+        -7.904
+      ],
+      [
+        18.616,
+        -9.256
+      ],
+      [
+        19.76,
+        -1.56
+      ],
+      [
+        10.608,
+        -0.104
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.104/106/108. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "klasse"
+  },
+  {
+    "id": "2-ZE",
+    "name": "Zeichensaal",
+    "geschoss": 2,
+    "bodenhoehe_m": 9.7,
+    "polygon_xz_m": [
+      [
+        18.616,
+        -9.256
+      ],
+      [
+        33.8,
+        -11.752
+      ],
+      [
+        34.424,
+        -4.056
+      ],
+      [
+        19.76,
+        -1.56
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.102 und 108. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "zeichnen"
+  },
+  {
+    "id": "2-K6",
+    "name": "Klassenraum 18",
+    "geschoss": 2,
+    "bodenhoehe_m": 9.7,
+    "polygon_xz_m": [
+      [
+        -15.496,
+        -3.432
+      ],
+      [
+        -5.928,
+        -5.096
+      ],
+      [
+        -4.368,
+        6.032
+      ],
+      [
+        -13.832,
+        8.112
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.104/106/108. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "klasse"
+  },
+  {
+    "id": "2-AU",
+    "name": "Aula über der Bibliothek",
+    "geschoss": 2,
+    "bodenhoehe_m": 9.7,
+    "polygon_xz_m": [
+      [
+        -13.832,
+        -27.976
+      ],
+      [
+        0.0,
+        -30.264
+      ],
+      [
+        3.848,
+        -7.176
+      ],
+      [
+        -10.712,
+        -4.888
+      ]
+    ],
+    "belegt": "Raumfunktion und Lage: Festschrift 1912, S.102 und 108. Fortbestand 1933 nicht raumweise nachgewiesen.",
+    "vorschlag": "Maßstabsübertragung, Oberflächenfarben und sämtliche bewegliche Einrichtung.",
+    "ausstattung": "aula"
+  }
+]

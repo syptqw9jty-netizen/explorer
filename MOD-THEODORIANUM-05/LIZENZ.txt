@@ -1,0 +1,17 @@
+MOD-THEODORIANUM-05
+
+Alle neu erstellten Geometrien, prozedural erzeugten Materialkarten, AO-Karten,
+Modellvorschauen, selbst gezeichneten Pläne, Dokumentation und Bauquelltexte:
+eigene Erzeugung, CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Kein historisches Foto, keine fremde 3D-Geometrie und keine fremde Bildtextur
+ist in den Modellen enthalten. Historische Vorlagen werden per Quellenlink
+nachgewiesen; ihre Rechte werden durch diese Erklärung nicht verändert.
+
+viewer/three.min.js, viewer/GLTFLoader.js, viewer/OrbitControls.js:
+Three.js r128, Copyright 2010-2021 Three.js authors, MIT-Lizenz;
+diese Betrachter-Abhängigkeiten sind keine CC0-Modellassets.
+Vollständiger Text: viewer/LICENSE.txt.
+
+Die Abbildungen sind Modellaufnahmen, keine historischen Fotografien.

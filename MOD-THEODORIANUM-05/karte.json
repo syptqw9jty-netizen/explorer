@@ -1,0 +1,1445 @@
+{
+  "id": "MOD-THEODORIANUM-05",
+  "version": 5,
+  "zweck": "Quellenbasierte Zulieferfassung des Theodorianums vor der Kriegszerstörung, Zieljahr 1933, mit Innenräumen.",
+  "einsatzort": "Kamp 4; Schulbau am historischen Jesuitenkolleg",
+  "status": "geliefert zur Prüfung; Einbau, Lage und Kollision offen",
+  "masse_m": [
+    52.473,
+    39.515,
+    65.7362
+  ],
+  "pivot": "Boden nahe Turmmitte, für alle Module identisch",
+  "ausrichtung": "+Y oben, +Z zum Kamp / ungefähr Nord, +X ungefähr West",
+  "position_xyz_vorschlag": [
+    575,
+    0,
+    -85
+  ],
+  "rotation_y_rad_vorschlag": 3.016580274820314,
+  "position_freigegeben": false,
+  "belegt": "1912: Grundrissordnung, Raumfunktionen, 18 Klassenräume, vier Treppen; Bibliothek mit Eisenkonstruktion, Aula mit Holzdecke. Um 1930: Äußere Ansichten.",
+  "vorschlag": "Farbwerte, Materialausführung und Verwitterung, Details von Skulpturen und Türen, Außenstufen, Pflaster, Bepflanzung und Einfriedungsmaße, Möbel und Nebenbauten sind Annäherungen.",
+  "offen": [
+    "Grundrissänderungen 1912 bis 1933 nicht raumweise geprüft",
+    "Kein vollständiges bauhistorisches Aufmaß",
+    "Rückseitenöffnungen nicht vollständig fotografisch gesichert",
+    "Keller unbekannt; nicht modelliert",
+    "Portalschmuck und Figuren nicht bildhauerisch exakt",
+    "Theologische Fakultät und Marktkirchen-Innenraum nicht Teil des Schulgebäudes",
+    "Zusatz-Turnhalle nur hypothetisch ausgebaut",
+    "Lage und Niveau im Bestand vor Einbau prüfen",
+    "Keine Spielkollision, Raum-Trigger oder Türanimation implementiert",
+    "Nicht im laufenden Spiel und nicht auf dem iPhone geprüft"
+  ],
+  "lizenz": "CC0 für neu erzeugte Assets; MIT nur für Three.js-Prüfbetrachter",
+  "quelle": [
+    {
+      "id": "Q01",
+      "titel": "Festschrift des Gymnasiums Theodorianum, 1912",
+      "url": "https://digital.ub.uni-paderborn.de/ihd/content/structure/3432249"
+    },
+    {
+      "id": "Q02",
+      "titel": "Lageplan des ehemaligen Jesuiten-Collegiums, 1912",
+      "url": "https://digital.ub.uni-paderborn.de/ihd/content/zoom/3433822"
+    },
+    {
+      "id": "Q03",
+      "titel": "Erdgeschoss nach dem Umbau, S.104",
+      "url": "https://digital.ub.uni-paderborn.de/ihd/content/zoom/3433816"
+    },
+    {
+      "id": "Q04",
+      "titel": "Erstes Obergeschoss nach dem Umbau, S.106",
+      "url": "https://digital.ub.uni-paderborn.de/ihd/content/zoom/3433818"
+    },
+    {
+      "id": "Q05",
+      "titel": "Zweites Obergeschoss nach dem Umbau, S.108",
+      "url": "https://digital.ub.uni-paderborn.de/ihd/content/zoom/3433820"
+    },
+    {
+      "id": "Q06",
+      "titel": "Theodorianum, Ansichtskarte 1930",
+      "url": "https://commons.wikimedia.org/wiki/File:1930-Theodorianum.jpg"
+    },
+    {
+      "id": "Q07",
+      "titel": "Theodorianum, zweite Ansicht 1930",
+      "url": "https://commons.wikimedia.org/wiki/File:1930-Theodorianum-1.jpg"
+    },
+    {
+      "id": "Q08",
+      "titel": "Dehio: Paderborn, Kolleggebäude",
+      "url": "https://de.dehio.org/bauwerk/paderborn-kolleggebaeude"
+    },
+    {
+      "id": "Q09",
+      "titel": "Gymnasium Theodorianum und Deutsche Stiftung Denkmalschutz, Wassererlebnis Paderborn",
+      "url": "https://denkmal-aktiv.de/schulprojekt/26-27-theodorianum-wassererlebnis-paderborn-kulturerbe-europas/"
+    },
+    {
+      "id": "Q10",
+      "titel": "Westfalenhöfe, Abschnitt Schwarze Madonna",
+      "url": "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0000_h"
+    },
+    {
+      "id": "Q11",
+      "titel": "Klaus Hohmann, Das Theodorianische Ensemble, S. 50–51",
+      "url": "https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=59"
+    }
+  ],
+  "module": [
+    {
+      "datei": "anschluesse.glb",
+      "bytes": 1448344,
+      "dreiecke": 5524,
+      "primitive": 8,
+      "aabb_m": [
+        [
+          -14.294500350952148,
+          -0.0020000000949949026,
+          -30.89449691772461
+        ],
+        [
+          36.32973861694336,
+          26.75200080871582,
+          34.68296432495117
+        ]
+      ],
+      "ao_materialien": 8,
+      "materialien": 8,
+      "bilder": 13,
+      "bildgroessen": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "aussen.glb",
+      "bytes": 1719920,
+      "dreiecke": 7160,
+      "primitive": 3,
+      "aabb_m": [
+        [
+          -15.946840286254883,
+          0,
+          -30.713394165039062
+        ],
+        [
+          35.08749771118164,
+          26.649999618530273,
+          34.359500885009766
+        ]
+      ],
+      "ao_materialien": 3,
+      "materialien": 3,
+      "bilder": 7,
+      "bildgroessen": [
+        [
+          1024,
+          1024
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "baumreihe.glb",
+      "bytes": 2470296,
+      "dreiecke": 28536,
+      "primitive": 1,
+      "aabb_m": [
+        [
+          -9.443802833557129,
+          0.035999998450279236,
+          20.434032440185547
+        ],
+        [
+          16.43374252319336,
+          7.382513046264648,
+          33.364418029785156
+        ]
+      ],
+      "ao_materialien": 1,
+      "materialien": 1,
+      "bilder": 4,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "dach.glb",
+      "bytes": 3745808,
+      "dreiecke": 41230,
+      "primitive": 10,
+      "aabb_m": [
+        [
+          -16.143310546875,
+          0.1202579215168953,
+          -30.94424819946289
+        ],
+        [
+          35.43804931640625,
+          39.369998931884766,
+          34.58661651611328
+        ]
+      ],
+      "ao_materialien": 10,
+      "materialien": 10,
+      "bilder": 15,
+      "bildgroessen": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "erdgeschoss.glb",
+      "bytes": 1625108,
+      "dreiecke": 12292,
+      "primitive": 11,
+      "aabb_m": [
+        [
+          -15.496000289916992,
+          0.7200000286102295,
+          -30.784000396728516
+        ],
+        [
+          34.63199996948242,
+          5.159999847412109,
+          33.90399932861328
+        ]
+      ],
+      "ao_materialien": 11,
+      "materialien": 11,
+      "bilder": 13,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "erstes_og.glb",
+      "bytes": 2147232,
+      "dreiecke": 19300,
+      "primitive": 10,
+      "aabb_m": [
+        [
+          -15.496000289916992,
+          5.119999885559082,
+          -30.263999938964844
+        ],
+        [
+          34.63199996948242,
+          9.5600004196167,
+          33.90399932861328
+        ]
+      ],
+      "ao_materialien": 10,
+      "materialien": 10,
+      "bilder": 13,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "fenster_hof.glb",
+      "bytes": 2879596,
+      "dreiecke": 31600,
+      "primitive": 5,
+      "aabb_m": [
+        [
+          -10.207415580749512,
+          1.034500002861023,
+          -28.51856803894043
+        ],
+        [
+          22.184999465942383,
+          24.327499389648438,
+          32.3120002746582
+        ]
+      ],
+      "ao_materialien": 5,
+      "materialien": 5,
+      "bilder": 5,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "fenster_rueck.glb",
+      "bytes": 4332000,
+      "dreiecke": 50496,
+      "primitive": 4,
+      "aabb_m": [
+        [
+          -15.769341468811035,
+          1.2944999933242798,
+          -30.368423461914062
+        ],
+        [
+          35.187232971191406,
+          24.327499389648438,
+          34.79199981689453
+        ]
+      ],
+      "ao_materialien": 4,
+      "materialien": 4,
+      "bilder": 5,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "figuren_mitte.glb",
+      "bytes": 1372136,
+      "dreiecke": 16540,
+      "primitive": 2,
+      "aabb_m": [
+        [
+          20.446800231933594,
+          11.204866409301758,
+          13.675085067749023
+        ],
+        [
+          21.10498809814453,
+          13.486370086669922,
+          23.952173233032227
+        ]
+      ],
+      "ao_materialien": 2,
+      "materialien": 2,
+      "bilder": 7,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "figuren_turm.glb",
+      "bytes": 1657628,
+      "dreiecke": 22106,
+      "primitive": 2,
+      "aabb_m": [
+        [
+          15.327821731567383,
+          7.014466762542725,
+          8.111884117126465
+        ],
+        [
+          16.128021240234375,
+          13.326842308044434,
+          29.548049926757812
+        ]
+      ],
+      "ao_materialien": 2,
+      "materialien": 2,
+      "bilder": 7,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "fluegel.glb",
+      "bytes": 354368,
+      "dreiecke": 2368,
+      "primitive": 5,
+      "aabb_m": [
+        [
+          20.972890853881836,
+          0.906000018119812,
+          17.990550994873047
+        ],
+        [
+          21.2531681060791,
+          3.6440000534057617,
+          19.671812057495117
+        ]
+      ],
+      "ao_materialien": 5,
+      "materialien": 5,
+      "bilder": 4,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "gitter.glb",
+      "bytes": 1608312,
+      "dreiecke": 15584,
+      "primitive": 3,
+      "aabb_m": [
+        [
+          -8.569196701049805,
+          -0.004999999888241291,
+          25.81080436706543
+        ],
+        [
+          16.740737915039062,
+          2.7330000400543213,
+          34.43074035644531
+        ]
+      ],
+      "ao_materialien": 3,
+      "materialien": 3,
+      "bilder": 3,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "hof.glb",
+      "bytes": 2763836,
+      "dreiecke": 8907,
+      "primitive": 6,
+      "aabb_m": [
+        [
+          -11,
+          -0.14499999582767487,
+          1.4199999570846558
+        ],
+        [
+          21.639999389648438,
+          2.3420000076293945,
+          33.900001525878906
+        ]
+      ],
+      "ao_materialien": 6,
+      "materialien": 6,
+      "bilder": 10,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "hofdetails.glb",
+      "bytes": 1326560,
+      "dreiecke": 12328,
+      "primitive": 9,
+      "aabb_m": [
+        [
+          -6.929865837097168,
+          0.007499999832361937,
+          2.429093599319458
+        ],
+        [
+          20.735261917114258,
+          0.17098861932754517,
+          31.120988845825195
+        ]
+      ],
+      "ao_materialien": 9,
+      "materialien": 9,
+      "bilder": 4,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "madonna.glb",
+      "bytes": 1473060,
+      "dreiecke": 20070,
+      "primitive": 2,
+      "aabb_m": [
+        [
+          3.613325595855713,
+          1.1748600006103516,
+          15.913325309753418
+        ],
+        [
+          4.9866743087768555,
+          4.135401248931885,
+          17.28667449951172
+        ]
+      ],
+      "ao_materialien": 2,
+      "materialien": 2,
+      "bilder": 4,
+      "bildgroessen": [
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "nebenbauten.glb",
+      "bytes": 914208,
+      "dreiecke": 3954,
+      "primitive": 7,
+      "aabb_m": [
+        [
+          -107.663818359375,
+          0,
+          -30.699241638183594
+        ],
+        [
+          -93.47120666503906,
+          10.529999732971191,
+          -11.004548072814941
+        ]
+      ],
+      "ao_materialien": 7,
+      "materialien": 7,
+      "bilder": 13,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "plastik.glb",
+      "bytes": 1787412,
+      "dreiecke": 23486,
+      "primitive": 3,
+      "aabb_m": [
+        [
+          20.446800231933594,
+          2.4248666763305664,
+          13.619010925292969
+        ],
+        [
+          21.10498809814453,
+          9.144272804260254,
+          24.009458541870117
+        ]
+      ],
+      "ao_materialien": 3,
+      "materialien": 3,
+      "bilder": 7,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "portal.glb",
+      "bytes": 3965832,
+      "dreiecke": 35494,
+      "primitive": 8,
+      "aabb_m": [
+        [
+          -0.9008341431617737,
+          0,
+          3.509244918823242
+        ],
+        [
+          21.32746696472168,
+          8.960000038146973,
+          28.48200035095215
+        ]
+      ],
+      "ao_materialien": 8,
+      "materialien": 8,
+      "bilder": 7,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "rueckfassaden.glb",
+      "bytes": 978444,
+      "dreiecke": 4774,
+      "primitive": 3,
+      "aabb_m": [
+        [
+          -15.946840286254883,
+          0,
+          -30.713394165039062
+        ],
+        [
+          35.08749771118164,
+          26.649999618530273,
+          34.359500885009766
+        ]
+      ],
+      "ao_materialien": 3,
+      "materialien": 3,
+      "bilder": 7,
+      "bildgroessen": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "stifter.glb",
+      "bytes": 860164,
+      "dreiecke": 11000,
+      "primitive": 2,
+      "aabb_m": [
+        [
+          20.28675651550293,
+          4.729571342468262,
+          18.451717376708984
+        ],
+        [
+          20.895896911621094,
+          6.615307331085205,
+          19.206708908081055
+        ]
+      ],
+      "ao_materialien": 2,
+      "materialien": 2,
+      "bilder": 4,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "treppen.glb",
+      "bytes": 1893804,
+      "dreiecke": 6528,
+      "primitive": 4,
+      "aabb_m": [
+        [
+          -4.679999828338623,
+          0.8500000238418579,
+          -6.210999965667725
+        ],
+        [
+          20.351999282836914,
+          26.3799991607666,
+          33.474998474121094
+        ]
+      ],
+      "ao_materialien": 4,
+      "materialien": 4,
+      "bilder": 7,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "werkdetails.glb",
+      "bytes": 2344960,
+      "dreiecke": 21840,
+      "primitive": 3,
+      "aabb_m": [
+        [
+          -16.035425186157227,
+          0.009999999776482582,
+          -30.801692962646484
+        ],
+        [
+          35.176998138427734,
+          26.694000244140625,
+          34.44900131225586
+        ]
+      ],
+      "ao_materialien": 3,
+      "materialien": 3,
+      "bilder": 5,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "zweites_og.glb",
+      "bytes": 1833764,
+      "dreiecke": 14794,
+      "primitive": 9,
+      "aabb_m": [
+        [
+          -15.496000289916992,
+          9.520000457763672,
+          -30.314556121826172
+        ],
+        [
+          34.63199996948242,
+          16.8799991607666,
+          33.90399932861328
+        ]
+      ],
+      "ao_materialien": 9,
+      "materialien": 9,
+      "bilder": 13,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    }
+  ],
+  "dreiecke_hauptbau": 411957,
+  "dreiecke_mit_zusatz": 415911,
+  "raeume": 29,
+  "klassenraeume": 18,
+  "fenster_eintraege": 204,
+  "tuer_eintraege": 31,
+  "geschosshoehen_m": [
+    0.9,
+    5.3,
+    9.7
+  ],
+  "treppenkerne": 4,
+  "ao": {
+    "verfahren": "Cycles AO Bake, getrennte UV-Atlas-Karte",
+    "aufloesung_max_px": 2048,
+    "gltf": "occlusionTexture, TEXCOORD_1",
+    "staerke": 0.65
+  },
+  "licht": "Neutral, Tag, Abend und Studio in Three.js r128. Meist 60 Grad vertikaler Bildwinkel, für die Fotoperspektive 40,6 Grad und für einzelne Details 48 bis 68 Grad.",
+  "texturen": {
+    "max_px": 2048,
+    "dateiformat": "JPG",
+    "eigene_erzeugung": true,
+    "rauheit": "Rauheitskarten im Grünkanal der MR-Texturen an ausgewählten Außenmaterialien. Einzelkarten unter texturen/."
+  },
+  "regelstand": "5",
+  "auftrag": "Wege und Position der Madonna auf dem Schulhof aufeinander abstimmen.",
+  "aabb_m": [
+    [
+      -16.143310546875,
+      -0.14499999582767487,
+      -30.94424819946289
+    ],
+    [
+      36.32973861694336,
+      39.369998931884766,
+      34.79199981689453
+    ]
+  ],
+  "test": {
+    "format": "Khronos glTF Validator",
+    "glb_dateien": 23,
+    "fehler": 0,
+    "warnungen": 0,
+    "webgl_fehler": 0,
+    "nicht_geprueft": [
+      "Einbau im laufenden Spiel",
+      "Kollision / NPC-Navigation",
+      "Lage / Bodenanschluss",
+      "iPhone und tatsächliche GPU-Leistung"
+    ]
+  },
+  "tangenten": "KHR_mesh_quantization für Tangenten und komprimierte Normalen. Zweite UV-Karte für AO.",
+  "ersetzt": "MOD-THEODORIANUM-04",
+  "aenderung": "Eigene Rasenfläche um die Madonna und sechs statt neun Rasenfelder. Fünf Zugänge, neuer Plattenbelag am Sockel und geänderte Verzweigung auf Portalachse. Standorte von Denkmal und Gebäuden beibehalten.",
+  "ladereihenfolge_aussen": [
+    "aussen.glb",
+    "rueckfassaden.glb",
+    "fenster_hof.glb",
+    "fenster_rueck.glb",
+    "werkdetails.glb",
+    "dach.glb",
+    "anschluesse.glb",
+    "portal.glb",
+    "plastik.glb",
+    "figuren_mitte.glb",
+    "figuren_turm.glb",
+    "stifter.glb",
+    "fluegel.glb",
+    "hof.glb",
+    "hofdetails.glb",
+    "madonna.glb",
+    "gitter.glb",
+    "baumreihe.glb"
+  ],
+  "optional": [
+    "baumreihe.glb",
+    "nebenbauten.glb"
+  ],
+  "hof_lokal_xz_m": {
+    "madonna": [
+      4.3,
+      16.6
+    ],
+    "wegekreuzung": [
+      11.4,
+      18.831696
+    ],
+    "unsicherheit": "Fotobasierte Schätzung nach Q01. Siehe analyse.md."
+  },
+  "huellprobe": {
+    "waende": {
+      "anzahl": 257288,
+      "ohne_nahen_treffer": 0,
+      "schritt_xz_m": 0.116,
+      "schritt_y_m": 0.122,
+      "max_abstand_ab_wandachse_innen_m": 0.56
+    },
+    "daecher": {
+      "anzahl": 77999,
+      "ohne_treffer_ab_13_85_m": 0,
+      "raster_m": 0.134
+    },
+    "verfahren": "Erster Dreieckstreffer in beide Flächenrichtungen auf GLB-Außenmodulen einschließlich Glas und Türen. Waagerechte Strahlen um den vereinigten Gebäudegrundriss, senkrechte Strahlen über dem Grundriss. Ohne Dekor und Raumausstattung. Keine Aussage über Einzelspalten zwischen Proben oder topologisch geschlossene Volumen."
+  },
+  "aussen_dreiecke": 359043,
+  "geaendert_gegenueber_04": [
+    "hof.glb",
+    "hofdetails.glb",
+    "madonna.glb"
+  ],
+  "wegedaten": "hofwege.json",
+  "vorheriger_auftrag": "Theodorianum 1933 als separate Zulieferung mit Innenräumen, Rundumkontrolle und Überarbeitung der Skulpturen und des Hofs."
+}

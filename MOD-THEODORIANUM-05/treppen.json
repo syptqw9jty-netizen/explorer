@@ -1,0 +1,54 @@
+[
+  {
+    "name": "Turm",
+    "zentrum_xyz": [
+      -3.016,
+      0.0,
+      0.416
+    ],
+    "laeufe": 4,
+    "geschoss_m": 4.4,
+    "stufen_pro_lauf": 13,
+    "breite_m": 1.42,
+    "typ": "zweiläufige Annäherung; historische Treppenform im Detail offen"
+  },
+  {
+    "name": "Nordflügel",
+    "zentrum_xyz": [
+      7.592,
+      0.0,
+      -3.536
+    ],
+    "laeufe": 6,
+    "geschoss_m": 4.4,
+    "stufen_pro_lauf": 13,
+    "breite_m": 1.55,
+    "typ": "zweiläufige Annäherung; historische Treppenform im Detail offen"
+  },
+  {
+    "name": "Klassentrakt Süd",
+    "zentrum_xyz": [
+      19.032,
+      0.0,
+      5.928
+    ],
+    "laeufe": 4,
+    "geschoss_m": 4.4,
+    "stufen_pro_lauf": 13,
+    "breite_m": 1.2,
+    "typ": "zweiläufige Annäherung; historische Treppenform im Detail offen"
+  },
+  {
+    "name": "Klassentrakt Nord",
+    "zentrum_xyz": [
+      18.928,
+      0.0,
+      31.2
+    ],
+    "laeufe": 4,
+    "geschoss_m": 4.4,
+    "stufen_pro_lauf": 13,
+    "breite_m": 1.2,
+    "typ": "zweiläufige Annäherung; historische Treppenform im Detail offen"
+  }
+]

@@ -1,0 +1,195 @@
+{
+  "status": "NUR Lagevorschlag; vor Einbau am Originalplan und der aktuellen Kachel t022 prüfen.",
+  "position_xyz": [
+    575,
+    0,
+    -85
+  ],
+  "rotation_y_rad": 3.016580274820314,
+  "massstab": 1,
+  "frontpunkte_lokal_xz_m": [
+    [
+      -8.12,
+      26.26
+    ],
+    [
+      -0.85,
+      27.04
+    ],
+    [
+      5.4,
+      29.553
+    ],
+    [
+      9.046,
+      31.02
+    ],
+    [
+      16.21,
+      33.9
+    ],
+    [
+      34.528,
+      33.904
+    ]
+  ],
+  "frontpunkte_welt_xz_vorschlag": [
+    [
+      586.3309,
+      -110.0426
+    ],
+    [
+      579.2149,
+      -111.723
+    ],
+    [
+      573.327,
+      -114.9957
+    ],
+    [
+      569.8924,
+      -116.9058
+    ],
+    [
+      563.1434,
+      -120.6566
+    ],
+    [
+      544.9688,
+      -122.9446
+    ]
+  ],
+  "polygone_welt_xz_vorschlag": {
+    "Turm": [
+      [
+        580.272,
+        -79.411
+      ],
+      [
+        570.236,
+        -78.786
+      ],
+      [
+        570.127,
+        -89.595
+      ],
+      [
+        580.086,
+        -90.44
+      ]
+    ],
+    "Turmanbau": [
+      [
+        589.947,
+        -79.663
+      ],
+      [
+        580.246,
+        -79.205
+      ],
+      [
+        580.086,
+        -90.44
+      ],
+      [
+        589.736,
+        -91.324
+      ]
+    ],
+    "Turmflügel": [
+      [
+        585.236,
+        -55.518
+      ],
+      [
+        571.226,
+        -54.972
+      ],
+      [
+        570.287,
+        -78.36
+      ],
+      [
+        585.019,
+        -78.814
+      ]
+    ],
+    "Nordflügel": [
+      [
+        570.184,
+        -78.373
+      ],
+      [
+        539.327,
+        -77.219
+      ],
+      [
+        540.535,
+        -88.493
+      ],
+      [
+        570.14,
+        -89.699
+      ]
+    ],
+    "Gymnasialflügel": [
+      [
+        553.938,
+        -89.219
+      ],
+      [
+        540.56,
+        -88.699
+      ],
+      [
+        544.969,
+        -122.945
+      ],
+      [
+        558.074,
+        -121.298
+      ]
+    ],
+    "Treppe Süd": [
+      [
+        559.395,
+        -90.944
+      ],
+      [
+        554.016,
+        -90.677
+      ],
+      [
+        554.574,
+        -95.952
+      ],
+      [
+        559.824,
+        -96.026
+      ]
+    ],
+    "Treppe Nord": [
+      [
+        562.469,
+        -115.4
+      ],
+      [
+        557.206,
+        -116.061
+      ],
+      [
+        557.867,
+        -121.324
+      ],
+      [
+        563.13,
+        -120.662
+      ]
+    ]
+  },
+  "bestand": "Kein Theodorianum-Eintrag im untersuchten w/gk/reg.json. Bereich liegt in t022.glb. Marktkirche bleibt separates Bestandsmodell. Keine bestehende Funktion, Figur oder Kollision darf pauschal gelöscht werden.",
+  "beleg": "Ausrichtung grob an P05a/Markt (Marktkirche) im Bestand orientiert; Translation ist noch nicht geodätisch eingepasst.",
+  "was_weichen_muesste": "Noch nicht bestimmt. Kein pauschales Entfernen der Kachel; Einzelgeometrie am Lagevorschlag auswerten.",
+  "funktionen": "Die gelesene Spielversion enthält keine namentlich erkennbare Theodorianum-Innenraumszene. Das ist kein Nachweis, dass im Zielbereich keine verdeckte Funktion liegt.",
+  "verlauf": "Kampkante mit Richtungswechsel, Hofzugang zwischen drittem und viertem Punkt. Vereinfachte Lage ohne individuelle Höhen."
+}
