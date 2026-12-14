@@ -1,0 +1,248 @@
+{
+  "stand_main": "58e92ae0764dd901c270185ff3f194a5ab7b9246",
+  "einheit": "m",
+  "definition": "2D Wandgrundrisse aus GK-Register, keine geladenen Spielkollisionen und keine Katastervermessung",
+  "position_xyz": [
+    579.1169713155891,
+    0.16,
+    -119.92225584490889
+  ],
+  "rotation_y_rad": -0.15660837542225964,
+  "frontpunkte_xz": [
+    [
+      573.289176,
+      -120.842473
+    ],
+    [
+      584.944767,
+      -119.002039
+    ]
+  ],
+  "grundriss_xz": [
+    [
+      573.289176,
+      -120.842473
+    ],
+    [
+      584.944767,
+      -119.002039
+    ],
+    [
+      586.878782,
+      -131.250287
+    ],
+    [
+      575.223191,
+      -133.090721
+    ]
+  ],
+  "bestand": {
+    "k": "P04/KAM11",
+    "n": "Kamp 11 · Haus de Wolf",
+    "a": "m",
+    "e": [
+      [
+        0,
+        "P04/modelle_KAM11_LOD0.glb",
+        2064
+      ],
+      [
+        1,
+        "P04/modelle_KAM11_LOD1.glb",
+        546
+      ],
+      [
+        2,
+        "P04/modelle_KAM11_LOD2.glb",
+        90
+      ]
+    ],
+    "m": [
+      0.987762,
+      0,
+      -0.155969,
+      577.339,
+      0,
+      1,
+      0,
+      0.0,
+      0.155969,
+      0,
+      0.987762,
+      -120.203
+    ],
+    "g": [
+      573.25,
+      -137.71,
+      584.06,
+      -119.33
+    ],
+    "b": [
+      -4.1,
+      -17.07,
+      4.1,
+      0.22,
+      14.0
+    ]
+  },
+  "nachbarn": [
+    {
+      "id": "P04/KAM5",
+      "name": "Kamp 5 · Goldschmied Korfhage",
+      "register_footprint_xz": [
+        [
+          549.99160343,
+          -132.16192593
+        ],
+        [
+          555.10039657,
+          -128.75607407
+        ],
+        [
+          564.64121937,
+          -143.06735127000002
+        ],
+        [
+          559.53242623,
+          -146.47320313
+        ]
+      ],
+      "overlap_m2": 0.0,
+      "overlap_polygon_xz": []
+    },
+    {
+      "id": "P04/KAM7",
+      "name": "Kamp 7 · Haus Bange",
+      "register_footprint_xz": [
+        [
+          554.94260343,
+          -128.77192593
+        ],
+        [
+          560.05139657,
+          -125.36607407
+        ],
+        [
+          566.9740400899999,
+          -135.75007055
+        ],
+        [
+          561.8652469499999,
+          -139.15592241000002
+        ]
+      ],
+      "overlap_m2": 0.0,
+      "overlap_polygon_xz": []
+    },
+    {
+      "id": "P04/KAM9",
+      "name": "Kamp 9 · Haus Schöttler",
+      "register_footprint_xz": [
+        [
+          562.83252536,
+          -122.34120467999999
+        ],
+        [
+          570.1814746399999,
+          -121.18079532
+        ],
+        [
+          572.4851367699999,
+          -135.77004005999999
+        ],
+        [
+          565.13618749,
+          -136.93044942
+        ]
+      ],
+      "overlap_m2": 0.0,
+      "overlap_polygon_xz": []
+    },
+    {
+      "id": "P04/KAM13",
+      "name": "Kamp 13 · Buchhändler Hense",
+      "register_footprint_xz": [
+        [
+          586.5733382499999,
+          -119.7243342
+        ],
+        [
+          594.84466175,
+          -120.4136658
+        ],
+        [
+          594.19851719,
+          -128.1667859
+        ],
+        [
+          585.92719369,
+          -127.4774543
+        ]
+      ],
+      "overlap_m2": 0.267805,
+      "overlap_polygon_xz": [
+        [
+          586.0501276961238,
+          -126.00236316272759
+        ],
+        [
+          586.2877918789414,
+          -127.50750653124693
+        ],
+        [
+          585.92719369,
+          -127.4774543
+        ]
+      ]
+    },
+    {
+      "id": "P04/KAM15",
+      "name": "Kamp 15 · Schuhmacher Störmann",
+      "register_footprint_xz": [
+        [
+          596.41257035,
+          -120.46894596
+        ],
+        [
+          601.93342965,
+          -120.92905404
+        ],
+        [
+          601.24991169,
+          -129.13061939
+        ],
+        [
+          595.72905239,
+          -128.67051131
+        ]
+      ],
+      "overlap_m2": 0.0,
+      "overlap_polygon_xz": []
+    },
+    {
+      "id": "P04/Buecherregal",
+      "name": "Bücherbord des Buchhändlers",
+      "register_footprint_xz": [
+        [
+          592.1383657,
+          -123.21855192000001
+        ],
+        [
+          593.2146343000001,
+          -123.30824808
+        ],
+        [
+          593.19304078,
+          -123.56734978
+        ],
+        [
+          592.11677218,
+          -123.47765362
+        ]
+      ],
+      "overlap_m2": 0.0,
+      "overlap_polygon_xz": []
+    }
+  ],
+  "offen": "Breite, Tiefe und neue Lage sind unvermessen. Bei Überdeckung müssen Nachbarzuordnung und Quelle geprüft werden; nicht automatisch bestehende Gebäude löschen."
+}

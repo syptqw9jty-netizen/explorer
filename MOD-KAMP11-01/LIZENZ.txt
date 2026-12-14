@@ -1,0 +1,24 @@
+MOD-KAMP11-01 · Lizenz und Herkunft
+
+Eigene Geometrie, Text, Skripte, Lagegrafik und gerenderte Modellansichten:
+CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
+
+In kamp11.glb eingebettete, verkleinerte CC0-Materialableitungen aus:
+MAT-PUTZ-01: plastered_wall_04, Rob Tuytel / Poly Haven
+https://polyhaven.com/a/plastered_wall_04
+MAT-WERKSTEIN-01: sandstone_cracks, Rob Tuytel / Poly Haven
+https://polyhaven.com/a/sandstone_cracks
+MAT-HOLZ-LACK-01: fine_grained_wood, Rob Tuytel / Poly Haven
+https://polyhaven.com/a/fine_grained_wood
+MAT-DACHZIEGEL-01: eigene Profilkarten mit CC0-Feinkorn aus clay_roof_tiles_02,
+Amal Kumar / Poly Haven, https://polyhaven.com/a/clay_roof_tiles_02
+Lizenznachweise der Ausgangsableitungen in den gleichnamigen MAT-Ordnern auf zulieferung.
+https://polyhaven.com/license
+
+Historische Fotos und Adressbuchscans sind ausschließlich Recherchebelege,
+nicht Teil der Texturen oder der Lieferung und nicht als CC0 beansprucht.
+Quellenlinks stehen in analyse.md und karte.json. Keine fremden Logos/Schilder.
+
+Werkzeugabhängigkeiten werden nicht mitgeliefert und behalten ihre eigenen Lizenzen:
+numpy, Pillow, scipy, embreex, Playwright, gltf-validator und Three.js r128.
+Die Vorschaubilder zeigen nur das neue Modell und eine neutrale Prüfebene.

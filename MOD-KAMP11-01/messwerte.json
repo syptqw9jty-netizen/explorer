@@ -1,0 +1,75 @@
+{
+  "bytes": 943712,
+  "dreiecke": 7442,
+  "materialien": 21,
+  "knoten": 2,
+  "aabb_m": [
+    [
+      -6.074892422254097,
+      0.0,
+      -12.585009308145391
+    ],
+    [
+      6.074892422254097,
+      11.574907681508835,
+      0.3519089327677236
+    ]
+  ],
+  "mittlere_helligkeit_0_255": {
+    "Dach": 50.14,
+    "Eisen": 43.06,
+    "Fensterholz": 171.26,
+    "Gardine": 193.68,
+    "Holz": 57.82,
+    "Innenputz": 152.66,
+    "Ladenglas": 153.31,
+    "Markise": 214.25,
+    "Messing": 135.03,
+    "Putz": 150.68,
+    "Raum": 24.07,
+    "Scheibe": 124.33,
+    "Stein": 137.17,
+    "Zink": 148.66,
+    "Auslagenlicht": 86.17,
+    "Keramik": 108.4,
+    "Papier": 134.15
+  },
+  "ao_wertebereich": [
+    0.30000001192092896,
+    1.0
+  ],
+  "ao_atlas": {
+    "aufloesung": [
+      2048,
+      2048
+    ],
+    "charts": 3852,
+    "texeldichte_min_px_m": 32.0,
+    "berechnete_texel": 2147618,
+    "strahlen_pro_texel": 32,
+    "strahlen_gesamt": 68723776,
+    "rand_px": 3,
+    "ao_wertebereich": [
+      0.30000001192092896,
+      1.0
+    ],
+    "auslastung": 0.5419116020202637
+  },
+  "draw_calls": 21,
+  "quantisierung": {
+    "extension": "KHR_mesh_quantization",
+    "position_scale": 13.0,
+    "maximaler_positionsfehler_m": 0.00019787056902220712,
+    "normal_tangent_bits": 8,
+    "AO_uv_bits": 16
+  },
+  "bilder": 13,
+  "texturen_RGBA_mit_mipmaps_bytes": 30758230,
+  "ao_texeldichte_min_nach_export_px_m": 31.95660123600669,
+  "versionsvergleich": {
+    "unveraenderte_Positionen_Normalen_Tangenten_Farben_und_Indizes": true,
+    "geometrie_sha256": "2879ab9dcbcdd95938ab94f6b62b8084f4cb261c4c3e30b876761724e7ac0cab",
+    "vorher_bilder": 31,
+    "nachher_bilder": 13
+  }
+}

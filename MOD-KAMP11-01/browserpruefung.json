@@ -1,0 +1,173 @@
+{
+  "test": "Own test harness, no full game integration",
+  "errors": [],
+  "frames": [
+    {
+      "revision": "128",
+      "mode": "studio",
+      "camera": [
+        14,
+        9,
+        23
+      ],
+      "fov": 43,
+      "lights": [
+        {
+          "type": "DirectionalLight",
+          "intensity": 2.05
+        },
+        {
+          "type": "HemisphereLight",
+          "intensity": 1.05
+        }
+      ],
+      "triangles": 7444,
+      "draw_calls": 22,
+      "gl_error": 0,
+      "opaque_primitives": 19,
+      "ao_primitives": 19,
+      "uv2_primitives": 19,
+      "gpu_textures": 14
+    },
+    {
+      "revision": "128",
+      "mode": "tag",
+      "camera": [
+        0.9,
+        1.7,
+        15.2
+      ],
+      "fov": 60,
+      "lights": [
+        {
+          "type": "DirectionalLight",
+          "intensity": 2.25
+        },
+        {
+          "type": "HemisphereLight",
+          "intensity": 0.74
+        }
+      ],
+      "triangles": 7444,
+      "draw_calls": 22,
+      "gl_error": 0,
+      "opaque_primitives": 19,
+      "ao_primitives": 19,
+      "uv2_primitives": 19,
+      "gpu_textures": 14
+    },
+    {
+      "revision": "128",
+      "mode": "abend",
+      "camera": [
+        0.9,
+        1.7,
+        15.2
+      ],
+      "fov": 60,
+      "lights": [
+        {
+          "type": "DirectionalLight",
+          "intensity": 2.3848272
+        },
+        {
+          "type": "HemisphereLight",
+          "intensity": 0.56942112
+        }
+      ],
+      "triangles": 7444,
+      "draw_calls": 22,
+      "gl_error": 0,
+      "opaque_primitives": 19,
+      "ao_primitives": 19,
+      "uv2_primitives": 19,
+      "gpu_textures": 14
+    },
+    {
+      "revision": "128",
+      "mode": "detail",
+      "camera": [
+        -0.3,
+        1.7,
+        4.4
+      ],
+      "fov": 60,
+      "lights": [
+        {
+          "type": "DirectionalLight",
+          "intensity": 2.25
+        },
+        {
+          "type": "HemisphereLight",
+          "intensity": 0.74
+        }
+      ],
+      "triangles": 7444,
+      "draw_calls": 22,
+      "gl_error": 0,
+      "opaque_primitives": 19,
+      "ao_primitives": 19,
+      "uv2_primitives": 19,
+      "gpu_textures": 14
+    },
+    {
+      "revision": "128",
+      "mode": "detail_abend",
+      "camera": [
+        -0.3,
+        1.7,
+        4.4
+      ],
+      "fov": 60,
+      "lights": [
+        {
+          "type": "DirectionalLight",
+          "intensity": 2.3848272
+        },
+        {
+          "type": "HemisphereLight",
+          "intensity": 0.56942112
+        }
+      ],
+      "triangles": 7444,
+      "draw_calls": 22,
+      "gl_error": 0,
+      "opaque_primitives": 19,
+      "ao_primitives": 19,
+      "uv2_primitives": 19,
+      "gpu_textures": 14
+    }
+  ],
+  "without_furnishing": {
+    "revision": "128",
+    "mode": "tag",
+    "camera": [
+      0.9,
+      1.7,
+      15.2
+    ],
+    "fov": 60,
+    "lights": [
+      {
+        "type": "DirectionalLight",
+        "intensity": 2.25
+      },
+      {
+        "type": "HemisphereLight",
+        "intensity": 0.74
+      }
+    ],
+    "triangles": 6172,
+    "draw_calls": 15,
+    "gl_error": 0,
+    "opaque_primitives": 19,
+    "ao_primitives": 19,
+    "uv2_primitives": 19,
+    "gpu_textures": 14
+  },
+  "AO_vergleich": {
+    "gleiche_kamera": true,
+    "mittlere_absolute_aenderung_sRGB": 2.8479077503429355,
+    "anteil_geaenderter_pixel": 0.31292489711934157
+  }
+}

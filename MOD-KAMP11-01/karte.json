@@ -1,0 +1,389 @@
+{
+  "id": "MOD-KAMP11-01",
+  "version": 2,
+  "regelstand": 5,
+  "zweck": "Individuelles Außenmodell für den Rechner; Rekonstruktionsvorschlag mit getrenntem Raumvorschlag",
+  "einsatzort": "Kamp 11, Paderborn; Haus de Wolf im Einwohnerbuch 1933/34",
+  "masse_m": [
+    11.8,
+    11.575,
+    12.4
+  ],
+  "grundmasse_hinweis": "Wandbreite / Gesamthöhe einschließlich Schornstein / Wandtiefe. Alle Maße geschätzt.",
+  "pivot": "Mitte am Fuß der Straßenfront, Wandebene Z=0, Fuß Y=0",
+  "ausrichtung": "+Y oben, +Z zur Straße, +X nach rechts bei Blick von der Straße",
+  "position_xyz": [
+    579.1169713155891,
+    0.16,
+    -119.92225584490889
+  ],
+  "rotation_y_rad": -0.15660837542225964,
+  "frontpunkte_xz": [
+    [
+      573.289176,
+      -120.842473
+    ],
+    [
+      584.944767,
+      -119.002039
+    ]
+  ],
+  "grundriss_xz": [
+    [
+      573.289176,
+      -120.842473
+    ],
+    [
+      584.944767,
+      -119.002039
+    ],
+    [
+      586.878782,
+      -131.250287
+    ],
+    [
+      575.223191,
+      -133.090721
+    ]
+  ],
+  "sperre_xz": [
+    [
+      [
+        573.289176,
+        -120.842473
+      ],
+      [
+        584.944767,
+        -119.002039
+      ],
+      [
+        586.878782,
+        -131.250287
+      ],
+      [
+        575.223191,
+        -133.090721
+      ]
+    ]
+  ],
+  "aabb_m": [
+    [
+      -6.074892422254097,
+      0.0,
+      -12.585009308145391
+    ],
+    [
+      6.074892422254097,
+      11.574907681508835,
+      0.3519089327677236
+    ]
+  ],
+  "lage_status": "Vorschlag, nicht einbaufertig freigegeben. Registervergleich ist keine Kataster- oder Spielkollisionsprüfung.",
+  "bestand": {
+    "register_id": "P04/KAM11",
+    "main_commit": "58e92ae0764dd901c270185ff3f194a5ab7b9246",
+    "register_frontpunkte_xz": [
+      [
+        573.2891758000001,
+        -120.8424729
+      ],
+      [
+        581.3888242,
+        -119.5635271
+      ]
+    ],
+    "register_breite_m": 8.2,
+    "register_tiefe_m": 17.07,
+    "register_hoehe_m": 14.0,
+    "ersatz": "P04/KAM11 nur nach Prüfung aktueller Aktivierung, Nachbarn und Spielfunktionen; keine pauschale Löschung",
+    "ueberdeckung_nachbarn": [
+      "P04/KAM13: 0.268 m²"
+    ]
+  },
+  "quelle": [
+    {
+      "url": "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0062",
+      "fundstelle": "Luftbilder 1930er, LAV NRW RW 0229 Nr. 22182 (Rückansicht) und Nr. 32342 (Straßenfront)"
+    },
+    {
+      "url": "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=25",
+      "fundstelle": "PDF Blatt 25, gedruckte S. 43, Straßenverzeichnis Kamp 11; de Wolf, Dortmund; darunter ein Althändler und weitere Bewohner"
+    }
+  ],
+  "belegt": [
+    "Adresse Kamp 11 und Besitzerangabe de Wolf im Einwohnerbuch 1933/34.",
+    "In der 1930er-Frontansicht sechs obere Fenster in der Gruppierung 2 + 3 + 1 und ein Walmdach; kräftige helle Fensterköpfe.",
+    "In der Rückansicht ebenfalls abgewalmtes Dach und ein hoher Schornstein."
+  ],
+  "vorschlag": [
+    "Absolute Maße, Materialfarben, Reliefmaße, genaue Fensterteilung und Ausführung der Segmentköpfe.",
+    "Vier untere Achsen als Türen und zwei Schaufenster. Die Bildauflösung reicht für eine verlässliche Tür-/Scheibenunterteilung nicht aus.",
+    "Gardinen, Markisenkästen, Beschläge und die unbeschrifteten Auslagen sind konstruktive Ergänzungen.",
+    "KAMP11_Raumvorschlag enthält bloß vorgeschlagene Gebrauchtwaren und Räume; separat ausblendbar. Keine behauptete historische Ladenbeschriftung."
+  ],
+  "offen": [
+    "Bauzustand innerhalb der 1930er nicht auf genau 1933 datiert; spätere Umbauten zwischen 1933 und der Aufnahme sind nicht ausgeschlossen.",
+    "Vermessung der Breite und der Grundstückstiefe; weitere Straßenaufnahme für Erdgeschoss und Schilder.",
+    "Boden, Stufen, Begehbarkeit, Nachbaranschluss und Sichtachsen im vollständigen Spiel. Seiten- und Rückseitenöffnungen sind nicht ausreichend belegt.",
+    "Kamp 9 wurde mit Hausseite 0061 und Einwohnerbuch geprüft. Die Straßenfront ist größtenteils verdeckt; vor einem genauen Fassadenmodell zusätzlichen Beleg suchen."
+  ],
+  "lizenz": "Eigene Geometrie, Skripte und Modellansichten CC0 1.0; eingebettete Materialableitungen aus nachgewiesenen CC0-Projektmaterialien. Historische Bilder nicht enthalten.",
+  "licht": {
+    "tag": "emissiveFactor [0,0,0]",
+    "abend": "Material-Extras abend_emissive_linear; keine Modelllampen. Vorschau ohne Zusatzlampen oder GI.",
+    "material_extras": {
+      "KAMP11_Gardine": {
+        "tag_emissive_linear": [
+          0,
+          0,
+          0
+        ],
+        "abend_emissive_linear": [
+          0.15,
+          0.073,
+          0.021
+        ]
+      },
+      "KAMP11_Raum": {
+        "tag_emissive_linear": [
+          0,
+          0,
+          0
+        ],
+        "abend_emissive_linear": [
+          0.025,
+          0.011,
+          0.003
+        ]
+      },
+      "KAMP11_Auslagenlicht": {
+        "tag_emissive_linear": [
+          0,
+          0,
+          0
+        ],
+        "abend_emissive_linear": [
+          0.28,
+          0.13,
+          0.037
+        ]
+      }
+    }
+  },
+  "ao": {
+    "methode": "32 tatsächlich gegen Geometrie geprüfte Hemisphärenstrahlen je Texel; Distanzbereich 1,35 m; gemeinsamer maßstäblicher Atlas",
+    "speicherung": "Eine gemeinsame 2048er ORM-Textur; AO in Rot auf TEXCOORD_1. UV0-Kopie für skalare Rauheit/Metall. Gekachelte Materialkarten unverändert separat.",
+    "staerke": 0.87,
+    "wertebereich": [
+      0.30000001192092896,
+      1.0
+    ],
+    "atlas": {
+      "aufloesung": [
+        2048,
+        2048
+      ],
+      "charts": 3852,
+      "texeldichte_min_px_m": 32.0,
+      "berechnete_texel": 2147618,
+      "strahlen_pro_texel": 32,
+      "strahlen_gesamt": 68723776,
+      "rand_px": 3,
+      "ao_wertebereich": [
+        0.30000001192092896,
+        1.0
+      ],
+      "auslastung": 0.5419116020202637
+    },
+    "texeldichte_min_nach_quantisiertem_export_px_m": 31.95660123600669,
+    "beachtet": "Keine dynamische Abend- oder Raumbelichtung eingebacken."
+  },
+  "dreiecke": 7442,
+  "glb_bytes": 943712,
+  "materialien": 21,
+  "draw_calls": 21,
+  "quantisierung": {
+    "extension": "KHR_mesh_quantization",
+    "position_scale": 13.0,
+    "maximaler_positionsfehler_m": 0.00019787056902220712,
+    "normal_tangent_bits": 8,
+    "AO_uv_bits": 16
+  },
+  "versionsvergleich": {
+    "unveraenderte_Positionen_Normalen_Tangenten_Farben_und_Indizes": true,
+    "geometrie_sha256": "2879ab9dcbcdd95938ab94f6b62b8084f4cb261c4c3e30b876761724e7ac0cab",
+    "vorher_bilder": 31,
+    "nachher_bilder": 13
+  },
+  "mittlere_helligkeit_0_255": {
+    "Dach": 50.14,
+    "Eisen": 43.06,
+    "Fensterholz": 171.26,
+    "Gardine": 193.68,
+    "Holz": 57.82,
+    "Innenputz": 152.66,
+    "Ladenglas": 153.31,
+    "Markise": 214.25,
+    "Messing": 135.03,
+    "Putz": 150.68,
+    "Raum": 24.07,
+    "Scheibe": 124.33,
+    "Stein": 137.17,
+    "Zink": 148.66,
+    "Auslagenlicht": 86.17,
+    "Keramik": 108.4,
+    "Papier": 134.15
+  },
+  "texturabmessungen": [
+    {
+      "name": "KAMP11_Gemeinsam_AO_ORM",
+      "size": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "name": "KAMP11_DACHZIEGEL_Farbe",
+      "size": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "KAMP11_DACHZIEGEL_Normal",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "KAMP11_DACHZIEGEL_Rauheit",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "KAMP11_HOLZ-LACK_Farbe",
+      "size": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "KAMP11_HOLZ-LACK_Normal",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "KAMP11_HOLZ-LACK_Rauheit",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "KAMP11_PUTZ_Farbe",
+      "size": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "KAMP11_PUTZ_Normal",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "KAMP11_PUTZ_Rauheit",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "KAMP11_WERKSTEIN_Farbe",
+      "size": [
+        512,
+        512
+      ]
+    },
+    {
+      "name": "KAMP11_WERKSTEIN_Normal",
+      "size": [
+        256,
+        256
+      ]
+    },
+    {
+      "name": "KAMP11_WERKSTEIN_Rauheit",
+      "size": [
+        256,
+        256
+      ]
+    }
+  ],
+  "texturbudget": {
+    "bilder": 13,
+    "RGBA8_inkl_mipmaps_bytes": 30758230,
+    "hinweis": "Berechnete Obergrenze für die Modelltexturen, keine Treibermessung; Schattenkarte der Testszenen nicht enthalten."
+  },
+  "tests": {
+    "gltf_validator": {
+      "fehler": 0,
+      "warnungen": 0,
+      "hinweise": 0
+    },
+    "browser": "Chromium / SwiftShader, Three.js r128, 1800 × 1080; Tag, Dämmerung und Details aus 1,70 m, FOV 60°; Studio separat.",
+    "ao": "Alle 19 opaken Primitiven im geladenen Browsermaterial mit aoMap und uv2 bestätigt.",
+    "geometrie": "GLB-Header, Dreiecke, Texturgrenzen, Knoten und 2D-Grundrisse nachgerechnet.",
+    "vollstaendiges_spiel": "Nicht geprüft und nicht eingebaut. Keine Leistungsangabe für das Spiel."
+  },
+  "dateien": {
+    "modell": "kamp11.glb",
+    "studio": "studio.jpg",
+    "spiellicht_tag": "vorschau.jpg",
+    "spiellicht_abend": "abend.jpg",
+    "details": [
+      "detail.jpg",
+      "detail_abend.jpg"
+    ],
+    "lage": "lage.json",
+    "lagebild": "lage.jpg",
+    "analyse": "analyse.md",
+    "AO_vergleich": "AO_Vergleich.jpg",
+    "tests": [
+      "gltf_pruefung.json",
+      "browserpruefung.json",
+      "messwerte.json"
+    ]
+  },
+  "sha256": {
+    "AO_Vergleich.jpg": "6693ddf504a49a6873e7a4154e72be71a7cdde472e10e39ea7b2a310eabf242d",
+    "LIZENZ.txt": "fa6ec77ed9db37160e1c06cd435ddfec1426c451191d67aae66d2b50919360ea",
+    "abend.jpg": "90e16eec44981c419f6316e504ad6a26e2b406475165d7f2a889003a22a3d875",
+    "analyse.md": "7849dc341a7cf78fe6605edacaea1066b5954128dffb9ee4b89e0a3eb38e50e4",
+    "browserpruefung.json": "7c30ebeafdd51c7748fc3446776bf1212f406e99fd4e96d2e10ce9b5648e72b0",
+    "detail.jpg": "2c6b735725a7738da4e02d7319c44b0fe89c69d817bd654ec88e3400b549a1c3",
+    "detail_abend.jpg": "a2a9959312eec252675f65a222f5917b7f0be53aeac2075ebec61e7c58ff8093",
+    "detail_ohne_ao.jpg": "7bb66cd4a09db5021dfb8ed4fed915a1f8ad57dd0f680064d4e049b19f7bc9c3",
+    "gltf_pruefung.json": "a8190a1c40164d60b08a67e7a0b98ed1c2dfa5a5a719893aea76795dc7ed53bd",
+    "kamp11.glb": "385f5a59763faeca76c89c167cfd67d557ac3c53b373d92d75ed0b6a4f778407",
+    "lage.jpg": "58ed8425ed4741035ba011a9fd295baef841739bce78a04aeff1f27234cd968c",
+    "lage.json": "f1ecb6b9d0a1fc63a1715260dd793334849d83ca55b5c4336bd1fff932da233f",
+    "messwerte.json": "53a2d7dd292941f1e4305796b5d15cd971e31d912f83f9ff01891c374727b5d7",
+    "studio.jpg": "40623951b66b92730d825df772cea07ff97895a84a164fb8d6538c9cc604b41e",
+    "tools/atlas.py": "b88a331a396e1f9c2f9d6b0d81f49236db55bb5a10eea76826ffb5593ca3c7de",
+    "tools/build.py": "269e9411ff7a478ef3b7eb7ceb89e4fc71f9cec0683341e4dde2b86ab1e8203d",
+    "tools/compact.py": "74d45d3bd62ace416459e3d51c707f4fd8b44265ec697337937ca78af4297ea2",
+    "tools/package.py": "36e1268a85e333579bea726ed17387400001fd0b36fd5eaed43d142a88e66653",
+    "tools/preview.html": "9877c5730d7c1a3b7815dd7bd30a437c6c691b4b62e1ce0205a4020757465139",
+    "tools/render.py": "0e3b7082755eeb18f1c2da5d1a0004b98f4806aca17c38a2dd5d5599203a3598",
+    "tools/validate.cjs": "d970724bfa35dbab87c051e847e83e619e90e374a264cab33a33f556edded638",
+    "vorschau.jpg": "143be80c963f921057646ada991ae4b5b96f432d0eb6f29ef0af4bed2934b691"
+  }
+}
