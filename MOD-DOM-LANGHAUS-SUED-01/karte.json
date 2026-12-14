@@ -1,0 +1,587 @@
+{
+  "aabb_m": [
+    [
+      629.98993,
+      0.0,
+      -404.96469
+    ],
+    [
+      678.95355,
+      29.92,
+      -360.82278
+    ]
+  ],
+  "normalenfehler": 0,
+  "dreiecke": 26796,
+  "nutzdaten_bytes": 4194360,
+  "materialien": 6,
+  "ao_materialien": 6,
+  "ohne_ao_deckend": [],
+  "abend_materialien": [
+    "DLS_Muschelkalk",
+    "DLS_Dachschiefer",
+    "DLS_Quader",
+    "DLS_Bleifeld",
+    "DLS_Eisen",
+    "DLS_Nischengrund"
+  ],
+  "max_textur_px": 1464,
+  "bilder": 13,
+  "gpu_mit_mips_bytes": 38881280,
+  "id": "MOD-DOM-LANGHAUS-SUED-01",
+  "zweck": "Vier südliche Langhausjoche mit Maßwerk, Strebepfeilern, Kapellen und Anschlussdach",
+  "einsatzort": "Paderborn, Dom, zwischen Paradies und östlichem Querhaus",
+  "masse_m": [
+    48.96362,
+    29.92,
+    44.14191
+  ],
+  "pivot": [
+    0,
+    0,
+    0
+  ],
+  "ausrichtung": "Y oben, Meter, Weltkoordinaten, 5 Grad östlich von Süd. Identische Matrix wie dom.glb",
+  "position_xyz": [
+    0,
+    0,
+    0
+  ],
+  "rotation_y_rad": 0,
+  "frontpunkte_xz": [
+    [
+      632.96933,
+      -366.98339
+    ],
+    [
+      677.8479,
+      -370.90976
+    ]
+  ],
+  "mitte_xz": [
+    655.40861,
+    -368.94658
+  ],
+  "kachel_m": null,
+  "quelle": [
+    "https://digital.ub.uni-paderborn.de/ihd/content/pageview/429714",
+    "https://digital.ub.uni-paderborn.de/ihd/content/pageview/429716",
+    "https://digital.ub.uni-paderborn.de/ihd/content/pageview/429718",
+    "https://commons.wikimedia.org/wiki/File:90698_PB_Dom_s%C3%BCdliche_Langhausfenster.JPG",
+    "https://commons.wikimedia.org/wiki/File:Paderborn_Dom_asv2024-05_img13.jpg"
+  ],
+  "lizenz": "CC0-1.0 GLB",
+  "belegt_oder_vorschlag": "Rekonstruktionsvorschlag mit historischem Plan und Bildvergleich",
+  "belegt": "Vier Joche und Staffelung der Kapellen 1899. Teile der Maßwerke und Giebel 1891. Folge 2/4/3/3 in der neueren Ansicht.",
+  "vorschlag": "Fortbestand 1933, Detailformen, Farbe, Maße, Bleifelder und Übergang zu fünf nördlichen Bestandsfeldern",
+  "offen": "Nordseite, Schrift, Figuren, Wappen, Vorplatzniveau, Innenraum, Kollisions- und Mobiltest im Spiel",
+  "lod": "Rechner bis 85 m, neu laden bei 70 m. Filter mit der Nahstufe ein- und ausschalten, sonst Originalhülle. Kollision unabhängig von Sichtweite. Mobil aus.",
+  "regelstand": 5,
+  "licht": "DLS_Bleifeld bei Abend [0.041, 0.029, 0.015] linear. Tag und übrige Materialien passiv. Keine Lampen.",
+  "mittlere_helligkeit_0_255": {
+    "DLS_Muschelkalk": 167.2,
+    "DLS_Dachschiefer": 82.7,
+    "DLS_Quader": 170.2,
+    "DLS_Bleifeld": 56.0,
+    "DLS_Eisen": 64.6,
+    "DLS_Nischengrund": 50.3
+  },
+  "messung_helligkeit": "sRGB-Mittel der Albedo mit Materialfarbe vor Vertexfarbe, AO und Beleuchtung",
+  "ao": {
+    "strahlen": 24,
+    "reichweite_m": 1.15,
+    "staerke": 0.96,
+    "boden_y": 0.0,
+    "materialien": {
+      "DLS_Muschelkalk": {
+        "kante_px": 1392,
+        "flaeche_m2": 1334.7,
+        "texel_pro_m": 30.1,
+        "abgetastet": 886715,
+        "belegung": 0.458,
+        "rot_mittel": 119.3,
+        "rot_p05": 4,
+        "sekunden": 7.8
+      },
+      "DLS_Dachschiefer": {
+        "kante_px": 1288,
+        "flaeche_m2": 1148.9,
+        "texel_pro_m": 30.0,
+        "abgetastet": 1182029,
+        "belegung": 0.713,
+        "rot_mittel": 149.9,
+        "rot_p05": 12,
+        "sekunden": 14.0,
+        "gesamtflaeche_vor_spiegelung_m2": 3068.2
+      },
+      "DLS_Quader": {
+        "kante_px": 1464,
+        "flaeche_m2": 1481.4,
+        "texel_pro_m": 30.1,
+        "abgetastet": 1601670,
+        "belegung": 0.747,
+        "rot_mittel": 147.4,
+        "rot_p05": 21,
+        "sekunden": 23.5
+      },
+      "DLS_Bleifeld": {
+        "kante_px": 672,
+        "flaeche_m2": 312.5,
+        "texel_pro_m": 30.1,
+        "abgetastet": 362389,
+        "belegung": 0.802,
+        "rot_mittel": 154.5,
+        "rot_p05": 18,
+        "sekunden": 25.9
+      },
+      "DLS_Eisen": {
+        "kante_px": 384,
+        "flaeche_m2": 100.5,
+        "texel_pro_m": 30.3,
+        "abgetastet": 42506,
+        "belegung": 0.288,
+        "rot_mittel": 106.7,
+        "rot_p05": 0,
+        "sekunden": 26.3
+      },
+      "DLS_Nischengrund": {
+        "kante_px": 224,
+        "flaeche_m2": 34.1,
+        "texel_pro_m": 30.3,
+        "abgetastet": 25439,
+        "belegung": 0.507,
+        "rot_mittel": 73.3,
+        "rot_p05": 0,
+        "sekunden": 26.5
+      }
+    },
+    "sekunden": 26.5,
+    "dach": "UV1 der gespiegelten Dachhälften je Himmelsrichtung geteilt. Dichte rechnerisch je einmalig belegter Fläche."
+  },
+  "basis": {
+    "main": "b6f96220946a162ca2c7887db0ae1da969ef8da7",
+    "dom.glb": "4c25d0e00a76cb0ac8e93240005fc7500207af18",
+    "aufbereitung/dom_paradies.glb": "d12db82010c58a3be29336eac23b48ae341ae7fd",
+    "aufbereitung/dom_west.glb": "654a0cc45e89200393f6aaddf46d2e9f7cb96cb2",
+    "portal.glb": "3e025711019dedd24603fc88e55640281667c8c2",
+    "aufbereitung": "f4c1ff846657433201fed5179dd8e96fcf144c3e",
+    "dom_querhaus_sued_glb": "803d488b43d7891d2ccda6a4db73ee56c4eb8db3",
+    "giebel_glb": "8f43da60e86ef5cd7c56db75d91efee1edce6558"
+  },
+  "einbau_bedingung": "Nur zusammen mit Ausblendung nach Prüfung des Git-Blob-Hash von dom.glb. Ohne Filter gesperrt. Andere Ausschnitte vor Umnummerierung vereinigen.",
+  "ausblenden": {
+    "mesh": 0,
+    "einheit": "Dreiecke je Original-Primitive, ab 0, beide Enden inklusive",
+    "anzahl": 3468,
+    "primitive": {
+      "0": [
+        [
+          3641,
+          4253
+        ],
+        [
+          4867,
+          5479
+        ],
+        [
+          6093,
+          6705
+        ],
+        [
+          7319,
+          7931
+        ],
+        [
+          8545,
+          9157
+        ],
+        [
+          9795,
+          9806
+        ],
+        [
+          9819,
+          9830
+        ],
+        [
+          9843,
+          9854
+        ],
+        [
+          9867,
+          9878
+        ]
+      ],
+      "1": [
+        [
+          210,
+          230
+        ],
+        [
+          252,
+          272
+        ],
+        [
+          294,
+          314
+        ],
+        [
+          336,
+          356
+        ],
+        [
+          378,
+          398
+        ]
+      ],
+      "4": [
+        [
+          1848,
+          1871
+        ],
+        [
+          1896,
+          1919
+        ],
+        [
+          1944,
+          1967
+        ],
+        [
+          1992,
+          2015
+        ],
+        [
+          2040,
+          2063
+        ]
+      ],
+      "5": [
+        [
+          56,
+          56
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          72,
+          72
+        ],
+        [
+          80,
+          80
+        ],
+        [
+          88,
+          88
+        ],
+        [
+          58,
+          61
+        ],
+        [
+          66,
+          69
+        ],
+        [
+          74,
+          77
+        ],
+        [
+          82,
+          85
+        ],
+        [
+          90,
+          93
+        ]
+      ],
+      "6": [
+        [
+          126,
+          146
+        ],
+        [
+          168,
+          188
+        ],
+        [
+          210,
+          230
+        ],
+        [
+          252,
+          272
+        ],
+        [
+          294,
+          314
+        ]
+      ]
+    }
+  },
+  "lage": {
+    "ursprung_xz": [
+      626.89712,
+      -366.45215
+    ],
+    "ost": [
+      0.996194698,
+      -0.087155743
+    ],
+    "sued": [
+      0.087155743,
+      0.996194698
+    ],
+    "jochbreite_m": 11.2625,
+    "achsen_xz": [
+      [
+        638.57915,
+        -367.47419
+      ],
+      [
+        649.79879,
+        -368.45578
+      ],
+      [
+        661.01844,
+        -369.43737
+      ],
+      [
+        672.23808,
+        -370.41897
+      ]
+    ]
+  },
+  "kollision_vorschlag_xz": [
+    [
+      [
+        634.259,
+        -367.09623
+      ],
+      [
+        644.24087,
+        -367.96953
+      ],
+      [
+        644.7211,
+        -362.48049
+      ],
+      [
+        634.73923,
+        -361.60719
+      ]
+    ],
+    [
+      [
+        644.24087,
+        -367.96953
+      ],
+      [
+        666.68514,
+        -369.93315
+      ],
+      [
+        667.07124,
+        -365.52
+      ],
+      [
+        644.62697,
+        -363.55638
+      ]
+    ],
+    [
+      [
+        646.95052,
+        -368.20659
+      ],
+      [
+        652.64876,
+        -368.70512
+      ],
+      [
+        653.2972,
+        -361.29343
+      ],
+      [
+        647.59896,
+        -360.7949
+      ]
+    ],
+    [
+      [
+        658.22745,
+        -369.19319
+      ],
+      [
+        663.80614,
+        -369.68127
+      ],
+      [
+        664.44935,
+        -362.32935
+      ],
+      [
+        658.87066,
+        -361.84128
+      ]
+    ],
+    [
+      [
+        666.68514,
+        -369.93315
+      ],
+      [
+        676.46777,
+        -370.78902
+      ],
+      [
+        676.93493,
+        -365.44941
+      ],
+      [
+        667.15229,
+        -364.59354
+      ]
+    ]
+  ],
+  "pruefboxen": [
+    {
+      "start_xz": [
+        635.44114,
+        -358.74749
+      ],
+      "ende_xz": [
+        676.85296,
+        -362.37055
+      ],
+      "breite_m": 1.5,
+      "y_m": [
+        0.08,
+        2.22
+      ],
+      "treffer_dreiecksgrenzen": 0
+    },
+    {
+      "start_xz": [
+        653.35107,
+        -362.62821
+      ],
+      "ende_xz": [
+        658.58109,
+        -363.08578
+      ],
+      "breite_m": 2.99,
+      "y_m": [
+        0.08,
+        2.22
+      ],
+      "treffer_dreiecksgrenzen": 0
+    }
+  ],
+  "nachbarn_abstand_aabb_xz_m": {
+    "P03/D4": 35.08,
+    "P03/D6": 55.98,
+    "P03/D10": 48.58,
+    "P05a/Barthol": 6.62
+  },
+  "test": {
+    "browser": "Chromium, SwiftShader, Three.js r128, 1500 × 900. Kameras jeweils XYZ, Ziel XYZ und vertikaler FOV in Grad nach Szenenverschiebung (−658 / 0 / 384).",
+    "kameras": [
+      [
+        0.0229,
+        1.7,
+        44.9393,
+        -2.5656,
+        12,
+        15.3523,
+        60
+      ],
+      [
+        -18.7502,
+        1.7,
+        32.5283,
+        -1.1299,
+        10,
+        15.9294,
+        60
+      ],
+      [
+        -7.0673,
+        13,
+        28.4947,
+        -8.2004,
+        13,
+        15.5441,
+        60
+      ],
+      [
+        1.5598,
+        16.3,
+        23.7246,
+        2.7677,
+        16,
+        14.5846,
+        50
+      ],
+      [
+        17.1128,
+        1.7,
+        29.3906,
+        -0.1729,
+        9,
+        15.3939,
+        60
+      ],
+      [
+        -8.5146,
+        18.3,
+        57.7321,
+        -2.5639,
+        13,
+        15.3722,
+        48
+      ],
+      [
+        -12.9972,
+        1.7,
+        26.002,
+        -8.838,
+        4,
+        19.6152,
+        60
+      ],
+      [
+        24.1227,
+        93,
+        98.0409,
+        -10.0956,
+        3,
+        16.7138,
+        69
+      ]
+    ],
+    "tag_abend_kamera": 0,
+    "studio_kamera": 5,
+    "vergleich_kameras": [
+      0,
+      5
+    ],
+    "webgl_fehler": 0,
+    "validator_fehler": 0,
+    "validator_warnungen": 0,
+    "validator_info": "6 × IMAGE_NPOT_DIMENSIONS, WebGL2 empfohlen",
+    "spiel": "ungeprüft"
+  },
+  "sha256": {
+    "LIZENZ.txt": "3ffdccbf7f1568f1c9b2ad06f07243d685a69fd192b3c843758b8b874145ef12",
+    "abend.jpg": "5d9ac1ad2b47228bc1c5f3b352a1cccd0bf69acc48004c12c444447d0a9838e5",
+    "analyse.md": "a83bf922bf2bf1ae678a8a054808bbb806c4baa9ccf079abc9aef178cce56385",
+    "langhaus.glb": "b279eeee1d0f183fe62e9b584f17ff04c50563bd8892867a7cc148e63e057f46",
+    "studio.jpg": "5618f2dc31fd863391a1495f507b8ad7bbf417ae80921d103cc020f4da09fb80",
+    "vergleich.jpg": "db736f9f794c2cf08c902fdb09769ff8dac67f53ddf17bec74377f838efc8de8",
+    "vorschau.jpg": "d1501d2cd0ecb2c7e4287be5aea8a4d09474070fcfe302e2b0eda60b91984c2b"
+  }
+}
