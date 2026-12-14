@@ -1427,8 +1427,8 @@ var ZB=[{f:'w/zu/dom_west.glb?v=2',cx:608.5,cz:-381.9,weit:95},
         {f:'w/zu/dom_langhaus_sued.glb?v=2',cx:655.41,cz:-368.95,weit:85,hy:10,vor:30,aus0:{0:[[3641,4253],[4867,5479],[6093,6705],[7319,7931],[8545,9157],[9795,9806],[9819,9830],[9843,9854],[9867,9878]],1:[[210,230],[252,272],[294,314],[336,356],[378,398]],4:[[1848,1871],[1896,1919],[1944,1967],[1992,2015],[2040,2063]],5:[[56,56],[64,64],[72,72],[80,80],[88,88],[58,61],[66,69],[74,77],[82,85],[90,93]],6:[[126,146],[168,188],[210,230],[252,272],[294,314]]}},
         {f:'w/zu/kamp01.glb?v=2',x:539.5952,y:.16,z:-142.5523,r:-.9764105,weit:150,G:[[537.4,-145.8],[541.7904,-139.3046],[549.5451,-144.5462],[546.397,-149.2037]]},
         {f:'w/zu/kamp03.glb?v=2',x:543.9828,y:.16,z:-136.0611,r:-.9764105,weit:150,G:[[541.7904,-139.3046],[546.1752,-132.8175],[550.6242,-135.8247],[546.2394,-142.3118]]},
-        /* Kamp 15, Schuhmacher Störmann (MOD-KAMP15-03): steht auf einer in den Kacheln freien Hausstelle, deshalb ohne Schnitt; Sperrflächen in ZBK */
-        {f:'w/zu/kamp15.glb',x:599.173,y:.16,z:-120.699,r:.08314123,cx:599.0,cz:-122.8,weit:150,hy:10},
+        /* Kamp 15, Schuhmacher Störmann (MOD-KAMP15-03): Schnitt im Grundriss, Sperrflächen samt Spalt zum Hinterhaus in ZBK */
+        {f:'w/zu/kamp15.glb',x:599.173,y:.16,z:-120.699,r:.08314123,weit:150,hy:10,G:[[596.412568,-120.468964],[601.933432,-120.929036],[601.58298,-125.134459],[596.062116,-124.674387]]},
         /* Kamp 11, Haus de Wolf (MOD-KAMP11-01, Lage ist Vorschlag): ersetzt den Kachelkörper im Grundriss */
         {f:'w/zu/kamp11.glb',x:579.11697,y:.16,z:-119.92226,r:-.15660838,weit:150,hy:10,G:[[573.289176,-120.842473],[584.944767,-119.002039],[586.878782,-131.250287],[575.223191,-133.090721]]}];
 var ZBan=false;try{ZBan=HD.an&&!/[?&]zb=0/.test(location.search);ZB.forEach(function(h){if(h.G){var a=1e9,b=-1e9,c=1e9,d=-1e9;h.G.forEach(function(q){a=Math.min(a,q[0]);b=Math.max(b,q[0]);c=Math.min(c,q[1]);d=Math.max(d,q[1])});h.bb=[a,b,c,d];h.cx=(a+b)/2;h.cz=(c+d)/2}})}catch(e){}
@@ -8451,7 +8451,8 @@ if(GK.an)fetch('w/gk/reg.json').then(function(r){return r.json()}).then(function
   GK.alle=a;
   /* Warten, bis Bahnhof und Busdorf bekannt sind (Schutzzonen) */
   (function fertig(){if((!BHF.ok&&!BHF.fail)||(!BST.ok&&!BST.fail)){setTimeout(fertig,200);return}
-    GK.reg=a.filter(function(e){return !gkGeschuetzt(e.cx,e.cz)});
+    /* Rechner: Kamp 13 und 17 aus dem Register stehen trotz Schutzzone, damit neben den neuen Häusern Kamp 11 und 15 keine Lücke bleibt und der alte Füllkörper weicht */
+    GK.reg=a.filter(function(e){return !gkGeschuetzt(e.cx,e.cz)||(ZBan&&(e.k==='P04/KAM13'||e.k==='P04/KAM17'))});
     /* Raster fuer den Kachelschnitt: 20-m-Felder */
     GK.grid={};GK.hgrid={};GK.reg.forEach(function(e){if(e.a!=='m'&&e.a!=='x')return;var xs=e.fp.map(function(p){return p[0]}),zs=e.fp.map(function(p){return p[1]});
       for(var i=Math.floor(Math.min.apply(null,xs)/20);i<=Math.floor(Math.max.apply(null,xs)/20);i++)for(var j=Math.floor(Math.min.apply(null,zs)/20);j<=Math.floor(Math.max.apply(null,zs)/20);j++){(GK.grid[i+'_'+j]=GK.grid[i+'_'+j]||[]).push(e.fp);if(e.a==='m')(GK.hgrid[i+'_'+j]=GK.hgrid[i+'_'+j]||[]).push(e.fp)}});
