@@ -208,6 +208,15 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Befund: An der Nordostecke des Ostchors steht ein Kachelhaus (t024) sehr dicht am neuen Modell (in der Karte als Schnitt angekündigt); nicht verändert.
 - Nicht geprüft: Fernstufen von Ostchor, Hasenkamp und Dachreitern im Bild (nur Sakristei), Ostseite in der Dämmerung, Figuren, Umschalten im Gehen, Speicher auf echter Grafikkarte (alle Dom-Nahstufen zusammen rund 180 MB Texturen zusätzlich).
 
+## Runde 19–20 (20:45–22:40) · v13-138 · Dom einheitlich (Auftrag: „mindestens doppelt so gut“)
+- Analyse (`pruef/r19-dom-analyse.jpg`): alte Hülle 14.246 Dreiecke ohne Eckenschatten; Steintexturen der 13 Module 42 bis 652 Pixel je Meter; Dächer ohne Karten; vier Steinfarben; jede Nahstufe mit eigener Sichtweite.
+- Umbau im Spiel (`domEinheit`, `?domstein=0` schaltet ab): ein Bruchsteinmauerwerk (`v/bruch2`) in Weltmetern auf allen Mauerflächen von Hülle und Modulen (366 Pixel je Meter),
+  eine Schieferdeckung (`v/dach`) auf allen Dachflächen, Werkstein mit gleichem Ton und feiner Körnung, Verwitterung auch auf den Modulen.
+- Eine Schaltung: alle Nahstufen gemeinsam bis 150 m um die Dommitte (zurück ab 165 m), Fernstufen bis 330 m (`?domnah=0` stellt die Einzelweiten wieder her).
+- Geprüft in Stufe Hoch, ohne Figuren (`pruef/r20-dom-einheit.jpg`, links vorher, rechts nachher): Domplatz, Naht Langhaus/Querhaus, Wand aus der Nähe, Westturm, Ostchor, Fernsicht bei Tag; Domplatz und Naht in der Dämmerung. Keine Fehler.
+- Offen: Hausfenster am Sockel des Ostchors und Hauskörper an dessen Nordostecke stehen noch; Körnung des Werksteins zeigt schwache Risslinien; Nordseite mit dem neuen Steinsatz nicht im Bild geprüft.
+- Nur auf Vagon prüfbar: Bildrate und Laderuckeln, wenn alle 13 Nahstufen gleichzeitig stehen (rund 300 MB Texturen unkomprimiert).
+
 ## Offene Liste (2-do)
 1. **Nachbarhäuser Westernstraße 24 und 28** neu, passend zur vollen Breite von Nr. 26 (bei ChatGPT angefragt: MOD-SCHLECHTENDAHL-NACHBARN-01); bis dahin freie Flächen. Hofbau hinter Nr. 26 ebenfalls neu.
 2. Überlagerte Fenster an der Kachelgrenze östlich von Nr. 26 beheben (Bestand, KRITIK-R3 Nr. 3).

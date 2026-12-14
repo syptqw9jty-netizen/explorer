@@ -1440,7 +1440,7 @@ var ZB=[{f:'w/zu/dom_west.glb?v=2',cx:608.5,cz:-381.9,weit:95},
         {f:'w/zu/kamp15.glb?v=2',x:599.173,y:.16,z:-120.699,r:.08314123,weit:150,hy:10,G:[[596.412568,-120.468964],[601.933432,-120.929036],[601.58298,-125.134459],[596.062116,-124.674387]]},
         /* Kamp 11, Haus de Wolf (MOD-KAMP11-01, Lage ist Vorschlag): ersetzt den Kachelkörper im Grundriss */
         {f:'w/zu/kamp11.glb?v=2',x:579.11697,y:.16,z:-119.92226,r:-.15660838,weit:150,hy:10,G:[[573.289176,-120.842473],[584.944767,-119.002039],[586.878782,-131.250287],[575.223191,-133.090721]]}];
-var ZBan=false;try{ZBan=HD.an&&!/[?&]zb=0/.test(location.search);ZB.forEach(function(h){if(h.G){var a=1e9,b=-1e9,c=1e9,d=-1e9;h.G.forEach(function(q){a=Math.min(a,q[0]);b=Math.max(b,q[0]);c=Math.min(c,q[1]);d=Math.max(d,q[1])});h.bb=[a,b,c,d];h.cx=(a+b)/2;h.cz=(c+d)/2}function su(n){for(var i=0;i<ZB.length;i++)if(ZB[i].f.indexOf(n)>=0)return ZB[i];return null}if(typeof h.dep==='string')h.dep=su(h.dep);if(h.zf&&typeof h.zf.by==='string')h.zf.by=su(h.zf.by)})}catch(e){}
+var ZBan=false;try{ZBan=HD.an&&!/[?&]zb=0/.test(location.search);ZB.forEach(function(h){if(h.G){var a=1e9,b=-1e9,c=1e9,d=-1e9;h.G.forEach(function(q){a=Math.min(a,q[0]);b=Math.max(b,q[0]);c=Math.min(c,q[1]);d=Math.max(d,q[1])});h.bb=[a,b,c,d];h.cx=(a+b)/2;h.cz=(c+d)/2}function su(n){for(var i=0;i<ZB.length;i++)if(ZB[i].f.indexOf(n)>=0)return ZB[i];return null}/* Dom: eine Schaltung für alle Nahstufen um die Dommitte (bis 150 m, zurück ab 165 m), darüber die Fernstufen bis 330 m; ?domnah=0 lässt die Einzelweiten */if(/dom_/.test(h.f)&&!/[?&]domnah=0/.test(location.search)){h.cx=658;h.cz=-384;h.weit=150;h.hy=15;h.vor=40;if(h.fn)h.fw=330}if(typeof h.dep==='string')h.dep=su(h.dep);if(h.zf&&typeof h.zf.by==='string')h.zf.by=su(h.zf.by)})}catch(e){}
 /* Sperrflächen der Dom-Nahstufen (Kapellen, Strebepfeiler, Mittelsäule der Vorhalle) aus den Karten der Lieferungen; gelten unabhängig von der Sichtweite */
 var ZBS=[[[634.259,-367.09623],[644.24087,-367.96953],[644.7211,-362.48049],[634.73923,-361.60719]],[[644.24087,-367.96953],[666.68514,-369.93315],[667.07124,-365.52],[644.62697,-363.55638]],[[646.95052,-368.20659],[652.64876,-368.70512],[653.2972,-361.29343],[647.59896,-360.7949]],[[658.22745,-369.19319],[663.80614,-369.68127],[664.44935,-362.32935],[658.87066,-361.84128]],[[666.68514,-369.93315],[676.46777,-370.78902],[676.93493,-365.44941],[667.15229,-364.59354]],
   [[680.0209,-366.66299],[676.66372,-366.36928],[677.06203,-361.81667],[680.4192,-362.11038]],[[690.70011,-367.5973],[694.05728,-367.89101],[694.45558,-363.3384],[691.09841,-363.04469]],[[627.03262,-356.75706],[628.44722,-356.88082],[628.59713,-355.16737],[627.18253,-355.04361]]];
@@ -1475,6 +1475,24 @@ function zbTick(){if(!ZBan)return;var dm=DOM&&DOM.userData.m0;for(var i=0;i<ZB.l
 /* Domhülle: Solange eine Nahstufe steht, weichen die Dreiecke der alten Teile aus dem ersten Netz von v/m/dom.glb. Die Bereiche (je Teil, beide Enden
    eingeschlossen) stammen aus den Karten der Lieferungen und sind an Git-Blob 4c25d0e0 gebunden; stimmen die Dreieckszahlen nicht, bleibt alles, wie es ist.
    Je Zustand wird die Indexliste einmal gebaut und behalten; in der Ferne gilt wieder die ursprüngliche. */
+/* Dom einheitlich (Rechner, ?domstein=0 schaltet ab): Alle Mauerflächen der alten Hülle und der Module tragen dasselbe Bruchsteinmauerwerk, alle Dachflächen dieselbe Schieferdeckung,
+   glatter Werkstein bekommt eine feine Körnung. Die Karten liegen in Weltmetern auf der Fläche (waagrecht entlang der Wand, senkrecht nach Höhe bzw. Dachneigung), darum ist die Schärfe
+   überall gleich (Mauer 366, Dach 341, Körnung 640 Pixel je Meter). Eckenschatten, Rauheit und Abendlicht der Module bleiben; die Verwitterung (schmutz) gilt jetzt auch für die Module. */
+var DST={an:false,t:{}};try{DST.an=HD.an&&!/[?&]domstein=0/.test(location.search)}catch(e){}
+function dstTex(u){if(DST.t[u])return DST.t[u];var t=new THREE.TextureLoader().load(u);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.anisotropy=ANI;return DST.t[u]=t}
+function domEinheit(o){if(!DST.an)return;try{schmutz(o)}catch(e){}o.traverse(function(q){if(!q.isMesh)return;(Array.isArray(q.material)?q.material:[q.material]).forEach(function(m){if(!m||m._dst||!m.isMeshStandardMaterial)return;var n=m.name||'',art=/Quader$|Schichtkalk$|^Material_[01]$/.test(n)?1:/Abdeckung$|Dachschiefer$|Deckblech$|^Material_112$/.test(n)?2:/Muschelkalk$|Werkstein$/.test(n)?3:0;if(!art)return;m._dst=art;
+    var C,N=null,P;if(art===1){C=dstTex('v/bruch2_d.jpg');N=dstTex('v/bruch2_n.jpg');P=[2.8,1,1,1];m.map=null;m.normalMap=null;m.color.setRGB(.72,.68,.61);m.roughness=Math.max(m.roughness,.9);m.metalness=0}
+    else if(art===2){C=dstTex('v/dach_d.jpg');N=dstTex('v/dach_n.jpg');P=[3,1,1,1];m.map=null;m.normalMap=null;m.color.setRGB(.56,.60,.72);m.roughnessMap=null;m.metalnessMap=null;m.roughness=.78;m.metalness=0}
+    else{C=dstTex('v/grain.jpg');P=[.8,0,3,4.7];m.color.setRGB(.95,.90,.78)}
+    var alt=m.onBeforeCompile,ak=m.customProgramCacheKey?m.customProgramCacheKey():'';m.customProgramCacheKey=function(){return ak+'|dst'+art};
+    m.onBeforeCompile=function(sh,r){if(alt)alt.call(this,sh,r);sh.uniforms.uDsC={value:C};sh.uniforms.uDsN={value:N};sh.uniforms.uDsP={value:new THREE.Vector4(P[0],P[1],P[2],P[3])};
+      sh.vertexShader='varying vec3 vDsP;varying vec3 vDsN;\n'+sh.vertexShader.replace('#include <project_vertex>','#include <project_vertex>\nvDsP=(modelMatrix*vec4(transformed,1.)).xyz;vDsN=normalize(mat3(modelMatrix)*objectNormal);');
+      var k='varying vec3 vDsP;varying vec3 vDsN;uniform sampler2D uDsC;uniform sampler2D uDsN;uniform vec4 uDsP;\n';
+      var uv='vec3 dsn=normalize(vDsN);float dss=sqrt(max(1.-dsn.y*dsn.y,0.));vec3 dst=dss<.25?vec3(1.,0.,0.):normalize(vec3(dsn.z,0.,-dsn.x));vec2 dsu=(dss<.25?vDsP.xz:vec2(dot(vDsP,dst),vDsP.y/max(dss,.25)))/uDsP.x;vec3 dsc=pow(texture2D(uDsC,dsu).rgb,vec3(2.2));';
+      var fs=sh.fragmentShader;
+      if(art===3)fs=fs.replace('#include <map_fragment>','#include <map_fragment>\n'+uv+'diffuseColor.rgb*=mix(vec3(1.),dsc*uDsP.w,.35);');
+      else fs=fs.replace('#include <map_fragment>',uv+'diffuseColor.rgb*=dsc;').replace('#include <normal_fragment_maps>','#include <normal_fragment_maps>\nvec3 dsm=texture2D(uDsN,dsu).xyz*2.-1.;dsm.xy*=uDsP.y;vec3 dsb=normalize(cross(dsn,dst));normal=normalize((viewMatrix*vec4(dst*dsm.x+dsb*dsm.y+dsn*dsm.z,0.)).xyz);');
+      sh.fragmentShader=k+fs};m.needsUpdate=true})})}
 var DOMH={n:[9960,573,204,912,2088,104,336,24,21,24],key:null};
 function domHuelle(){if(!DOM||!DOM.userData.m0)return;var m=DOM.userData.m0,c=m.children,U=m.userData,i,p,key='';
   if(U.zbOk===undefined){U.zbOk=0;if(c&&c.length===DOMH.n.length){U.zbOk=1;U.zbI=[];U.zbC=[];for(i=0;i<c.length;i++){var ix=c[i].geometry&&c[i].geometry.index;if(!ix||!U.zbA||!U.zbA[i]||ix.count!==DOMH.n[i]*3){U.zbOk=0;break}U.zbI.push(ix);U.zbC.push({})}}if(!U.zbOk)window.__domH='passt nicht'}
@@ -1488,11 +1506,12 @@ function zbLaden(h,fe){LD0(fe?h.fn:h.f,function(g){var o=g.scene;if(h.x!==undefi
       if(/Scheibe$|glas$|Glas dunkel$/.test(n)){m.roughness=Math.min(m.roughness,.2);m.envMapIntensity=1}
       /* Zusatzfilter: Dreiecke dieses Teils weichen, solange das Nachbarmodul steht (beide Indexlisten gleich beim Laden bauen) */
       var z=h.zf;if(z&&!fe&&!z.a&&n===z.mat&&c.geometry.index&&c.geometry.index.count===z.n*3){var A=c.geometry.index.array,B=new A.constructor(A.length),k=0,t,r,w;for(t=0;t<z.n;t++){w=0;for(r=0;r<z.r.length;r++)if(t>=z.r[r][0]&&t<=z.r[r][1])w=1;if(!w){B[k++]=A[t*3];B[k++]=A[t*3+1];B[k++]=A[t*3+2]}}z.g=c.geometry;z.a=c.geometry.index;z.b=new THREE.BufferAttribute(B.subarray(0,k),1);z.an=false}});
+    if(/dom_/.test(h.f))try{domEinheit(o)}catch(e){window.__hdErr='dst '+e}
     o.updateMatrixWorld(true);o.visible=false;if(fe)h.of=o;else h.o=o;scene.add(o);window.__zb=(window.__zb||0)+1},undefined,function(){if(!fe)h.aus=1})}
 function lbPfl(G,P,nr,n0){if(!HD.wi){if(nr<60)setTimeout(function(){lbPfl(G,P,nr+1,HD.Z.length)},1500);return}var fr=HD.frei;HD.frei=1;n0=HD.Z.length;try{hdPflaster(G,P,0)}catch(e){window.__hdErr='lbpfl '+e}HD.frei=fr;for(var i=n0;i<HD.Z.length;i++)HD.Z[i][5]=2}
 function hdIn(P,s,y){for(var i=0;i<P.length;i+=6){var x1=P[i],y1=P[i+1],x2=P[i+2],y2=P[i+3],x3=P[i+4],y3=P[i+5],d=(y2-y3)*(x1-x3)+(x3-x2)*(y1-y3);if(Math.abs(d)<1e-9)continue;var u=((y2-y3)*(s-x3)+(x3-x2)*(y-y3))/d,v=((y3-y1)*(s-x3)+(x1-x3)*(y-y3))/d;if(u>=-.001&&v>=-.001&&u+v<=1.001)return i}return -1}
 function hdHat(q,P,i){var sa=Math.min(P[i],P[i+2],P[i+4]),sb=Math.max(P[i],P[i+2],P[i+4]);for(var k=0;k<q.w.length;k++)if(q.w[k]>sa-1.2&&q.w[k]<sb+1.2)return 1;return 0}
-function hdBox(q,s,y,off,br,ho,ti,r,g,b,mi){var d=q.d+off,hx=-q.nz*s+q.nx*d,hz=q.nx*s+q.nz*d;/* handgebaute Orte bleiben frei: dort ist die Kachelwand entfernt *//* auch 60 cm hinter der Wandebene prüfen: Pflaster und Schwellen vor einem entfernten Haus entfallen mit */var ix=hx-q.nx*(off+.6),iz=hz-q.nz*(off+.6);if(!HD.frei&&HD.sn&&(imSchnitt(hx,hz)||mp2Schnitt(hx,hz)||imSchnitt(ix,iz)||mp2Schnitt(ix,iz))||HD.dn&&(imDom(hx,hz)||(y>21&&hx>596&&hx<720&&hz>-424&&hz<-346)))return;HD.L.push(-q.nz*s+q.nx*d,y,q.nx*s+q.nz*d,q.nx,q.nz,br,ho,ti,r,g,b,mi)}
+function hdBox(q,s,y,off,br,ho,ti,r,g,b,mi){var d=q.d+off,hx=-q.nz*s+q.nx*d,hz=q.nx*s+q.nz*d;/* handgebaute Orte bleiben frei: dort ist die Kachelwand entfernt *//* auch 60 cm hinter der Wandebene prüfen: Pflaster und Schwellen vor einem entfernten Haus entfallen mit */var ix=hx-q.nx*(off+.6),iz=hz-q.nz*(off+.6);if(!HD.frei&&HD.sn&&(imSchnitt(hx,hz)||mp2Schnitt(hx,hz)||imSchnitt(ix,iz)||mp2Schnitt(ix,iz))||HD.dn&&(imDom(hx,hz)||(y>21&&hx>596&&hx<720&&hz>-424&&hz<-346)||zbSperre(hx,hz)||zbSperre(hx+1.2,hz)||zbSperre(hx-1.2,hz)||zbSperre(hx,hz+1.2)||zbSperre(hx,hz-1.2)))return;HD.L.push(-q.nz*s+q.nx*d,y,q.nx*s+q.nz*d,q.nx,q.nz,br,ho,ti,r,g,b,mi)}
 function hdFuge(iv){iv.sort(function(a,b){return a[0]-b[0]});var o=[],i;for(i=0;i<iv.length;i++){if(o.length&&iv[i][0]<=o[o.length-1][1]+.03)o[o.length-1][1]=Math.max(o[o.length-1][1],iv[i][1]);else o.push([iv[i][0],iv[i][1]])}return o}
 function hdGruppe(q,mi){var P=q._t,Lg=q.s1-q.s0,ev=q.ev>1e8?q.ym:q.ev,i,k,bi,fi,nb=0,tb=0,off=0,tuer=null;
   if(Lg>3.4){nb=Math.floor(Lg/2.5);off=(Lg-nb*2.5)*.5;tb=Math.floor(nb*.5);
@@ -1652,7 +1671,7 @@ function domLaden(){
     DOM=g.scene;
     try{if(QS.an&&g.parser)g.parser.getDependency('mesh',0).then(function(m){if(DOM!==g.scene)return;/* Indexlisten sichern, bevor sie nach dem Hochladen freigegeben werden */try{m.userData.zbA=m.children.map(function(c){var a=c.geometry.index&&c.geometry.index.array;return a?a.slice():null})}catch(e){}DOM.userData.m0=m})}catch(e){}
     DOM.traverse(function(o){if(o.isMesh){o.castShadow=true;o.receiveShadow=true;o.material.envMapIntensity=0.5;if(o.material.map)o.material.map.anisotropy=ANI}});
-    schmutz(DOM);scene.add(DOM)
+    schmutz(DOM);try{domEinheit(DOM)}catch(e){window.__hdErr='dst '+e}scene.add(DOM)
   },undefined,function(){DOML=0;domWiederAb=performance.now()+5000})
 }
 function tdist(t){return t.all?(UM&&UM.H&&UM.an?Math.max(-1,umNaheStadt()-300):-1):Math.hypot(t.x-me.x,t.z-me.z)-t.r}
