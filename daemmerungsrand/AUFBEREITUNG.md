@@ -13,10 +13,12 @@ git mv -f daemmerungsrand/w/zu/bereit/eckhaus.glb daemmerungsrand/w/zu/eckhaus.g
 ## Laufend: Aufbereitungs-Sitzung 14.12. 20:45 – 15.12. 04:45 (Auftrag Nils: 8 Stunden weiter)
 Damit sich die Sitzungen nicht in die Quere kommen: Ich ändere am Spielcode nur `?v=` für getauschte Dateien.
 1. KTX2-Fassungen der 15 Dateien aus v13-136/137 (Dom Nord/Ost samt Fernstufen, Kamp 11/15, Rathaus außen): reiner Dateitausch.
-2. Am Busdorf (fünf Modelle), Kamp 17, Theodorianum 05, Rathaus 03: prüfen, Lageprobe gegen **alle** Kacheln im Umkreis, KTX2,
+2. Kamp 17 (**in Arbeit hier, Test mit Stauchung der Nachbarblöcke**), Theodorianum 05: prüfen, Lageprobe gegen **alle** Kacheln im Umkreis, KTX2,
    Einbauzahlen im Format von `ZB` hier in dieser Datei. Einbau selbst bleibt bei der Runden-Sitzung.
+3. KTX2 für die Neueinbauten v13-139 bis v13-141 (Platzzeile, Marienplatz Süd, `w/zu/bd/`), sobald die Runden-Sitzung sie abgenommen hat.
 
-## Am Busdorf · einbaufertig, im Spiel geprüft (Aufbereitung 14.12., 23:50) · nicht live
+## Am Busdorf · Aufbereitung 14.12., 23:50 · **überholt: die Runden-Sitzung hat parallel v13-141 eingebaut (Schnitt `K`)**
+Gilt weiter: Befund t046 an St. Vincenz, Einbauzeile für St. Vincenz und Dachring unten, KTX2-Fassungen. `kaAus` ist eine Alternative zum Schnitt `K` (trifft genau die Blöcke der Karte).
 Fünf Lieferungen von ChatGPT (MOD-BUSDORF-FACHWERK-01, MOD-KASSELER5-01, MOD-VINCENZ-WEST-01, MOD-SYNAGOGE-MAUER-01, MOD-SYNAGOGE-DACHRING-01).
 Validator 0/0, Eckenschatten hat ChatGPT selbst gebacken (256–2048 px, ohne Flecken), Dateien unverändert.
 **Bild im Spiel:** `pruef/zu-busdorf-spiel.jpg` (lokale Kopie von v13-138 mit den Einträgen unten, Prüfmodus, Tag, ohne Figuren; keine Seitenfehler, 186 Dreiecke ausgeblendet).
