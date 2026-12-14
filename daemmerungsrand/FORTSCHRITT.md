@@ -151,11 +151,11 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Haus Schlechtendahl, Westernstraße 26 (MOD-SCHLECHTENDAHL-01, Fassung mit Eckenschatten aus der Aufbereitung) steht mit Freitreppe.
   Die beiden Nachbarhäuser und der Hofbau dahinter sind am Rechner herausgenommen (`B` in `LBH`), links und rechts ist vorerst freie Fläche.
 - Geprüft: vier Kameras bei Tag, keine Fehler (`pruef/r14-schlechtendahl.jpg`). Nicht geprüft: Dämmerung; die frei gewordenen Flächen sind weiter gesperrt (nicht begehbar).
-- Auffällig im Bild von Osten: ein schräg sitzender dunkler Fensterrahmen am Haus rechts im Vordergrund. Nicht geklärt, ob Rest des entfernten Nachbarn oder Bestand.
+- Der schräg sitzende dunkle Fensterrahmen am Haus östlich davon ist Bestand (Gegenprobe mit `?lb=0`, `pruef/r14-schlechtendahl-vorher-nachher.jpg`): zwei Fenster überlagern sich an der Kachelgrenze (KRITIK-R3 Nr. 3).
 
 ## Offene Liste (2-do)
 1. **Nachbarhäuser Westernstraße 24 und 28** neu, passend zur vollen Breite von Nr. 26 (bei ChatGPT angefragt: MOD-SCHLECHTENDAHL-NACHBARN-01); bis dahin freie Flächen. Hofbau hinter Nr. 26 ebenfalls neu.
-2. Schräger Fensterrahmen östlich von Nr. 26 klären.
+2. Überlagerte Fenster an der Kachelgrenze östlich von Nr. 26 beheben (Bestand, KRITIK-R3 Nr. 3).
 3. Rathausplatz 12–2: gestauchte Häuser durch MOD-PLATZZEILE-01 ersetzen (ChatGPT: „in Arbeit“).
 4. Rathaus-Innenräume einbauen (Portalschnitt, Laufkarte, Übergang).
 5. Kamp 15 (Konflikt mit Hinterhäusern), KTX2-Texturen nach dem Vagon-Test entscheiden.
