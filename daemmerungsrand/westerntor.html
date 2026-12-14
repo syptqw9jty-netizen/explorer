@@ -1362,14 +1362,15 @@ function mp2Boden(){if(!MP2.frei)return;try{var b=MP2.frei,lx=(b[0]+b[1])/2,lz=(
     var m=new THREE.Mesh(new THREE.PlaneGeometry(b[1]-b[0],b[3]-b[2]),new THREE.MeshStandardMaterial({color:0xc9c4ba,map:t,roughness:.92,metalness:0,name:'Hofpflaster',polygonOffset:true,polygonOffsetFactor:-1,polygonOffsetUnits:-2}));m.rotation.x=-Math.PI/2;m.rotation.z=MP2.r;m.position.set(MP2.x+lx*MP2.c+lz*MP2.sn,.122,MP2.z-lx*MP2.sn+lz*MP2.c);m.receiveShadow=true;MP2.bd=m;MP2.O.push(m);scene.add(m)}catch(e){}}
 function mp2Tick(){if(MP2.s!==2)return;var d=Math.hypot(camera.position.x-MP2.x,camera.position.z-MP2.z),i,sicht=d<650;for(i=0;i<MP2.O.length;i++)MP2.O[i].visible=sicht;for(i=0;i<MP2.em.length;i++)MP2.em[i].emissiveIntensity=GLU.value*(/Auslagenlicht|Opalglas/.test(MP2.em[i].name)?3.2:2.2);
   if(!MP2.y&&d<260){var y=hAt(MP2.x+.15,MP2.z+2.2);if(isFinite(y)){for(i=0;i<MP2.O.length;i++){if(MP2.O[i]!==MP2.bd)MP2.O[i].position.y=y;MP2.O[i].updateMatrixWorld(true)}MP2.y=1}}}
-mp2Laden();
+/* Leitbauten laden erst in Reichweite (Marienplatz ab 600 m, übrige ab 420 m): Der Start am Bahnhof wartet nicht mehr auf sie. */
+function mp2Nah(){try{if(MP2.an&&!MP2.s&&Math.hypot(me.x-MP2.x,me.z-MP2.z)<600)mp2Laden()}catch(e){}}
 /* Weitere Leitbauten (Modelle von ChatGPT nach der Bestandskachel, mit echten Laibungen): Sie ersetzen am Rechner den gleich großen
    Kachelkörper. b = Schnittrechteck in Hausachsen (x entlang der Front, z zur Straße), pf = Seiten mit Traufpflaster. ?lb=0 schaltet ab. */
 var LBH=[{f:'w/zu/eckhaus.glb?v=2',x:19.37445362,y:.12666158,z:-34.04312325,r:-1.6860295147,b:[-7.24,7.6,-11.9,.6]},
         {f:'w/zu/buergerhaus.glb?v=2',ohnePfl:1,x:102.54379401,y:.12666158,z:-60.72840078,r:.4314007266,b:[-6.75,6.75,-13.75,.6]}];
 var LBan=false;try{LBan=HD.an&&!/[?&]lb=0/.test(location.search);LBH.forEach(function(h){h.c=Math.cos(h.r);h.s=Math.sin(h.r)})}catch(e){}
 function lbSchnitt(x,z){if(!LBan)return false;for(var i=0;i<LBH.length;i++){var h=LBH[i];if(h.aus)continue;var dx=x-h.x,dz=z-h.z;if(dx*dx+dz*dz>900)continue;var lx=dx*h.c-dz*h.s,lz=dx*h.s+dz*h.c,b=h.b;if(lx>b[0]&&lx<b[1]&&lz>b[2]&&lz<b[3])return true}return false}
-function lbLaden(){if(!LBan)return;LBH.forEach(function(h){LD0(h.f,function(g){var o=g.scene,alt=HD.L2,scheiben=[];o.position.set(h.x,h.y,h.z);o.rotation.y=h.r;o.updateMatrixWorld(true);
+function lbLaden(){if(!LBan)return;LBH.forEach(function(h){if(h.ld)return;var d=Math.hypot(me.x-h.x,me.z-h.z);if(d>420)return;h.ld=1;LD0(h.f,function(g){var o=g.scene,alt=HD.L2,scheiben=[];o.position.set(h.x,h.y,h.z);o.rotation.y=h.r;o.updateMatrixWorld(true);
     o.traverse(function(c){if(!c.isMesh)return;var m=c.material,n=m.name||'';c.castShadow=!m.transparent;c.receiveShadow=true;['map','normalMap','roughnessMap','emissiveMap'].forEach(function(k){if(m[k])m[k].anisotropy=ANI});
       var ab=m.userData&&m.userData.abend_emissive_linear;if(ab&&ab.length===3&&MP2.em.indexOf(m)<0){m.emissive.setRGB(ab[0],ab[1],ab[2]);m.emissiveIntensity=0;MP2.em.push(m)}
       if(n==='Scheibe')scheiben.push(c);else if(/Scheibe$|Fensterglas$|Glas dunkel$/.test(n)){m.roughness=Math.min(m.roughness,.2);m.envMapIntensity=1}});
@@ -1414,7 +1415,6 @@ function zbLaden(h){LD0(h.f,function(g){var o=g.scene;if(h.G){o.position.set(h.x
       if(/Scheibe$|glas$|Glas dunkel$/.test(n)){m.roughness=Math.min(m.roughness,.2);m.envMapIntensity=1}});
     o.updateMatrixWorld(true);h.o=o;scene.add(o);window.__zb=(window.__zb||0)+1},undefined,function(){h.aus=1})}
 function lbPfl(G,P,nr,n0){if(!HD.wi){if(nr<60)setTimeout(function(){lbPfl(G,P,nr+1,HD.Z.length)},1500);return}var fr=HD.frei;HD.frei=1;n0=HD.Z.length;try{hdPflaster(G,P,0)}catch(e){window.__hdErr='lbpfl '+e}HD.frei=fr;for(var i=n0;i<HD.Z.length;i++)HD.Z[i][5]=2}
-lbLaden();
 function hdIn(P,s,y){for(var i=0;i<P.length;i+=6){var x1=P[i],y1=P[i+1],x2=P[i+2],y2=P[i+3],x3=P[i+4],y3=P[i+5],d=(y2-y3)*(x1-x3)+(x3-x2)*(y1-y3);if(Math.abs(d)<1e-9)continue;var u=((y2-y3)*(s-x3)+(x3-x2)*(y-y3))/d,v=((y3-y1)*(s-x3)+(x1-x3)*(y-y3))/d;if(u>=-.001&&v>=-.001&&u+v<=1.001)return i}return -1}
 function hdHat(q,P,i){var sa=Math.min(P[i],P[i+2],P[i+4]),sb=Math.max(P[i],P[i+2],P[i+4]);for(var k=0;k<q.w.length;k++)if(q.w[k]>sa-1.2&&q.w[k]<sb+1.2)return 1;return 0}
 function hdBox(q,s,y,off,br,ho,ti,r,g,b,mi){var d=q.d+off,hx=-q.nz*s+q.nx*d,hz=q.nx*s+q.nz*d;/* handgebaute Orte bleiben frei: dort ist die Kachelwand entfernt *//* auch 60 cm hinter der Wandebene prüfen: Pflaster und Schwellen vor einem entfernten Haus entfallen mit */var ix=hx-q.nx*(off+.6),iz=hz-q.nz*(off+.6);if(!HD.frei&&HD.sn&&(imSchnitt(hx,hz)||mp2Schnitt(hx,hz)||imSchnitt(ix,iz)||mp2Schnitt(ix,iz))||HD.dn&&(imDom(hx,hz)||(y>21&&hx>596&&hx<720&&hz>-424&&hz<-346)))return;HD.L.push(-q.nz*s+q.nx*d,y,q.nx*s+q.nz*d,q.nx,q.nz,br,ho,ti,r,g,b,mi)}
@@ -1502,7 +1502,7 @@ function hdTueren(sc,L){if(!L||!L.length||!HD.T)return;var n=L.length/5,Z={},i,k
       m.name='Haustüren';m.castShadow=false;m.receiveShadow=true;m.frustumCulled=false;m.matrixAutoUpdate=false;m.visible=Math.hypot(cx-me.x,cz-me.z)<120;HD.Z.push([m,cx,cz,120,performance.now(),2]);sc.add(m)})}
   HD.tn=(HD.tn||0)+n}
 hdTuerLaden();
-function hdTick(){mp2Tick();zbTick();if(!HD.Z.length)return;var i,e,d,k=QS.stufe==='hd'?.6:QS.stufe==='ultra'?1.1:.85;/* Sichtweite der Bauteile folgt der Grafikstufe */for(i=HD.Z.length-1;i>=0;i--){e=HD.Z[i];if(!e[0].parent||!e[0].parent.parent){HD.Z.splice(i,1);continue}d=Math.hypot(e[1]-camera.position.x,e[2]-camera.position.z);e[0].visible=d<e[3]*k;e[0].castShadow=d<Math.min(110,e[3])*k;
+function hdTick(){mp2Nah();try{lbLaden()}catch(e){}mp2Tick();zbTick();if(!HD.Z.length)return;var i,e,d,k=QS.stufe==='hd'?.6:QS.stufe==='ultra'?1.1:.85;/* Sichtweite der Bauteile folgt der Grafikstufe */for(i=HD.Z.length-1;i>=0;i--){e=HD.Z[i];if(!e[0].parent||!e[0].parent.parent){HD.Z.splice(i,1);continue}d=Math.hypot(e[1]-camera.position.x,e[2]-camera.position.z);e[0].visible=d<e[3]*k;e[0].castShadow=d<Math.min(110,e[3])*k;
     /* Handgebaute Orte laden oft später als die Kachel: nach 8 s und nach 45 s noch einmal prüfen und Bauteile dort ausblenden */
     if(e[5]<2&&performance.now()-e[4]>(e[5]?45000:8000)){e[5]++;var A=e[0].instanceMatrix.array,j,weg=0;for(j=0;j<A.length;j+=16)if(A[j+13]>-9000&&(imSchnitt(A[j+12],A[j+14])||mp2Schnitt(A[j+12],A[j+14]))){A[j]=A[j+1]=A[j+2]=A[j+4]=A[j+5]=A[j+6]=A[j+8]=A[j+9]=A[j+10]=0;A[j+13]=-9999;weg++}if(weg)e[0].instanceMatrix.needsUpdate=true}}}
 function fensterOrte(sc){var H={},X=[0,0,0,0,0,0,0,0,0];sc.traverse(function(o){if(!o.isMesh||!/^Fenster|^Glas dunkel|^Scheibe|^Leuchtglas/.test(o.material.name||''))return;var p=o.geometry.attributes.position,ix=o.geometry.index,e=o.matrixWorld.elements,t,m,pk=p.normalized?1/32767:1;if(!ix)return;
@@ -4562,7 +4562,7 @@ try{var _dU=/[?&]diag=1/.test(location.search);if(_dU||QS.an&&!PRUEF){window.__D
     setInterval(function(){
       var D=window.__DIAG,n=D.f,dt=(Date.now()-D.t0)/1000;fps=n-letzte;letzte=n;
       var z=[];
-      z.push('v13-127  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf+(window.__qs?'  Stufe '+window.__qs.stufe+(window.__qs.wahl==='auto'?' (auto)':'')+' ×'+(+window.__qs.ss).toFixed(2):'')+(window.__vor&&window.__vor.dauer?'  Vorladen '+Math.round(window.__vor.dauer)+' s':''));
+      z.push('v13-128  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf+(window.__qs?'  Stufe '+window.__qs.stufe+(window.__qs.wahl==='auto'?' (auto)':'')+' ×'+(+window.__qs.ss).toFixed(2):'')+(window.__vor&&window.__vor.dauer?'  Vorladen '+Math.round(window.__vor.dauer)+' s':''));
       try{var E=window.__ex?window.__ex():null;
         if(!E){z.push('__ex fehlt — Skript nicht fertig')}
         else{

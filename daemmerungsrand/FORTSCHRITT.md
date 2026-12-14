@@ -107,12 +107,20 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Fehler im Bestand behoben, **betrifft auch das Handy**: Der Zugton am Bahnhof und die Zeitspuren teilten sich den Namen `ZT`. Bis `w/zeit.json`
   geladen war, brach am Bahnhof jedes Bild mit einem Fehler ab (im Prüfmodus ohne Figuren dauerhaft). Der Zugton heißt jetzt `ZTO`. Sonst keine Änderung am Handy.
 
-## Runde 9 (01:55–02:35) · v13-127
+## Runde 9 (01:55–02:17) · v13-127
 - Dom Südseite: vier Langhausjoche mit Maßwerk, Kapellen und Strebepfeilern (MOD-DOM-LANGHAUS-SUED-01) und Südgiebel des Ostquerhauses
   (MOD-DOM-GIEBEL-SUED-01), beide bis 85 m, zurück ab 95 m. Das Langhaus ersetzt in der Nähe 3.468 Dreiecke der alten Hülle.
 - `domHuelle` verallgemeinert: Jede Nahstufe nennt ihre Bereiche je Teil des Domnetzes; je Zustand eine Indexliste, in der Ferne die ursprüngliche.
 - Geprüft im Bild: Nahstufe Langhaus, Giebel, Portal. Fernzustand nur über den Zustandswert geprüft (Blick war verbaut), nicht im Bild.
 - Nicht nachgeführt: Kollision an den neuen Kapellen und Strebepfeilern (es gilt weiter der alte Domumriss).
+
+## Runde 10 (02:20–03:00) · v13-128
+- Normaler Spielstart mit Ankunftsszene am Rechner geprüft (v13-127): keine Fehler, keine Seitenfehler.
+- Kamp und Dom in der Dämmerung mit Figuren geprüft: Schaufenster und Fenster leuchten, keine Fehler (`pruef/r9-kamp-dom-abend.jpg`).
+- Leitbauten laden erst in Reichweite (`mp2Nah` ab 600 m, `lbLaden` ab 420 m): Der Start am Bahnhof lädt rund 21 MB weniger.
+  Vorladezeit in der Testumgebung 143 s statt 168 s. Fehler unterwegs: Die Ladeflagge hieß wie der Sinuswert des Hauses (`h.s`), die beiden
+  Häuser fehlten im Prüfbild; umbenannt, im Bild bestätigt.
+- Vorschlag der Aufbereitung (KTX2-Texturen, ein Viertel des Grafikspeichers, doppelte Dateigröße) nicht eingebaut: erst nach Messung auf Vagon entscheiden.
 
 # Früherer Lauf · Vorzeige-Ausschnitt Rechner (13. Dez. 2026 nachmittags)
 
