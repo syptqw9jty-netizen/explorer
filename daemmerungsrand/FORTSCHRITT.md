@@ -147,6 +147,20 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
   Übergang außen/innen – eigene Runde, nicht nebenbei.
 - Nachgeprüft 06:08: Rathaus in der Dämmerung mit Figuren in Stufe Hoch – Fenster leuchten, keine Fehler.
 
+## Runde 14 (06:15–06:40) · v13-132 · Entscheidung Nils: Schlechtendahl in voller Breite, Nachbarn heraus
+- Haus Schlechtendahl, Westernstraße 26 (MOD-SCHLECHTENDAHL-01, Fassung mit Eckenschatten aus der Aufbereitung) steht mit Freitreppe.
+  Die beiden Nachbarhäuser und der Hofbau dahinter sind am Rechner herausgenommen (`B` in `LBH`), links und rechts ist vorerst freie Fläche.
+- Geprüft: vier Kameras bei Tag, keine Fehler (`pruef/r14-schlechtendahl.jpg`). Nicht geprüft: Dämmerung; die frei gewordenen Flächen sind weiter gesperrt (nicht begehbar).
+- Auffällig im Bild von Osten: ein schräg sitzender dunkler Fensterrahmen am Haus rechts im Vordergrund. Nicht geklärt, ob Rest des entfernten Nachbarn oder Bestand.
+
+## Offene Liste (2-do)
+1. **Nachbarhäuser Westernstraße 24 und 28** neu, passend zur vollen Breite von Nr. 26 (bei ChatGPT angefragt: MOD-SCHLECHTENDAHL-NACHBARN-01); bis dahin freie Flächen. Hofbau hinter Nr. 26 ebenfalls neu.
+2. Schräger Fensterrahmen östlich von Nr. 26 klären.
+3. Rathausplatz 12–2: gestauchte Häuser durch MOD-PLATZZEILE-01 ersetzen (ChatGPT: „in Arbeit“).
+4. Rathaus-Innenräume einbauen (Portalschnitt, Laufkarte, Übergang).
+5. Kamp 15 (Konflikt mit Hinterhäusern), KTX2-Texturen nach dem Vagon-Test entscheiden.
+6. Vagon: Bildrate in Stufe Hoch mit Tiefenschatten messen; Nachladeruckler; Fahrzeuge an der Marienplatz-Zeile.
+
 ## Auswertung der Nacht (Stand 03:20)
 **Schneller als gedacht**
 - Einbau fertiger Modelle: 10 bis 25 Minuten je Haus, sobald Pivot, Drehung und Ausblendliste in der Karte stehen. Die Aufbereitung

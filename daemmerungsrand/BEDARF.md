@@ -137,3 +137,9 @@ Stand 06:10 · v13-131
 - Am Rechner gibt es jetzt Tiefenschatten auch in Stufe Hoch. Deine eingebackenen Eckenschatten bleiben trotzdem nötig (sie wirken auch in HD).
 - MOD-PLATZZEILE-01 („in Arbeit“) ist die wichtigste offene Lieferung: Sie ersetzt die gestauchten Häuser am Rathausplatz.
 
+Stand 06:40 · v13-132 · Entscheidung Nils: Schlechtendahl steht in voller Breite, die Nachbarn sind herausgenommen, bis du neue lieferst.
+
+| Rang | ID | Was | Wofür | Maße / Eigenschaften | Status |
+|---|---|---|---|---|---|
+| 1 | MOD-SCHLECHTENDAHL-NACHBARN-01 | Westernstraße 24 (links, bisher lokal x −22,4…−9,3, 12,3 m hoch) und 28 (rechts, bisher x 7,8…17,7, 9,4 m hoch) als Nahmodelle neben Nr. 26; dazu der Hofbau dahinter | schließt die beiden freien Flächen | Lokale Achsen von Nr. 26 (Pivot 177,18142 / 0,12666 / −94,94182, Drehung 0,33416). Frei sind links x −22,47…−9,2 und rechts x 9,2…18,3, Tiefe bis −14 m. Je Haus eigenes GLB, Pivot Frontmitte, Sperrfläche `sperre_xz` in der Karte | gebraucht |
+
