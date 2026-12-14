@@ -1,0 +1,538 @@
+{
+  "beginn": [
+    442.26362898519966,
+    -206.67920513362816
+  ],
+  "ende": [
+    542.0,
+    -222.4
+  ],
+  "richtung": [
+    0.9878042078089191,
+    -0.15570114654360678
+  ],
+  "laenge_m": 100.96775274528224,
+  "bank_m": 14.751271131668595,
+  "haeuser": [
+    {
+      "name": "Rathausplatz 12",
+      "breite_spiel_m": 12.688270867360455,
+      "sperre_xz": [
+        [
+          456.8349967,
+          -208.975995
+        ],
+        [
+          469.368524,
+          -210.9515733
+        ],
+        [
+          467.5001103,
+          -222.8052238
+        ],
+        [
+          454.9665829,
+          -220.8296455
+        ]
+      ],
+      "schaufensterscheiben": 4,
+      "modellstand": "Im Rundbogen liegt ein schmales Metallprofil. Auf der oberen Ablage stehen zusätzlich aufrechte Teller mit farbigem Rand. Kleine Messinghalter und vertiefte Holzfüllungen gliedern die Front.",
+      "id": "RP12",
+      "datei": "RP12.glb",
+      "pivot_welt_xyz_m": [
+        528.01,
+        0.16,
+        -167.42
+      ],
+      "rotation_y_rad": 0,
+      "gewerbe": "Porzellan Steinheim",
+      "beleg": "Steinheim ist im Verzeichnis für Porzellan und Steingut sowie für Haus- und Küchengeräte eingetragen. Hohmann beschreibt die runden Abschlüsse der Auslagen und des Portals.",
+      "quellen_pdf_seiten": [
+        176,
+        171
+      ]
+    },
+    {
+      "name": "Rathausplatz 10",
+      "breite_spiel_m": 16.083127958266907,
+      "sperre_xz": [
+        [
+          469.368524,
+          -210.9515733
+        ],
+        [
+          485.2555055,
+          -213.4557347
+        ],
+        [
+          483.3870917,
+          -225.3093852
+        ],
+        [
+          467.5001103,
+          -222.8052238
+        ]
+      ],
+      "schaufensterscheiben": 5,
+      "modellstand": "Eine Auslage zeigt Tisch- und Pendelleuchten. Daneben stehen Wasserkessel, emaillierte Töpfe und gestaffelte Teller auf unterschiedlich hohen Podesten.",
+      "id": "RP10",
+      "datei": "RP10.glb",
+      "pivot_welt_xyz_m": [
+        528.01,
+        0.16,
+        -167.42
+      ],
+      "rotation_y_rad": 0,
+      "gewerbe": "Wieseler",
+      "beleg": "Das Branchenverzeichnis nennt Bernhard Wieseler bei Porzellan, Haus- und Küchengeräten sowie im Elektrowarenbereich.",
+      "quellen_pdf_seiten": [
+        176,
+        171,
+        169
+      ]
+    },
+    {
+      "name": "Rathausplatz 8",
+      "breite_spiel_m": 14.944298907025752,
+      "sperre_xz": [
+        [
+          485.2555055,
+          -213.4557347
+        ],
+        [
+          500.0175468,
+          -215.7825792
+        ],
+        [
+          498.1491331,
+          -227.6362297
+        ],
+        [
+          483.3870917,
+          -225.3093852
+        ]
+      ],
+      "schaufensterscheiben": 5,
+      "modellstand": "Auf gedrechselten Ständern stehen Hüte mit breiter oder schmaler Krempe, farbigen Bändern und Schleifen. Runde Schachteln, gestufte Ablagen und gefaltete Stoffblenden fassen sie ein.",
+      "id": "RP08",
+      "datei": "RP08.glb",
+      "pivot_welt_xyz_m": [
+        528.01,
+        0.16,
+        -167.42
+      ],
+      "rotation_y_rad": 0,
+      "gewerbe": "Geschw. Püttmann",
+      "beleg": "Eine Anzeige nennt das Geschäft für Damenputz am Rathausplatz 8 und Ph. Stephan als Inhaber.",
+      "quellen_pdf_seiten": [
+        131,
+        176
+      ]
+    },
+    {
+      "name": "Rathausplatz 6",
+      "breite_spiel_m": 16.083127958266857,
+      "sperre_xz": [
+        [
+          500.0175468,
+          -215.7825792
+        ],
+        [
+          515.9045283,
+          -218.2867407
+        ],
+        [
+          514.0361146,
+          -230.1403912
+        ],
+        [
+          498.1491331,
+          -227.6362297
+        ]
+      ],
+      "schaufensterscheiben": 5,
+      "modellstand": "Die Auslagen wechseln zwischen Pendeluhren, kleinen Standuhren und Ketten auf Samtbüsten. Zifferblätter, Zeiger, Pendel, Gewichte und einzelne Perlen sind modelliert.",
+      "id": "RP06",
+      "datei": "RP06.glb",
+      "pivot_welt_xyz_m": [
+        528.01,
+        0.16,
+        -167.42
+      ],
+      "rotation_y_rad": 0,
+      "gewerbe": "Uhren und Goldwaren",
+      "beleg": "Das Adressbuch nennt den Uhrmacher Mühlendiek und in der Rubrik Schröder eine Goldwarenhandlung mit H. Mühlendiek als Inhaber.",
+      "quellen_pdf_seiten": [
+        41,
+        143
+      ]
+    },
+    {
+      "name": "Rathausplatz 4",
+      "breite_spiel_m": 11.473357015667919,
+      "sperre_xz": [
+        [
+          515.9045283,
+          -218.2867407
+        ],
+        [
+          527.2379587,
+          -220.0731555
+        ],
+        [
+          525.3695449,
+          -231.926806
+        ],
+        [
+          514.0361146,
+          -230.1403912
+        ]
+      ],
+      "schaufensterscheiben": 3,
+      "modellstand": "In den Auslagen stehen offene Obstkisten, Dosen und Flaschen. An der Front liegen Holzprofile, vorgezogene Fensterbänke und ein gefalteter Stoffsaum unter der Markise.",
+      "id": "RP04",
+      "datei": "RP04.glb",
+      "pivot_welt_xyz_m": [
+        528.01,
+        0.16,
+        -167.42
+      ],
+      "rotation_y_rad": 0,
+      "gewerbe": "Feinkost Bianchi",
+      "beleg": "Wilhelm Bianchi steht bei den Delikatessen- und Feinkosthandlungen am Rathausplatz 4.",
+      "quellen_pdf_seiten": [
+        169,
+        172
+      ]
+    },
+    {
+      "name": "Rathausplatz 2",
+      "breite_spiel_m": 14.944298907025752,
+      "sperre_xz": [
+        [
+          527.2379587,
+          -220.0731555
+        ],
+        [
+          542.0,
+          -222.4
+        ],
+        [
+          540.1315862,
+          -234.2536505
+        ],
+        [
+          525.3695449,
+          -231.926806
+        ]
+      ],
+      "schaufensterscheiben": 5,
+      "modellstand": "Ein grüner Ladenrahmen fasst die Auslagen. Pfannen hängen an einer Stange, darunter stehen Kessel mit Bügeln und Tüllen, Töpfe und Becher auf gestuften Borden.",
+      "id": "RP02",
+      "datei": "RP02.glb",
+      "pivot_welt_xyz_m": [
+        528.01,
+        0.16,
+        -167.42
+      ],
+      "rotation_y_rad": 0,
+      "gewerbe": "Metallwaren Wiggen",
+      "beleg": "Das Branchenverzeichnis führt Gebr. Wiggen bei Eisen- und Metallwaren am Rathausplatz 2.",
+      "quellen_pdf_seiten": [
+        169
+      ]
+    }
+  ],
+  "zweck": "Nahansicht der Erdgeschosse für die Rechnerfassung",
+  "einsatzort": "Rathausplatz 12, 10, 8, 6, 4 und 2",
+  "masse_m": {
+    "front_sechs_haeuser": 86.21648161361364,
+    "tiefe_grundkoerper": 12,
+    "oberkante_max": 20.234
+  },
+  "pivot": {
+    "welt_xyz_m": [
+      528.01,
+      0.16,
+      -167.42
+    ]
+  },
+  "ausrichtung": "Y oben, Maßstab 1, Y-Drehung 0. Die Lageänderung ist in den Vertices enthalten.",
+  "belegt": "Hausfolge, Rundbogenmotiv von Steinheim, Obergeschosse von Nr. 10, 8 und 6 in der Ansicht der 1930er.",
+  "vorschlag": "Breiten sind Spielmaße. Farben, Auslagen, Rückseiten, Zahl der Steinheim-Bögen und verdeckte Ladenteile sind Annäherungen. Die Form der Beschläge, Ladenfarben, Schaufensterteilung, Vitrineneinrichtung und die einzelnen Waren sind szenische Ergänzungen.",
+  "offen": "Nr. 4 und 2 in Nahansichten nachprüfen. Bank und Sparkasse sind Bestand. Nr. 16 aus der Textquelle vor einer Verortung abgleichen.",
+  "einbau": "Die sechs Dateien ersetzen die bisherige platzzeile.glb. Alle verwenden denselben Pivot, Maßstab 1, Y-Drehung 0. Das Verzeichnis texturen/ relativ daneben ablegen. Keine zusätzliche Skalierung durch zlKnoten.",
+  "id": "MOD-PLATZZEILE-03",
+  "regelstand": 5,
+  "basis": "syptqw9jty-netizen/explorer · main afc662f5a474dbeff4c5096aec08a0fad6301105 · daemmerungsrand v13-135",
+  "kachel_m": null,
+  "belegt_oder_vorschlag": "vorschlag",
+  "quelle": "Stadt- und Kreisarchiv Paderborn, Adressbuch 1933/34. Westfalenhöfe, historische Hausansichten und Schrägluftbild. Klaus Hohmann, Stadtkern. Vom Marienplatz zum Rathausplatz, S. 20–22. Einzelbelege in analyse.md und hausregister.csv.",
+  "lizenz": "Eigene Ergänzungen CC0 1.0. Bestehende Projektteile behalten die bisherigen Rechte.",
+  "sperre_xz": [
+    [
+      [
+        456.8349967,
+        -208.975995
+      ],
+      [
+        469.368524,
+        -210.9515733
+      ],
+      [
+        467.5001103,
+        -222.8052238
+      ],
+      [
+        454.9665829,
+        -220.8296455
+      ]
+    ],
+    [
+      [
+        469.368524,
+        -210.9515733
+      ],
+      [
+        485.2555055,
+        -213.4557347
+      ],
+      [
+        483.3870917,
+        -225.3093852
+      ],
+      [
+        467.5001103,
+        -222.8052238
+      ]
+    ],
+    [
+      [
+        485.2555055,
+        -213.4557347
+      ],
+      [
+        500.0175468,
+        -215.7825792
+      ],
+      [
+        498.1491331,
+        -227.6362297
+      ],
+      [
+        483.3870917,
+        -225.3093852
+      ]
+    ],
+    [
+      [
+        500.0175468,
+        -215.7825792
+      ],
+      [
+        515.9045283,
+        -218.2867407
+      ],
+      [
+        514.0361146,
+        -230.1403912
+      ],
+      [
+        498.1491331,
+        -227.6362297
+      ]
+    ],
+    [
+      [
+        515.9045283,
+        -218.2867407
+      ],
+      [
+        527.2379587,
+        -220.0731555
+      ],
+      [
+        525.3695449,
+        -231.926806
+      ],
+      [
+        514.0361146,
+        -230.1403912
+      ]
+    ],
+    [
+      [
+        527.2379587,
+        -220.0731555
+      ],
+      [
+        542.0,
+        -222.4
+      ],
+      [
+        540.1315862,
+        -234.2536505
+      ],
+      [
+        525.3695449,
+        -231.926806
+      ]
+    ]
+  ],
+  "dateien": [
+    {
+      "datei": "RP02.glb",
+      "bytes": 1695896,
+      "sha256": "78f83d639a471662b70c79acd77aee88e0662486c131777e030f6108ece42213",
+      "dreiecke": 23589,
+      "materialien": 22,
+      "bilddateien": 23,
+      "max_px": 2048,
+      "RGBA8_mit_mipmaps_MiB_rechnerisch": 140.3,
+      "lokale_box_min_xyz_m": [
+        -2.91868,
+        -0.005,
+        -66.90567
+      ],
+      "lokale_box_max_xyz_m": [
+        14.37123,
+        20.234,
+        -50.59358
+      ],
+      "validator": "2.0.0-dev.3.10",
+      "fehler": 0,
+      "warnungen": 0,
+      "hinweise": 25,
+      "neue_erdgeschossdreiecke": 17369
+    },
+    {
+      "datei": "RP04.glb",
+      "bytes": 1551176,
+      "sha256": "324a314ee8bf8caf01e0042abccf22c3f1c5bb98895992dae50c758c2ff2983e",
+      "dreiecke": 22247,
+      "materialien": 23,
+      "bilddateien": 23,
+      "max_px": 2048,
+      "RGBA8_mit_mipmaps_MiB_rechnerisch": 140.3,
+      "lokale_box_min_xyz_m": [
+        -14.20139,
+        -0.005,
+        -64.57989
+      ],
+      "lokale_box_max_xyz_m": [
+        -0.4474,
+        18.234,
+        -48.80717
+      ],
+      "validator": "2.0.0-dev.3.10",
+      "fehler": 0,
+      "warnungen": 0,
+      "hinweise": 25,
+      "neue_erdgeschossdreiecke": 18627
+    },
+    {
+      "datei": "RP06.glb",
+      "bytes": 1721896,
+      "sha256": "c30cc2ab3a47cd0f74fdbebca0752e0634feddde65b6c349fffbc59e10647bd1",
+      "dreiecke": 23509,
+      "materialien": 31,
+      "bilddateien": 26,
+      "max_px": 2048,
+      "RGBA8_mit_mipmaps_MiB_rechnerisch": 147.0,
+      "lokale_box_min_xyz_m": [
+        -30.09177,
+        -0.005,
+        -62.89245
+      ],
+      "lokale_box_max_xyz_m": [
+        -11.78083,
+        18.625,
+        -46.30301
+      ],
+      "validator": "2.0.0-dev.3.10",
+      "fehler": 0,
+      "warnungen": 0,
+      "hinweise": 25,
+      "neue_erdgeschossdreiecke": 19790
+    },
+    {
+      "datei": "RP08.glb",
+      "bytes": 1941188,
+      "sha256": "4a21ec6bb79ff70af535d6431cb8926ca0ba5a0aad05a08c883f0a4b3c17af03",
+      "dreiecke": 27035,
+      "materialien": 34,
+      "bilddateien": 28,
+      "max_px": 2048,
+      "RGBA8_mit_mipmaps_MiB_rechnerisch": 147.7,
+      "lokale_box_min_xyz_m": [
+        -44.86186,
+        -0.005,
+        -60.39404
+      ],
+      "lokale_box_max_xyz_m": [
+        -27.66782,
+        19.816,
+        -43.97616
+      ],
+      "validator": "2.0.0-dev.3.10",
+      "fehler": 0,
+      "warnungen": 0,
+      "hinweise": 27,
+      "neue_erdgeschossdreiecke": 22003
+    },
+    {
+      "datei": "RP10.glb",
+      "bytes": 1534564,
+      "sha256": "ad82b383c62fa920450f97f86a4f994e5011f9057a56d2a6521500e306d743eb",
+      "dreiecke": 21250,
+      "materialien": 31,
+      "bilddateien": 26,
+      "max_px": 2048,
+      "RGBA8_mit_mipmaps_MiB_rechnerisch": 148.0,
+      "lokale_box_min_xyz_m": [
+        -60.75166,
+        -0.005,
+        -58.06719
+      ],
+      "lokale_box_max_xyz_m": [
+        -42.42986,
+        17.408,
+        -41.472
+      ],
+      "validator": "2.0.0-dev.3.10",
+      "fehler": 0,
+      "warnungen": 0,
+      "hinweise": 25,
+      "neue_erdgeschossdreiecke": 17795
+    },
+    {
+      "datei": "RP12.glb",
+      "bytes": 1210036,
+      "sha256": "e58eaa20d719ef5bbdda7d6a5c062627f7678e4b376339a77bf0442e1c3e7af1",
+      "dreiecke": 16807,
+      "materialien": 28,
+      "bilddateien": 25,
+      "max_px": 2048,
+      "RGBA8_mit_mipmaps_MiB_rechnerisch": 133.7,
+      "lokale_box_min_xyz_m": [
+        -73.30663,
+        -0.005,
+        -55.4625
+      ],
+      "lokale_box_max_xyz_m": [
+        -58.31684,
+        17.06,
+        -39.49642
+      ],
+      "validator": "2.0.0-dev.3.10",
+      "fehler": 0,
+      "warnungen": 0,
+      "hinweise": 25,
+      "neue_erdgeschossdreiecke": 7119
+    }
+  ],
+  "pruefstrahlen": 888066,
+  "status": "Isoliert in Chromium mit WebGL 2 geprüft. Die Abnahme im vollständigen Spiel steht aus.",
+  "dreiecke": 134437,
+  "ersetzt": "MOD-PLATZZEILE-02"
+}

@@ -1,0 +1,736 @@
+{
+  "pruefung": "Geometrie, beide Dreiecksseiten, alle Materialien einschließlich Glas. Senkrecht zur Fassadenflucht. Kein Test der physikalischen Kollision, des Transparenzsortierens oder der historischen Richtigkeit.",
+  "bereich": "Raster über die Modellfront, 0,005 m vom Anfang, Schrittweite 0,01 m und 103 Höhen von 0,18 bis 9,36 m in 0,09 m Abstand. Zusätzlich sechs Einzelhöhen, darunter 1,70 m.",
+  "ursprung": "Süd von Nr. 19 nach Westen, Nord von Nr. 12 nach Osten. Die Bank und die Anschlussmodelle sind ausgenommen.",
+  "messungen": 888066,
+  "ohne_treffer": 0,
+  "raster": [
+    {
+      "hoehe_m": 0.18,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 0.27,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 0.36000000000000004,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 0.45000000000000007,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 0.54,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 0.6300000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 0.7200000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 0.81,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 0.9000000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 0.9900000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 1.0800000000000003,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 1.1700000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 1.2600000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 1.3500000000000003,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 1.4400000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 1.5300000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 1.6200000000000003,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 1.7100000000000004,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 1.8000000000000005,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 1.8900000000000003,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 1.9800000000000004,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 2.0700000000000007,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 2.1600000000000006,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 2.250000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 2.3400000000000007,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 2.4300000000000006,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 2.520000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 2.6100000000000008,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 2.7000000000000006,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 2.790000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 2.880000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 2.970000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 3.060000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 3.150000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 3.240000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 3.330000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 3.4200000000000013,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 3.510000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 3.600000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 3.6900000000000013,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 3.780000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 3.870000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 3.9600000000000013,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 4.050000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 4.140000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 4.23,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 4.320000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 4.410000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 4.500000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 4.590000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 4.680000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 4.770000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 4.860000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 4.950000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 5.040000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 5.130000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 5.220000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 5.310000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 5.400000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 5.490000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 5.580000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 5.670000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 5.760000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 5.850000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 5.940000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 6.030000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 6.120000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 6.210000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 6.300000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 6.3900000000000015,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 6.480000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 6.570000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 6.660000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 6.750000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 6.840000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 6.9300000000000015,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 7.020000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 7.110000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 7.200000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 7.290000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 7.380000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 7.4700000000000015,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 7.560000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 7.650000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 7.740000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 7.830000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 7.920000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 8.010000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 8.100000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 8.190000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 8.280000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 8.370000000000003,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 8.460000000000003,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 8.550000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 8.640000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 8.730000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 8.820000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 8.910000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 9.000000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 9.090000000000002,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 9.180000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 9.270000000000001,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    },
+    {
+      "hoehe_m": 9.360000000000003,
+      "strahlen": 8622,
+      "ohne_treffer_gesamtes_modell": 0,
+      "ohne_fronttreffer_bis_ca_2_7m": []
+    }
+  ],
+  "einzelproben": {
+    "laenge_m": 86.21648161361364,
+    "abschnitte": [
+      {
+        "haus": "Rathausplatz 12",
+        "soll_m": [
+          0,
+          12.688270867360455
+        ],
+        "vordere_bauteile_og_x_m": [
+          0.55519,
+          12.13472
+        ]
+      },
+      {
+        "haus": "Rathausplatz 10",
+        "soll_m": [
+          12.688270867360455,
+          28.77139882562736
+        ],
+        "vordere_bauteile_og_x_m": [
+          12.68827,
+          28.7714
+        ]
+      },
+      {
+        "haus": "Rathausplatz 8",
+        "soll_m": [
+          28.77139882562736,
+          43.71569773265311
+        ],
+        "vordere_bauteile_og_x_m": [
+          28.7714,
+          43.7157
+        ]
+      },
+      {
+        "haus": "Rathausplatz 6",
+        "soll_m": [
+          43.71569773265311,
+          59.79882569091997
+        ],
+        "vordere_bauteile_og_x_m": [
+          43.7157,
+          59.79883
+        ]
+      },
+      {
+        "haus": "Rathausplatz 4",
+        "soll_m": [
+          59.79882569091997,
+          71.27218270658788
+        ],
+        "vordere_bauteile_og_x_m": [
+          60.48521,
+          70.59589
+        ]
+      },
+      {
+        "haus": "Rathausplatz 2",
+        "soll_m": [
+          71.27218270658788,
+          86.21648161361364
+        ],
+        "vordere_bauteile_og_x_m": [
+          70.91604,
+          86.537
+        ]
+      }
+    ],
+    "proben": [
+      {
+        "hoehe_m": 0.85,
+        "strahlen": 8622,
+        "ohne_treffer_gesamtes_modell": 0,
+        "ohne_fronttreffer_bis_ca_2_7m": []
+      },
+      {
+        "hoehe_m": 1.7,
+        "strahlen": 8622,
+        "ohne_treffer_gesamtes_modell": 0,
+        "ohne_fronttreffer_bis_ca_2_7m": []
+      },
+      {
+        "hoehe_m": 3.69,
+        "strahlen": 8622,
+        "ohne_treffer_gesamtes_modell": 0,
+        "ohne_fronttreffer_bis_ca_2_7m": []
+      },
+      {
+        "hoehe_m": 5.23,
+        "strahlen": 8622,
+        "ohne_treffer_gesamtes_modell": 0,
+        "ohne_fronttreffer_bis_ca_2_7m": []
+      },
+      {
+        "hoehe_m": 7.66,
+        "strahlen": 8622,
+        "ohne_treffer_gesamtes_modell": 0,
+        "ohne_fronttreffer_bis_ca_2_7m": []
+      },
+      {
+        "hoehe_m": 8.93,
+        "strahlen": 8622,
+        "ohne_treffer_gesamtes_modell": 0,
+        "ohne_fronttreffer_bis_ca_2_7m": []
+      }
+    ]
+  }
+}

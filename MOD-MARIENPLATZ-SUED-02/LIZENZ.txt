@@ -1,0 +1,8 @@
+Eigene Erzeugung der 3D-Modelle, Materialbilder, Beschriftungen, Prüfbilder und Dokumentation, CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+Die Koordinaten beziehen sich auf das bestehende Spielprojekt syptqw9jty-netizen/explorer.
+Prozedurale Materialien. Schriften als gerasterte Bestandteile der eigenen Schilder aus URW Z003 und DejaVu, keine Fontdateien enthalten.
+Die archivalischen Aufnahmen und Adressbuchseiten sind ausschließlich verlinkt. Fremdrechte an den Belegen bleiben unberührt.
+Die Darstellung der Geschäftsnamen begründet keine Rechte an den Namen.
+
+Die Ergänzungen dieser Stufe wurden prozedural erzeugt und unter CC0 1.0 freigegeben. Archivmaterial dient als Quelle und ist nicht eingearbeitet. Die Prüfbilder geben die Projektdateien wieder.

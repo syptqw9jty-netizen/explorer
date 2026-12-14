@@ -1,0 +1,380 @@
+{
+  "haeuser": [
+    {
+      "id": "RP19",
+      "datei": "RP19.glb",
+      "anschrift": "Rathausplatz 19",
+      "frontbreite_m": 11.13238518916769,
+      "tiefe_m": 12,
+      "pivot_welt_xyz_m": [
+        437.4,
+        0.16,
+        -164.75
+      ],
+      "rotation_y_rad": -2.89661399046293,
+      "sperre_xz": [
+        [
+          442.8,
+          -166.1
+        ],
+        [
+          432.0,
+          -163.4
+        ],
+        [
+          434.9104275,
+          -151.75829
+        ],
+        [
+          445.7104275,
+          -154.45829
+        ]
+      ],
+      "kamera_welt_xz": [
+        433.27689,
+        -181.24242
+      ],
+      "hoehe_oberkante_m": 17.6,
+      "modellstand": "Hinter den gefalteten Vorhängen stehen Tische mit Schirmlampen und Gedecken. Die seitlichen Eingänge haben Fliesen, Leuchten, profilierte Türblätter und einen Schwellenrost.",
+      "gewerbe": "Café Wiemuth",
+      "beleg": "Das Adressbuch nennt Wiemuth. Das Foto um 1940 zeigt die drei Fenster zwischen zwei Eingängen und die gerafften Vorhänge.",
+      "quellen_pdf_seiten": [
+        42,
+        173
+      ]
+    },
+    {
+      "id": "MP01",
+      "datei": "MP01.glb",
+      "anschrift": "Marienplatz 1",
+      "frontbreite_m": 11.52,
+      "tiefe_m": 13.74,
+      "pivot_welt_xyz_m": [
+        426.4119791991629,
+        0.16,
+        -162.00299479979074
+      ],
+      "rotation_y_rad": -2.89661399046293,
+      "sperre_xz": [
+        [
+          432.0,
+          -163.4
+        ],
+        [
+          420.8239584,
+          -160.6059896
+        ],
+        [
+          424.1563979,
+          -147.2762316
+        ],
+        [
+          435.3324395,
+          -150.070242
+        ]
+      ],
+      "kamera_welt_xz": [
+        422.28887,
+        -178.49542
+      ],
+      "hoehe_oberkante_m": 16.53,
+      "modellstand": "Die Vitrinen enthalten Fläschchen mit Stopfen, gemusterte Etiketten und Mörser mit Stößeln. Die Eingangstür hat Messingbeschläge und Füllungen passend zum grünen Ladenrahmen.",
+      "gewerbe": "Hirsch-Apotheke",
+      "beleg": "Im Adressbuch steht die Hirsch-Apotheke von Johannes Hermes am Marienplatz 1. Das spätere Platzfoto zeigt die Fassadengliederung.",
+      "quellen_pdf_seiten": [
+        166,
+        35
+      ]
+    },
+    {
+      "id": "MP0305",
+      "datei": "MP0305.glb",
+      "anschrift": "Marienplatz 3 und 5",
+      "frontbreite_m": 13.28,
+      "tiefe_m": 12.66,
+      "pivot_welt_xyz_m": [
+        414.3822121973608,
+        0.16,
+        -158.99555304934023
+      ],
+      "rotation_y_rad": -2.89661399046293,
+      "sperre_xz": [
+        [
+          420.8239584,
+          -160.6059896
+        ],
+        [
+          407.940466,
+          -157.3851165
+        ],
+        [
+          411.010967,
+          -145.1031124
+        ],
+        [
+          423.8944594,
+          -148.3239855
+        ]
+      ],
+      "kamera_welt_xz": [
+        410.25911,
+        -175.48798
+      ],
+      "hoehe_oberkante_m": 16.96,
+      "modellstand": "Links stehen Krüge, Gläser und Geschirr. Rechts sind drei Frisierplätze mit Polstersesseln, Leuchten um die Spiegel, Schubladen und einer Reihe kleiner Flakons zu sehen.",
+      "gewerbe": "Hünneke und Deipenwisch",
+      "beleg": "Für Nr. 3 ist M. Hünneke als Wirtin verzeichnet. Für Nr. 5 wirbt Cl. Deipenwisch mit einem Damensalon. Wie Nr. 3 zur Straße hin eingerichtet war, bleibt offen.",
+      "quellen_pdf_seiten": [
+        35,
+        77
+      ]
+    }
+  ],
+  "treffer_rohdaten": [
+    {
+      "kachel": "t022",
+      "material": "Schiefer",
+      "dachumriss_xz": [
+        [
+          427.0594,
+          -154.8496
+        ],
+        [
+          426.6199,
+          -168.7626
+        ],
+        [
+          414.8644,
+          -168.3826
+        ],
+        [
+          415.3117,
+          -154.4956
+        ]
+      ],
+      "ueberdeckung_m2_ca": {
+        "RP19": 0.0,
+        "MP01": 36.2,
+        "MP0305": 34.21
+      }
+    },
+    {
+      "kachel": "t022",
+      "material": "Ziegel",
+      "dachumriss_xz": [
+        [
+          442.9467,
+          -157.8117
+        ],
+        [
+          441.5163,
+          -166.0268
+        ],
+        [
+          434.2482,
+          -164.7688
+        ],
+        [
+          435.6856,
+          -156.5583
+        ]
+      ],
+      "ueberdeckung_m2_ca": {
+        "RP19": 57.8,
+        "MP01": 0.0,
+        "MP0305": 0.0
+      }
+    },
+    {
+      "kachel": "t022",
+      "material": "Ziegel",
+      "dachumriss_xz": [
+        [
+          425.7138,
+          -139.7892
+        ],
+        [
+          425.4308,
+          -149.0577
+        ],
+        [
+          418.2748,
+          -148.8123
+        ],
+        [
+          418.5651,
+          -139.5696
+        ]
+      ],
+      "ueberdeckung_m2_ca": {
+        "RP19": 0.0,
+        "MP01": 2.46,
+        "MP0305": 7.12
+      }
+    }
+  ],
+  "front_richtung": [
+    -0.9701425001453323,
+    0.2425356250363318
+  ],
+  "blick_zum_platz": [
+    -0.2425356250363318,
+    -0.9701425001453323
+  ],
+  "zweck": "Nahansicht der Erdgeschosse für die Rechnerfassung",
+  "einsatzort": "Rathausplatz 19 und Marienplatz 1, 3 und 5",
+  "masse_m": {
+    "front_gesamt": 35.93238519,
+    "einzelmasse": "haeuser"
+  },
+  "pivot": "Je GLB Frontmitte am Boden, Weltkoordinaten in haeuser",
+  "ausrichtung": "Meter, +Y oben, +Z zum Platz, +X nach rechts bei Blick vom Platz. Three.js Y-Rotation in Radiant je Haus, Skalierung 1.",
+  "belegt": "Adressen und Gewerbe 1933/34, Gruppierung und die im Straßenbild sichtbaren Achsen. Umbau des Cafés 1914.",
+  "vorschlag": "Modellmaße, Ladenbau, Einrichtung, Farbgebung, Typografie, verdeckte Anschlüsse und Rückseiten. Die Form der Beschläge, Ladenfarben, Schaufensterteilung, Vitrineneinrichtung und die einzelnen Waren sind szenische Ergänzungen.",
+  "offen": "Rohkörper in t022, Anschluss an 17 und Jühengasse prüfen. Detaillierte Ladenbilder für 1933 fehlen.",
+  "einbau": "Ausschließlich Rathausplatz 19 aus platzring ersetzen, zwei Marienplatz-Modelle ergänzen. Siehe analyse.md.",
+  "id": "MOD-MARIENPLATZ-SUED-02",
+  "regelstand": 5,
+  "basis": "syptqw9jty-netizen/explorer · main afc662f5a474dbeff4c5096aec08a0fad6301105 · daemmerungsrand v13-135",
+  "kachel_m": null,
+  "belegt_oder_vorschlag": "vorschlag",
+  "quelle": "Stadt- und Kreisarchiv Paderborn, Adressbuch 1933/34. Westfalenhöfe, historische Hausansichten und Schrägluftbild. Klaus Hohmann, Stadtkern. Vom Marienplatz zum Rathausplatz, S. 20–22. Einzelbelege in analyse.md und hausregister.csv.",
+  "lizenz": "Eigene Erzeugung der 3D-Modelle, Materialbilder, Beschriftungen, Prüfbilder und Dokumentation, CC0 1.0.",
+  "sperre_xz": [
+    [
+      [
+        442.8,
+        -166.1
+      ],
+      [
+        432.0,
+        -163.4
+      ],
+      [
+        434.9104275,
+        -151.75829
+      ],
+      [
+        445.7104275,
+        -154.45829
+      ]
+    ],
+    [
+      [
+        432.0,
+        -163.4
+      ],
+      [
+        420.8239584,
+        -160.6059896
+      ],
+      [
+        424.1563979,
+        -147.2762316
+      ],
+      [
+        435.3324395,
+        -150.070242
+      ]
+    ],
+    [
+      [
+        420.8239584,
+        -160.6059896
+      ],
+      [
+        407.940466,
+        -157.3851165
+      ],
+      [
+        411.010967,
+        -145.1031124
+      ],
+      [
+        423.8944594,
+        -148.3239855
+      ]
+    ]
+  ],
+  "dateien": [
+    {
+      "datei": "MP01.glb",
+      "bytes": 2642804,
+      "sha256": "f68f8022274940e1069a7b868b4b2943599c2ec8adece0ce9e27faa8b55d360a",
+      "dreiecke": 16428,
+      "materialien": 34,
+      "bilddateien": 20,
+      "max_px": 2048,
+      "RGBA8_mit_mipmaps_MiB_rechnerisch": 42.0,
+      "lokale_box_min_xyz_m": [
+        -5.8974,
+        -0.016,
+        -13.905
+      ],
+      "lokale_box_max_xyz_m": [
+        5.90262,
+        16.53,
+        0.365
+      ],
+      "validator": "2.0.0-dev.3.10",
+      "fehler": 0,
+      "warnungen": 0,
+      "hinweise": 0,
+      "neue_erdgeschossdreiecke": 11136
+    },
+    {
+      "datei": "MP0305.glb",
+      "bytes": 4058972,
+      "sha256": "8f7ee44d0292903f22905aaf156d4c4c88110dd598189c5440e0d4316cedf9e6",
+      "dreiecke": 36350,
+      "materialien": 34,
+      "bilddateien": 21,
+      "max_px": 2048,
+      "RGBA8_mit_mipmaps_MiB_rechnerisch": 48.3,
+      "lokale_box_min_xyz_m": [
+        -6.77758,
+        0.0,
+        -12.825
+      ],
+      "lokale_box_max_xyz_m": [
+        6.78281,
+        16.96,
+        0.365
+      ],
+      "validator": "2.0.0-dev.3.10",
+      "fehler": 0,
+      "warnungen": 0,
+      "hinweise": 0,
+      "neue_erdgeschossdreiecke": 31015
+    },
+    {
+      "datei": "RP19.glb",
+      "bytes": 3464324,
+      "sha256": "956f0e09a35df9e9a6d281839148f7956d216e3f0cf6ed4fef33dbcd6551d64c",
+      "dreiecke": 23097,
+      "materialien": 27,
+      "bilddateien": 20,
+      "max_px": 2048,
+      "RGBA8_mit_mipmaps_MiB_rechnerisch": 47.0,
+      "lokale_box_min_xyz_m": [
+        -5.62619,
+        0.0,
+        -12.15
+      ],
+      "lokale_box_max_xyz_m": [
+        5.62619,
+        17.6,
+        0.909
+      ],
+      "validator": "2.0.0-dev.3.10",
+      "fehler": 0,
+      "warnungen": 0,
+      "hinweise": 0,
+      "neue_erdgeschossdreiecke": 19226
+    }
+  ],
+  "pruefstrahlen": 370079,
+  "status": "Isoliert in Chromium mit WebGL 2 geprüft. Die Abnahme im vollständigen Spiel steht aus.",
+  "dreiecke": 75875,
+  "ersetzt": "MOD-MARIENPLATZ-SUED-01"
+}

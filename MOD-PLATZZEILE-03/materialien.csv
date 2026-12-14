@@ -1,0 +1,170 @@
+﻿GLB;Material;Mittlere Helligkeit 0–255 (Textur, Vertex- und Grundfarbe, näherungsweise);AO;Abend linear
+RP02.glb;Mainsandstein • gealtertes Quadermauerwerk;157.5;–;–
+RP02.glb;Naturschiefer • Deckung;83.5;–;–
+RP02.glb;Geölte Eiche • Ladenbau;67.9;–;–
+RP02.glb;Markisentuch • naturfarben;189.4;–;–
+RP02.glb;Obergeschoss • Gardinen 1;53.4;ja;–
+RP02.glb;Fensterkitt und Leinöl;210.0;ja;–
+RP02.glb;Brüniertes Metall;107.3;–;–
+RP02.glb;Sandstein • profiliert;143.1;ja;–
+RP02.glb;Gusseisen;75.7;–;–
+RP02.glb;Tonpfanne • Rotbraun;46.7;–;–
+RP02.glb;Schaufensterglas • dünne Scheibe;219.2;–;–
+RP02.glb;Wohnfenster;67.5;–;–
+RP02.glb;Haustüren;67.5;–;–
+RP02.glb;Schatten der Laibung · Ost;54.7;ja;–
+RP02.glb;Kalk • Muschel · Ost;177.9;ja;–
+RP02.glb;RP02_EG_Holz;50.2;Vertexfarben;–
+RP02.glb;RP02_EG_Metall;137.6;Vertexfarben;[0.042, 0.02356, 0.01025]
+RP02.glb;RP02_EG_Stein;78.1;Vertexfarben;–
+RP02.glb;RP02_EG_Glasur;133.0;Vertexfarben;[0.086, 0.04825, 0.02098]
+RP02.glb;RP02_EG_Samt;51.2;Vertexfarben;[0.031, 0.01739, 0.00756]
+RP02.glb;RP02_EG_Licht;244.8;Vertexfarben;[1.26, 0.70686, 0.30744]
+RP02.glb;RP02_EG_Papier;133.2;Vertexfarben;[0.119, 0.06676, 0.02904]
+RP04.glb;Mainsandstein • gealtertes Quadermauerwerk;157.5;–;–
+RP04.glb;Naturschiefer • Deckung;83.5;–;–
+RP04.glb;Geölte Eiche • Ladenbau;67.9;–;–
+RP04.glb;Markisentuch • naturfarben;189.4;–;–
+RP04.glb;Obergeschoss • Gardinen 1;53.4;ja;–
+RP04.glb;Fensterkitt und Leinöl;210.0;ja;–
+RP04.glb;Brüniertes Metall;107.3;–;–
+RP04.glb;Sandstein • profiliert;143.1;ja;–
+RP04.glb;Gusseisen;75.7;–;–
+RP04.glb;Tonpfanne • Rotbraun;46.7;–;–
+RP04.glb;Schaufensterglas • dünne Scheibe;219.2;–;–
+RP04.glb;Wohnfenster;67.5;–;–
+RP04.glb;Haustüren;67.5;–;–
+RP04.glb;Putz • Umbra · Ost;145.8;ja;–
+RP04.glb;Schatten der Laibung · Ost;54.7;ja;–
+RP04.glb;RP04_EG_Holz;60.9;Vertexfarben;–
+RP04.glb;RP04_EG_Metall;111.2;Vertexfarben;[0.042, 0.02356, 0.01025]
+RP04.glb;RP04_EG_Stein;78.5;Vertexfarben;–
+RP04.glb;RP04_EG_Glasur;95.5;Vertexfarben;[0.086, 0.04825, 0.02098]
+RP04.glb;RP04_EG_Samt;58.7;Vertexfarben;[0.031, 0.01739, 0.00756]
+RP04.glb;RP04_EG_Licht;244.8;Vertexfarben;[1.26, 0.70686, 0.30744]
+RP04.glb;RP04_EG_Stoff;137.0;Vertexfarben;[0.09, 0.05049, 0.02196]
+RP04.glb;RP04_EG_Papier;158.0;Vertexfarben;[0.119, 0.06676, 0.02904]
+RP06.glb;Mainsandstein • gealtertes Quadermauerwerk;157.5;–;–
+RP06.glb;Geölte Eiche • Ladenbau;67.9;–;–
+RP06.glb;Brüniertes Metall;107.3;–;–
+RP06.glb;Sandstein • profiliert;143.1;ja;–
+RP06.glb;Gusseisen;75.7;–;–
+RP06.glb;Schaufensterglas • dünne Scheibe;219.2;–;–
+RP06.glb;Haustüren;67.5;–;–
+RP06.glb;Putz • Umbra · Ost;145.8;ja;–
+RP06.glb;Schatten der Laibung · Ost;54.7;ja;–
+RP06.glb;RP06_Kalkputz;175.8;ja;–
+RP06.glb;RP06_Werkstein;201.2;ja;–
+RP06.glb;RP06_Fensterglas;86.3;–;[0.32, 0.206, 0.098]
+RP06.glb;RP06_Rahmen;196.9;ja;–
+RP06.glb;RP06_Sandstein;163.4;ja;–
+RP06.glb;RP06_Wohnglas;69.4;–;[0.08, 0.052, 0.03]
+RP06.glb;RP06_Schiefer;76.4;ja;–
+RP06.glb;RP06_First;85.8;–;–
+RP06.glb;RP06_Tanne;58.4;ja;–
+RP06.glb;RP06_Ziegel;79.0;–;–
+RP06.glb;RP06_Sockel;116.5;ja;–
+RP06.glb;RP06_Schattenfuge;58.3;–;–
+RP06.glb;RP06_Zink;105.3;–;–
+RP06.glb;RP06_Eisen;65.3;–;–
+RP06.glb;RP06_EG_Holz;60.6;Vertexfarben;–
+RP06.glb;RP06_EG_Metall;142.2;Vertexfarben;[0.042, 0.02356, 0.01025]
+RP06.glb;RP06_EG_Stein;78.8;Vertexfarben;–
+RP06.glb;RP06_EG_Glasur;182.1;Vertexfarben;[0.086, 0.04825, 0.02098]
+RP06.glb;RP06_EG_Samt;47.9;Vertexfarben;[0.031, 0.01739, 0.00756]
+RP06.glb;RP06_EG_Licht;244.8;Vertexfarben;[1.26, 0.70686, 0.30744]
+RP06.glb;RP06_EG_Papier;49.3;Vertexfarben;[0.119, 0.06676, 0.02904]
+RP06.glb;RP06_EG_Stoff;47.8;Vertexfarben;[0.09, 0.05049, 0.02196]
+RP08.glb;Mainsandstein • gealtertes Quadermauerwerk;157.5;–;–
+RP08.glb;Geölte Eiche • Ladenbau;67.9;–;–
+RP08.glb;Kalk • Muschel;177.9;ja;–
+RP08.glb;Schatten der Laibung;54.7;ja;–
+RP08.glb;Brüniertes Metall;107.3;–;–
+RP08.glb;Sandstein • profiliert;143.1;ja;–
+RP08.glb;Gusseisen;75.7;–;–
+RP08.glb;Schaufensterglas • dünne Scheibe;219.2;–;–
+RP08.glb;Haustüren;67.5;–;–
+RP08.glb;RP08_Quader;115.8;ja;–
+RP08.glb;RP08_Bogenstein;146.7;ja;–
+RP08.glb;RP08_Schattenfuge;58.3;–;–
+RP08.glb;RP08_Wohnglas;70.3;–;[0.08, 0.052, 0.03]
+RP08.glb;RP08_Eichenfenster;62.9;ja;–
+RP08.glb;RP08_Fensterglas;87.4;–;[0.32, 0.206, 0.098]
+RP08.glb;RP08_Laibung;84.5;–;–
+RP08.glb;RP08_Ladenglas;116.3;–;[0.24, 0.146, 0.069]
+RP08.glb;RP08_Ocker;119.1;ja;–
+RP08.glb;RP08_Eiche;64.2;ja;–
+RP08.glb;RP08_Sandstein;161.6;ja;–
+RP08.glb;RP08_Dachziegel;95.4;ja;–
+RP08.glb;RP08_Zink;104.1;–;–
+RP08.glb;RP08_Tanne;58.4;ja;–
+RP08.glb;RP08_Ziegel;79.0;–;–
+RP08.glb;RP08_Sockel;115.2;ja;–
+RP08.glb;RP08_Eisen;64.6;–;–
+RP08.glb;RP08_EG_Holz;75.5;Vertexfarben;–
+RP08.glb;RP08_EG_Metall;145.4;Vertexfarben;[0.042, 0.02356, 0.01025]
+RP08.glb;RP08_EG_Stein;78.5;Vertexfarben;–
+RP08.glb;RP08_EG_Glasur;153.5;Vertexfarben;[0.086, 0.04825, 0.02098]
+RP08.glb;RP08_EG_Samt;96.3;Vertexfarben;[0.031, 0.01739, 0.00756]
+RP08.glb;RP08_EG_Licht;244.8;Vertexfarben;[1.26, 0.70686, 0.30744]
+RP08.glb;RP08_EG_Stoff;131.7;Vertexfarben;[0.09, 0.05049, 0.02196]
+RP08.glb;RP08_EG_Papier;142.3;Vertexfarben;[0.119, 0.06676, 0.02904]
+RP10.glb;Mainsandstein • gealtertes Quadermauerwerk;157.5;–;–
+RP10.glb;Geölte Eiche • Ladenbau;67.9;–;–
+RP10.glb;Kalk • Muschel;177.9;ja;–
+RP10.glb;Schatten der Laibung;54.7;ja;–
+RP10.glb;Brüniertes Metall;107.3;–;–
+RP10.glb;Sandstein • profiliert;143.1;ja;–
+RP10.glb;Gusseisen;75.7;–;–
+RP10.glb;Schaufensterglas • dünne Scheibe;219.2;–;–
+RP10.glb;Haustüren;67.5;–;–
+RP10.glb;RP10_Steingrau;149.4;ja;–
+RP10.glb;RP10_Werkstein;198.7;ja;–
+RP10.glb;RP10_Fensterglas;88.0;–;[0.32, 0.206, 0.098]
+RP10.glb;RP10_Rahmen;196.5;ja;–
+RP10.glb;RP10_Laibung;84.4;–;–
+RP10.glb;RP10_Sandstein;161.4;ja;–
+RP10.glb;RP10_Wohnglas;70.8;–;[0.08, 0.052, 0.03]
+RP10.glb;RP10_Schiefer;76.2;ja;–
+RP10.glb;RP10_Zink;104.0;–;–
+RP10.glb;RP10_Tanne;58.3;ja;–
+RP10.glb;RP10_Ziegel;80.0;–;–
+RP10.glb;RP10_Sockel;115.1;ja;–
+RP10.glb;RP10_Leiste;136.0;–;–
+RP10.glb;RP10_Schattenfuge;58.3;–;–
+RP10.glb;RP10_Eisen;64.5;–;–
+RP10.glb;RP10_EG_Holz;70.0;Vertexfarben;–
+RP10.glb;RP10_EG_Metall;117.1;Vertexfarben;[0.042, 0.02356, 0.01025]
+RP10.glb;RP10_EG_Stein;78.9;Vertexfarben;–
+RP10.glb;RP10_EG_Glasur;150.4;Vertexfarben;[0.086, 0.04825, 0.02098]
+RP10.glb;RP10_EG_Samt;43.3;Vertexfarben;[0.031, 0.01739, 0.00756]
+RP10.glb;RP10_EG_Licht;236.0;Vertexfarben;[1.26, 0.70686, 0.30744]
+RP10.glb;RP10_EG_Papier;133.2;Vertexfarben;[0.119, 0.06676, 0.02904]
+RP12.glb;Mainsandstein • gealtertes Quadermauerwerk;157.5;–;–
+RP12.glb;Geölte Eiche • Ladenbau;67.9;–;–
+RP12.glb;Obergeschoss • Gardinen 1;53.4;ja;–
+RP12.glb;Putz • Umbra;145.8;ja;–
+RP12.glb;Fensterkitt und Leinöl;210.0;ja;–
+RP12.glb;Schatten der Laibung;54.7;ja;–
+RP12.glb;Brüniertes Metall;107.3;–;–
+RP12.glb;Sandstein • profiliert;143.1;ja;–
+RP12.glb;Gusseisen;75.7;–;–
+RP12.glb;Tonpfanne • Rotbraun;46.7;–;–
+RP12.glb;Schaufensterglas • dünne Scheibe;219.2;–;–
+RP12.glb;Warenauslagen;67.5;–;–
+RP12.glb;Wohnfenster;67.5;–;–
+RP12.glb;Haustüren;67.5;–;–
+RP12.glb;RP12_Werkstein;200.7;ja;–
+RP12.glb;RP12_Eiche;64.3;ja;–
+RP12.glb;RP12_Fassade;164.4;ja;–
+RP12.glb;RP12_Sandstein;163.0;ja;–
+RP12.glb;RP12_Ladenglas;116.3;–;[0.24, 0.146, 0.069]
+RP12.glb;RP12_Samt;55.9;–;[0.185, 0.089, 0.034]
+RP12.glb;RP12_Leiste;136.4;ja;–
+RP12.glb;RP12_Porzellan;231.2;–;–
+RP12.glb;RP12_Blau;96.1;–;–
+RP12.glb;RP12_EG_Holz;36.2;Vertexfarben;–
+RP12.glb;RP12_EG_Metall;125.4;Vertexfarben;[0.042, 0.02356, 0.01025]
+RP12.glb;RP12_EG_Stein;77.9;Vertexfarben;–
+RP12.glb;RP12_EG_Glasur;163.6;Vertexfarben;[0.086, 0.04825, 0.02098]
+RP12.glb;RP12_EG_Papier;135.3;Vertexfarben;[0.119, 0.06676, 0.02904]

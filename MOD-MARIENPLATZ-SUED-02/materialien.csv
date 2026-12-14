@@ -1,0 +1,96 @@
+﻿GLB;Material;Mittlere Helligkeit 0–255 (Textur, Vertex- und Grundfarbe, näherungsweise);AO;Abend linear
+MP01.glb;MP01_Kalkputz;176.6;ja;–
+MP01.glb;MP01_Dachziegel;95.5;ja;–
+MP01.glb;MP01_First;86.2;ja;–
+MP01.glb;MP01_Tanne;58.2;ja;–
+MP01.glb;MP01_Ziegel;79.3;ja;–
+MP01.glb;MP01_Sockel;115.6;ja;–
+MP01.glb;MP01_Wohnglas;70.5;–;[0.08, 0.052, 0.03]
+MP01.glb;MP01_Rahmen;196.0;ja;–
+MP01.glb;MP01_Leiste;135.6;–;–
+MP01.glb;MP01_Fensterglas;87.6;–;[0.32, 0.206, 0.098]
+MP01.glb;MP01_Eiche;63.9;ja;–
+MP01.glb;MP01_Sandstein;162.1;ja;–
+MP01.glb;MP01_Laibung;84.8;ja;–
+MP01.glb;MP01_Ladenglas;116.3;–;[0.24, 0.146, 0.069]
+MP01.glb;MP01_Messing;168.1;–;–
+MP01.glb;MP01_Auslagenlicht;147.4;–;[0.51, 0.278, 0.102]
+MP01.glb;MP01_Blech;156.7;–;–
+MP01.glb;MP01_Schaufensterglas;177.6;–;–
+MP01.glb;MP01_Werkstein;199.5;ja;–
+MP01.glb;MP01_Braunglas;86.4;–;–
+MP01.glb;MP01_Papier;192.4;–;–
+MP01.glb;MP01_Porzellan;231.2;–;–
+MP01.glb;MP01_Gruenglas;88.6;–;–
+MP01.glb;MP01_Schild1;95.7;–;–
+MP01.glb;MP01_Zink;104.4;–;–
+MP01.glb;MP01_Eisen;64.8;–;–
+MP01.glb;MP01_Dachsaum;58.2;–;–
+MP01.glb;MP01_EG_Holz;63.1;Vertexfarben;–
+MP01.glb;MP01_EG_Metall;131.1;Vertexfarben;[0.042, 0.02356, 0.01025]
+MP01.glb;MP01_EG_Stoff;171.5;Vertexfarben;[0.09, 0.05049, 0.02196]
+MP01.glb;MP01_EG_Stein;116.0;Vertexfarben;–
+MP01.glb;MP01_EG_Glasur;151.6;Vertexfarben;[0.086, 0.04825, 0.02098]
+MP01.glb;MP01_EG_Papier;109.7;Vertexfarben;[0.119, 0.06676, 0.02904]
+MP01.glb;MP01_EG_Licht;235.8;Vertexfarben;[1.26, 0.70686, 0.30744]
+MP0305.glb;MP0305_Putzgruen;157.0;ja;–
+MP0305.glb;MP0305_Dachziegel;94.5;ja;–
+MP0305.glb;MP0305_First;84.8;ja;–
+MP0305.glb;MP0305_Tanne;58.5;ja;–
+MP0305.glb;MP0305_Ziegel;78.0;ja;–
+MP0305.glb;MP0305_Sockel;115.6;ja;–
+MP0305.glb;MP0305_Wohnglas;69.6;–;[0.08, 0.052, 0.03]
+MP0305.glb;MP0305_Rahmen;197.0;ja;–
+MP0305.glb;MP0305_Leiste;136.3;–;–
+MP0305.glb;MP0305_Fensterglas;86.5;–;[0.32, 0.206, 0.098]
+MP0305.glb;MP0305_Auslagenlicht;147.4;–;[0.51, 0.278, 0.102]
+MP0305.glb;MP0305_Eiche;64.3;ja;–
+MP0305.glb;MP0305_Blech;156.7;–;–
+MP0305.glb;MP0305_Schaufensterglas;177.6;–;–
+MP0305.glb;MP0305_Werkstein;199.6;ja;–
+MP0305.glb;MP0305_Zink;104.5;–;–
+MP0305.glb;MP0305_Ladenglas;116.3;–;[0.24, 0.146, 0.069]
+MP0305.glb;MP0305_Laibung;84.8;ja;–
+MP0305.glb;MP0305_Kalkgrau;156.8;ja;–
+MP0305.glb;MP0305_Porzellan;231.2;–;–
+MP0305.glb;MP0305_Braunglas;86.4;–;–
+MP0305.glb;MP0305_Gruenglas;88.6;–;–
+MP0305.glb;MP0305_Eisen;64.8;–;–
+MP0305.glb;MP0305_Leder;63.3;ja;–
+MP0305.glb;MP0305_Schild5;90.6;–;–
+MP0305.glb;MP0305_Dachsaum;58.5;–;–
+MP0305.glb;MP0305_EG_Holz;59.1;Vertexfarben;–
+MP0305.glb;MP0305_EG_Metall;131.1;Vertexfarben;[0.042, 0.02356, 0.01025]
+MP0305.glb;MP0305_EG_Stoff;155.5;Vertexfarben;[0.09, 0.05049, 0.02196]
+MP0305.glb;MP0305_EG_Stein;79.0;Vertexfarben;–
+MP0305.glb;MP0305_EG_Glasur;161.2;Vertexfarben;[0.086, 0.04825, 0.02098]
+MP0305.glb;MP0305_EG_Papier;147.2;Vertexfarben;[0.119, 0.06676, 0.02904]
+MP0305.glb;MP0305_EG_Samt;50.4;Vertexfarben;[0.031, 0.01739, 0.00756]
+MP0305.glb;MP0305_EG_Licht;235.8;Vertexfarben;[1.26, 0.70686, 0.30744]
+RP19.glb;RP19_Kalkgrau;161.0;ja;–
+RP19.glb;RP19_Schiefer;76.2;ja;–
+RP19.glb;RP19_Werkstein;199.9;ja;–
+RP19.glb;RP19_Sandstein;162.4;ja;–
+RP19.glb;RP19_Zink;104.6;–;–
+RP19.glb;RP19_Wohnglas;68.9;–;[0.08, 0.052, 0.03]
+RP19.glb;RP19_Rahmen;197.2;ja;–
+RP19.glb;RP19_Leiste;136.5;–;–
+RP19.glb;RP19_Fensterglas;85.6;–;[0.32, 0.206, 0.098]
+RP19.glb;RP19_Ziegel;80.0;ja;–
+RP19.glb;RP19_Sockel;115.7;ja;–
+RP19.glb;RP19_Laibung;84.9;ja;–
+RP19.glb;RP19_Eiche;64.3;ja;–
+RP19.glb;RP19_Schild19;82.1;–;–
+RP19.glb;RP19_Tanne;58.5;ja;–
+RP19.glb;RP19_Ladenglas;116.3;–;[0.24, 0.146, 0.069]
+RP19.glb;RP19_Spitzenglas;208.2;–;[0.042, 0.035, 0.025]
+RP19.glb;RP19_Eisen;64.9;–;–
+RP19.glb;RP19_Auslagenlicht;147.4;–;[0.51, 0.278, 0.102]
+RP19.glb;RP19_EG_Samt;49.5;Vertexfarben;[0.031, 0.01739, 0.00756]
+RP19.glb;RP19_EG_Holz;72.1;Vertexfarben;–
+RP19.glb;RP19_EG_Stoff;157.5;Vertexfarben;[0.09, 0.05049, 0.02196]
+RP19.glb;RP19_EG_Glasur;190.3;Vertexfarben;[0.086, 0.04825, 0.02098]
+RP19.glb;RP19_EG_Metall;129.0;Vertexfarben;[0.042, 0.02356, 0.01025]
+RP19.glb;RP19_EG_Stein;141.2;Vertexfarben;–
+RP19.glb;RP19_EG_Licht;237.7;Vertexfarben;[1.26, 0.70686, 0.30744]
+RP19.glb;RP19_EG_Papier;219.0;Vertexfarben;[0.119, 0.06676, 0.02904]
