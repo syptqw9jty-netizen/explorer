@@ -1,0 +1,728 @@
+{
+  "sperre_xz": [
+    [
+      [
+        639.17015,
+        -401.66581
+      ],
+      [
+        631.23048,
+        -400.97118
+      ],
+      [
+        630.89493,
+        -404.80653
+      ],
+      [
+        638.8346,
+        -405.50116
+      ]
+    ]
+  ],
+  "frontpunkte_xz": [
+    [
+      638.79189,
+      -405.18624
+    ],
+    [
+      631.00165,
+      -404.50468
+    ]
+  ],
+  "mitte_xz": [
+    634.89677,
+    -404.84546
+  ],
+  "pruefstreifen_xz": [
+    [
+      638.56115,
+      -405.7583
+    ],
+    [
+      630.89045,
+      -405.08721
+    ],
+    [
+      630.76756,
+      -406.49184
+    ],
+    [
+      638.43826,
+      -407.16294
+    ]
+  ],
+  "kacheln": {
+    "t000.glb:15:Gehwegplatten": {
+      "roh": 2,
+      "rest": [
+        3341,
+        3374
+      ],
+      "gang_rest": []
+    },
+    "t023.glb:0:Sonderbau": {
+      "roh": 3,
+      "rest": [],
+      "gang_rest": []
+    },
+    "t023.glb:1:Fenster": {
+      "roh": 4,
+      "rest": [],
+      "gang_rest": []
+    }
+  },
+  "abstand_barthol_sperre_m": 6.732316486937394,
+  "ueberdeckung_DOMP_streifen_m2": 0.0,
+  "id": "MOD-DOM-MEINOLPHUS-02",
+  "regelstand": 5,
+  "datei": "meinolphus.glb",
+  "zweck": "Außenhülle als Nahdetail für Rechner",
+  "einsatzort": "Paderborn, Dom, Meinolphuskapelle am westlichsten Joch des nördlichen Seitenschiffs",
+  "masse_m": [
+    8.47571,
+    6.189,
+    4.70956
+  ],
+  "aabb_m": [
+    [
+      630.79749,
+      0.0,
+      -405.70126
+    ],
+    [
+      639.27319,
+      6.189,
+      -400.9917
+    ]
+  ],
+  "pivot": [
+    0,
+    0,
+    0
+  ],
+  "position_xyz": [
+    0,
+    0,
+    0
+  ],
+  "rotation_y_rad": 0,
+  "ausrichtung": "Y hoch, Weltmeter, Identität. Frontpunkte von Ost nach West.",
+  "kachel_m": null,
+  "quelle": [
+    "https://digital.ub.uni-paderborn.de/ihd/content/pageview/429714",
+    "https://www.maspern.de/wp-content/uploads/Maspernheft1994.pdf#page=59",
+    "https://commons.wikimedia.org/wiki/File:90691_PB_Dom_v_N_Westquerhaus_%2B_3_Langhausfenster.JPG",
+    "https://de.wikipedia.org/wiki/Paderborner_Dom#Meinolphuskapelle"
+  ],
+  "lizenz": "CC0-1.0 GLB, Einzelheiten in LIZENZ.txt",
+  "belegt_oder_vorschlag": "Beleg mit Rekonstruktionsvorschlag",
+  "belegt": "Nordkapelle am Westjoch im Grundriss 1899. Instandsetzung 1906. Drei Fenstergruppen nach jüngerer Aufnahme.",
+  "vorschlag": "Übertragung der Fenster und des Dachs nach der jüngeren Aufnahme. Steinlagen, Profil, Metallverbindungen, Glas, Maße und Farbgebung angenähert.",
+  "offen": "Foto von 1933, Vorkriegsprofile, tatsächliche Hanghöhe, Innenraum, Nordhof und Spielprüfung.",
+  "dom_blob": "4c25d0e00a76cb0ac8e93240005fc7500207af18",
+  "aus0": {},
+  "abhaengigkeit": "MOD-DOM-LANGHAUS-NORD-02",
+  "nord_sha256": "74f9bbc4e274a3830d103513fb86db5d4062461b8fabb9a9ce4c508c167c0c00",
+  "lod": {
+    "rechner": "nur bei aktiver Nahstufe Nord und Süd, bis 50 m, zurück ab 60 m",
+    "mobil": "aus"
+  },
+  "freigabe_spiel": false,
+  "stand_main": "b19646d3c5e9edb4c4e1d02efc9fc889ced81d5e",
+  "sha256": "453cb89252ff30688e49af3bb73a183a5034e56376762dda8a7f36709aae4bd4",
+  "nutzdaten_bytes": 2784516,
+  "dreiecke": 7526,
+  "materialien": 5,
+  "normalenfehler": 0,
+  "abend_emissive_linear": {
+    "DME2_Werkstein": [
+      0,
+      0,
+      0
+    ],
+    "DME2_Deckblech": [
+      0,
+      0,
+      0
+    ],
+    "DME2_Schichtkalk": [
+      0,
+      0,
+      0
+    ],
+    "DME2_Bleirauten": [
+      0.92,
+      0.454,
+      0.186
+    ],
+    "DME2_Eisen": [
+      0,
+      0,
+      0
+    ]
+  },
+  "mittlere_helligkeit_0_255": {
+    "DME2_Werkstein": 156.26,
+    "DME2_Deckblech": 87.98,
+    "DME2_Schichtkalk": 161.24,
+    "DME2_Bleirauten": 71.82,
+    "DME2_Eisen": 57.7
+  },
+  "messung_helligkeit": "sRGB-Albedo inklusive Faktor, Y gewichtet vor Vertexfarbe, Licht und AO",
+  "bilder": 13,
+  "texturen_px": [
+    [
+      672,
+      672
+    ],
+    [
+      416,
+      416
+    ],
+    [
+      528,
+      528
+    ],
+    [
+      192,
+      192
+    ],
+    [
+      448,
+      448
+    ],
+    [
+      640,
+      640
+    ],
+    [
+      512,
+      512
+    ],
+    [
+      512,
+      512
+    ],
+    [
+      384,
+      384
+    ],
+    [
+      1024,
+      1024
+    ],
+    [
+      1024,
+      1024
+    ],
+    [
+      896,
+      896
+    ],
+    [
+      512,
+      512
+    ]
+  ],
+  "gpu_mit_mips_bytes": 28717056,
+  "max_textur_px": 1024,
+  "ao": {
+    "atlanten": [
+      {
+        "aufloesung": [
+          672,
+          672
+        ],
+        "charts": 1610,
+        "texeldichte_min_px_m": 46.00760456273764,
+        "berechnete_texel": 270634,
+        "strahlen_pro_texel": 64,
+        "strahlen_gesamt": 17320576,
+        "rand_px": [
+          1,
+          2
+        ],
+        "ao_wertebereich": [
+          0.30000001192092896,
+          1.0
+        ],
+        "auslastung": 0.6082943594104309,
+        "materialindizes": [
+          0
+        ]
+      },
+      {
+        "aufloesung": [
+          416,
+          416
+        ],
+        "charts": 82,
+        "texeldichte_min_px_m": 46.068796068796104,
+        "berechnete_texel": 121303,
+        "strahlen_pro_texel": 64,
+        "strahlen_gesamt": 7763392,
+        "rand_px": [
+          1,
+          2
+        ],
+        "ao_wertebereich": [
+          0.30000001192092896,
+          1.0
+        ],
+        "auslastung": 0.701940412352071,
+        "materialindizes": [
+          1
+        ]
+      },
+      {
+        "aufloesung": [
+          528,
+          528
+        ],
+        "charts": 204,
+        "texeldichte_min_px_m": 46.01733388361535,
+        "berechnete_texel": 204721,
+        "strahlen_pro_texel": 64,
+        "strahlen_gesamt": 13102144,
+        "rand_px": [
+          2
+        ],
+        "ao_wertebereich": [
+          0.30000001192092896,
+          1.0
+        ],
+        "auslastung": 0.769237115472911,
+        "materialindizes": [
+          2
+        ]
+      },
+      {
+        "aufloesung": [
+          192,
+          192
+        ],
+        "charts": 3,
+        "texeldichte_min_px_m": 46.03293413173653,
+        "berechnete_texel": 20708,
+        "strahlen_pro_texel": 64,
+        "strahlen_gesamt": 1325312,
+        "rand_px": [
+          2
+        ],
+        "ao_wertebereich": [
+          0.30000001192092896,
+          0.7845677137374878
+        ],
+        "auslastung": 0.5617404513888888,
+        "materialindizes": [
+          3
+        ]
+      },
+      {
+        "aufloesung": [
+          448,
+          448
+        ],
+        "charts": 2177,
+        "texeldichte_min_px_m": 46.03293413173653,
+        "berechnete_texel": 96338,
+        "strahlen_pro_texel": 64,
+        "strahlen_gesamt": 6165632,
+        "rand_px": [
+          1,
+          2
+        ],
+        "ao_wertebereich": [
+          0.30000001192092896,
+          1.0
+        ],
+        "auslastung": 0.48863002232142855,
+        "materialindizes": [
+          4
+        ]
+      }
+    ],
+    "uv_min": 46.00721550010069,
+    "anzahl_unter_30": 0,
+    "dreiecke": 7526,
+    "bytes": 2784516,
+    "strahlen_gesamt": 45677056
+  },
+  "validator": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 8,
+    "numHints": 0,
+    "messages": [
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 672x672.",
+        "severity": 2,
+        "pointer": "/images/0"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 416x416.",
+        "severity": 2,
+        "pointer": "/images/1"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 528x528.",
+        "severity": 2,
+        "pointer": "/images/2"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 192x192.",
+        "severity": 2,
+        "pointer": "/images/3"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 448x448.",
+        "severity": 2,
+        "pointer": "/images/4"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 640x640.",
+        "severity": 2,
+        "pointer": "/images/5"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 384x384.",
+        "severity": 2,
+        "pointer": "/images/8"
+      },
+      {
+        "code": "IMAGE_NPOT_DIMENSIONS",
+        "message": "Image has non-power-of-two dimensions: 896x896.",
+        "severity": 2,
+        "pointer": "/images/11"
+      }
+    ],
+    "truncated": false
+  },
+  "kamera_offset_xyz": [
+    658,
+    0,
+    -384
+  ],
+  "kameras_position_ziel_fov": {
+    "vorschau": [
+      -23.49094,
+      1.7,
+      -26.65377,
+      -23.09539,
+      2.88,
+      -20.7558,
+      60
+    ],
+    "abend": [
+      -23.49094,
+      1.7,
+      -26.65377,
+      -23.09539,
+      2.88,
+      -20.7558,
+      60
+    ],
+    "studio": [
+      -19.15934,
+      5.3,
+      -28.8898,
+      -22.82792,
+      3.3,
+      -20.33752,
+      46
+    ],
+    "masswerk": [
+      -23.0672,
+      3.23,
+      -24.79362,
+      -23.14096,
+      3.06,
+      -20.9325,
+      44
+    ],
+    "anschluss": [
+      -25.84518,
+      10.33,
+      -27.63231,
+      -22.96018,
+      4.3,
+      -18.98083,
+      51
+    ],
+    "eisen": [
+      -19.38342,
+      4.52,
+      -23.41946,
+      -20.96141,
+      3.874,
+      -21.03284,
+      46
+    ],
+    "weg_tag": [
+      -19.76434,
+      1.7,
+      -22.95449,
+      -21.37197,
+      2.4,
+      -20.90658,
+      60
+    ],
+    "weg_abend": [
+      -19.76434,
+      1.7,
+      -22.95449,
+      -21.37197,
+      2.4,
+      -20.90658,
+      60
+    ],
+    "vergleich_vorher": [
+      -23.0672,
+      3.23,
+      -24.79362,
+      -23.14096,
+      3.06,
+      -20.9325,
+      44
+    ],
+    "vergleich_nachher": [
+      -23.0672,
+      3.23,
+      -24.79362,
+      -23.14096,
+      3.06,
+      -20.9325,
+      44
+    ],
+    "ao_aus": [
+      -23.0672,
+      3.23,
+      -24.79362,
+      -23.14096,
+      3.06,
+      -20.9325,
+      44
+    ],
+    "ao_an": [
+      -23.0672,
+      3.23,
+      -24.79362,
+      -23.14096,
+      3.06,
+      -20.9325,
+      44
+    ],
+    "tag_abend": [
+      -23.49094,
+      1.7,
+      -26.65377,
+      -23.09539,
+      2.88,
+      -20.7558,
+      60
+    ]
+  },
+  "testbrowser": "Chromium, SwiftShader WebGL 2, Three.js r128. Tages- und Abendlicht mit einer Sonne und Himmelslicht ohne GI. Eigene Szene, ebener Boden. Kein Spielbetrieb oder Tiefenschatten-Postprozess.",
+  "messungen": {
+    "vorschau": [
+      11,
+      10,
+      11,
+      80,
+      163015,
+      0
+    ],
+    "abend": [
+      11,
+      10,
+      11,
+      80,
+      163015,
+      0
+    ],
+    "studio": [
+      11,
+      10,
+      11,
+      12,
+      29606,
+      0
+    ],
+    "masswerk": [
+      11,
+      10,
+      11,
+      12,
+      29606,
+      0
+    ],
+    "anschluss": [
+      11,
+      10,
+      11,
+      73,
+      165147,
+      0
+    ],
+    "eisen": [
+      11,
+      10,
+      11,
+      12,
+      29606,
+      0
+    ],
+    "weg_tag": [
+      11,
+      10,
+      11,
+      54,
+      154322,
+      0
+    ],
+    "weg_abend": [
+      11,
+      10,
+      11,
+      54,
+      154322,
+      0
+    ],
+    "vergleich_vorher": [
+      11,
+      4,
+      11,
+      12,
+      20420,
+      0
+    ],
+    "vergleich_nachher": [
+      11,
+      10,
+      11,
+      12,
+      29606,
+      0
+    ],
+    "ao_aus": [
+      11,
+      10,
+      11,
+      12,
+      29606,
+      0
+    ],
+    "ao_an": [
+      11,
+      10,
+      11,
+      12,
+      29606,
+      0
+    ]
+  },
+  "laufprobe_spiel": false,
+  "schnittbefund": "Kontakt mit Gehwegplatten t000, Teil 15, Dreiecke 3341 und 3374 (Y 0,12 m). Keine Gebäudetreffer in den geprüften Kacheln nach domFrei. Wandverzahnung am Dom vorgesehen.",
+  "normal_tangente_max_abs_dot": 2.804398536682129e-05,
+  "orm_pro_material": {
+    "DME2_Werkstein": {
+      "dreiecke": 3220,
+      "orm_index": 0,
+      "min_ao_texel_m": 46.00722,
+      "r_g_b_min": [
+        54,
+        181,
+        0
+      ],
+      "r_g_b_max": [
+        255,
+        245,
+        27
+      ]
+    },
+    "DME2_Deckblech": {
+      "dreiecke": 164,
+      "orm_index": 1,
+      "min_ao_texel_m": 46.06887,
+      "r_g_b_min": [
+        60,
+        140,
+        144
+      ],
+      "r_g_b_max": [
+        255,
+        210,
+        186
+      ]
+    },
+    "DME2_Schichtkalk": {
+      "dreiecke": 408,
+      "orm_index": 2,
+      "min_ao_texel_m": 46.01733,
+      "r_g_b_min": [
+        56,
+        187,
+        0
+      ],
+      "r_g_b_max": [
+        255,
+        255,
+        18
+      ]
+    },
+    "DME2_Bleirauten": {
+      "dreiecke": 6,
+      "orm_index": 3,
+      "min_ao_texel_m": 46.03294,
+      "r_g_b_min": [
+        62,
+        10,
+        1
+      ],
+      "r_g_b_max": [
+        255,
+        219,
+        105
+      ]
+    },
+    "DME2_Eisen": {
+      "dreiecke": 3728,
+      "orm_index": 4,
+      "min_ao_texel_m": 46.03293,
+      "r_g_b_min": [
+        55,
+        138,
+        140
+      ],
+      "r_g_b_max": [
+        255,
+        212,
+        185
+      ]
+    }
+  },
+  "version": 2,
+  "ersetzt": "MOD-DOM-MEINOLPHUS-01",
+  "ersetzt_sha256": "438e411ff797ab5ea474bdeef2618ca2b1ae6bbb04e944d965e01638719dfcb3",
+  "gleichzeitiges_laden_mit_v1": false,
+  "stand_zulieferung": "671bcf13037c30ddb61a1818bef9fb3bfd009491",
+  "map_belegung": "R auf TEXCOORD_1 für AO, G und B auf TEXCOORD_0 für Rauheit und Metallanteil. Normale und Farbe auf TEXCOORD_0.",
+  "materialquellen": "materialquellen.json",
+  "messwerte_spalten": [
+    "AO_Meshes_beide_Entwuerfe",
+    "Normalmap_Meshes_beide",
+    "Rauheit_Meshes_beide",
+    "Drawcalls_Szene",
+    "Dreiecke_Szene",
+    "WebGL_Fehlercode"
+  ],
+  "vergleich_ao_mittlerer_absoluter_rgb_abstand": 8.07532,
+  "tex_mips_berechnung": "RGBA8, über alle eingebetteten Bilder, 4/3 der Basisgröße einschließlich Mipmaps, aufgerundet. Richtwert ohne Geometrie, Treiber und Spiel."
+}

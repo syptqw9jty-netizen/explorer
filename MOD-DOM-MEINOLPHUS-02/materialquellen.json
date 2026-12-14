@@ -1,0 +1,93 @@
+[
+  {
+    "name": "Rustic Stone Wall",
+    "urheber": "Dimitrios Savva",
+    "quelle": "https://polyhaven.com/a/rustic_stone_wall",
+    "lizenz": "CC0-1.0",
+    "verarbeitung": "Feine Gesteinskörnung und Mikrorelief für Wand und Werkstein",
+    "kanaele": [
+      {
+        "kanal": "diff",
+        "ursprung": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rustic_stone_wall/rustic_stone_wall_diff_1k.jpg",
+        "sha256_verarbeitete_eingabe": "6e9ab9ab9a406f9d47efcf9224d09f06b3b22e88053d8eb6d0e8a78cf4ec66d9"
+      },
+      {
+        "kanal": "nor_gl",
+        "ursprung": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rustic_stone_wall/rustic_stone_wall_nor_gl_1k.jpg",
+        "sha256_verarbeitete_eingabe": "c5af47086405e28c6979a88b23b46533d6eec33323560ed4dcabfe3bed50cf41"
+      }
+    ]
+  },
+  {
+    "name": "Rough Block Wall",
+    "urheber": "Rob Tuytel",
+    "quelle": "https://polyhaven.com/a/rough_block_wall",
+    "lizenz": "CC0-1.0",
+    "verarbeitung": "Variation im Kalkstein, Rauheit und Mikrorelief",
+    "kanaele": [
+      {
+        "kanal": "diff",
+        "ursprung": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_block_wall/rough_block_wall_diff_1k.jpg",
+        "sha256_verarbeitete_eingabe": "a906c5d3cf22d4b8da0bd11c91c27327181e30337995437b1fc58eb18c1667d5"
+      },
+      {
+        "kanal": "nor_gl",
+        "ursprung": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_block_wall/rough_block_wall_nor_gl_1k.jpg",
+        "sha256_verarbeitete_eingabe": "8814f67d9924dffc3919258ed135b4a4572e63afa2579549717eb8e585f32de7"
+      },
+      {
+        "kanal": "rough",
+        "ursprung": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_block_wall/rough_block_wall_rough_1k.jpg",
+        "sha256_verarbeitete_eingabe": "1af7b6c9bdeed362029af1e1f3a819262444ff40fb5734ae7fad62a758acbebc"
+      }
+    ]
+  },
+  {
+    "name": "Rusty Metal Sheet",
+    "urheber": "Amal Kumar",
+    "quelle": "https://polyhaven.com/a/rusty_metal_sheet",
+    "lizenz": "CC0-1.0",
+    "verarbeitung": "Entsättigte Struktur, Rauheit und Relief für Falzblech und Eisen",
+    "kanaele": [
+      {
+        "kanal": "diff",
+        "ursprung": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_sheet/rusty_metal_sheet_diff_1k.jpg",
+        "sha256_verarbeitete_eingabe": "ecfacdea466b43162b63867b419576b7d35d34ea37c96969cf05e5a07faeb705"
+      },
+      {
+        "kanal": "nor_gl",
+        "ursprung": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_sheet/rusty_metal_sheet_nor_gl_1k.jpg",
+        "sha256_verarbeitete_eingabe": "473e8ec4079a8be8c9bef59df8d95f61fd43f9961f4ec42421f21dee07713a5d"
+      },
+      {
+        "kanal": "rough",
+        "ursprung": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_sheet/rusty_metal_sheet_rough_1k.jpg",
+        "sha256_verarbeitete_eingabe": "8d40e8422a234ecc036ad17be6669f9544e66c9a80816e159b9a5a7ac06a4a65"
+      }
+    ]
+  },
+  {
+    "name": "Sandstone Cracks",
+    "urheber": "Rob Tuytel",
+    "quelle": "https://polyhaven.com/a/sandstone_cracks",
+    "lizenz": "CC0-1.0",
+    "verarbeitung": "Werkstein über die CC0-Projektfassung MAT-WERKSTEIN-01",
+    "kanaele": [
+      {
+        "kanal": "diff",
+        "ursprung": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_cracks/sandstone_cracks_diff_2k.jpg",
+        "sha256_verarbeitete_eingabe": "b62b8b0cc86c567dd9c9f753d0ceb358f8c0b43e093ee76df53099a79597e40b"
+      },
+      {
+        "kanal": "nor_gl",
+        "ursprung": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_cracks/sandstone_cracks_nor_gl_2k.jpg",
+        "sha256_verarbeitete_eingabe": "74edad33b708a2cb5d7ac3facaed1ba76acae878d4efcc56e3087a5657e89c09"
+      },
+      {
+        "kanal": "rough",
+        "ursprung": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_cracks/sandstone_cracks_rough_2k.jpg",
+        "sha256_verarbeitete_eingabe": "3d5ac6ce5d3efefee446021611a53e5bfa0a574f83aca44ad1877225a509a49a"
+      }
+    ]
+  }
+]

@@ -1,0 +1,526 @@
+{
+  "aabb_m": [
+    [
+      708.88715,
+      -0.02,
+      -401.65848
+    ],
+    [
+      712.64575,
+      32.91312,
+      -379.97061
+    ]
+  ],
+  "normalenfehler": 0,
+  "dreiecke": 29264,
+  "nutzdaten_bytes": 4134552,
+  "materialien": 6,
+  "ao_materialien": 6,
+  "ohne_ao_deckend": [],
+  "abend_materialien": [
+    "DOC_Muschelkalk",
+    "DOC_Abdeckung",
+    "DOC_Quader",
+    "DOC_Bleifeld",
+    "DOC_Eisen",
+    "DOC_Nischengrund"
+  ],
+  "max_textur_px": 1400,
+  "bilder": 13,
+  "gpu_mit_mips_bytes": 26097664,
+  "datei": "ostchor.glb",
+  "sha256": "23f006ad122655850d23e8a46656073b0ffbfc33c3b7edae18e864cfeef36e60",
+  "mittlere_helligkeit_0_255": {
+    "Muschelkalk": 167.2,
+    "Abdeckung": 82.7,
+    "Quader": 170.2,
+    "Bleifeld": 56.0,
+    "Eisen": 64.6,
+    "Nischengrund": 50.3
+  },
+  "ao": {
+    "DOC_Muschelkalk": {
+      "kante_px": 1280,
+      "flaeche_m2": 991.1,
+      "texel_pro_m": 32.1,
+      "abgetastet": 701892,
+      "belegung": 0.428,
+      "rot_mittel": 118.1,
+      "rot_p05": 4,
+      "sekunden": 9.2
+    },
+    "DOC_Abdeckung": {
+      "kante_px": 136,
+      "flaeche_m2": 10.3,
+      "texel_pro_m": 33.5,
+      "abgetastet": 15504,
+      "belegung": 0.838,
+      "rot_mittel": 21.0,
+      "rot_p05": 12,
+      "sekunden": 9.3
+    },
+    "DOC_Quader": {
+      "kante_px": 1400,
+      "flaeche_m2": 1192.2,
+      "texel_pro_m": 32.1,
+      "abgetastet": 1598093,
+      "belegung": 0.815,
+      "rot_mittel": 107.6,
+      "rot_p05": 2,
+      "sekunden": 22.3
+    },
+    "DOC_Bleifeld": {
+      "kante_px": 432,
+      "flaeche_m2": 111.0,
+      "texel_pro_m": 32.4,
+      "abgetastet": 157008,
+      "belegung": 0.841,
+      "rot_mittel": 149.2,
+      "rot_p05": 21,
+      "sekunden": 23.6
+    },
+    "DOC_Eisen": {
+      "kante_px": 256,
+      "flaeche_m2": 38.6,
+      "texel_pro_m": 32.6,
+      "abgetastet": 13051,
+      "belegung": 0.199,
+      "rot_mittel": 101.4,
+      "rot_p05": 3,
+      "sekunden": 23.9
+    },
+    "DOC_Nischengrund": {
+      "kante_px": 272,
+      "flaeche_m2": 44.8,
+      "texel_pro_m": 32.1,
+      "abgetastet": 50215,
+      "belegung": 0.679,
+      "rot_mittel": 123.5,
+      "rot_p05": 15,
+      "sekunden": 24.6
+    }
+  },
+  "gltf_validator": {
+    "fehler": 0,
+    "warnungen": 0,
+    "info_abweichende_zweierpotenz": 5
+  },
+  "sperre_xz": [
+    [
+      [
+        710.61779,
+        -381.51621
+      ],
+      [
+        709.00541,
+        -399.94581
+      ],
+      [
+        709.74757,
+        -400.01074
+      ],
+      [
+        711.35995,
+        -381.58114
+      ]
+    ],
+    [
+      [
+        710.75471,
+        -379.95118
+      ],
+      [
+        710.54745,
+        -382.32013
+      ],
+      [
+        712.56176,
+        -382.49636
+      ],
+      [
+        712.76901,
+        -380.12741
+      ]
+    ],
+    [
+      [
+        709.07574,
+        -399.14188
+      ],
+      [
+        708.86848,
+        -401.51083
+      ],
+      [
+        710.88279,
+        -401.68706
+      ],
+      [
+        711.09005,
+        -399.31811
+      ]
+    ]
+  ],
+  "sperre_m2": 22.197,
+  "in_DOMP_m2": 10.84,
+  "frontpunkte_xz": [
+    [
+      710.82012,
+      -380.17875
+    ],
+    [
+      708.97242,
+      -401.29808
+    ]
+  ],
+  "mitte_xz": [
+    709.89627,
+    -390.73841
+  ],
+  "kacheln": {
+    "t023.glb:0:Sonderbau": {
+      "roh": 24,
+      "rest": [],
+      "gang_rest": []
+    },
+    "t023.glb:2:Schiefer": {
+      "roh": 5,
+      "rest": [],
+      "gang_rest": []
+    },
+    "t024.glb:5:Putz sand": {
+      "roh": 17,
+      "rest": [
+        435,
+        450
+      ],
+      "gang_rest": [
+        435
+      ]
+    },
+    "t024.glb:6:Ziegel": {
+      "roh": 8,
+      "rest": [
+        272,
+        273,
+        274,
+        275,
+        276
+      ],
+      "gang_rest": []
+    }
+  },
+  "schnittpaare_t024": [
+    27,
+    0,
+    0,
+    0,
+    7,
+    38,
+    9
+  ],
+  "schnittpaare_sakristei": 55,
+  "id": "MOD-DOM-OSTCHOR-01",
+  "zweck": "Nah- und Fernstufe der Ostfassade mit acht Bahnen, Giebelgalerie und Sockel",
+  "einsatzort": "Paderborn, Dom Ostchor, Blick von Osten",
+  "masse_m": [
+    3.7586,
+    32.93312,
+    21.68787
+  ],
+  "pivot": [
+    0,
+    0,
+    0
+  ],
+  "position_xyz": [
+    0,
+    0,
+    0
+  ],
+  "rotation_y_rad": 0,
+  "ausrichtung": "Y hoch, Meter, Weltkoordinaten, keine Transformation",
+  "u_xz": [
+    -0.08715574274765817,
+    -0.9961946980917455
+  ],
+  "v_xz": [
+    0.9961946980917455,
+    -0.08715574274765817
+  ],
+  "kachel_m": null,
+  "quelle": [
+    "https://digital.ub.uni-paderborn.de/ihd/content/pageview/429714",
+    "https://digital.ub.uni-paderborn.de/ihd/content/pageview/429718",
+    "https://upload.wikimedia.org/wikipedia/commons/0/0c/Die_Bau-_und_Kunstdenkm%C3%A4ler_des_Kreises_Paderborn_-_im_auftrage_des_Provinzial-Verbandes_der_Provinz_Westfalen_%28IA_diebauundkunstde00ludo_3%29.pdf#page=161",
+    "https://commons.wikimedia.org/wiki/File:Paderborner_Dom_Ostchor.jpg"
+  ],
+  "lizenz": "CC0-1.0 GLB",
+  "belegt_oder_vorschlag": "Rekonstruktion nach Vorkriegsfoto und Grundriss, auf Spielbestand eingepasst",
+  "belegt": "1899 Fensterfolge 2/4/2, zwei Dreierarkaden, drei Rundfelder, Fialen, großer Bogen",
+  "vorschlag": "Fortbestand 1933, Maße, Gliederung im Detail, Gitter, Verglasung, Farbigkeit, LOD-Grenzen",
+  "offen": "t024 am Nordostanschluss, Sperren, Boden, Platz und Innenräume. Einbau ausstehend.",
+  "regelstand": 5,
+  "fern": {
+    "aabb_m": [
+      [
+        708.9209,
+        -0.02,
+        -401.65698
+      ],
+      [
+        712.62305,
+        32.9005,
+        -380.02933
+      ]
+    ],
+    "normalenfehler": 0,
+    "dreiecke": 1450,
+    "nutzdaten_bytes": 378136,
+    "materialien": 5,
+    "ao_materialien": 5,
+    "ohne_ao_deckend": [],
+    "abend_materialien": [
+      "DOCF_Muschelkalk",
+      "DOCF_Abdeckung",
+      "DOCF_Quader",
+      "DOCF_Bleifeld",
+      "DOCF_Nischengrund"
+    ],
+    "max_textur_px": 1192,
+    "bilder": 12,
+    "gpu_mit_mips_bytes": 12508843,
+    "datei": "ostchor_fern.glb",
+    "sha256": "3f08bad7f2eb3041c649a49996447bdc2be519958ecc9fd4fb0ef9121e5e9ceb",
+    "mittlere_helligkeit_0_255": {
+      "Muschelkalk": 167.2,
+      "Abdeckung": 82.7,
+      "Quader": 170.2,
+      "Bleifeld": 56.0,
+      "Nischengrund": 50.3
+    },
+    "ao": {
+      "DOCF_Muschelkalk": {
+        "kante_px": 736,
+        "flaeche_m2": 375.2,
+        "texel_pro_m": 30.0,
+        "abgetastet": 213676,
+        "belegung": 0.394,
+        "rot_mittel": 125.2,
+        "rot_p05": 10,
+        "sekunden": 1.9
+      },
+      "DOCF_Abdeckung": {
+        "kante_px": 216,
+        "flaeche_m2": 31.5,
+        "texel_pro_m": 30.4,
+        "abgetastet": 25046,
+        "belegung": 0.537,
+        "rot_mittel": 98.4,
+        "rot_p05": 18,
+        "sekunden": 2.1
+      },
+      "DOCF_Quader": {
+        "kante_px": 1192,
+        "flaeche_m2": 983.0,
+        "texel_pro_m": 30.1,
+        "abgetastet": 1216165,
+        "belegung": 0.856,
+        "rot_mittel": 136.9,
+        "rot_p05": 7,
+        "sekunden": 10.6
+      },
+      "DOCF_Bleifeld": {
+        "kante_px": 400,
+        "flaeche_m2": 110.9,
+        "texel_pro_m": 30.0,
+        "abgetastet": 127725,
+        "belegung": 0.798,
+        "rot_mittel": 207.8,
+        "rot_p05": 143,
+        "sekunden": 11.4
+      },
+      "DOCF_Nischengrund": {
+        "kante_px": 248,
+        "flaeche_m2": 40.9,
+        "texel_pro_m": 30.7,
+        "abgetastet": 41261,
+        "belegung": 0.671,
+        "rot_mittel": 221.8,
+        "rot_p05": 130,
+        "sekunden": 11.8
+      }
+    },
+    "gltf_validator": {
+      "fehler": 0,
+      "warnungen": 0,
+      "info_abweichende_zweierpotenz": 5
+    }
+  },
+  "aus0": {
+    "0": [
+      [
+        1863,
+        2690
+      ]
+    ],
+    "1": [
+      [
+        126,
+        188
+      ]
+    ],
+    "6": [
+      [
+        42,
+        104
+      ]
+    ]
+  },
+  "dom_blob": "4c25d0e00a76cb0ac8e93240005fc7500207af18",
+  "dom_teilgroessen": [
+    9960,
+    573,
+    204,
+    912,
+    2088,
+    104,
+    336,
+    24,
+    21,
+    24
+  ],
+  "stand_main": "58e92ae0764dd901c270185ff3f194a5ab7b9246",
+  "t024_blob": "3acb9e45d92e42984d30b2cb2117f1471450b390",
+  "abstand_untergrenze_xz_m": {
+    "D4": 46.71,
+    "D6": 53.43,
+    "D10": 34.24,
+    "D12": 40.71,
+    "Barthol": 53.91
+  },
+  "fern_ab_m": 150,
+  "nah_ab_m": 65,
+  "hysterese_m": 10,
+  "licht": "Material-Extras abend_emissive_linear am Bleifeld [0.051,0.031,0.015], sonst und tagsüber 0. Keine Lampen.",
+  "messung_helligkeit": "mittlere sRGB-Albedo mit Materialfarbe vor Vertexfarbe, Licht und AO",
+  "ao_methode": "36 Strahlen je Probe, 1.15 m, Stärke 0.96, R, UV1, eigene Stufe plus Hülle, Sakristei und Boden",
+  "kameras_relativ_zu": [
+    658,
+    0,
+    -384
+  ],
+  "kameras_position_ziel_fov": [
+    [
+      81.7821,
+      1.7,
+      -9.3531,
+      51.8963,
+      13.3,
+      -6.7384,
+      60
+    ],
+    [
+      78.4571,
+      1.7,
+      10.0104,
+      51.9834,
+      12,
+      -5.7422,
+      60
+    ],
+    [
+      60.6354,
+      14,
+      -10.1129,
+      51.8963,
+      14.4,
+      -6.7384,
+      57
+    ],
+    [
+      126.6109,
+      1.7,
+      -13.2751,
+      51.8963,
+      11,
+      -6.7384,
+      60
+    ],
+    [
+      64.1992,
+      23.2,
+      -3.7995,
+      52.2948,
+      24.5,
+      -6.7733,
+      58
+    ],
+    [
+      88.8923,
+      15,
+      3.0745,
+      51.9959,
+      15,
+      -6.7471,
+      54
+    ],
+    [
+      61.7188,
+      1.7,
+      -9.2039,
+      51.9959,
+      4,
+      -6.7471,
+      60
+    ],
+    [
+      68.4952,
+      36,
+      10.8819,
+      51.8963,
+      20,
+      -6.7384,
+      59
+    ],
+    [
+      74.149,
+      1.7,
+      -27.7579,
+      51.8963,
+      13,
+      -6.7384,
+      60
+    ]
+  ],
+  "wechsel_r128_aufrufe_dreiecke_glfehler": [
+    [
+      107,
+      214906,
+      0
+    ],
+    [
+      106,
+      187092,
+      0
+    ],
+    [
+      107,
+      214906,
+      0
+    ],
+    [
+      106,
+      187092,
+      0
+    ],
+    [
+      107,
+      214906,
+      0
+    ]
+  ],
+  "anschlussprobe": "t024 vgl. analyse.md, Teil 5/435 und 6/274–276 schneiden beide LODs. u ≥ 10.96 m als Testgrenze ohne Schnitt. Vorfilter zbSperre erweitern.",
+  "pruefung": "Testbrowser, kein Vollspiel oder Mobilgerät",
+  "freigabe_spiel": false
+}

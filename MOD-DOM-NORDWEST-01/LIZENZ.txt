@@ -1,0 +1,9 @@
+MOD-DOM-NORDWEST-01
+nordwest.glb – eigene Geometrie, Farbgebung, Steinlagen, Bleiraster und AO, CC0 1.0.
+Werksteinstruktur über MAT-WERKSTEIN-01, Rob Tuytel / Poly Haven, CC0.
+https://polyhaven.com/a/sandstone_cracks
+https://polyhaven.com/license
+analyse.md und karte.json – eigene Dokumentation und Messungen, CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+vorschau.jpg, abend.jpg, studio.jpg, vergleich.jpg und detail.jpg – eigene Browseraufnahmen des Modells im Projektbestand. Rechte am umgebenden Projektbestand bleiben unberührt.
+Historische Fotografien und Pläne nur zur Analyse, keine Fremdbilder als Bilddatei oder Textur eingebettet.

@@ -1,0 +1,606 @@
+{
+  "aabb_m": [
+    [
+      696.00818,
+      -0.015,
+      -380.28867
+    ],
+    [
+      711.60388,
+      19.6535,
+      -372.63617
+    ]
+  ],
+  "normalenfehler": 0,
+  "dreiecke": 20266,
+  "nutzdaten_bytes": 2795844,
+  "materialien": 7,
+  "ao_materialien": 7,
+  "ohne_ao_deckend": [],
+  "abend_materialien": [
+    "DSK_Muschelkalk",
+    "DSK_Abdeckung",
+    "DSK_Tuer",
+    "DSK_Quader",
+    "DSK_Bleifeld",
+    "DSK_Eisen",
+    "DSK_Nischengrund"
+  ],
+  "max_textur_px": 864,
+  "bilder": 14,
+  "gpu_mit_mips_bytes": 15644331,
+  "id": "MOD-DOM-SAKRISTEI-01",
+  "zweck": "Viergiebelige Sakristei und zwei Chorfenster mit Strebepfeilern",
+  "einsatzort": "Dom zu Paderborn, Südseite des Ostchors",
+  "masse_m": [
+    15.5957,
+    19.6685,
+    7.6525
+  ],
+  "pivot": [
+    0,
+    0,
+    0
+  ],
+  "ausrichtung": "Y hoch, Weltmeter wie dom.glb, Südfront, keine weitere Transformation",
+  "position_xyz": [
+    0,
+    0,
+    0
+  ],
+  "rotation_y_rad": 0,
+  "frontpunkte_xz": [
+    [
+      696.84768,
+      -372.87317
+    ],
+    [
+      711.34829,
+      -374.14181
+    ]
+  ],
+  "mitte_xz": [
+    703.69244,
+    -376.51359
+  ],
+  "kachel_m": null,
+  "quelle": [
+    "https://digital.ub.uni-paderborn.de/ihd/content/pageview/429714",
+    "https://digital.ub.uni-paderborn.de/ihd/content/pageview/429718",
+    "https://upload.wikimedia.org/wikipedia/commons/0/0c/Die_Bau-_und_Kunstdenkm%C3%A4ler_des_Kreises_Paderborn_-_im_auftrage_des_Provinzial-Verbandes_der_Provinz_Westfalen_%28IA_diebauundkunstde00ludo_3%29.pdf#page=161",
+    "https://commons.wikimedia.org/wiki/File:90703_PB_Dom_Chor_v_S.JPG",
+    "https://commons.wikimedia.org/wiki/File:Paderborner_Dom_Ostchor.jpg"
+  ],
+  "lizenz": "CC0-1.0 GLB",
+  "belegt_oder_vorschlag": "Rekonstruktionsvorschlag mit historischer Ansicht und Plan",
+  "belegt": "Vier Giebel, zwei große Chorfenster, Strebepfeiler und Sockelöffnungen im Vorkriegsbild. Zwei östliche Achsen im Grundriss.",
+  "vorschlag": "Fortbestand 1933, Maße, Bleiraster, Deckung, Abflüsse, Türe und östliche Fensterprofile",
+  "offen": "Geländehöhe, Einfriedung, Zugang, Treppe, Details der Fialen, Ostfassade des Chors und Spielfigur",
+  "regelstand": 5,
+  "licht": "Bleifeld bei Abend [0.051,0.031,0.015] linear. Tag und übrige Materialien passiv. Keine Lampen.",
+  "messung_helligkeit": "sRGB-Mittel der Albedo mit Materialfarbe vor Vertexfarbe, AO und Beleuchtung",
+  "fern": {
+    "aabb_m": [
+      [
+        696.00818,
+        -0.015,
+        -380.28867
+      ],
+      [
+        711.547,
+        19.6535,
+        -372.68787
+      ]
+    ],
+    "normalenfehler": 0,
+    "dreiecke": 1676,
+    "nutzdaten_bytes": 443716,
+    "materialien": 7,
+    "ao_materialien": 7,
+    "ohne_ao_deckend": [],
+    "abend_materialien": [
+      "DSKF_Muschelkalk",
+      "DSKF_Abdeckung",
+      "DSKF_Tuer",
+      "DSKF_Quader",
+      "DSKF_Bleifeld",
+      "DSKF_Eisen",
+      "DSKF_Nischengrund"
+    ],
+    "max_textur_px": 864,
+    "bilder": 14,
+    "gpu_mit_mips_bytes": 9545728,
+    "mittlere_helligkeit_0_255": {
+      "DSKF_Muschelkalk": 167.2,
+      "DSKF_Abdeckung": 82.7,
+      "DSKF_Tuer": 73.7,
+      "DSKF_Quader": 170.2,
+      "DSKF_Bleifeld": 56.0,
+      "DSKF_Eisen": 64.6,
+      "DSKF_Nischengrund": 50.3
+    },
+    "ao": {
+      "strahlen": 28,
+      "reichweite_m": 1.15,
+      "staerke": 0.96,
+      "boden_y": 0.0,
+      "materialien": {
+        "DSKF_Muschelkalk": {
+          "kante_px": 448,
+          "flaeche_m2": 118.6,
+          "texel_pro_m": 32.5,
+          "abgetastet": 79895,
+          "belegung": 0.398,
+          "rot_mittel": 130.9,
+          "rot_p05": 4,
+          "sekunden": 0.7
+        },
+        "DSKF_Abdeckung": {
+          "kante_px": 576,
+          "flaeche_m2": 200.8,
+          "texel_pro_m": 32.1,
+          "abgetastet": 231042,
+          "belegung": 0.696,
+          "rot_mittel": 154.0,
+          "rot_p05": 9,
+          "sekunden": 2.1
+        },
+        "DSKF_Tuer": {
+          "kante_px": 96,
+          "flaeche_m2": 5.3,
+          "texel_pro_m": 33.0,
+          "abgetastet": 9216,
+          "belegung": 1.0,
+          "rot_mittel": 241.7,
+          "rot_p05": 196,
+          "sekunden": 2.1
+        },
+        "DSKF_Quader": {
+          "kante_px": 864,
+          "flaeche_m2": 448.5,
+          "texel_pro_m": 32.3,
+          "abgetastet": 564212,
+          "belegung": 0.756,
+          "rot_mittel": 143.4,
+          "rot_p05": 4,
+          "sekunden": 5.1
+        },
+        "DSKF_Bleifeld": {
+          "kante_px": 360,
+          "flaeche_m2": 76.5,
+          "texel_pro_m": 32.5,
+          "abgetastet": 93778,
+          "belegung": 0.724,
+          "rot_mittel": 190.6,
+          "rot_p05": 94,
+          "sekunden": 5.6
+        },
+        "DSKF_Eisen": {
+          "kante_px": 72,
+          "flaeche_m2": 2.6,
+          "texel_pro_m": 35.0,
+          "abgetastet": 3210,
+          "belegung": 0.619,
+          "rot_mittel": 227.4,
+          "rot_p05": 214,
+          "sekunden": 5.6
+        },
+        "DSKF_Nischengrund": {
+          "kante_px": 80,
+          "flaeche_m2": 3.2,
+          "texel_pro_m": 35.1,
+          "abgetastet": 4133,
+          "belegung": 0.646,
+          "rot_mittel": 224.1,
+          "rot_p05": 125,
+          "sekunden": 5.7
+        }
+      },
+      "sekunden": 5.7
+    }
+  },
+  "mittlere_helligkeit_0_255": {
+    "DSK_Muschelkalk": 167.2,
+    "DSK_Abdeckung": 82.7,
+    "DSK_Tuer": 73.7,
+    "DSK_Quader": 170.2,
+    "DSK_Bleifeld": 56.0,
+    "DSK_Eisen": 64.6,
+    "DSK_Nischengrund": 50.3
+  },
+  "ao": {
+    "strahlen": 28,
+    "reichweite_m": 1.15,
+    "staerke": 0.96,
+    "boden_y": 0.0,
+    "materialien": {
+      "DSK_Muschelkalk": {
+        "kante_px": 824,
+        "flaeche_m2": 409.4,
+        "texel_pro_m": 32.2,
+        "abgetastet": 256350,
+        "belegung": 0.378,
+        "rot_mittel": 109.8,
+        "rot_p05": 1,
+        "sekunden": 3.0
+      },
+      "DSK_Abdeckung": {
+        "kante_px": 592,
+        "flaeche_m2": 213.6,
+        "texel_pro_m": 32.0,
+        "abgetastet": 199172,
+        "belegung": 0.568,
+        "rot_mittel": 154.4,
+        "rot_p05": 9,
+        "sekunden": 4.4
+      },
+      "DSK_Tuer": {
+        "kante_px": 152,
+        "flaeche_m2": 13.2,
+        "texel_pro_m": 33.0,
+        "abgetastet": 9204,
+        "belegung": 0.398,
+        "rot_mittel": 65.4,
+        "rot_p05": 0,
+        "sekunden": 4.4
+      },
+      "DSK_Quader": {
+        "kante_px": 864,
+        "flaeche_m2": 448.4,
+        "texel_pro_m": 32.3,
+        "abgetastet": 564065,
+        "belegung": 0.756,
+        "rot_mittel": 119.3,
+        "rot_p05": 3,
+        "sekunden": 7.7
+      },
+      "DSK_Bleifeld": {
+        "kante_px": 360,
+        "flaeche_m2": 76.7,
+        "texel_pro_m": 32.5,
+        "abgetastet": 99694,
+        "belegung": 0.769,
+        "rot_mittel": 130.7,
+        "rot_p05": 12,
+        "sekunden": 8.4
+      },
+      "DSK_Eisen": {
+        "kante_px": 200,
+        "flaeche_m2": 24.3,
+        "texel_pro_m": 32.1,
+        "abgetastet": 7464,
+        "belegung": 0.187,
+        "rot_mittel": 111.8,
+        "rot_p05": 1,
+        "sekunden": 8.6
+      },
+      "DSK_Nischengrund": {
+        "kante_px": 120,
+        "flaeche_m2": 8.4,
+        "texel_pro_m": 32.8,
+        "abgetastet": 10433,
+        "belegung": 0.725,
+        "rot_mittel": 63.4,
+        "rot_p05": 0,
+        "sekunden": 8.7
+      }
+    },
+    "sekunden": 8.7
+  },
+  "basis": {
+    "main": "9c3d9d59f7a4fbed8171f8ded842d7ed1a1bde46",
+    "dom.glb": "4c25d0e00a76cb0ac8e93240005fc7500207af18",
+    "aufbereitung/dom_paradies.glb": "d12db82010c58a3be29336eac23b48ae341ae7fd",
+    "aufbereitung/dom_west.glb": "654a0cc45e89200393f6aaddf46d2e9f7cb96cb2",
+    "portal.glb": "3e025711019dedd24603fc88e55640281667c8c2",
+    "aufbereitung": "f4c1ff846657433201fed5179dd8e96fcf144c3e",
+    "dom_querhaus_sued_glb": "803d488b43d7891d2ccda6a4db73ee56c4eb8db3",
+    "giebel_glb": "8f43da60e86ef5cd7c56db75d91efee1edce6558",
+    "langhaus_sued_glb": "0958a7640e7cff9846f047caa030a005ed4c24f7",
+    "t023.glb": "28bc64a96dfd020a41747879266e06ee0a565a11"
+  },
+  "lod": {
+    "nah": "sakristei.glb",
+    "fern": "sakristei_fern.glb",
+    "nah_ab_m": 52,
+    "fern_ab_m": 62,
+    "gleichzeitig": false,
+    "mobil": false
+  },
+  "einbau_bedingung": "Keine Löschung an dom.glb. Bestehende Kachelfilter für alte Wände und Fenster beibehalten, Sperre unabhängig von LOD ergänzen.",
+  "aus0": {},
+  "lage": {
+    "ursprung_xz": [
+      696.03659,
+      -378.88536
+    ],
+    "ost": [
+      0.996194698,
+      -0.087155743
+    ],
+    "sued": [
+      0.087155743,
+      0.996194698
+    ],
+    "tuer_xz": [
+      698.66679,
+      -372.95704
+    ],
+    "giebel_xz": [
+      [
+        698.66025,
+        -373.03175
+      ],
+      [
+        702.28541,
+        -373.34891
+      ],
+      [
+        705.91056,
+        -373.66607
+      ],
+      [
+        709.53571,
+        -373.98323
+      ]
+    ]
+  },
+  "sperre_xz": [
+    [
+      [
+        696.03659,
+        -378.88536
+      ],
+      [
+        711.07913,
+        -380.20141
+      ],
+      [
+        711.63867,
+        -373.80584
+      ],
+      [
+        696.59613,
+        -372.48979
+      ]
+    ]
+  ],
+  "pruefboxen": [
+    {
+      "polygon_xz": [
+        [
+          697.05201,
+          -372.09803
+        ],
+        [
+          711.97501,
+          -373.40362
+        ],
+        [
+          712.12928,
+          -371.64036
+        ],
+        [
+          697.20628,
+          -370.33477
+        ]
+      ],
+      "y_m": [
+        0.1,
+        2.22
+      ],
+      "treffer_dreiecksgrenzen_dom": 0
+    },
+    {
+      "polygon_xz": [
+        [
+          711.4014,
+          -380.18945
+        ],
+        [
+          713.07501,
+          -380.33587
+        ],
+        [
+          713.82455,
+          -371.7686
+        ],
+        [
+          712.15094,
+          -371.62218
+        ]
+      ],
+      "y_m": [
+        0.09,
+        2.2
+      ],
+      "treffer_dreiecksgrenzen_dom": 0
+    }
+  ],
+  "kachelprobe": {
+    "pruefbox_xz": [
+      [
+        696.31902,
+        -378.86992
+      ],
+      [
+        711.38148,
+        -380.18771
+      ],
+      [
+        711.95671,
+        -373.61283
+      ],
+      [
+        696.89424,
+        -372.29503
+      ]
+    ],
+    "y_m": [
+      0.2,
+      20.2
+    ],
+    "t023": {
+      "Sonderbau": [
+        4,
+        0
+      ],
+      "Fenster": [
+        60,
+        60,
+        0
+      ]
+    },
+    "folge": "Rohdaten, nach domFrei, bei Fenstern zusätzlich nach domFenster. Separat nachgerechnet.",
+    "sperre_m2": 96.942,
+    "domp_schnitt_m2": 20.489
+  },
+  "nachbarn_abstand_aabb_xz_m": {
+    "D4": 39.38,
+    "D6": 46.56,
+    "D10": 28.14,
+    "D12": 39.14,
+    "Barthol": 50.87
+  },
+  "test": {
+    "browser": "Chromium, SwiftShader, Three.js r128, 1500 × 900. Kameras XYZ, Ziel XYZ und vertikaler FOV in Grad nach Szenenverschiebung (−658 / 0 / 384).",
+    "kameras": [
+      [
+        49.916,
+        1.7,
+        26.1594,
+        45.7969,
+        8,
+        8.451,
+        60
+      ],
+      [
+        59.1807,
+        1.7,
+        17.3183,
+        47.351,
+        5,
+        8.315,
+        60
+      ],
+      [
+        42.9801,
+        1.7,
+        15.7242,
+        42.3451,
+        4,
+        10.7606,
+        60
+      ],
+      [
+        63.0905,
+        1.7,
+        39.0602,
+        45.1843,
+        12,
+        6.4969,
+        60
+      ],
+      [
+        46.7906,
+        15.92,
+        13.3831,
+        46.0323,
+        15.2,
+        4.7163,
+        58
+      ],
+      [
+        53.9879,
+        12.7,
+        26.8069,
+        45.2714,
+        9,
+        7.4931,
+        53
+      ],
+      [
+        49.4815,
+        6.6,
+        15.4565,
+        47.7245,
+        6.28,
+        10.29,
+        58
+      ],
+      [
+        66.8513,
+        43,
+        24.6777,
+        42.1085,
+        1,
+        5.7622,
+        59
+      ],
+      [
+        64.1991,
+        1.7,
+        5.8372,
+        51.2486,
+        6.1,
+        6.9702,
+        60
+      ]
+    ],
+    "tag_abend_kamera": 0,
+    "studio_kamera": 5,
+    "vergleich_kameras": [
+      0,
+      1
+    ],
+    "detail_kameras": [
+      6,
+      4
+    ],
+    "webgl_fehler": 0,
+    "validator_fehler": 0,
+    "validator_warnungen": 0,
+    "validator_info": "Je GLB 7 × IMAGE_NPOT_DIMENSIONS, WebGL2 empfohlen",
+    "spiel": "ungeprüft",
+    "wechsel_kamera_3": [
+      [
+        50,
+        153213,
+        0
+      ],
+      [
+        50,
+        134623,
+        0
+      ],
+      [
+        50,
+        153213,
+        0
+      ],
+      [
+        50,
+        134623,
+        0
+      ],
+      [
+        50,
+        153213,
+        0
+      ]
+    ],
+    "wechsel_format": "Nah/Fern/Nah/Fern/Nah, jeweils Drawcalls, Dreiecke inklusive Umgebung, WebGL-Fehler. Gleiche Pixel nach Rückkehr je Stufe."
+  },
+  "sha256": {
+    "LIZENZ.txt": "995ba1f211401345a215519e21583cc458ccdb63efa3f4da3d2a7d9cd1a7ed90",
+    "abend.jpg": "7744ca810e701c7bc1da88fa68309157a46c4b0471ce72e56e2486219eff199d",
+    "analyse.md": "aaa624e5c12e9962b06062f67a295490bc9955459737fc75a850be4f57e67fd7",
+    "detail.jpg": "b2d652a5c82170d3ce59fbbe363366b50f44f68e346f595522a0c3d7897493aa",
+    "lod.jpg": "2bd32f2ba2d379ae3f42f650e25f81d467b325c0fad3a2c632667a9cd004b4bc",
+    "sakristei.glb": "3c6f332fc17e8ad4a53e5127d92a9ba0f67d31b42820816d73e9ae49be96f098",
+    "sakristei_fern.glb": "a79e682f729a55b862874b9a6d10cae15e512e947a7a8d5ef59f522fd4d8cc9e",
+    "studio.jpg": "ef778b2655784412fe817692d3c85ee030f88aecc376c355efbc695c222abbbe",
+    "vergleich.jpg": "7bbf006edd3bda59e500e4778089d557fd1dc8ac42c1b0909c10addb15213dd9",
+    "vorschau.jpg": "06b0a385e76b0ce2cefe1a33e8045f2da61c89bbb4afd546494ea5a5de0bd1c1"
+  }
+}

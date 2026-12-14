@@ -1,0 +1,509 @@
+{
+  "aabb_m": [
+    [
+      671.50415,
+      -0.033,
+      -423.42831
+    ],
+    [
+      690.77972,
+      33.395,
+      -410.88879
+    ]
+  ],
+  "normalenfehler": 0,
+  "dreiecke": 22259,
+  "nutzdaten_bytes": 3247824,
+  "materialien": 5,
+  "ao_materialien": 5,
+  "ohne_ao_deckend": [],
+  "abend_materialien": [
+    "DHK_Muschelkalk",
+    "DHK_Abdeckung",
+    "DHK_Quader",
+    "DHK_Bleifeld",
+    "DHK_Eisen"
+  ],
+  "max_textur_px": 1336,
+  "bilder": 12,
+  "gpu_mit_mips_bytes": 24413184,
+  "datei": "hasenkamp.glb",
+  "sha256": "851982dff717cfec58114039c475b98d41e9acf85b01d9449701ce5a96253ce1",
+  "mittlere_helligkeit_0_255": {
+    "Muschelkalk": 167.2,
+    "Abdeckung": 82.7,
+    "Quader": 170.2,
+    "Bleifeld": 56.0,
+    "Eisen": 64.6
+  },
+  "ao": {
+    "DHK_Muschelkalk": {
+      "kante_px": 1088,
+      "flaeche_m2": 812.5,
+      "texel_pro_m": 30.2,
+      "abgetastet": 442510,
+      "belegung": 0.374,
+      "rot_mittel": 109.5,
+      "rot_p05": 3,
+      "sekunden": 4.6
+    },
+    "DHK_Abdeckung": {
+      "kante_px": 632,
+      "flaeche_m2": 271.5,
+      "texel_pro_m": 30.3,
+      "abgetastet": 252619,
+      "belegung": 0.632,
+      "rot_mittel": 182.0,
+      "rot_p05": 56,
+      "sekunden": 6.0
+    },
+    "DHK_Quader": {
+      "kante_px": 1336,
+      "flaeche_m2": 1234.0,
+      "texel_pro_m": 30.1,
+      "abgetastet": 1484097,
+      "belegung": 0.831,
+      "rot_mittel": 131.6,
+      "rot_p05": 4,
+      "sekunden": 14.7
+    },
+    "DHK_Bleifeld": {
+      "kante_px": 440,
+      "flaeche_m2": 132.4,
+      "texel_pro_m": 30.2,
+      "abgetastet": 156894,
+      "belegung": 0.81,
+      "rot_mittel": 139.4,
+      "rot_p05": 8,
+      "sekunden": 15.9
+    },
+    "DHK_Eisen": {
+      "kante_px": 256,
+      "flaeche_m2": 43.9,
+      "texel_pro_m": 30.5,
+      "abgetastet": 11879,
+      "belegung": 0.181,
+      "rot_mittel": 91.0,
+      "rot_p05": 2,
+      "sekunden": 16.2
+    }
+  },
+  "gltf_validator": {
+    "fehler": 0,
+    "warnungen": 0,
+    "info_abweichende_zweierpotenz": 4
+  },
+  "sperre_xz": [
+    [
+      [
+        673.81152,
+        -410.88366
+      ],
+      [
+        689.13705,
+        -412.22448
+      ],
+      [
+        690.8227,
+        -416.1948
+      ],
+      [
+        690.23818,
+        -417.80076
+      ],
+      [
+        688.2607,
+        -420.62485
+      ],
+      [
+        686.95954,
+        -421.71664
+      ],
+      [
+        683.83501,
+        -423.17367
+      ],
+      [
+        682.16228,
+        -423.46862
+      ],
+      [
+        678.72778,
+        -423.16814
+      ],
+      [
+        677.1317,
+        -422.58721
+      ],
+      [
+        674.30758,
+        -420.60976
+      ],
+      [
+        673.21579,
+        -419.3086
+      ],
+      [
+        671.75876,
+        -416.18401
+      ],
+      [
+        671.46202,
+        -414.50095
+      ]
+    ]
+  ],
+  "sperre_m2": 183.5694,
+  "in_DOMP_m2": 29.6651,
+  "frontpunkte_xz": [
+    [
+      688.85675,
+      -412.30681
+    ],
+    [
+      674.07322,
+      -411.01342
+    ]
+  ],
+  "mitte_xz": [
+    681.46499,
+    -411.66012
+  ],
+  "kacheln": {
+    "t023.glb:0:Sonderbau": {
+      "roh": 50,
+      "rest": [],
+      "gang_rest": []
+    },
+    "t023.glb:2:Schiefer": {
+      "roh": 13,
+      "rest": [],
+      "gang_rest": []
+    },
+    "t024.glb:5:Putz sand": {
+      "roh": 5,
+      "rest": [
+        154,
+        155,
+        156,
+        157,
+        162
+      ],
+      "gang_rest": [
+        156
+      ]
+    },
+    "t024.glb:6:Ziegel": {
+      "roh": 2,
+      "rest": [
+        110,
+        111
+      ],
+      "gang_rest": []
+    }
+  },
+  "id": "MOD-DOM-HASENKAMP-01",
+  "zweck": "Hasenkamp, sieben Polygonseiten mit fünf Maßwerkfenstern, Strebepfeilern und Dachanschluss",
+  "einsatzort": "Paderborn, Dom, Nordarm des Ostquerhauses",
+  "masse_m": [
+    19.27557,
+    33.428,
+    12.53952
+  ],
+  "pivot": [
+    0,
+    0,
+    0
+  ],
+  "position_xyz": [
+    0,
+    0,
+    0
+  ],
+  "rotation_y_rad": 0,
+  "ausrichtung": "Y hoch, Weltmeter, Identität",
+  "u_xz": [
+    -0.9961946980917455,
+    0.08715574274765817
+  ],
+  "v_xz": [
+    -0.08715574274765817,
+    -0.9961946980917455
+  ],
+  "kachel_m": null,
+  "quelle": [
+    "https://upload.wikimedia.org/wikipedia/commons/0/0c/Die_Bau-_und_Kunstdenkm%C3%A4ler_des_Kreises_Paderborn_-_im_auftrage_des_Provinzial-Verbandes_der_Provinz_Westfalen_%28IA_diebauundkunstde00ludo_3%29.pdf#page=157",
+    "https://upload.wikimedia.org/wikipedia/commons/0/0c/Die_Bau-_und_Kunstdenkm%C3%A4ler_des_Kreises_Paderborn_-_im_auftrage_des_Provinzial-Verbandes_der_Provinz_Westfalen_%28IA_diebauundkunstde00ludo_3%29.pdf#page=163",
+    "https://www.lwl.org/westfaelische-geschichte/txt/wz-9691.pdf#page=1",
+    "https://commons.wikimedia.org/wiki/File:90695_PB_Dom_polygonales_Nordende_des_Ostquerhauses.jpg",
+    "https://de.dehio.org/ausstattungsobjekt/paderborn-kath-dom-st-maria-st-liborius-und-kilian-doppelmadonna-0"
+  ],
+  "lizenz": "CC0-1.0 GLB",
+  "belegt_oder_vorschlag": "Rekonstruktion nach Vorkriegsfoto und Grundriss, auf Spielbestand eingepasst",
+  "belegt": "Sieben Seiten, fünf hohe Fenster, radiale Pfeiler, gestapelte Dreipässe",
+  "vorschlag": "Fortbestand 1933, Maße, Reihenfolge der Maßwerke, Details, Verglasung, Farben, LOD-Grenzen",
+  "offen": "Laibung zum Paderbrunnen, Anschluss Kreuzgang und Atrium, Boden, Figurenweg t024, Innenraum",
+  "regelstand": 5,
+  "fern": {
+    "aabb_m": [
+      [
+        671.50415,
+        -0.033,
+        -423.42831
+      ],
+      [
+        690.77972,
+        33.36,
+        -410.88879
+      ]
+    ],
+    "normalenfehler": 0,
+    "dreiecke": 1471,
+    "nutzdaten_bytes": 408084,
+    "materialien": 4,
+    "ao_materialien": 4,
+    "ohne_ao_deckend": [],
+    "abend_materialien": [
+      "DHKF_Muschelkalk",
+      "DHKF_Abdeckung",
+      "DHKF_Quader",
+      "DHKF_Bleifeld"
+    ],
+    "max_textur_px": 1336,
+    "bilder": 11,
+    "gpu_mit_mips_bytes": 14674261,
+    "datei": "hasenkamp_fern.glb",
+    "sha256": "21f6dcd7986266154d6f0911782a5b909554c6e786001661ccd88384fbff0f67",
+    "mittlere_helligkeit_0_255": {
+      "Muschelkalk": 167.2,
+      "Abdeckung": 82.7,
+      "Quader": 170.2,
+      "Bleifeld": 56.0
+    },
+    "ao": {
+      "DHKF_Muschelkalk": {
+        "kante_px": 528,
+        "flaeche_m2": 189.6,
+        "texel_pro_m": 30.3,
+        "abgetastet": 41985,
+        "belegung": 0.151,
+        "rot_mittel": 171.3,
+        "rot_p05": 31,
+        "sekunden": 0.4
+      },
+      "DHKF_Abdeckung": {
+        "kante_px": 616,
+        "flaeche_m2": 258.2,
+        "texel_pro_m": 30.3,
+        "abgetastet": 291239,
+        "belegung": 0.768,
+        "rot_mittel": 208.9,
+        "rot_p05": 229,
+        "sekunden": 1.8
+      },
+      "DHKF_Quader": {
+        "kante_px": 1336,
+        "flaeche_m2": 1234.0,
+        "texel_pro_m": 30.1,
+        "abgetastet": 1484097,
+        "belegung": 0.831,
+        "rot_mittel": 162.5,
+        "rot_p05": 5,
+        "sekunden": 9.3
+      },
+      "DHKF_Bleifeld": {
+        "kante_px": 440,
+        "flaeche_m2": 132.4,
+        "texel_pro_m": 30.2,
+        "abgetastet": 156843,
+        "belegung": 0.81,
+        "rot_mittel": 200.9,
+        "rot_p05": 132,
+        "sekunden": 10.1
+      }
+    },
+    "gltf_validator": {
+      "fehler": 0,
+      "warnungen": 0,
+      "info_abweichende_zweierpotenz": 4
+    }
+  },
+  "aus0": {
+    "0": [
+      [
+        1237,
+        1849
+      ]
+    ],
+    "1": [
+      [
+        81,
+        101
+      ]
+    ],
+    "4": [
+      [
+        1776,
+        1799
+      ]
+    ],
+    "5": [
+      [
+        1,
+        1
+      ]
+    ],
+    "6": [
+      [
+        21,
+        41
+      ]
+    ]
+  },
+  "dom_blob": "4c25d0e00a76cb0ac8e93240005fc7500207af18",
+  "dom_teilgroessen": [
+    9960,
+    573,
+    204,
+    912,
+    2088,
+    104,
+    336,
+    24,
+    21,
+    24
+  ],
+  "stand_main": "58e92ae0764dd901c270185ff3f194a5ab7b9246",
+  "t024_blob": "3acb9e45d92e42984d30b2cb2117f1471450b390",
+  "abstand_untergrenze_xz_m": {
+    "D4": 78.25,
+    "D6": 89.55,
+    "D10": 71.68,
+    "D12": 76.03,
+    "Barthol": 15.6
+  },
+  "fern_ab_m": 150,
+  "nah_ab_m": 65,
+  "hysterese_m": 10,
+  "licht": "Bleifeld abend_emissive_linear [0.051,0.031,0.015], sonst und tagsüber 0. Keine Lampen.",
+  "messung_helligkeit": "mittlere sRGB-Albedo mit Materialfarbe vor Vertexfarbe, Licht und AO",
+  "ao_methode": "28 Strahlen je Probe, 1.15 m, Stärke 0.96, R, UV1, eigene Stufe plus Hülle und Boden",
+  "kameras_relativ_zu": [
+    658,
+    0,
+    -384
+  ],
+  "kameras_position_ziel_fov": [
+    [
+      10.2783,
+      1.7,
+      -63.6478,
+      22.9421,
+      13,
+      -33.6373,
+      60
+    ],
+    [
+      41.6832,
+      1.7,
+      -60.3724,
+      22.9421,
+      13,
+      -33.6373,
+      60
+    ],
+    [
+      19.7792,
+      15.9,
+      -43.3988,
+      22.6806,
+      16.9,
+      -36.6259,
+      54
+    ],
+    [
+      15.2349,
+      1.7,
+      -110.2571,
+      23.2035,
+      11,
+      -30.6487,
+      60
+    ],
+    [
+      32.8543,
+      14,
+      -46.5503,
+      25.7563,
+      14,
+      -35.8911,
+      57
+    ],
+    [
+      0.9639,
+      17,
+      -66.8481,
+      23.0292,
+      15,
+      -32.6411,
+      55
+    ],
+    [
+      19.7295,
+      1.7,
+      -47.4097,
+      22.6806,
+      6,
+      -36.6259,
+      60
+    ],
+    [
+      38.6572,
+      41,
+      -49.0657,
+      23.1164,
+      23,
+      -31.6449,
+      50
+    ],
+    [
+      -1.6639,
+      1.7,
+      -39.5151,
+      23.0292,
+      10,
+      -32.6411,
+      60
+    ]
+  ],
+  "wechsel_r128_aufrufe_dreiecke_glfehler": [
+    [
+      138,
+      239299,
+      0
+    ],
+    [
+      137,
+      218511,
+      0
+    ],
+    [
+      138,
+      239299,
+      0
+    ],
+    [
+      137,
+      218511,
+      0
+    ],
+    [
+      138,
+      239299,
+      0
+    ]
+  ],
+  "anschlussprobe": "t024 5/156 liegt im Kontrollstreifen. Vorfilter zbSperre erweitern.",
+  "pruefung": "Testbrowser, kein Vollspiel oder Mobilgerät",
+  "freigabe_spiel": false
+}

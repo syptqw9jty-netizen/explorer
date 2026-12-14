@@ -1,0 +1,467 @@
+{
+  "datei": "dachreiter.glb",
+  "sha256": "055818e2d51df787143e6b49d98cd1eae283403eb90ddabc03c8ba4f914d4239",
+  "dreiecke": 19312,
+  "nutzdaten_bytes": 4593980,
+  "materialien": 5,
+  "bilder": 5,
+  "max_textur_px": 2048,
+  "gpu_mit_mips_bytes": 25864875,
+  "masse_m": [
+    6.16369,
+    24.99171,
+    29.16976
+  ],
+  "aabb_m": [
+    [
+      679.586202,
+      30.419885,
+      -415.346232
+    ],
+    [
+      685.749894,
+      55.411596,
+      -386.176467
+    ]
+  ],
+  "normalenfehler": 0,
+  "tangentenfehler": 0,
+  "mittlere_helligkeit_0_255": {
+    "DDR33_nah_Blech": 116.53,
+    "DDR33_nah_Falz": 137.13,
+    "DDR33_nah_Bronze": 90.16,
+    "DDR33_nah_Eiche": 57.21,
+    "DDR33_nah_Knauf": 135.95
+  },
+  "ao_dreiecke": 19312,
+  "ao_min_px_m": 49.99998145633952,
+  "ao_unter_30": 0,
+  "anschluss": {
+    "reduced.glb": 388,
+    "portal.glb": 0,
+    "paradies.glb": 0,
+    "west.glb": 0,
+    "querhaus.glb": 0,
+    "giebel.glb": 0,
+    "sued.glb": 0,
+    "nordwest.glb": 0,
+    "sakristei.glb": 0,
+    "ostchor.glb": 0,
+    "hasenkamp.glb": 460,
+    "nord.glb": 0,
+    "meinolphus.glb": 0,
+    "hasenkamp_fern.glb": 404,
+    "t000.glb": 0,
+    "t023.glb": 187,
+    "t024.glb": 0,
+    "t033.glb": 0,
+    "t034.glb": 0
+  },
+  "anker0": {
+    "position": [
+      683.4974975585938,
+      33.359596252441406,
+      -388.4288635253906
+    ],
+    "dreiecke": 7788,
+    "y_welt": [
+      30.41988492012024,
+      49.019596099853516
+    ]
+  },
+  "anker1": {
+    "position": [
+      681.2916870117188,
+      33.359596252441406,
+      -413.6407470703125
+    ],
+    "dreiecke": 11524,
+    "y_welt": [
+      30.85816740989685,
+      55.41159629821777
+    ]
+  },
+  "id": "MOD-DOM-DACHREITER-01",
+  "zweck": "Zwei unterscheidbare historische Dachreiter mit offener Laterne",
+  "einsatzort": "Domplatz 1, Ostvierung und Hasenkamp",
+  "pivot": [
+    0,
+    0,
+    0
+  ],
+  "position_xyz": [
+    0,
+    0,
+    0
+  ],
+  "rotation_y_rad": 0,
+  "ausrichtung": "Y hoch, Weltmeter, Identität, Knotenverschiebungen erhalten",
+  "frontpunkte_xz": [
+    [
+      683.4974975585938,
+      -388.4288635253906
+    ],
+    [
+      681.2916870117188,
+      -413.6407470703125
+    ]
+  ],
+  "kachel_m": null,
+  "quelle": [
+    "https://commons.wikimedia.org/wiki/File:Ludorff-PB-Paderborn-Dom-Suedostansicht.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/0/0c/Die_Bau-_und_Kunstdenkm%C3%A4ler_des_Kreises_Paderborn_-_im_auftrage_des_Provinzial-Verbandes_der_Provinz_Westfalen_%28IA_diebauundkunstde00ludo_3%29.pdf#page=161",
+    "https://upload.wikimedia.org/wikipedia/commons/0/0c/Die_Bau-_und_Kunstdenkm%C3%A4ler_des_Kreises_Paderborn_-_im_auftrage_des_Provinzial-Verbandes_der_Provinz_Westfalen_%28IA_diebauundkunstde00ludo_3%29.pdf#page=163",
+    "https://www.dom-paderborn.de/medium/20201205_Paderborn_HoherDom_Laeuteordnung.pdf?m=992#page=2",
+    "https://commons.wikimedia.org/wiki/File:Paderborn_Dom_asv2024-05_img13.jpg",
+    "https://www.dom-paderborn.de/hoher-dom/glocken/"
+  ],
+  "lizenz": "CC0-1.0",
+  "belegt": "Zwei Dachreiter unterschiedlicher Form in den Ansichten vor 1945",
+  "vorschlag": "Fortbestand 1933, Maße, Details, Material und Glockenlager",
+  "offen": "Jahresgenauer Beleg, historische Aufmaße, Geläut und Spielabnahme",
+  "sperre_xz": [],
+  "regelstand": 5,
+  "dom_blob": "4c25d0e00a76cb0ac8e93240005fc7500207af18",
+  "dom_teilgroessen": [
+    9960,
+    573,
+    204,
+    912,
+    2088,
+    104,
+    336,
+    24,
+    21,
+    24
+  ],
+  "aus0": {
+    "5": [
+      [
+        8,
+        39
+      ]
+    ],
+    "7": [
+      [
+        0,
+        23
+      ]
+    ]
+  },
+  "aus0_anzahl": 56,
+  "fern": {
+    "datei": "dachreiter_fern.glb",
+    "sha256": "8a1a4b5f4fdd0fc60bbd00f947b5584bf491b84881d24b069e5e1878424fe947",
+    "dreiecke": 2544,
+    "nutzdaten_bytes": 711108,
+    "materialien": 3,
+    "bilder": 5,
+    "max_textur_px": 1024,
+    "gpu_mit_mips_bytes": 5810859,
+    "masse_m": [
+      6.12783,
+      24.81542,
+      29.1339
+    ],
+    "aabb_m": [
+      [
+        679.604133,
+        30.596173,
+        -415.328301
+      ],
+      [
+        685.731962,
+        55.411596,
+        -386.194399
+      ]
+    ],
+    "normalenfehler": 0,
+    "tangentenfehler": 0,
+    "mittlere_helligkeit_0_255": {
+      "DDR33_fern_Blech": 116.52,
+      "DDR33_fern_Bronze": 90.16,
+      "DDR33_fern_Eiche": 57.17
+    },
+    "ao_dreiecke": 2544,
+    "ao_min_px_m": 33.01056241726802,
+    "ao_unter_30": 0,
+    "anschluss": {
+      "reduced.glb": 66,
+      "portal.glb": 0,
+      "paradies.glb": 0,
+      "west.glb": 0,
+      "querhaus.glb": 0,
+      "giebel.glb": 0,
+      "sued.glb": 0,
+      "nordwest.glb": 0,
+      "sakristei.glb": 0,
+      "ostchor.glb": 0,
+      "hasenkamp.glb": 94,
+      "nord.glb": 0,
+      "meinolphus.glb": 0,
+      "hasenkamp_fern.glb": 74,
+      "t000.glb": 0,
+      "t023.glb": 32,
+      "t024.glb": 0,
+      "t033.glb": 0,
+      "t034.glb": 0
+    },
+    "anker0": {
+      "position": [
+        683.4974975585938,
+        33.359596252441406,
+        -388.4288635253906
+      ],
+      "dreiecke": 1132,
+      "y_welt": [
+        30.59617257118225,
+        49.019596099853516
+      ]
+    },
+    "anker1": {
+      "position": [
+        681.2916870117188,
+        33.359596252441406,
+        -413.6407470703125
+      ],
+      "dreiecke": 1412,
+      "y_welt": [
+        31.034385681152344,
+        55.41159629821777
+      ]
+    },
+    "ao": {
+      "aufloesung": [
+        1024,
+        1024
+      ],
+      "charts": 1422,
+      "texeldichte_min_px_m": 33.01056338028046,
+      "berechnete_texel": 578330,
+      "strahlen_pro_texel": 32,
+      "strahlen_gesamt": 18506560,
+      "rand_px": [
+        1
+      ],
+      "ao_wertebereich": [
+        0.30000001192092896,
+        1.0
+      ],
+      "auslastung": 0.7345752716064453
+    }
+  },
+  "lod": "Vorschlag Rechner 75/180 m, 10 m Hysterese, mobil aus",
+  "abhaengigkeit": "Knoten Hasenkamp erfordert MOD-DOM-HASENKAMP-01",
+  "ao": {
+    "aufloesung": [
+      2048,
+      2048
+    ],
+    "charts": 10022,
+    "texeldichte_min_px_m": 50.00000000000008,
+    "berechnete_texel": 2208438,
+    "strahlen_pro_texel": 48,
+    "strahlen_gesamt": 106005024,
+    "rand_px": [
+      1,
+      2
+    ],
+    "ao_wertebereich": [
+      0.30000001192092896,
+      1.0
+    ],
+    "auslastung": 0.6187071800231934
+  },
+  "licht": "alle Material-Extras linear schwarz, keine Beleuchtung der Türme erfunden",
+  "materialquellen_sha256": {
+    "rusty_metal_sheet.jpg": "ecfacdea466b43162b63867b419576b7d35d34ea37c96969cf05e5a07faeb705",
+    "rusty_metal_sheet_nor_gl.jpg": "473e8ec4079a8be8c9bef59df8d95f61fd43f9961f4ec42421f21dee07713a5d",
+    "farbe.jpg": "3b337c15933162c5ebbad908471b241043cadfa762dc84e56c0fe8b0985ffda9",
+    "normal.jpg": "ba74d6455600d55b8189055a847cccdcb499ae42d97c9bf05505da494920e62f",
+    "rusty_metal_sheet_rough.jpg": "8d40e8422a234ecc036ad17be6669f9544e66c9a80816e159b9a5a7ac06a4a65"
+  },
+  "pruefung": {
+    "main": "62a90d12b10d8d30e2a53c653941e54e4cf79f85",
+    "kameras_xyz_ziel_fov": {
+      "spiel": [
+        88,
+        1.7,
+        23,
+        21,
+        23,
+        -8,
+        60
+      ],
+      "abend": [
+        88,
+        1.7,
+        23,
+        21,
+        23,
+        -8,
+        60
+      ],
+      "studio": [
+        69.4,
+        46,
+        8.5,
+        24,
+        41.28,
+        -16,
+        35
+      ],
+      "haube": [
+        39,
+        41.4,
+        8,
+        25.5,
+        40.5,
+        -4.43,
+        52
+      ],
+      "helm": [
+        39.42,
+        46,
+        -50.5,
+        23.28,
+        43.68,
+        -29.64,
+        60
+      ],
+      "dach": [
+        82,
+        71,
+        35,
+        -4,
+        30,
+        -12,
+        54
+      ],
+      "platz": [
+        12.5,
+        1.7,
+        64,
+        7.2,
+        24,
+        0,
+        60
+      ],
+      "griff": [
+        36,
+        41,
+        1.8,
+        25.5,
+        38.94,
+        -4.42,
+        29
+      ],
+      "west": [
+        75,
+        37,
+        -100,
+        9,
+        29,
+        -5,
+        51
+      ],
+      "gesamt": [
+        82,
+        66,
+        120,
+        -2,
+        42,
+        1,
+        49
+      ],
+      "oben": [
+        28,
+        78,
+        -16,
+        24,
+        38,
+        -16,
+        53
+      ],
+      "fuss": [
+        29.3,
+        36,
+        -35,
+        23.28,
+        33.05,
+        -29.64,
+        48
+      ]
+    },
+    "kameraversatz": [
+      658,
+      0,
+      -384
+    ],
+    "browser": "Chromium, SwiftShader r128, 1800x1080",
+    "fehler_webgl": 0,
+    "validator": [
+      {
+        "f": "MOD-DOM-DACHREITER-01/dachreiter.glb",
+        "issues": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "examples": []
+      },
+      {
+        "f": "MOD-DOM-DACHREITER-01/dachreiter_fern.glb",
+        "issues": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "examples": []
+      }
+    ],
+    "vollspiel": false,
+    "mobil": false,
+    "anschluss_einheit": "Dreiecks-Paare mit Berührung, Rohkacheln vor domFrei",
+    "messlog": [
+      "revision 128",
+      "studio nah [192480, 0] 10 62",
+      "haube nah [152897, 0] 10 57",
+      "helm nah [269997, 0] 10 96",
+      "spiel nah [274551, 0] 10 90",
+      "platz nah [274551, 0] 10 90",
+      "abend nah [274551, 0] 10 90",
+      "gesamt nah [274551, 0] 10 90",
+      "dach nah [274309, 0] 10 88",
+      "west nah [281901, 0] 10 141",
+      "fuss nah [222081, 0] 10 71",
+      "oben nah [203341, 0] 10 67",
+      "griff nah [137277, 0] 10 40",
+      "griff aus [137277, 0] 10 40",
+      "studio alt [173224, 0] 0 53",
+      "studio fern [175712, 0] 6 58",
+      "spiel alt [255295, 0] 0 81",
+      "spiel fern [257783, 0] 6 86",
+      "studio nah [192480, 0] 10 62",
+      "pageerrors []"
+    ]
+  },
+  "dateihashes_sha256": {
+    "abend.jpg": "f437ee52b682a76d62424d9bc0c4f7be35d6b56f60b95077698f378dcf4e2283",
+    "dachreiter_fern.glb": "8a1a4b5f4fdd0fc60bbd00f947b5584bf491b84881d24b069e5e1878424fe947",
+    "dachanschluss.jpg": "ed1bbf4bbc7c4bc3b51cb7a3822ee8ed737bdc10581721a820d60936f138aa4d",
+    "studio.jpg": "fec1a208d2c0427feb5936ec306859807b4c7ed6dcca9a12ba1c754bef031a37",
+    "dachreiter.glb": "055818e2d51df787143e6b49d98cd1eae283403eb90ddabc03c8ba4f914d4239",
+    "analyse.md": "ed0fd537182a2001ecf80b8c8266aa08c011ec0dc6d394844cbaa89151d56b05",
+    "vierung.jpg": "4d2dced8c18c8808a2be280ecca8f630b7dfa0c9a26278010af9455925124748",
+    "fern.jpg": "74c0aeaf95fec0bdfbb723c0d89817b4856fbb3e204dc45bd2b0f5e1ec128346",
+    "hasenkamp.jpg": "a842323931c8aee766ae31442eb4dfcbf4a03a9decb2d8702ab3fe8134125ad1",
+    "LIZENZ.txt": "68635dea3213475b4fa86030fb5799bf5166693a9ae0c48183d5e4a85d3dbc7b",
+    "ao.jpg": "82c8796802ac0749c81f50d76c46a1db12f028e00f7379714f0afad524c9afb6",
+    "lager.jpg": "c739b00d337d0ce8e099073749ee03b60e762670cfdb84c0b5e1588c2113d68e",
+    "vergleich.jpg": "a131637a40d4fc7e5c1ad3094b94162d20f77966b9dbf96a51f45e9606f1b55f",
+    "gesamt.jpg": "d740f83909e1845982d546b5d2dfd7c6bfc1ce3a80fe9c202619c40a3c84bc93",
+    "vorschau.jpg": "9c529393f1208d637fb22bfc92a75e8e769bf111a281358bb53bd561e04eb8db"
+  }
+}

@@ -1,0 +1,614 @@
+{
+  "aabb_m": [
+    [
+      615.37592,
+      -0.018,
+      -403.77295
+    ],
+    [
+      630.87054,
+      27.57376,
+      -395.67487
+    ]
+  ],
+  "normalenfehler": 0,
+  "dreiecke": 19765,
+  "nutzdaten_bytes": 2877352,
+  "materialien": 7,
+  "ao_materialien": 7,
+  "ohne_ao_deckend": [],
+  "abend_materialien": [
+    "DNW_Muschelkalk",
+    "DNW_Abdeckung",
+    "DNW_Eichentor",
+    "DNW_Quader",
+    "DNW_Bleifeld",
+    "DNW_Eisen",
+    "DNW_Nischengrund"
+  ],
+  "max_textur_px": 1152,
+  "bilder": 14,
+  "gpu_mit_mips_bytes": 20086443,
+  "id": "MOD-DOM-NORDWEST-01",
+  "zweck": "Nordwestportal, Freitreppe, Rundbogenfenster, Giebelrad und westlicher Anschluss",
+  "einsatzort": "Dom zu Paderborn, Nordseite des Westquerhauses",
+  "masse_m": [
+    15.49462,
+    27.59176,
+    8.09808
+  ],
+  "pivot": [
+    0,
+    0,
+    0
+  ],
+  "ausrichtung": "Y hoch, Weltmeter wie dom.glb, Nordfront, keine weitere Transformation",
+  "position_xyz": [
+    0,
+    0,
+    0
+  ],
+  "rotation_y_rad": 0,
+  "frontpunkte_xz": [
+    [
+      630.75178,
+      -400.83895
+    ],
+    [
+      615.49307,
+      -399.50399
+    ]
+  ],
+  "mitte_xz": [
+    625.52475,
+    -400.38165
+  ],
+  "kachel_m": null,
+  "quelle": [
+    "https://digital.ub.uni-paderborn.de/ihd/content/pageview/429714",
+    "https://upload.wikimedia.org/wikipedia/commons/0/0c/Die_Bau-_und_Kunstdenkm%C3%A4ler_des_Kreises_Paderborn_-_im_auftrage_des_Provinzial-Verbandes_der_Provinz_Westfalen_%28IA_diebauundkunstde00ludo_3%29.pdf#page=173",
+    "https://commons.wikimedia.org/wiki/File:90691_PB_Dom_v_N_Westquerhaus_%2B_3_Langhausfenster.JPG",
+    "https://commons.wikimedia.org/wiki/File:90687_PB_Dom_NW_Querhaus_u._Westchor._v_NW.JPG"
+  ],
+  "lizenz": "CC0-1.0 GLB",
+  "belegt_oder_vorschlag": "Rekonstruktionsvorschlag mit historischer Ansicht und Plan",
+  "belegt": "1899 Zugang am Westquerhaus, drei Säulen je Seite, Dreipassabschluss, Stufen und Öffnungen. Acht Speichen der Giebelrose nach neuerer Aufnahme.",
+  "vorschlag": "Übertragung nach 1933, Maße, fünf Steigungen, Kapitellprofile, Bleifelder, Türfarbe, Beschläge und Übergang zur Bestandshülle",
+  "offen": "Geländehöhe, tatsächliche Treppengeometrie und Farbe 1933, Zugang innen, Spielkollision und Wege. Westturm selbst nicht verändert.",
+  "lod": "Rechner bis 52 m, zurück zur Originalhülle ab 61 m. Mobil aus. Ausblendung und Modul gleichzeitig schalten, Sperre unabhängig von Sichtweite.",
+  "regelstand": 5,
+  "licht": "DNW_Bleifeld bei Abend [0.051,0.031,0.015] linear. Tag und übrige Materialien passiv. Keine Lampen.",
+  "mittlere_helligkeit_0_255": {
+    "DNW_Muschelkalk": 167.2,
+    "DNW_Abdeckung": 82.7,
+    "DNW_Eichentor": 65.9,
+    "DNW_Quader": 170.2,
+    "DNW_Bleifeld": 56.0,
+    "DNW_Eisen": 64.6,
+    "DNW_Nischengrund": 50.3
+  },
+  "messung_helligkeit": "sRGB-Mittel der Albedo mit Materialfarbe vor Vertexfarbe, AO und Beleuchtung",
+  "ao": {
+    "strahlen": 40,
+    "reichweite_m": 1.15,
+    "staerke": 0.96,
+    "boden_y": 0.0,
+    "materialien": {
+      "DNW_Muschelkalk": {
+        "kante_px": 1152,
+        "flaeche_m2": 635.4,
+        "texel_pro_m": 36.1,
+        "abgetastet": 621886,
+        "belegung": 0.469,
+        "rot_mittel": 101.6,
+        "rot_p05": 0,
+        "sekunden": 8.5
+      },
+      "DNW_Abdeckung": {
+        "kante_px": 368,
+        "flaeche_m2": 63.4,
+        "texel_pro_m": 36.5,
+        "abgetastet": 83469,
+        "belegung": 0.616,
+        "rot_mittel": 118.3,
+        "rot_p05": 1,
+        "sekunden": 9.3
+      },
+      "DNW_Eichentor": {
+        "kante_px": 144,
+        "flaeche_m2": 9.2,
+        "texel_pro_m": 37.5,
+        "abgetastet": 10083,
+        "belegung": 0.486,
+        "rot_mittel": 200.0,
+        "rot_p05": 35,
+        "sekunden": 9.5
+      },
+      "DNW_Quader": {
+        "kante_px": 1080,
+        "flaeche_m2": 561.2,
+        "texel_pro_m": 36.0,
+        "abgetastet": 897088,
+        "belegung": 0.769,
+        "rot_mittel": 129.6,
+        "rot_p05": 6,
+        "sekunden": 17.2
+      },
+      "DNW_Bleifeld": {
+        "kante_px": 304,
+        "flaeche_m2": 44.5,
+        "texel_pro_m": 36.0,
+        "abgetastet": 73724,
+        "belegung": 0.798,
+        "rot_mittel": 190.1,
+        "rot_p05": 3,
+        "sekunden": 17.9
+      },
+      "DNW_Eisen": {
+        "kante_px": 184,
+        "flaeche_m2": 15.2,
+        "texel_pro_m": 37.3,
+        "abgetastet": 6303,
+        "belegung": 0.186,
+        "rot_mittel": 94.0,
+        "rot_p05": 4,
+        "sekunden": 18.1
+      },
+      "DNW_Nischengrund": {
+        "kante_px": 200,
+        "flaeche_m2": 18.3,
+        "texel_pro_m": 36.9,
+        "abgetastet": 28800,
+        "belegung": 0.72,
+        "rot_mittel": 45.9,
+        "rot_p05": 3,
+        "sekunden": 18.4
+      }
+    },
+    "sekunden": 18.4
+  },
+  "basis": {
+    "main": "9c3d9d59f7a4fbed8171f8ded842d7ed1a1bde46",
+    "dom.glb": "4c25d0e00a76cb0ac8e93240005fc7500207af18",
+    "aufbereitung/dom_paradies.glb": "d12db82010c58a3be29336eac23b48ae341ae7fd",
+    "aufbereitung/dom_west.glb": "654a0cc45e89200393f6aaddf46d2e9f7cb96cb2",
+    "portal.glb": "3e025711019dedd24603fc88e55640281667c8c2",
+    "aufbereitung": "f4c1ff846657433201fed5179dd8e96fcf144c3e",
+    "dom_querhaus_sued_glb": "803d488b43d7891d2ccda6a4db73ee56c4eb8db3",
+    "giebel_glb": "8f43da60e86ef5cd7c56db75d91efee1edce6558",
+    "langhaus_sued_glb": "0958a7640e7cff9846f047caa030a005ed4c24f7"
+  },
+  "einbau_bedingung": "Git-Blob dom.glb verifizieren, bei abweichender Hülle neu prüfen. Ohne Nahfilter gesperrt. Mit anderen Filtern vor Umnummerierung vereinigen.",
+  "ausblenden": {
+    "mesh": 0,
+    "einheit": "Dreiecke je Original-Primitive ab 0, beide Enden inklusive",
+    "anzahl": 679,
+    "primitive": {
+      "0": [
+        [
+          3028,
+          3640
+        ]
+      ],
+      "1": [
+        [
+          189,
+          209
+        ]
+      ],
+      "4": [
+        [
+          1824,
+          1847
+        ]
+      ],
+      "6": [
+        [
+          105,
+          125
+        ]
+      ]
+    }
+  },
+  "aus0": {
+    "0": [
+      [
+        3028,
+        3640
+      ]
+    ],
+    "1": [
+      [
+        189,
+        209
+      ]
+    ],
+    "4": [
+      [
+        1824,
+        1847
+      ]
+    ],
+    "6": [
+      [
+        105,
+        125
+      ]
+    ]
+  },
+  "lage": {
+    "ursprung_xz": [
+      625.52475,
+      -400.38165
+    ],
+    "west": [
+      -0.996194698,
+      0.087155743
+    ],
+    "nord": [
+      -0.087155743,
+      -0.996194698
+    ],
+    "tuer_xz": [
+      625.49259,
+      -400.74924
+    ],
+    "tuerbreite_m": 2.36
+  },
+  "sperre_xz": [
+    [
+      [
+        630.89474,
+        -400.731
+      ],
+      [
+        629.1514,
+        -400.57848
+      ],
+      [
+        628.91346,
+        -403.29809
+      ],
+      [
+        630.6568,
+        -403.45061
+      ]
+    ],
+    [
+      [
+        629.16136,
+        -400.57935
+      ],
+      [
+        615.42383,
+        -399.37747
+      ],
+      [
+        615.35672,
+        -400.14454
+      ],
+      [
+        629.09425,
+        -401.34642
+      ]
+    ],
+    [
+      [
+        628.56888,
+        -401.27034
+      ],
+      [
+        626.61634,
+        -401.09952
+      ],
+      [
+        626.53441,
+        -402.03594
+      ],
+      [
+        628.48695,
+        -402.20677
+      ]
+    ],
+    [
+      [
+        624.32509,
+        -400.89906
+      ],
+      [
+        622.37255,
+        -400.72823
+      ],
+      [
+        622.29062,
+        -401.66466
+      ],
+      [
+        624.24316,
+        -401.83548
+      ]
+    ],
+    [
+      [
+        628.50736,
+        -401.28504
+      ],
+      [
+        622.43058,
+        -400.75339
+      ],
+      [
+        622.21094,
+        -403.2638
+      ],
+      [
+        628.28773,
+        -403.79545
+      ]
+    ]
+  ],
+  "stufen_vorschlag": [
+    {
+      "kante_xz": [
+        [
+          628.21957,
+          -403.77142
+        ],
+        [
+          622.28225,
+          -403.25197
+        ]
+      ],
+      "y_m": 0.17
+    },
+    {
+      "kante_xz": [
+        [
+          627.98413,
+          -403.41052
+        ],
+        [
+          622.57678,
+          -402.93744
+        ]
+      ],
+      "y_m": 0.34
+    },
+    {
+      "kante_xz": [
+        [
+          627.74868,
+          -403.04963
+        ],
+        [
+          622.87131,
+          -402.62291
+        ]
+      ],
+      "y_m": 0.51
+    },
+    {
+      "kante_xz": [
+        [
+          627.51324,
+          -402.68873
+        ],
+        [
+          623.16585,
+          -402.30839
+        ]
+      ],
+      "y_m": 0.68
+    },
+    {
+      "kante_xz": [
+        [
+          627.2778,
+          -402.32784
+        ],
+        [
+          623.46038,
+          -401.99386
+        ]
+      ],
+      "y_m": 0.85
+    }
+  ],
+  "pruefboxen": [
+    {
+      "polygon_xz": [
+        [
+          634.20115,
+          -404.47342
+        ],
+        [
+          614.27725,
+          -402.7303
+        ],
+        [
+          614.12909,
+          -404.42383
+        ],
+        [
+          634.05298,
+          -406.16695
+        ]
+      ],
+      "y_m": [
+        0.08,
+        2.22
+      ],
+      "treffer_dreiecksgrenzen": 0
+    },
+    {
+      "polygon_xz": [
+        [
+          626.27377,
+          -400.99928
+        ],
+        [
+          624.67986,
+          -400.85983
+        ],
+        [
+          624.43844,
+          -403.61929
+        ],
+        [
+          626.03235,
+          -403.75874
+        ]
+      ],
+      "y_m": [
+        0.87,
+        3.01
+      ],
+      "treffer_dreiecksgrenzen": 0
+    }
+  ],
+  "nachbarn_abstand_aabb_xz_m": {
+    "D4": 93.63,
+    "D6": 115.37,
+    "D10": 106.16,
+    "Barthol": 11.75
+  },
+  "test": {
+    "browser": "Chromium, SwiftShader, Three.js r128, 1500 × 900. Kameras XYZ, Ziel XYZ und vertikaler FOV in Grad nach Szenenverschiebung (−658 / 0 / 384).",
+    "kameras": [
+      [
+        -35.4886,
+        1.7,
+        -30.1715,
+        -32.6919,
+        6.1,
+        -16.5635,
+        60
+      ],
+      [
+        -40.756,
+        1.7,
+        -22.6839,
+        -33.1296,
+        3.55,
+        -16.9769,
+        60
+      ],
+      [
+        -31.256,
+        1.7,
+        -21.3769,
+        -30.6977,
+        3.05,
+        -17.29,
+        60
+      ],
+      [
+        -34.7413,
+        1.7,
+        -42.2827,
+        -32.4927,
+        11,
+        -16.5809,
+        60
+      ],
+      [
+        -33.033,
+        22.95,
+        -22.7573,
+        -32.504,
+        22.6,
+        -16.7104,
+        47
+      ],
+      [
+        -41.2789,
+        9.3,
+        -32.6764,
+        -33.5325,
+        7,
+        -16.9918,
+        50
+      ],
+      [
+        -53.7065,
+        1.7,
+        -29.5815,
+        -39.4486,
+        9,
+        -15.7716,
+        60
+      ],
+      [
+        -57.1805,
+        49,
+        -46.3425,
+        -33.4714,
+        5,
+        -16.2945,
+        58
+      ],
+      [
+        -33.1725,
+        1.7,
+        -24.3512,
+        -32.484,
+        3.6,
+        -16.4813,
+        60
+      ]
+    ],
+    "tag_abend_kamera": 0,
+    "studio_kamera": 5,
+    "vergleich_kameras": [
+      0,
+      3
+    ],
+    "detail_kameras": [
+      2,
+      4
+    ],
+    "webgl_fehler": 0,
+    "validator_fehler": 0,
+    "validator_warnungen": 0,
+    "validator_info": "7 × IMAGE_NPOT_DIMENSIONS, WebGL2 empfohlen",
+    "spiel": "ungeprüft",
+    "wechsel_kamera_0": [
+      [
+        96,
+        160161,
+        0
+      ],
+      [
+        89,
+        141075,
+        0
+      ],
+      [
+        96,
+        160161,
+        0
+      ],
+      [
+        89,
+        141075,
+        0
+      ],
+      [
+        96,
+        160161,
+        0
+      ]
+    ],
+    "wechsel_format": "Nah/Fern/Nah/Fern/Nah, jeweils Drawcalls, Dreiecke inklusive Umgebung, WebGL-Fehler. Gleiche Pixel nach Rückkehr je Stufe."
+  },
+  "sha256": {
+    "LIZENZ.txt": "31591e37d14d0c01a6d7b8501b2917413a8cb4af83c36e253d245c0b9013565d",
+    "abend.jpg": "b26f7ef76febebd1ca4410a58f4e39ec0deaab87aa461887207dea2d1b44772d",
+    "analyse.md": "534ace84ba3c65dcd8548c501b0a9692a249513c48bcecdb4e481e9776e5dff6",
+    "detail.jpg": "93e63d9c7c11687fbd771d935ea2dceaefcdbf9241aecde1fac623800ea1fa52",
+    "nordwest.glb": "7587932cf0380aac7e14a02c669cde7eafe97e231f437d9559ec47167b38a40e",
+    "studio.jpg": "0ae21ed6dcaa076adc7e4cf9d9c25af6f3286e7cf61df7ee78a53d01db4e68a3",
+    "vergleich.jpg": "552b4c479ef1b340bb49f734a8423081fdc19809538791c948e3c4689d95bf0c",
+    "vorschau.jpg": "65e6fdec02a8da1a989f25340bbf7bf00689862c8dc81e8d72cc15c7536939a8"
+  }
+}

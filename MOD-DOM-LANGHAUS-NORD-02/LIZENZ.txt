@@ -1,0 +1,23 @@
+MOD-DOM-LANGHAUS-NORD-02 · Modell und eigene Bearbeitungen unter CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+Eigene Modellgeometrie, Materialanpassungen, Verglasung, AO, Messungen und Dokumentation.
+Externe Materialgrundlagen unter CC0 · https://polyhaven.com/license
+
+Rustic Stone Wall · Dimitrios Savva / Poly Haven
+https://polyhaven.com/a/rustic_stone_wall
+Feine Gesteinskörnung und Mikrorelief für Wand und Werkstein
+
+Rough Block Wall · Rob Tuytel / Poly Haven
+https://polyhaven.com/a/rough_block_wall
+Variation im Kalkstein, Rauheit und Mikrorelief
+
+Rusty Metal Sheet · Amal Kumar / Poly Haven
+https://polyhaven.com/a/rusty_metal_sheet
+Entsättigte Struktur, Rauheit und Relief für Falzblech und Eisen
+
+Sandstone Cracks · Rob Tuytel / Poly Haven
+https://polyhaven.com/a/sandstone_cracks
+Werkstein über die CC0-Projektfassung MAT-WERKSTEIN-01
+
+Eingabekarten und SHA-256 siehe materialquellen.json. Für Sandstone Cracks bezieht sich die Prüfsumme auf die im Projekt vorbearbeitete Eingabe.
+Alle Vergleichsbilder sind eigene Renderaufnahmen. Die Rechte am umgebenden Spielbestand bleiben unberührt. Für den Testboden wurde die Projektfassung MAT-GEHWEG-01 aus Cobblestone 04 von Charlotte Baglioni / Poly Haven verwendet (CC0, https://polyhaven.com/a/cobblestone_04). Der Testboden ist nur in den Vorschaubildern sichtbar. Keine Archivbilder oder fremden Modelle eingebettet.

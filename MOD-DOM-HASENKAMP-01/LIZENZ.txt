@@ -1,0 +1,9 @@
+MOD-DOM-HASENKAMP-01
+hasenkamp.glb und hasenkamp_fern.glb · eigene Geometrie, Farbgebung, Steinlagen, Glasraster und gebackene AO. CC0 1.0.
+Werkstein über MAT-WERKSTEIN-01, Rob Tuytel / Poly Haven, Sandstone Cracks, CC0.
+https://polyhaven.com/a/sandstone_cracks
+https://polyhaven.com/license
+karte.json und analyse.md · eigene Messungen und Dokumentation, CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+Alle JPGs sind eigene Browseraufnahmen im vorhandenen Projekt. Rechte am umgebenden Projektbestand bleiben unberührt.
+Keine historischen Fotos, Pläne oder fremden Modelle eingebettet.
