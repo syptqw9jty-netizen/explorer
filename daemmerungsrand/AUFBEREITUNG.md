@@ -22,7 +22,7 @@ Eckhaus, Bürgerhaus, Heising, Sparkasse und Heinrichsdorff sind damit reiner Da
 | `heinrichsdorff.glb` | MOD-HEINRICHSDORFF-01 | Eckenschatten gebacken (9 Materialien). Erledigt Teil 3/3 von MOD-ECKENSCHATTEN-01 | `w/zu/heinrichsdorff.glb` | **eingebaut v13-125** |
 | `heising.glb` | MOD-HEISING-02, Fassung 22:03 | unverändert (Eckenschatten von ChatGPT, geprüft: keine Flecken) | `w/zu/heising.glb` | **eingebaut v13-124** (`?v=3`, gleiche Datei) |
 | `sparkasse.glb` | MOD-SPARKASSE-01, Fassung 22:04 | unverändert (Eckenschatten von ChatGPT, Portal 142 Punkte nachgebessert) | `w/zu/sparkasse.glb` | **eingebaut v13-124** (`?v=2`, gleiche Datei) |
-| `schlechtendahl.glb` | MOD-SCHLECHTENDAHL-01 | Eckenschatten gebacken | – | **Lage offen**, siehe unten |
+| `schlechtendahl.glb` | MOD-SCHLECHTENDAHL-01 | Eckenschatten gebacken | – | **eingebaut v13-133**, rechter Nachbar 2 m versetzt |
 | `tuer_fuellung.glb`, `tuer_oberlicht.glb` | MOD-HAUSTUER-01 | Eckenschatten (Türholz) | `w/zu/tuer_fuellung.glb` | Tausch |
 | `tuer_fuellung_flach.glb`, `tuer_oberlicht_flach.glb` | MOD-HAUSTUER-01 | **flache Fassung** für Wände ohne Öffnung, siehe unten | Stauchung auf halbe Tiefe entfällt | **eingebaut v13-125** (Füllungstür) |
 | `auslage_zarnitz.glb` | MOD-AUSLAGE-01 | Eckenschatten (Backwaren) | – | Einbau offen (W02) |
@@ -71,7 +71,8 @@ Texturspeicher im Grafikspeicher (RGBA mit Mipmaps, ohne Kompression), in MB:
   nach dem GLTFLoader laden, Ordner `ktx2/basis/` mitliefern, dann einmal
   `LD.setKTX2Loader(new THREE.KTX2Loader().setTranscoderPath('w/zu/basis/').detectSupport(renderer))`.
   Erst danach KTX2-Dateien verwenden (die Erweiterung ist Pflicht, ohne Lader lädt das Modell nicht).
-- Umwandeln: `node tools/zulieferung/ktx2.mjs in.glb out.glb` (rund 2,5 min je Haus). Auf Wunsch wandle ich alle Leitbauten um.
+- Umwandeln: `node tools/zulieferung/ktx2.mjs in.glb out.glb` (2–7 min je Haus).
+- **Seit v13-133 im Spiel** (Entscheidung Nils 14.12.): alle 15 Leitbau- und Zubaudateien in `w/zu/` als KTX2, Lader eingebaut.
 
 ## Flache Haustür
 Heute: Türblatt 10,4 cm hinter der Zargenfront, im Spiel auf halbe Tiefe gestaucht (`O.scale.set(1,1,.5)`, `td=q.d+.094`).

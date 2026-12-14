@@ -2,6 +2,18 @@
 
 Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF.md` · Wegweiser: `WEGWEISER.md`
 
+## v13-133 (Aufbereitungs-Sitzung, 14.12. 05:20–06:50, Auftrag Nils an diese Sitzung 05:18: „Nachbarhäuser passend verschieben, keine neuen Fehler“, Kamp 15 prüfen, KTX2)
+- Ersetzt die Lösung aus v13-132 (beide Nachbarn und Hofbau herausgenommen, Flächen leer und gesperrt): Beide Sitzungen haben parallel daran gearbeitet.
+  Jetzt: linker Nachbar bleibt, rechter Nachbar 2 m versetzt, nur der Hofbau weicht; `B` aus v13-132 heißt hier `bs`.
+- Haus Schlechtendahl (Westernstraße 26) steht am Rechner (`LBH`): Modell 0,5 m rechts der Vergleichsmitte, alter Körper und sein Hinterbau weichen (`bs`),
+  der rechte Nachbar rückt 2 m ins Freie (`ver`, `lbVersatz`). Der Versatz läuft vor `fensterOrte`, damit Wandfenster, Bauteile und Fußlinien die neue Lage sehen
+  (erster Versuch danach: gezeichnete Fenster blieben an der alten Stelle, behoben). Kollision: `lbOcc` (Haus und Freitreppe gesperrt, alte Fläche frei).
+  Links verschwindet nur die Traufe des Modells in der höheren Nachbarwand. Geprüft im Spiel (Prüfmodus, feste Kameras, mit KTX2): `pruef/zu-schlechtendahl-spiel.jpg` (links erster Versuch, rechts Endstand). Dämmerung nicht geprüft.
+- KTX2: `KTX2Loader.js` + `w/zu/basis/`, `LD.setKTX2Loader` gleich nach dem Lader. Alle 15 Dateien in `w/zu/` als KTX2 (`?v=` erhöht). Ohne Lader (Handy) werden
+  diese Dateien ohnehin nicht geladen. Dateien zusammen 50 → 114 MB, Grafikspeicher rund ein Viertel.
+- Kamp 15 nicht eingebaut: Die Lieferung steht 4–5 m vor der Flucht der Bestandsblöcke in `t022` (einfache Kästen ohne Fenster). Zurücksetzen würde
+  zwei Blöcke halb anschneiden (offene Wände). Vorschlag in `BEDARF.md`.
+
 ## Aufbereitung der Zulieferung (Nacht 13./14.12., Claude, parallel zu den Runden) · kein Spielcode geändert
 - 19 Dateien einbaufertig auf Zweig `aufbereitung` (`w/zu/bereit/`), Übersicht und Einbauzahlen in `AUFBEREITUNG.md`.
 - Eckenschatten gebacken: Eckhaus, Bürgerhaus, Heinrichsdorff, Schlechtendahl, Haustüren, Auslage; neu und fein: Kamp 1/3/15, Dom Westbau.

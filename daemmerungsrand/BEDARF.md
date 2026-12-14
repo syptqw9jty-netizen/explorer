@@ -142,4 +142,14 @@ Stand 06:40 · v13-132 · Entscheidung Nils: Schlechtendahl steht in voller Brei
 | Rang | ID | Was | Wofür | Maße / Eigenschaften | Status |
 |---|---|---|---|---|---|
 | 1 | MOD-SCHLECHTENDAHL-NACHBARN-01 | Westernstraße 24 (links, bisher lokal x −22,4…−9,3, 12,3 m hoch) und 28 (rechts, bisher x 7,8…17,7, 9,4 m hoch) als Nahmodelle neben Nr. 26; dazu der Hofbau dahinter | schließt die beiden freien Flächen | Lokale Achsen von Nr. 26 (Pivot 177,18142 / 0,12666 / −94,94182, Drehung 0,33416). Frei sind links x −22,47…−9,2 und rechts x 9,2…18,3, Tiefe bis −14 m. Je Haus eigenes GLB, Pivot Frontmitte, Sperrfläche `sperre_xz` in der Karte | gebraucht |
+## Kamp 15 (Analyse 14.12., Aufbereitung)
+Die Front von MOD-KAMP15-01 liegt 4–5 m vor der Flucht der Bestandsblöcke in `t022` (Kamp 11–19 sind dort einfache Kästen ohne Fenster, Front
+lokal z −2 bis −6,5 m). Kamp 15 überdeckt die Fuge zweier Blöcke. Zwei saubere Wege, beide brauchen Zulieferung:
+1. Belegte Flucht prüfen (Kamp 1933, Gehwegbreite): Stimmt deine Front, liefern wir Kamp 13 und 17 als Modelle und ersetzen die Blöcke in einer Zeile.
+2. Stimmt die Bestandsflucht, Kamp 15 auf diese Flucht setzen und die Nachbarn 13/17 ebenso als Modelle liefern.
+
+| Rang | ID | Was | Wofür | Status |
+|---|---|---|---|---|
+| 1 | BEL-KAMP-FLUCHT-01 | Bauflucht Kamp 11–19 um 1933 (Abstand zur Gegenseite, Gehweg), Hausbreiten 13/15/17 | Lage Kamp 15 | gebraucht |
+| 2 | MOD-KAMP13-01, MOD-KAMP17-01 | Nachbarhäuser von Kamp 15 | geschlossene Zeile statt Blöcke | gebraucht |
 

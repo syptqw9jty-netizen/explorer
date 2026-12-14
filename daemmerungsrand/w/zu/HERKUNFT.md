@@ -24,3 +24,9 @@ Rohdaten, Karten und Lizenzen liegen auf dem Zweig `zulieferung`. Hier liegt nur
 | dom_giebel_sued.glb | MOD-DOM-GIEBEL-SUED-01 (direkt vom Zweig `zulieferung`) | Eigenbau von ChatGPT am Bestandsmodell, Nachweise in der Lieferung | CC0 | Südgiebel des Ostquerhauses, bis 85 m (Rechner) |
 | rathaus_aussen_korpus.glb, rathaus_aussen_details.glb | MOD-RATHAUS-1933-01 (direkt vom Zweig `zulieferung`) | Bestandsmodell `v/m/rh_nah.glb`, von ChatGPT aufgeteilt und mit Eckenschatten versehen; Lizenz und Nachweise in der Lieferung | wie Bestand, siehe `LIZENZ.txt` der Lieferung | Nahfassung des Rathauses (Rechner) |
 | schlechtendahl.glb | MOD-SCHLECHTENDAHL-01, Eckenschatten aus der Aufbereitung | Eigenbau von ChatGPT nach Bildbeleg (Bürgerhaus von 1798 mit Freitreppe), Nachweise auf dem Zweig `zulieferung` | CC0 | Westernstraße 26 (Rechner); Breite und Lage sind Vorschlag |
+| schlechtendahl.glb | MOD-SCHLECHTENDAHL-01, Eckenschatten aus der Aufbereitung | Eigenbau von ChatGPT nach Bildbeleg | CC0 | Westernstraße 26 (Rechner), rechter Nachbar 2 m versetzt (`LBH`, `lbVersatz`) |
+
+**KTX2 (v13-133):** Alle Leitbauten und Zubauten oben (außer Rathaus) liegen seit v13-133 mit KTX2-Texturen vor (UASTC, im Grafikspeicher BC7/ASTC/ETC2;
+ein Viertel des Speichers, Bild unverändert). Erzeugt mit `tools/zulieferung/ktx2.mjs` aus den JPG-Fassungen (diese auf Zweig `aufbereitung`).
+`KTX2Loader.js` = three.js r128 `examples/jsm/loaders/KTX2Loader.js` als klassisches Skript gebündelt (MIT). `basis/basis_transcoder.*` aus three.js r128 (Basis Universal, Apache-2.0).
+
