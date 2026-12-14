@@ -129,6 +129,7 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Ultra-Stufe mit Umgebungsschatten an Eckhaus und Bürgerhaus in der Dämmerung: keine Fehler.
 - Figuren am Marienplatz (03:35): 128 Figuren über rund 100 Sekunden sechsmal abgefragt, keine stand auf einer gesperrten Fläche im Umkreis
   von 120 m um die neue Zeile. Fahrzeuge nicht geprüft.
+- Abschlusslauf v13-129 (04:00–04:13): Strecke Bahnhof bis Westernstraße in der Dämmerung mit Figuren, zehn Kameras, keine Fehler (`pruef/r11-strecke-daemmerung.jpg`).
 
 ## Auswertung der Nacht (Stand 03:20)
 **Schneller als gedacht**
