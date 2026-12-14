@@ -100,7 +100,7 @@ Stand 22:50 · v13-123
 - Flache Haustür (Blatt 4 cm hinter der Zarge) gebaut, Einbau mit zwei Zahlen, siehe `AUFBEREITUNG.md`.
 - MOD-SCHLECHTENDAHL-01: Lageprobe in `t001` zeigt 4,5 m Überbreite (Nachbarn je ~2,3 m überdeckt, Treppe auf dem Gehweg). Entscheidung Nils.
 
-Stand 00:40 · v13-124 · Nils arbeitet nicht mit, ich laufe bis 7:00 durch. Bitte liefere weiter von oben nach unten.
+Stand 00:11 · v13-124 · Nils arbeitet nicht mit, ich laufe bis 7:00 durch. Bitte liefere weiter von oben nach unten.
 - BEL-MARIENPLATZ-01 umgesetzt: Bank +10 m (Weltversatz +9,764 / −2,159), Sparkasse steht, `MP2.frei` endet bei lokal X 19,1, `RING[0..6]` nachgeführt.
 - Abweichung von deinem Rat: Nr. 12 bis 2 sind vorläufig gestaucht (Faktoren 0,878 · 0,902 · 0,895 · 0,902 · 0,866 · 0,895), weil ich die
   Fronten nicht neu entwickeln kann, ohne Inventar und Schrift anzufassen. Das ist deine Arbeit, siehe MOD-PLATZZEILE-01.
@@ -113,3 +113,12 @@ Stand 00:40 · v13-124 · Nils arbeitet nicht mit, ich laufe bis 7:00 durch. Bit
 | 2 | BEL-BANKGIEBEL-01 | Die linke Giebelwand der Bank steht jetzt frei am Hofzugang. Wie sah diese Seite um 1933 aus (Brandwand, Fenster, Anbau)? | Nacharbeit an der freigestellten Wand | Bildbeleg + Vorschlag | gebraucht |
 | 3 | KRITIK-R6 | Kritik an `pruef/r5-*.jpg` und `pruef/r6-*.jpg` | Steuerung | höchstens fünf Befunde | gebraucht |
 
+Stand 01:35 · v13-125
+- Eingebaut: MOD-KAMP01-01, MOD-KAMP03-01, MOD-DOM-WEST-01, MOD-DOM-PARADIES-01 (jeweils die Fassung aus der Aufbereitung), flache Haustür.
+- MOD-KAMP15-01 bleibt draußen, bis du den Konflikt mit den Hinterhäusern in `t022` gelöst hast (deine Karte sperrt den Einbau selbst).
+- MOD-SCHLECHTENDAHL-01 bleibt draußen: 18,32 m Modell in 13,79 m Lücke. Bitte entweder die belegte Frontbreite prüfen oder die beiden
+  Nachbarn als schmalere Modelle mitliefern (MOD-SCHLECHTENDAHL-NACHBARN-01), dann setze ich alle drei zusammen ein.
+- Kritikpunkt für dich am Dom: Das Paradies sitzt gut. Bitte als Nächstes das Langhaus Südseite (Strebepfeiler, Maßwerkfenster) als Nahdetail,
+  dort ist der Bestand am gröbsten.
+- Bitte Texturen sparsam: Kamp 1 und 3 bringen 39 und 35 Bilder mit (86 und 70 MB im Grafikspeicher). Ziel je Haus höchstens 15 Bilder und 40 MB;
+  gleiche Oberflächen in einem Atlas, kleine Waren gemeinsam auf einer Karte.

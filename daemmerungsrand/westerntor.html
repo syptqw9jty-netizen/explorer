@@ -647,7 +647,7 @@ var HG={},chunks=[];
 var OC={},OCN=0;
 var stadtKachelFehlt={d:null};
 function occT(i,j){if(i<0||j<0||i>=11||j>=9)return stadtKachelFehlt;var k=i+'_'+j,t=OC[k];if(t)return t;t=OC[k]={d:null};var im=new Image();im.crossOrigin='anonymous';im.onload=function(){var c=document.createElement('canvas');c.width=c.height=500;var g=c.getContext('2d');g.drawImage(im,0,0);var px=g.getImageData(0,0,500,500).data,d=new Uint8Array(250000),q;for(q=0;q<250000;q++)d[q]=px[q*4]>127?1:0;t.d=d;c.width=c.height=1};im.src='w/occ/'+k+'.png';return t}
-function occAt(x,z){var _m2=mp2Occ(x,z);if(_m2>=0)return _m2;if(SWIM.in&&Math.abs(x-me.x)<2.5&&Math.abs(z-me.z)<2.5)return 0;if(BOOT.in&&Math.abs(x-BOOT.x)<4&&Math.abs(z-BOOT.z)<4)return 0;/* im Boot: Platz der Figur gilt als frei, sonst schiebt die Kollision sie jedes Bild ans Ufer (Bild sprang hin und her) */if(flpIn(x,z))return flpFrei(x,z)?0:1;if((PAD.M||PAD.L)&&padNass(x,z))return 1;if(landIn(x,z))return 0;if(typeof UM!=='undefined'&&umIn(x,z))return umFrei(x,z)?0:1;if(sybIn(x,z))return sybFrei(x,z)?0:1;if(vbIn(x,z))return vbFrei(x,z)?0:1;if(gbIn(x,z)){var gq=gbUT(x,z);return gbStand(gq[0],gq[1],GB.v,0.05)===null?1:0}var gx=(x+1250)*2,gz=(z+1350)*2;
+function occAt(x,z){var _m2=mp2Occ(x,z);if(_m2>=0)return _m2;if(zbSchnitt(x,z))return 1;if(SWIM.in&&Math.abs(x-me.x)<2.5&&Math.abs(z-me.z)<2.5)return 0;if(BOOT.in&&Math.abs(x-BOOT.x)<4&&Math.abs(z-BOOT.z)<4)return 0;/* im Boot: Platz der Figur gilt als frei, sonst schiebt die Kollision sie jedes Bild ans Ufer (Bild sprang hin und her) */if(flpIn(x,z))return flpFrei(x,z)?0:1;if((PAD.M||PAD.L)&&padNass(x,z))return 1;if(landIn(x,z))return 0;if(typeof UM!=='undefined'&&umIn(x,z))return umFrei(x,z)?0:1;if(sybIn(x,z))return sybFrei(x,z)?0:1;if(vbIn(x,z))return vbFrei(x,z)?0:1;if(gbIn(x,z)){var gq=gbUT(x,z);return gbStand(gq[0],gq[1],GB.v,0.05)===null?1:0}var gx=(x+1250)*2,gz=(z+1350)*2;
 if((gx<0||gz<0||gx>=5500||gz>=4500)&&suedAktiv()&&suedInStadt(x,z)&&umStrNah(x,z,3.8))return 0;
 if(gx<0||gz<0||gx>=5500||gz>=4500)return padWegProbe(x,z,0)!==null?0:1;var i=Math.floor(gx/500),j=Math.floor(gz/500),t=occT(i,j);if(!t.d)return 0;return t.d[(Math.floor(gz)-j*500)*500+Math.floor(gx)-i*500]}
 /* Bodenhöhe aus dem Modell (Gehwege, Rasenkanten, Inseln liegen 10–20 cm über der Fahrbahn), in 0,5-cm-Schritten */
@@ -1339,7 +1339,7 @@ function zlKnoten(o){if(!ZL.an)return;var N=['14','12','10','8','6','4','2'],dx=
 var MP2={an:false,s:0,o:null,x:425.31,z:-208.063,r:-0.0825,em:[],O:[],
   H:[{f:'w/zu/heising.glb?v=3',lx:0,lz:0,b:[-6.45,6.45,-12.95,1.95]},
      {f:'w/zu/sparkasse.glb?v=2',lx:11.65,lz:-.018,b:[5.85,17.25,-12.1,.4]},
-     {f:'w/zu/heinrichsdorff.glb',lx:-10.71,lz:-.018,b:[-15.35,-5.85,-11.95,1.55]}],
+     {f:'w/zu/heinrichsdorff.glb?v=2',lx:-10.71,lz:-.018,b:[-15.35,-5.85,-11.95,1.55]}],
   frei:[5.85,23.3,-18.6,3.7]};
 try{MP2.an=HD.an&&!/[?&]mp2=0/.test(location.search);MP2.c=Math.cos(MP2.r);MP2.sn=Math.sin(MP2.r);
   /* Die Sparkasse (Nr. 2a) steht noch nicht: An ihrem Platz steht im Spiel die ausgebaute Commerz- und Privatbank. Erst wenn die Zeile
@@ -1349,7 +1349,7 @@ try{MP2.an=HD.an&&!/[?&]mp2=0/.test(location.search);MP2.c=Math.cos(MP2.r);MP2.s
 function mp2Lok(x,z,o){var dx=x-MP2.x,dz=z-MP2.z;o[0]=dx*MP2.c-dz*MP2.sn;o[1]=dx*MP2.sn+dz*MP2.c;return o}
 var _mp2=[0,0];
 /* wo Kachelgeometrie weicht: die drei Grundrisse und das alte Nachbarhaus */
-function mp2Schnitt(x,z){if(lbSchnitt(x,z))return true;if(!MP2.an||MP2.s===9)return false;if(Math.abs(x-MP2.x)>40||Math.abs(z-MP2.z)>40)return false;var p=mp2Lok(x,z,_mp2),i,b;for(i=0;i<MP2.H.length;i++){b=MP2.H[i].b;if(p[0]>b[0]&&p[0]<b[1]&&p[1]>b[2]&&p[1]<b[3])return true}b=MP2.frei;return !!b&&p[0]>b[0]&&p[0]<b[1]&&p[1]>b[2]&&p[1]<b[3]}
+function mp2Schnitt(x,z){if(lbSchnitt(x,z)||zbSchnitt(x,z))return true;if(!MP2.an||MP2.s===9)return false;if(Math.abs(x-MP2.x)>40||Math.abs(z-MP2.z)>40)return false;var p=mp2Lok(x,z,_mp2),i,b;for(i=0;i<MP2.H.length;i++){b=MP2.H[i].b;if(p[0]>b[0]&&p[0]<b[1]&&p[1]>b[2]&&p[1]<b[3])return true}b=MP2.frei;return !!b&&p[0]>b[0]&&p[0]<b[1]&&p[1]>b[2]&&p[1]<b[3]}
 /* Begehbarkeit: -1 = nicht zuständig, 1 = Haus, 0 = frei (Gasse und Vorplatz, wo das alte Nachbarhaus stand) */
 function mp2Occ(x,z){if(!MP2.an||MP2.s!==2)return -1;if(Math.abs(x-MP2.x)>40||Math.abs(z-MP2.z)>40)return -1;var p=mp2Lok(x,z,_mp2),i,b;for(i=1;i<MP2.H.length;i++){b=MP2.H[i].b;if(p[0]>b[0]&&p[0]<b[1]&&p[1]>b[2]&&p[1]<b[3]-.35)return 1}b=MP2.frei;return b&&p[0]>b[0]&&p[0]<b[1]&&p[1]>b[2]&&p[1]<b[3]?0:-1}
 function mp2Laden(){if(!MP2.an||MP2.s)return;MP2.s=1;var da=0;MP2.H.forEach(function(h){LD0(h.f,function(g){var o=g.scene;o.position.set(MP2.x+h.lx*MP2.c+h.lz*MP2.sn,0,MP2.z-h.lx*MP2.sn+h.lz*MP2.c);o.rotation.y=MP2.r;
@@ -1365,8 +1365,8 @@ function mp2Tick(){if(MP2.s!==2)return;var d=Math.hypot(camera.position.x-MP2.x,
 mp2Laden();
 /* Weitere Leitbauten (Modelle von ChatGPT nach der Bestandskachel, mit echten Laibungen): Sie ersetzen am Rechner den gleich großen
    Kachelkörper. b = Schnittrechteck in Hausachsen (x entlang der Front, z zur Straße), pf = Seiten mit Traufpflaster. ?lb=0 schaltet ab. */
-var LBH=[{f:'w/zu/eckhaus.glb',x:19.37445362,y:.12666158,z:-34.04312325,r:-1.6860295147,b:[-7.24,7.6,-11.9,.6]},
-        {f:'w/zu/buergerhaus.glb',ohnePfl:1,x:102.54379401,y:.12666158,z:-60.72840078,r:.4314007266,b:[-6.75,6.75,-13.75,.6]}];
+var LBH=[{f:'w/zu/eckhaus.glb?v=2',x:19.37445362,y:.12666158,z:-34.04312325,r:-1.6860295147,b:[-7.24,7.6,-11.9,.6]},
+        {f:'w/zu/buergerhaus.glb?v=2',ohnePfl:1,x:102.54379401,y:.12666158,z:-60.72840078,r:.4314007266,b:[-6.75,6.75,-13.75,.6]}];
 var LBan=false;try{LBan=HD.an&&!/[?&]lb=0/.test(location.search);LBH.forEach(function(h){h.c=Math.cos(h.r);h.s=Math.sin(h.r)})}catch(e){}
 function lbSchnitt(x,z){if(!LBan)return false;for(var i=0;i<LBH.length;i++){var h=LBH[i];if(h.aus)continue;var dx=x-h.x,dz=z-h.z;if(dx*dx+dz*dz>900)continue;var lx=dx*h.c-dz*h.s,lz=dx*h.s+dz*h.c,b=h.b;if(lx>b[0]&&lx<b[1]&&lz>b[2]&&lz<b[3])return true}return false}
 function lbLaden(){if(!LBan)return;LBH.forEach(function(h){LD0(h.f,function(g){var o=g.scene,alt=HD.L2,scheiben=[];o.position.set(h.x,h.y,h.z);o.rotation.y=h.r;o.updateMatrixWorld(true);
@@ -1381,6 +1381,20 @@ function lbLaden(){if(!LBan)return;LBH.forEach(function(h){LD0(h.f,function(g){v
       if(!h.ohnePfl)lbPfl(G,P,0,n0);for(var i=n0;i<HD.Z.length;i++)HD.Z[i][5]=2;
 }catch(x){window.__hdErr='lb '+x}
     HD.frei=0;HD.hell=0;HD.L2=alt;h.o=o;scene.add(o)},undefined,function(){h.aus=1})})}
+/* Zubauten abseits der Strecke (Modelle von ChatGPT, Eckenschatten aus der Aufbereitung): Sie laden erst in der Nähe.
+   Mit Grundriss G ersetzen sie Kachelkörper und sperren die Fläche; ohne G ergänzen sie ein vorhandenes Modell (Dom) nur aus der Nähe. ?zb=0 schaltet ab. */
+var ZB=[{f:'w/zu/dom_west.glb',cx:608.5,cz:-381.9,weit:95},
+        {f:'w/zu/dom_paradies.glb',cx:627.8,cz:-358,weit:95},
+        {f:'w/zu/kamp01.glb',x:539.5952,y:.16,z:-142.5523,r:-.9764105,weit:150,G:[[537.4,-145.8],[541.7904,-139.3046],[549.5451,-144.5462],[546.397,-149.2037]]},
+        {f:'w/zu/kamp03.glb',x:543.9828,y:.16,z:-136.0611,r:-.9764105,weit:150,G:[[541.7904,-139.3046],[546.1752,-132.8175],[550.6242,-135.8247],[546.2394,-142.3118]]}];
+var ZBan=false;try{ZBan=HD.an&&!/[?&]zb=0/.test(location.search);ZB.forEach(function(h){if(h.G){var a=1e9,b=-1e9,c=1e9,d=-1e9;h.G.forEach(function(q){a=Math.min(a,q[0]);b=Math.max(b,q[0]);c=Math.min(c,q[1]);d=Math.max(d,q[1])});h.bb=[a,b,c,d];h.cx=(a+b)/2;h.cz=(c+d)/2}})}catch(e){}
+function zbSchnitt(x,z){if(!ZBan)return false;for(var i=0;i<ZB.length;i++){var h=ZB[i],b=h.bb;if(b&&!h.aus&&x>=b[0]&&x<=b[1]&&z>=b[2]&&z<=b[3]&&imP(h.G,x,z))return true}return false}
+function zbTick(){if(!ZBan)return;for(var i=0;i<ZB.length;i++){var h=ZB[i],d=Math.hypot(camera.position.x-h.cx,camera.position.z-h.cz);if(h.o)h.o.visible=d<h.weit;else if(!h.s&&d<h.weit+15){h.s=1;zbLaden(h)}}}
+function zbLaden(h){LD0(h.f,function(g){var o=g.scene;if(h.G){o.position.set(h.x,h.y,h.z);o.rotation.y=h.r}
+    o.traverse(function(c){if(!c.isMesh)return;var m=c.material,n=m.name||'';c.castShadow=!m.transparent;c.receiveShadow=true;['map','normalMap','roughnessMap','emissiveMap','aoMap'].forEach(function(k){if(m[k])m[k].anisotropy=ANI});
+      var ab=m.userData&&m.userData.abend_emissive_linear;if(ab&&ab.length===3&&MP2.em.indexOf(m)<0){m.emissive.setRGB(ab[0],ab[1],ab[2]);m.emissiveIntensity=0;MP2.em.push(m)}
+      if(/Scheibe$|glas$|Glas dunkel$/.test(n)){m.roughness=Math.min(m.roughness,.2);m.envMapIntensity=1}});
+    o.updateMatrixWorld(true);h.o=o;scene.add(o);window.__zb=(window.__zb||0)+1},undefined,function(){h.aus=1})}
 function lbPfl(G,P,nr,n0){if(!HD.wi){if(nr<60)setTimeout(function(){lbPfl(G,P,nr+1,HD.Z.length)},1500);return}var fr=HD.frei;HD.frei=1;n0=HD.Z.length;try{hdPflaster(G,P,0)}catch(e){window.__hdErr='lbpfl '+e}HD.frei=fr;for(var i=n0;i<HD.Z.length;i++)HD.Z[i][5]=2}
 lbLaden();
 function hdIn(P,s,y){for(var i=0;i<P.length;i+=6){var x1=P[i],y1=P[i+1],x2=P[i+2],y2=P[i+3],x3=P[i+4],y3=P[i+5],d=(y2-y3)*(x1-x3)+(x3-x2)*(y1-y3);if(Math.abs(d)<1e-9)continue;var u=((y2-y3)*(s-x3)+(x3-x2)*(y-y3))/d,v=((y3-y1)*(s-x3)+(x1-x3)*(y-y3))/d;if(u>=-.001&&v>=-.001&&u+v<=1.001)return i}return -1}
@@ -1393,7 +1407,7 @@ function hdGruppe(q,mi){var P=q._t,Lg=q.s1-q.s0,ev=q.ev>1e8?q.ym:q.ev,i,k,bi,fi,
       for(fi=0;fi<14;fi++){var yb=1.70+3.1*fi;if(yb+1.9>=ev)break;
         if(fi===0&&bi===tb&&nb>1.5){i=hdIn(P,sc,1.3);
           if(i>=0&&!hdHat(q,P,i)&&hdIn(P,sc-.6,.5)>=0&&hdIn(P,sc+.6,2.3)>=0){tuer=sc;
-            if(HD.T&&HD.TL){var td=q.d+.094;/* Türblatt liegt im Modell 16 cm hinter der Zarge; mit halber Tiefe steht die Zarge 9 cm vor der Wand */HD.TL.push(-q.nz*sc+q.nx*td,.165,q.nx*sc+q.nz*td,q.nx,q.nz)}
+            if(HD.T&&HD.TL){var td=q.d+.047;/* Türblatt liegt im Modell 16 cm hinter der Zarge; mit halber Tiefe steht die Zarge 9 cm vor der Wand */HD.TL.push(-q.nz*sc+q.nx*td,.165,q.nx*sc+q.nz*td,q.nx,q.nz)}
             else{hdBox(q,sc-.555,1.345,.025,.09,2.35,.05,.42,.39,.34,-1);hdBox(q,sc+.555,1.345,.025,.09,2.35,.05,.42,.39,.34,-1);hdBox(q,sc,2.475,.03,1.2,.09,.06,.42,.39,.34,-1)}
             hdBox(q,sc,.185,.10,1.14,.05,.20,.50,.48,.43,-1);
             if(HD.P){HD.P.tu=HD.P.tu||[];HD.P.tu.push(q.nx,q.nz,q.d,sc)}}
@@ -1461,16 +1475,16 @@ function hdBau(sc,L,weit,mat){var n=L.length/12,i,Z={},k;if(!n)return;
     m.name='Hausbauteile';m.castShadow=!mat;m.receiveShadow=true;m.matrixAutoUpdate=false;m.visible=Math.hypot(cx-me.x,cz-me.z)<weit;HD.Z.push([m,cx,cz,weit,performance.now(),0]);sc.add(m)}
   HD.n+=n;HD.k++}
 /* Haustüren (MOD-HAUSTUER-01 von ChatGPT): eine Füllungstür mit Zarge an jeder gezeichneten Tür der einfachen Häuser, Holzton je Haus verschieden */
-function hdTuerLaden(){if(!HD.an||HD.T)return;LD0('w/zu/tuer_fuellung.glb',function(g){g.scene.updateMatrixWorld(true);var P=[];g.scene.traverse(function(c){if(c.isMesh){['map','normalMap'].forEach(function(k){if(c.material[k])c.material[k].anisotropy=ANI});P.push({g:c.geometry,m:c.material,M:c.matrixWorld.clone(),holz:/holz/i.test(c.material.name||'')})}});if(P.length)HD.T=P},undefined,function(){})}
+function hdTuerLaden(){if(!HD.an||HD.T)return;LD0('w/zu/tuer_fuellung_flach.glb',function(g){g.scene.updateMatrixWorld(true);var P=[];g.scene.traverse(function(c){if(c.isMesh){['map','normalMap'].forEach(function(k){if(c.material[k])c.material[k].anisotropy=ANI});P.push({g:c.geometry,m:c.material,M:c.matrixWorld.clone(),holz:/holz/i.test(c.material.name||'')})}});if(P.length)HD.T=P},undefined,function(){})}
 function hdTueren(sc,L){if(!L||!L.length||!HD.T)return;var n=L.length/5,Z={},i,k,O=new THREE.Object3D(),M=new THREE.Matrix4(),C=new THREE.Color(),TON=[[1.7,1.7,1.7],[1.1,1.2,1.05],[1.4,1.1,.92],[1.,.96,.92],[1.9,1.75,1.5]];/* KRITIK-R3 Nr. 2: Türblätter heller, damit die Füllungen im Schatten lesbar bleiben */
   for(i=0;i<n;i++){if(HD.sn&&(imSchnitt(L[i*5],L[i*5+2])||mp2Schnitt(L[i*5],L[i*5+2])))continue;k=Math.floor(L[i*5]/64)+'_'+Math.floor(L[i*5+2]/64);(Z[k]=Z[k]||[]).push(i)}
   for(k in Z){var I=Z[k],cx=0,cz=0;for(i=0;i<I.length;i++){cx+=L[I[i]*5]/I.length;cz+=L[I[i]*5+2]/I.length}
-    HD.T.forEach(function(p){var m=new THREE.InstancedMesh(p.g,p.m,I.length);for(i=0;i<I.length;i++){var j=I[i]*5;O.position.set(L[j],L[j+1],L[j+2]);O.rotation.y=Math.atan2(L[j+3],L[j+4]);O.scale.set(1,1,.5);O.updateMatrix();M.multiplyMatrices(O.matrix,p.M);m.setMatrixAt(i,M);
+    HD.T.forEach(function(p){var m=new THREE.InstancedMesh(p.g,p.m,I.length);for(i=0;i<I.length;i++){var j=I[i]*5;O.position.set(L[j],L[j+1],L[j+2]);O.rotation.y=Math.atan2(L[j+3],L[j+4]);O.scale.set(1,1,1);O.updateMatrix();M.multiplyMatrices(O.matrix,p.M);m.setMatrixAt(i,M);
         if(p.holz){var t=TON[Math.floor((Math.abs(Math.sin(L[j]*12.9898+L[j+2]*78.233)*43758.5453)%1)*TON.length)];C.setRGB(t[0],t[1],t[2]);m.setColorAt(i,C)}}
       m.name='Haustüren';m.castShadow=false;m.receiveShadow=true;m.frustumCulled=false;m.matrixAutoUpdate=false;m.visible=Math.hypot(cx-me.x,cz-me.z)<120;HD.Z.push([m,cx,cz,120,performance.now(),2]);sc.add(m)})}
   HD.tn=(HD.tn||0)+n}
 hdTuerLaden();
-function hdTick(){mp2Tick();if(!HD.Z.length)return;var i,e,d,k=QS.stufe==='hd'?.6:QS.stufe==='ultra'?1.1:.85;/* Sichtweite der Bauteile folgt der Grafikstufe */for(i=HD.Z.length-1;i>=0;i--){e=HD.Z[i];if(!e[0].parent||!e[0].parent.parent){HD.Z.splice(i,1);continue}d=Math.hypot(e[1]-camera.position.x,e[2]-camera.position.z);e[0].visible=d<e[3]*k;e[0].castShadow=d<Math.min(110,e[3])*k;
+function hdTick(){mp2Tick();zbTick();if(!HD.Z.length)return;var i,e,d,k=QS.stufe==='hd'?.6:QS.stufe==='ultra'?1.1:.85;/* Sichtweite der Bauteile folgt der Grafikstufe */for(i=HD.Z.length-1;i>=0;i--){e=HD.Z[i];if(!e[0].parent||!e[0].parent.parent){HD.Z.splice(i,1);continue}d=Math.hypot(e[1]-camera.position.x,e[2]-camera.position.z);e[0].visible=d<e[3]*k;e[0].castShadow=d<Math.min(110,e[3])*k;
     /* Handgebaute Orte laden oft später als die Kachel: nach 8 s und nach 45 s noch einmal prüfen und Bauteile dort ausblenden */
     if(e[5]<2&&performance.now()-e[4]>(e[5]?45000:8000)){e[5]++;var A=e[0].instanceMatrix.array,j,weg=0;for(j=0;j<A.length;j+=16)if(A[j+13]>-9000&&(imSchnitt(A[j+12],A[j+14])||mp2Schnitt(A[j+12],A[j+14]))){A[j]=A[j+1]=A[j+2]=A[j+4]=A[j+5]=A[j+6]=A[j+8]=A[j+9]=A[j+10]=0;A[j+13]=-9999;weg++}if(weg)e[0].instanceMatrix.needsUpdate=true}}}
 function fensterOrte(sc){var H={},X=[0,0,0,0,0,0,0,0,0];sc.traverse(function(o){if(!o.isMesh||!/^Fenster|^Glas dunkel|^Scheibe|^Leuchtglas/.test(o.material.name||''))return;var p=o.geometry.attributes.position,ix=o.geometry.index,e=o.matrixWorld.elements,t,m,pk=p.normalized?1/32767:1;if(!ix)return;
@@ -1494,7 +1508,9 @@ function fensterUV(g,o){var ix=g.index,p=g.attributes.position;if(!ix||!p||ix.co
     for(i=0;i<4;i++)for(j=i+1;j<4;j++){var dx=p.getX(ids[i])-p.getX(ids[j]),dz=p.getZ(ids[i])-p.getZ(ids[j]),d=dx*dx+dz*dz;if(d>bd){bd=d;A=ids[i];B=ids[j]}}
     var ax=p.getX(B)-p.getX(A),az=p.getZ(B)-p.getZ(A);
     // Gardinen und Rahmen behalten beim erneuten Laden derselben Kachel ihren Zustand.
-    var r1=umHash(A+17,t+31),r2=umHash(t+101,B+53),fb=Math.sqrt(bd)*ms,fh=(y1-y0)*ms;if(HD.hell)r1*=.6;for(i=0;i<4;i++){var h=(p.getX(ids[i])-p.getX(A))*ax+(p.getZ(ids[i])-p.getZ(A))*az;uv[ids[i]*2]=h>bd*0.5?1:0;uv[ids[i]*2+1]=p.getY(ids[i])>(y0+y1)/2?1:0;fw[ids[i]*2]=r1;fw[ids[i]*2+1]=r2;if(gr){gr[ids[i]*2]=fb;gr[ids[i]*2+1]=fh}}
+    var r1=umHash(A+17,t+31),r2=umHash(t+101,B+53),fb=Math.sqrt(bd)*ms,fh=(y1-y0)*ms;if(HD.hell)r1*=.6;else if(gr&&E){/* Rechner: Rahmenfarbe je Hausflucht einheitlich statt je Fenster gewürfelt (70 % hell, 18 % grün, 12 % braun); Gardinen bleiben je Fenster verschieden */
+      var _tx=E[0]*ax+E[8]*az,_tz=E[2]*ax+E[10]*az,_tl=Math.hypot(_tx,_tz);if(_tl>1e-6){var _nx=_tz/_tl,_nz=-_tx/_tl;if(_nx<-1e-4||(Math.abs(_nx)<=1e-4&&_nz<0)){_nx=-_nx;_nz=-_nz}var _pk=p.normalized?1/32767:1,_px=p.getX(A)*_pk,_py=p.getY(A)*_pk,_pz=p.getZ(A)*_pk,_wx=E[0]*_px+E[4]*_py+E[8]*_pz+E[12],_wz=E[2]*_px+E[6]*_py+E[10]*_pz+E[14],_h=umHash(Math.round(Math.atan2(_nx,_nz)*8)+911,Math.round((_wx*_nx+_wz*_nz)*2)+7717);
+        r1=_h<.70?r1*.62:_h<.88?.62+r1*.2:.82+r1*.18}}for(i=0;i<4;i++){var h=(p.getX(ids[i])-p.getX(A))*ax+(p.getZ(ids[i])-p.getZ(A))*az;uv[ids[i]*2]=h>bd*0.5?1:0;uv[ids[i]*2+1]=p.getY(ids[i])>(y0+y1)/2?1:0;fw[ids[i]*2]=r1;fw[ids[i]*2+1]=r2;if(gr){gr[ids[i]*2]=fb;gr[ids[i]*2+1]=fh}}
     if(bau&&fb>.5&&fb<4.2&&fh>.7&&fh<3.4&&HD.L2.length<12*30000)hdScheibe(p,ids,A,B,E,p.normalized?1/32767:1,fb,fh,r1)}
   g.setAttribute('uv',new THREE.BufferAttribute(uv,2));g.setAttribute('fwz',new THREE.BufferAttribute(fw,2));if(gr)g.setAttribute('fgr',new THREE.BufferAttribute(gr,2))}
 /* Rahmenleisten vor echten Scheiben: Blendrahmen, Mittelpfosten und Kämpfer stehen 3,5 cm vor dem Glas (dieselben Maße wie die Zeichnung auf der Scheibe) */
@@ -1509,8 +1525,19 @@ function hdScheibe(p,ids,A,B,E,pk,fb,fh,r1){var cx=0,cy=0,cz=0,i,x,y,z,W=[];for(
   if(fh>1.25&&r1>.25)hdBox(q,s,u+fh*.75,0,fb-.14,.09,.06,c[0],c[1],c[2],-1);
   HD.L=L}
 function domFrei(o,sg){var g=o.geometry,p=g.attributes.position,ix=g.index,n=ix?ix.count:p.count,k=1,a=p.isInterleavedBufferAttribute?p.data.array:p.array,K=[],i,q,v=[new V3(),new V3(),new V3()],weg=0,M=o.matrixWorld,j;if(!a)return;if(p.normalized)k=1/(a instanceof Int16Array?32767:a instanceof Int8Array?127:a instanceof Uint16Array?65535:255);
-  for(i=0;i<n;i+=3){for(q=0;q<3;q++){j=ix?ix.getX(i+q):i+q;v[q].set(p.getX(j)*k,p.getY(j)*k,p.getZ(j)*k).applyMatrix4(M)}var my=Math.max(v[0].y,v[1].y,v[2].y),mx=(v[0].x+v[1].x+v[2].x)/3,mz=(v[0].z+v[1].z+v[2].z)/3;if(sg?(my>0.5&&(imSchnitt(mx,mz)||mp2Schnitt(mx,mz))):(my>1&&(imDom(mx,mz)||(my>21&&mx>596&&mx<720&&mz>-424&&mz<-346)))){weg++;continue}for(q=0;q<3;q++)K.push(ix?ix.getX(i+q):i+q)}
+  for(i=0;i<n;i+=3){for(q=0;q<3;q++){j=ix?ix.getX(i+q):i+q;v[q].set(p.getX(j)*k,p.getY(j)*k,p.getZ(j)*k).applyMatrix4(M)}var my=Math.max(v[0].y,v[1].y,v[2].y),mx=(v[0].x+v[1].x+v[2].x)/3,mz=(v[0].z+v[1].z+v[2].z)/3;if(sg?(my>0.5&&(imSchnitt(mx,mz)||mp2Schnitt(mx,mz))):(my>1&&(imDom(mx,mz)||(my>21&&mx>596&&mx<720&&mz>-424&&mz<-346)))){weg++;if(!sg&&HD.dw&&!HD.dwF)HD.dw.push(v[0].x,v[0].y,v[0].z,v[1].x,v[1].y,v[1].z,v[2].x,v[2].y,v[2].z);continue}for(q=0;q<3;q++)K.push(ix?ix.getX(i+q):i+q)}
   if(weg)g.setIndex(K)}
+/* Rechner: Fenster, deren Wand am Dom weggeschnitten wurde, schweben sonst vor dem Langhaus (die Wand ist ein großes Dreieck mit Schwerpunkt
+   im Domumriss, die Fenster liegen einzeln davor). Jedes Fenster, das auf einem entfernten Wanddreieck sitzt, fällt mit, samt seinen Leisten. */
+function domFenster(){var T=HD.dw,nt=T.length/9,N=new Float32Array(nt*4),i,t;if(!nt)return;
+  for(t=0;t<nt;t++){var j=t*9,ux=T[j+3]-T[j],uy=T[j+4]-T[j+1],uz=T[j+5]-T[j+2],vx=T[j+6]-T[j],vy=T[j+7]-T[j+1],vz=T[j+8]-T[j+2],nx=uy*vz-uz*vy,ny=uz*vx-ux*vz,nz=ux*vy-uy*vx,l=Math.hypot(nx,ny,nz)||1;N[t*4]=nx/l;N[t*4+1]=ny/l;N[t*4+2]=nz/l;N[t*4+3]=(Math.abs(ny)<l*.5)?1:0}
+  function auf(x,y,z){for(var t=0;t<nt;t++){if(!N[t*4+3])continue;var j=t*9,nx=N[t*4],ny=N[t*4+1],nz=N[t*4+2],dx=x-T[j],dy=y-T[j+1],dz=z-T[j+2],h=dx*nx+dy*ny+dz*nz;if(h>.45||h<-.45)continue;
+      var ux=T[j+3]-T[j],uy=T[j+4]-T[j+1],uz=T[j+5]-T[j+2],vx=T[j+6]-T[j],vy=T[j+7]-T[j+1],vz=T[j+8]-T[j+2],uu=ux*ux+uy*uy+uz*uz,uv=ux*vx+uy*vy+uz*vz,vv=vx*vx+vy*vy+vz*vz,wu=dx*ux+dy*uy+dz*uz,wv=dx*vx+dy*vy+dz*vz,D=uu*vv-uv*uv;if(Math.abs(D)<1e-9)continue;var a=(vv*wu-uv*wv)/D,b=(uu*wv-uv*wu)/D;if(a>=-.02&&b>=-.02&&a+b<=1.02)return true}return false}
+  HD.dwW.forEach(function(o){var g=o.geometry,p=g.attributes.position,ix=g.index;if(!ix||!p)return;var e=o.matrixWorld.elements,pk=p.normalized?1/32767:1,K=[],weg=0,i,q;
+    for(i=0;i<ix.count;i+=3){var cx=0,cy=0,cz=0;for(q=0;q<3;q++){var a=ix.getX(i+q),x=p.getX(a)*pk,y=p.getY(a)*pk,z=p.getZ(a)*pk;cx+=(e[0]*x+e[4]*y+e[8]*z+e[12])/3;cy+=(e[1]*x+e[5]*y+e[9]*z+e[13])/3;cz+=(e[2]*x+e[6]*y+e[10]*z+e[14])/3}
+      if(auf(cx,cy,cz)){weg++;continue}for(q=0;q<3;q++)K.push(ix.getX(i+q))}
+    if(weg){g.setIndex(K);HD.dwN=(HD.dwN||0)+weg}});
+  [HD.L,HD.L2].forEach(function(L){if(!L)return;var w=0,r;for(r=0;r<L.length;r+=12){if(L[r+1]>1&&auf(L[r],L[r+1],L[r+2]))continue;if(w!==r)for(var c=0;c<12;c++)L[w+c]=L[r+c];w+=12}L.length=w})}
 function domAbstand(){
   if(grafikVerloren||ausflugWahl())return Infinity;
   return Math.hypot(me.x-DOMC[0],me.z-DOMC[1])
@@ -1535,8 +1562,9 @@ function tdist(t){return t.all?(UM&&UM.H&&UM.an?Math.max(-1,umNaheStadt()-300):-
 function pump(){if(!started&&ausflugWahl())return;if((typeof grafikVerloren!=='undefined'&&grafikVerloren)||busy>=2)return;if(!BHF.ok&&!BHF.fail||!BST.ok&&!BST.fail)return;if(GK.an&&!GK.grid)return;/* Kachelschnitt der Gesamtkarte braucht das Register *//* erst wenn die Bahnhofsdaten da sind: Kacheln werden beim Laden zugeschnitten */var best=null,bd=1e9,i,RL=started?R_LOAD:Math.min(R_LOAD,200);/* vor dem Start nur, was der Startbildschirm braucht (ab v13-71): der Rest kommt im Spiel nach */for(i=0;i<TL.length;i++){var t=TL[i];if(t.s!==0)continue;var d=tdist(t);if(d<RL&&d<bd){bd=d;best=t}}if(!best)return;busy++;best.s=1;
   LD.load('w/t/'+best.f+(/^t00[01]\.glb$/.test(best.f)?'?v=urban3':''),function(g){busy--;
     if((typeof grafikVerloren!=='undefined'&&grafikVerloren)||tdist(best)>R_DROP){best.s=0;kachelVerwerfen(g.scene);pump();status();return}
-    best.s=2;best.o=g.scene;best.paket=kachelPaket();var dn=!best.all&&Math.hypot(best.x-658,best.z+384)<best.r+75;var sn=best.all||Math.hypot(best.x-512,best.z+180)<best.r+115||Math.hypot(best.x-385,best.z+55)<best.r+150||Math.hypot(best.x-SYN.cx,best.z-SYN.cz)<best.r+45||Math.hypot(best.x-KIN.cx,best.z-KIN.cz)<best.r+60||(BHF.ok&&Math.hypot(best.x-BHF.cx,best.z-BHF.cz)<best.r+110)||(BST.ok&&best.x+best.r>BST.bb[0]&&best.x-best.r<BST.bb[1]&&best.z+best.r>BST.bb[2]&&best.z-best.r<BST.bb[3])||(typeof FLP!=='undefined'&&best.x+best.r>FLP.bb[0]&&best.x-best.r<FLP.bb[1]&&best.z+best.r>FLP.bb[2]&&best.z-best.r<FLP.bb[3]);if(MP2.an&&MP2.s!==9&&Math.hypot(best.x-MP2.x,best.z-MP2.z)<best.r+34)sn=true;if(LBan)for(var _li=0;_li<LBH.length;_li++)if(!LBH[_li].aus&&Math.hypot(best.x-LBH[_li].x,best.z-LBH[_li].z)<best.r+20)sn=true;g.scene.updateMatrixWorld(true);var FWo=fensterOrte(g.scene);if(HD.an&&best.f!=='t000.glb'){HD.L=[];HD.L2=[];HD.M=[];HD.P=[];HD.F={};HD.TL=[];HD.sn=sn;HD.dn=dn}var _kz0=performance.now();g.scene.traverse(function(o){if(!o.isMesh)return;if(best.f==='t000.glb'&&o.material.name==='Kalkstein'){o.material.userData.flat=1;o.material.name='Bordsteinsockel'}if(FWo&&!o.material.map&&/^Putz|^Ferne|^Sonderbau|^Reparierter|^Werkstein|^Kalkstein|^Ziegel/.test(o.material.name||''))wandAttr(o,FWo);if(!o.material.map&&!o.material.transparent&&/^Putz|^Ferne|^Sonderbau|^Reparierter|^Gesims|^Fensterlaibung|^Werkstein|^Kalkstein|^Sockel|^Muschelkalk|^Ziegel|^Dachschatten|^Schiefer|^Turmhelm|^Dachziegel/.test(o.material.name||''))stadtOberflaechen(o);if((o.material.name||'')==='Fenster'||QS.an&&/^Glas dunkel|^Scheibe|^Historisches Glas/.test(o.material.name||''))fensterUV(o.geometry,o);if((dn||sn)&&!/^Boden|^Bordsteinsockel|^Fahr|^Geh|^Wiese|^Klein|^Höfe|^Kies|^Fein/.test(o.material.name||'')){if(dn)domFrei(o);if(sn)domFrei(o,1)}if(BHF.ok&&/Gleis|Schiene|Schwelle|Schotter|Bahnk|Bahnfl/i.test(o.material.name||'')&&Math.hypot(best.x-BHF.cx,best.z-BHF.cz)<best.r+110){o.updateMatrixWorld(true);bhfGleisFrei(o)}if(HD.F)try{hdFuss(o)}catch(x){window.__hdErr='fuss '+x}o.material=kachelMaterial(o.material,best.paket);try{gkKachel(o)}catch(x){}try{umKachel(o)}catch(x){}var gl=o.material.transparent;o.castShadow=!gl&&!o.material.userData.flat;o.receiveShadow=!gl;
+    best.s=2;best.o=g.scene;best.paket=kachelPaket();var dn=!best.all&&Math.hypot(best.x-658,best.z+384)<best.r+75;var sn=best.all||Math.hypot(best.x-512,best.z+180)<best.r+115||Math.hypot(best.x-385,best.z+55)<best.r+150||Math.hypot(best.x-SYN.cx,best.z-SYN.cz)<best.r+45||Math.hypot(best.x-KIN.cx,best.z-KIN.cz)<best.r+60||(BHF.ok&&Math.hypot(best.x-BHF.cx,best.z-BHF.cz)<best.r+110)||(BST.ok&&best.x+best.r>BST.bb[0]&&best.x-best.r<BST.bb[1]&&best.z+best.r>BST.bb[2]&&best.z-best.r<BST.bb[3])||(typeof FLP!=='undefined'&&best.x+best.r>FLP.bb[0]&&best.x-best.r<FLP.bb[1]&&best.z+best.r>FLP.bb[2]&&best.z-best.r<FLP.bb[3]);if(MP2.an&&MP2.s!==9&&Math.hypot(best.x-MP2.x,best.z-MP2.z)<best.r+34)sn=true;if(LBan)for(var _li=0;_li<LBH.length;_li++)if(!LBH[_li].aus&&Math.hypot(best.x-LBH[_li].x,best.z-LBH[_li].z)<best.r+20)sn=true;if(ZBan)for(_li=0;_li<ZB.length;_li++)if(ZB[_li].G&&Math.hypot(best.x-ZB[_li].cx,best.z-ZB[_li].cz)<best.r+12)sn=true;g.scene.updateMatrixWorld(true);var FWo=fensterOrte(g.scene);if(HD.an&&best.f!=='t000.glb'){HD.L=[];HD.L2=[];HD.M=[];HD.P=[];HD.F={};HD.TL=[];HD.sn=sn;HD.dn=dn;HD.dw=dn?[]:null;HD.dwW=[]}var _kz0=performance.now();g.scene.traverse(function(o){if(!o.isMesh)return;if(best.f==='t000.glb'&&o.material.name==='Kalkstein'){o.material.userData.flat=1;o.material.name='Bordsteinsockel'}if(FWo&&!o.material.map&&/^Putz|^Ferne|^Sonderbau|^Reparierter|^Werkstein|^Kalkstein|^Ziegel/.test(o.material.name||''))wandAttr(o,FWo);if(!o.material.map&&!o.material.transparent&&/^Putz|^Ferne|^Sonderbau|^Reparierter|^Gesims|^Fensterlaibung|^Werkstein|^Kalkstein|^Sockel|^Muschelkalk|^Ziegel|^Dachschatten|^Schiefer|^Turmhelm|^Dachziegel/.test(o.material.name||''))stadtOberflaechen(o);if((o.material.name||'')==='Fenster'||QS.an&&/^Glas dunkel|^Scheibe|^Historisches Glas/.test(o.material.name||''))fensterUV(o.geometry,o);if((dn||sn)&&!/^Boden|^Bordsteinsockel|^Fahr|^Geh|^Wiese|^Klein|^Höfe|^Kies|^Fein/.test(o.material.name||'')){if(dn){var _fw=HD.dw&&/^Fenster|^Glas dunkel|^Scheibe|^Historisches Glas|^Leuchtglas/.test(o.material.name||'');if(_fw)HD.dwW.push(o);HD.dwF=_fw;domFrei(o);HD.dwF=0}if(sn)domFrei(o,1)}if(BHF.ok&&/Gleis|Schiene|Schwelle|Schotter|Bahnk|Bahnfl/i.test(o.material.name||'')&&Math.hypot(best.x-BHF.cx,best.z-BHF.cz)<best.r+110){o.updateMatrixWorld(true);bhfGleisFrei(o)}if(HD.F)try{hdFuss(o)}catch(x){window.__hdErr='fuss '+x}o.material=kachelMaterial(o.material,best.paket);try{gkKachel(o)}catch(x){}try{umKachel(o)}catch(x){}var gl=o.material.transparent;o.castShadow=!gl&&!o.material.userData.flat;o.receiveShadow=!gl;
       for(var an in o.geometry.attributes)o.geometry.attributes[an].onUploadCallback=function(){if(!window.__keep)this.array=null};if(o.geometry.index)o.geometry.index.onUploadCallback=function(){if(!window.__keep)this.array=null};bsph(o.geometry)});
+    if(HD.dw){try{domFenster()}catch(x){window.__hdErr='domf '+x}HD.dw=null;HD.dwW=null}
     if(HD.L){try{hdBau(g.scene,HD.L,HD.weit);hdBau(g.scene,HD.L2,HD.nah);hdTueren(g.scene,HD.TL);HD.TL=null;hdFussEnde();hdPflaster(g.scene,HD.P,0)}catch(x){window.__hdErr=String(x)}HD.L=HD.L2=HD.M=HD.P=null}
     var _hz=performance.now()-_kz0,_kz=window.__kz||(window.__kz=[0,0,0]);_kz[0]+=_hz;_kz[2]++;if(_hz>_kz[1])_kz[1]=_hz;
     if(MOB)kachelPufferSparen(g.scene);
@@ -4511,7 +4539,7 @@ try{var _dU=/[?&]diag=1/.test(location.search);if(_dU||QS.an&&!PRUEF){window.__D
     setInterval(function(){
       var D=window.__DIAG,n=D.f,dt=(Date.now()-D.t0)/1000;fps=n-letzte;letzte=n;
       var z=[];
-      z.push('v13-124  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf+(window.__qs?'  Stufe '+window.__qs.stufe+(window.__qs.wahl==='auto'?' (auto)':'')+' ×'+(+window.__qs.ss).toFixed(2):'')+(window.__vor&&window.__vor.dauer?'  Vorladen '+Math.round(window.__vor.dauer)+' s':''));
+      z.push('v13-125  Bilder/s '+fps+'  gesamt '+n+'  Start Nr. '+window.__DIAG.lauf+(window.__qs?'  Stufe '+window.__qs.stufe+(window.__qs.wahl==='auto'?' (auto)':'')+' ×'+(+window.__qs.ss).toFixed(2):'')+(window.__vor&&window.__vor.dauer?'  Vorladen '+Math.round(window.__vor.dauer)+' s':''));
       try{var E=window.__ex?window.__ex():null;
         if(!E){z.push('__ex fehlt — Skript nicht fertig')}
         else{

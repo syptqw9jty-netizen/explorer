@@ -68,7 +68,7 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
   Probe mit `?sparkasse=1`. Voraussetzung für den Einbau: Lageplan der Zeile rechts von Nr. 2 (BEL-MARIENPLATZ-01).
 - Leitbauten als Liste (`MP2.H`): weitere Häuser der Zeile brauchen nur einen Eintrag mit Datei, Lage und Grundriss.
 
-## Runde 5 (22:05–23:15) · v13-123
+## Runde 5 (22:05–23:05) · v13-123
 - Gelbes Eckhaus am Westerntor (MOD-LEITBAU-03) und Bürgerhaus am Eingang der Westernstraße (MOD-WESTERN-01) stehen am Rechner
   anstelle der gleich großen Kachelkörper (`LBH`, `lbSchnitt`, `lbLaden`; `?lb=0` schaltet ab). Echte Laibungen, Türen, Sockel, Traufe, Fallrohre.
 - Eckhaus: Fensterbild und Leisten des Spiels auf den 37 Scheiben, helle Rahmen am ganzen Haus, Traufpflaster aus den Fußlinien des Modells.
@@ -76,7 +76,7 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Fehler unterwegs: Mein erster Einbau überschrieb eine vorhandene Variable (`LB`, Straßenachsen). Im Prüflauf sofort aufgefallen, umbenannt.
 - Offen: KRITIK-R3 Nr. 1, 3, 4; Rahmenfarbe je Haus (BEL-FENSTERFARBE-01); Bank verschieben und Sparkasse einsetzen (eigene Runde).
 
-## Runde 6 (23:15–00:40) · v13-124
+## Runde 6 (23:10–00:11) · v13-124
 - Zeile am Marienplatz nach BEL-MARIENPLATZ-01 (`ZL`, `zlRechne`, `zlKnoten`; `?zeile=0` stellt die alte Lage her): Die Commerz- und Privatbank
   (Rathausplatz 14) steht 10 m weiter rechts, die Städtische Sparkasse (Marienplatz 2a) neben Haus Heising, dazwischen ein 2 m breiter Hofzugang.
   Die Häuser Rathausplatz 12 bis 2 geben je 1,67 m ab; vorläufig in Zeilenrichtung gestaucht (10 bis 13 %), äußere Ecke von Nr. 2 unverändert.
@@ -85,6 +85,19 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Geprüft und nicht von mir: Die braunen Balken mit hellem Streifen vor der Zeile gibt es auch mit `?haus=0`, sie gehören zum Bestand.
 - Nicht geprüft: Figurenwege und Fahrzeuge entlang der verschobenen Zeile über längere Zeit; Bildrate mit den zusätzlichen Modellen auf echter Grafikkarte.
 - Testumgebung: Am Marienplatz in Stufe „Hoch“ mit Figuren reicht der Speicher der Testmaschine nicht mehr (Abbruch ohne Spielfehler); geprüft wurde in Stufe HD.
+
+## Runde 7 (00:15–01:35) · v13-125
+- Aus der Aufbereitung (Zweig `aufbereitung`) übernommen: Eckhaus, Bürgerhaus und Heinrichsdorff mit Eckenschatten; flache Haustür
+  (Blatt 4 cm hinter der Zarge) statt der gestauchten.
+- Zubauten abseits der Strecke (`ZB`, `zbLaden`, `zbTick`; `?zb=0` schaltet ab), laden erst in der Nähe:
+  Kamp 1 (Aug. Uhlenhuth) und Kamp 3 (Heinr. Schomberg) neben dem Kaufhaus, Fläche gesperrt und gemessen;
+  Paradiesvorhalle und Nahdetail des Westturms am Dom (bis 95 m). Vorher stand am Paradies nur ein Dach ohne Vorhalle.
+- Rahmenfarbe der Fenster am Rechner je Hausflucht einheitlich statt je Fenster gewürfelt (70 % hell, 18 % grün, 12 % braun; Vorschlag bis BEL-FENSTERFARBE-01).
+- Nicht eingebaut: Kamp 15 (Karte: `einbau_freigegeben: false`, Konflikt mit Hinterhäusern), Schlechtendahl (4,5 m breiter als die Lücke).
+- Bestandsfehler am Dom behoben (Rechner): Vor dem Langhaus schwebten Fenster entfernter Häuser. Ursache: Die Wand fällt als großes Dreieck weg,
+  die Fenster davor blieben. `domFenster` entfernt jedes Fenster, das auf einem weggeschnittenen Wanddreieck sitzt (247 Dreiecke im Prüfbild). Am Handy unverändert.
+- Speicher: Alle neun Modelle zusammen belegen rund 425 MB Texturspeicher. Die Kamp-Häuser laden deshalb erst ab 165 m (am Marienplatz noch nicht);
+  mit ihnen brach die Testmaschine am Marienplatz ab, ohne sie läuft der Platz mit Figuren durch (845 Texturen).
 
 # Früherer Lauf · Vorzeige-Ausschnitt Rechner (13. Dez. 2026 nachmittags)
 

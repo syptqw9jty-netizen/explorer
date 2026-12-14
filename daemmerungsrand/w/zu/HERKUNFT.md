@@ -9,8 +9,12 @@ Rohdaten, Karten und Lizenzen liegen auf dem Zweig `zulieferung`. Hier liegt nur
 | abend_spiegel.jpg | HDR-DAEMMERUNG-01 | polyhaven.com/a/belfast_sunset_puresky | CC0 | Spiegelbild des Abendhimmels in Fensterglas (Rechner) |
 | tag_spiegel.jpg | HDR-TAG-01 | polyhaven.com/a/overcast_soil_puresky | CC0 | Spiegelbild des Tageshimmels in Fensterglas (Rechner) |
 | heising.glb | MOD-HEISING-02 (Fassung mit Auslagenlicht, hellerem Werkstein und Eckenschatten) | Eigenbau von ChatGPT nach Ludorff Tafel 104 u. a. (Nachweise auf dem Zweig `zulieferung`) | CC0 | Heisingsches Haus, Marienplatz 2 (Rechner) |
-| tuer_fuellung.glb | MOD-HAUSTUER-01 | Eigenbau von ChatGPT (Formvorschlag) | CC0 | Haustüren der einfachen Häuser (Rechner) |
-| heinrichsdorff.glb | MOD-HEINRICHSDORFF-01 | Eigenbau von ChatGPT nach Bildquellen zum Marienplatz (Nachweise auf dem Zweig `zulieferung`) | CC0 | Marienplatz 4 (Rechner) |
+| tuer_fuellung_flach.glb | MOD-HAUSTUER-01, flache Fassung aus der Aufbereitung | Eigenbau von ChatGPT (Formvorschlag) | CC0 | Haustüren der einfachen Häuser (Rechner) |
+| heinrichsdorff.glb | MOD-HEINRICHSDORFF-01, Eckenschatten aus der Aufbereitung | Eigenbau von ChatGPT nach Bildquellen zum Marienplatz (Nachweise auf dem Zweig `zulieferung`) | CC0 | Marienplatz 4 (Rechner) |
 | sparkasse.glb | MOD-SPARKASSE-01 | Eigenbau von ChatGPT nach Aufnahme von 1928 u. a. | CC0 | Marienplatz 2a (Rechner), Fassung mit Eckenschatten |
-| eckhaus.glb | MOD-LEITBAU-03 | Eigenbau von ChatGPT nach dem Bestandskörper der Kachel `t001` (Nachweise auf dem Zweig `zulieferung`) | CC0 | Gelbes Eckhaus am Westerntor mit echten Laibungen, Tür, Sockel, Traufe (Rechner) |
-| buergerhaus.glb | MOD-WESTERN-01 | Eigenbau von ChatGPT nach dem Bestandskörper der Kachel `t001` | CC0 | Bürgerhaus am Eingang der Westernstraße (Rechner); Hausnummer laut Karte noch unbelegt |
+| eckhaus.glb | MOD-LEITBAU-03, Eckenschatten aus der Aufbereitung | Eigenbau von ChatGPT nach dem Bestandskörper der Kachel `t001` (Nachweise auf dem Zweig `zulieferung`) | CC0 | Gelbes Eckhaus am Westerntor mit echten Laibungen, Tür, Sockel, Traufe (Rechner) |
+| buergerhaus.glb | MOD-WESTERN-01, Eckenschatten aus der Aufbereitung | Eigenbau von ChatGPT nach dem Bestandskörper der Kachel `t001` | CC0 | Bürgerhaus am Eingang der Westernstraße (Rechner); Hausnummer laut Karte noch unbelegt |
+| kamp01.glb | MOD-KAMP01-01, Eckenschatten neu aus der Aufbereitung | Eigenbau von ChatGPT nach Einwohnerbuch 1933/34 (Anzeige Aug. Uhlenhuth) und Luftbild | CC0 | Kamp 1 neben dem Kaufhaus (Rechner) |
+| kamp03.glb | MOD-KAMP03-01, Eckenschatten neu aus der Aufbereitung | Eigenbau von ChatGPT nach Einwohnerbuch 1933/34 (Anzeige Heinr. Schomberg) und Luftbild | CC0 | Kamp 3 (Rechner) |
+| dom_west.glb | MOD-DOM-WEST-01, Eckenschatten neu aus der Aufbereitung | Eigenbau von ChatGPT am Bestandsmodell `v/m/dom.glb` | CC0 | Nahdetail am Westturm des Doms, bis 95 m (Rechner) |
+| dom_paradies.glb | MOD-DOM-PARADIES-01, Eckenschatten neu aus der Aufbereitung | Eigenbau von ChatGPT nach Bildvergleich (Vorhalle nach 1859–61) | CC0 | Paradiesvorhalle des Doms, bis 95 m (Rechner) |
