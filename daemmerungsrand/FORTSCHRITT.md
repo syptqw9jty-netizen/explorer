@@ -127,6 +127,8 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
   Kapelle, Pfeiler, Säule gesperrt; linker Gang der Vorhalle und Vorplatz frei. Der rechte Gang und die Fläche vor dem Portal sind
   schon im Bestand gesperrt (alter Domumriss) – nicht geändert.
 - Ultra-Stufe mit Umgebungsschatten an Eckhaus und Bürgerhaus in der Dämmerung: keine Fehler.
+- Figuren am Marienplatz (03:35): 128 Figuren über rund 100 Sekunden sechsmal abgefragt, keine stand auf einer gesperrten Fläche im Umkreis
+  von 120 m um die neue Zeile. Fahrzeuge nicht geprüft.
 
 ## Auswertung der Nacht (Stand 03:20)
 **Schneller als gedacht**
