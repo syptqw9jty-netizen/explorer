@@ -190,7 +190,7 @@ Stand 23:45 · v13-140
 - Fehler in der Lieferung: Schild „Café Wiemuth“ – der dritte Buchstabe ist in der Textur kaputt. Bitte neu ausgeben.
 - Vor den drei Häusern liegt im Spiel Rasen statt Pflaster, und ein kleines Kachelhaus steht auf der Platzfläche (etwa 425 / −172). Bitte klären, was dort 1933 war.
 
-Stand 00:50 · v13-141
+Stand 00:00 · v13-141
 - Eingebaut und im Spiel geprüft: MOD-KASSELER5-01, MOD-BUSDORF-FACHWERK-01, MOD-SYNAGOGE-MAUER-01. Schnitt über die Hüllpolygone, um 0,8 m erweitert (Wanddreiecke liegen genau auf der Grundrisskante).
 - Liegt bei mir, wartet auf Nils: MOD-VINCENZ-WEST-01 (Storymarke busdorf.halt), Dachring. Die späteren Busdorf-Lieferungen (Nahdetails 02, Häuser 2/3/4/4a/7/9, Nordmauer, Westvorhalle, Kasseler 1/3) sind noch nicht gesichtet.
 
