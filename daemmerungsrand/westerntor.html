@@ -1338,7 +1338,7 @@ function sgNah(){LD.load(MOB?'v/m/sg_eg_m.glb?v=1':'v/m/sg_eg.glb?v=1',function(
    Abschaltbar: Zahnrad → Ansicht → Hausbauteile, oder ?haus=0. */
 var HD={an:false,L:null,L2:null,P:null,matB:null,M:null,mat:null,n:0,k:0,Z:[],weit:210,nah:95};
 try{HD.an=QS.an&&localStorage.getItem('ab32-haus')!=='0'&&!/[?&]haus=0/.test(location.search)}catch(e){HD.an=QS.an}
-window.__hd=HD;if(PRUEF){window.__occ=function(x,z){return occAt(x,z)};window.__zbq=function(){return ZB.map(function(h){return (h.f.replace(/^.*\/|\.glb.*$/g,''))+':'+(h.q||0)}).join(' ')}}
+window.__hd=HD;if(PRUEF){window.__occ=function(x,z){return occAt(x,z)};window.__zbq=function(){return ZB.map(function(h){return (h.f.replace(/^.*\/|\.glb.*$/g,''))+':'+(h.q||0)}).join(' ')};window.__zbd=function(n){var h=ZB.filter(function(x){return x.f.indexOf(n)>=0})[0];return h&&{sf:h.sf,of:!!h.of,fw:h.fw,s:h.s,aus:h.aus,q:h.q,d:Math.hypot(camera.position.x-h.cx,camera.position.z-h.cz)}}}
 /* Leitbauten am Marienplatz nach historischem Vorbild (Modelle und Lageprobe von ChatGPT, Nachweise auf dem Zweig zulieferung):
    Nr. 4 Heinrichsdorff · Nr. 2 Heisingsches Haus · Nr. 2a Städtische Sparkasse stehen in einer Flucht. Entscheidung Nils 13.12.2026:
    Das Original hat Vorrang, der Bestand wird angepasst. Am Rechner weichen dafür die Außenhülle der alten Form von Nr. 2, das schlichte
@@ -1552,7 +1552,7 @@ function domHuelle(){if(!DOM||!DOM.userData.m0)return;var m=DOM.userData.m0,c=m.
     var neu=U.zbI[p];if(R.length){neu=U.zbC[p][key];if(!neu){var A=U.zbA[p],nt=A.length/3,weg=new Uint8Array(nt),t,r,k=0;for(r=0;r<R.length;r++)for(t=R[r][0];t<=R[r][1]&&t<nt;t++)weg[t]=1;var B=new A.constructor(A.length);for(t=0;t<nt;t++)if(!weg[t]){B[k++]=A[t*3];B[k++]=A[t*3+1];B[k++]=A[t*3+2]}neu=U.zbC[p][key]=new THREE.BufferAttribute(B.subarray(0,k),1)}}
     if(c[p].geometry.index!==neu)c[p].geometry.setIndex(neu)}}
 function zbLaden(h,fe){if(h.F&&!fe){var G=new THREE.Group(),n=0,ab=0;h.F.forEach(function(k){LD0(h.fb+k+'.glb',function(g){if(ab)return;G.add(g.scene);if(++n===h.F.length)zbFertig(h,fe,{scene:G})},undefined,function(){ab=1;h.aus=1})});return}
-  LD0(fe?h.fn:h.f,function(g){zbFertig(h,fe,g)},undefined,function(){if(!fe)h.aus=1})}
+  LD0(fe?h.fn:h.f,function(g){zbFertig(h,fe,g)},undefined,function(e){if(!fe)h.aus=1;else window.__hdErr='zbfern '+h.fn+' '+(e&&e.message||e)})}
 function zbFertig(h,fe,g){var o=g.scene;if(h.x!==undefined){o.position.set(h.x,h.y+(h.yh?hAt(857.3,-398.4):0),h.z);o.rotation.y=h.r}
     o.traverse(function(c){if(!c.isMesh)return;var m=c.material,n=m.name||'';c.castShadow=!m.transparent;c.receiveShadow=true;['map','normalMap','roughnessMap','emissiveMap','aoMap'].forEach(function(k){if(m[k])m[k].anisotropy=ANI});
       var ab=m.userData&&m.userData.abend_emissive_linear;if(ab&&ab.length===3&&MP2.em.indexOf(m)<0){/* hell: Abendwert der Domfenster auf den Stand der Südseite begrenzen */var hk=h.hell&&ab[0]>h.hell?h.hell/ab[0]:1;m.emissive.setRGB(ab[0]*hk,ab[1]*hk,ab[2]*hk);m.emissiveIntensity=0;MP2.em.push(m)}
