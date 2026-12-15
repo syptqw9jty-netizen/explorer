@@ -10,12 +10,13 @@ git checkout origin/aufbereitung -- daemmerungsrand/w/zu/bereit/eckhaus.glb
 git mv -f daemmerungsrand/w/zu/bereit/eckhaus.glb daemmerungsrand/w/zu/eckhaus.glb
 ```
 
-## Laufend: Aufbereitungs-Sitzung 14.12. 20:45 – 15.12. 04:45 (Auftrag Nils: 8 Stunden weiter)
-Damit sich die Sitzungen nicht in die Quere kommen: Ich ändere am Spielcode nur `?v=` für getauschte Dateien.
-1. KTX2-Fassungen der 15 Dateien aus v13-136/137 (Dom Nord/Ost samt Fernstufen, Kamp 11/15, Rathaus außen): reiner Dateitausch.
-2. Kamp 17 (**in Arbeit hier, Test mit Stauchung der Nachbarblöcke**), Theodorianum 05: prüfen, Lageprobe gegen **alle** Kacheln im Umkreis, KTX2,
-   Einbauzahlen im Format von `ZB` hier in dieser Datei. Einbau selbst bleibt bei der Runden-Sitzung.
-3. KTX2 für die Neueinbauten v13-139 bis v13-141 (Platzzeile, Marienplatz Süd, `w/zu/bd/`), sobald die Runden-Sitzung sie abgenommen hat.
+## Ergebnis der Aufbereitungs-Sitzung 14.12. 20:45 – 15.12. 04:45
+Live (ohne eigene Versionsnummer, nur Dateien bzw. Zubauten): KTX2 für die 15 Dateien aus v13-136/137; Nahdetails 02 am Busdorf (Fachwerk, Gemeindehaus, Mauer).
+Einbaufertig, im Spiel (lokale Kopie) geprüft: **Kamp 17** mit Stauchung der Nachbarblöcke (`kaKlemm`, unten). Geprüft und dokumentiert: Am Busdorf zweite Lieferung
+(Lageentscheidung Register/Vorschlag offen), Theodorianum 05 (Lage, Gewicht). Nachgeprüft: Schlechtendahl in der Dämmerung.
+Offen bei Nils: Haltemarke `busdorf.halt` (St. Vincenz, Dachring), Vorrang Theodorianum, Lage der Busdorf-Häuser 2 und 4a.
+Hinweis: Fenster der ChatGPT-Leitbauten leuchten in der Standard-Dämmerung kaum (Schlechtendahl, ebenso Eckhaus in `pruef/r11-strecke-daemmerung.jpg`), die Kachelfenster schon.
+Das Abendlicht der Zubauten hängt an `mp2Tick` und läuft nur, solange das Heisingsche Haus geladen ist (bis 600 m um den Marienplatz).
 
 ## Am Busdorf · Aufbereitung 14.12., 23:50 · **überholt: die Runden-Sitzung hat parallel v13-141 eingebaut (Schnitt `K`)**
 Gilt weiter: Befund t046 an St. Vincenz, Einbauzeile für St. Vincenz und Dachring unten, KTX2-Fassungen. `kaAus` ist eine Alternative zum Schnitt `K` (trifft genau die Blöcke der Karte).
