@@ -1,0 +1,53 @@
+{
+  "id": "MOD-BUSDORF-11-KELLERHALS-01",
+  "datei": "MOD-BUSDORF-11-KELLERHALS-01.glb",
+  "zweck": "Hardehauser Hof Am Busdorf 11 – langgestreckter Kellerhals an der Südwand der Remise",
+  "einsatzort": "Paderborn, Am Busdorf 11, Hofseite nördlich der Busdorfkirche",
+  "stand": "15.12.2026",
+  "einheit": "Meter, +Y oben; Längsachse lokal X; Zugang am lokalen +X-Ende",
+  "masse_m": [11.415, 3.6921, 3.72],
+  "grenzen_lokal": [[-5.875, -2.35, -1.86], [5.54, 1.3421, 1.86]],
+  "stellprobe": {
+    "status": "Schnitt- und Stellprobe; kein vermessener Registeranker",
+    "translation_an_remise_xyz_m": [4.15, 0.06, 2.05],
+    "translation_im_quartier_xyz_m": [112.48, 0.06, -28.55],
+    "rotation_y_rad": 0.0,
+    "abstand_zur_remisen_suedfassade_m": 0.19,
+    "ueberlappung_remisenfassade_m2": 0.0,
+    "hinweis": "Der Bestandsbrunnen liegt nahe der Stellprobe. Seine Lage 1933 und der exakte Verlauf des Kellerhalses müssen gemeinsam vermessen beziehungsweise archäologisch abgeglichen werden."
+  },
+  "quelle": {
+    "Archäologie in Westfalen-Lippe 2013, Eva Manz, S. 137": "https://journals.ub.uni-heidelberg.de/index.php/aiw/article/download/26049/19765#page=5",
+    "Archäologie in Westfalen-Lippe 2015, Keller am Hardehauser Hof": "https://journals.ub.uni-heidelberg.de/index.php/aiw/article/download/43339/36798/0#page=3",
+    "LWL-Pressemitteilung zur Kellergrabung": "https://www.lwl.org/pressemitteilungen/nr_mitteilung.php?urlID=29145"
+  },
+  "belegt": [
+    "Unter der östlichen Hälfte der 1843/1846 errichteten Remise blieben ältere Keller weiter in Nutzung.",
+    "Der Zugang führte von Westen über einen langgestreckten Kellerhals entlang der Südwand.",
+    "Die Treppe bestand aus wiederverwendeten Sandsteinen ehemaliger Tür- und Fenstergewände; Spolien in der Kellertreppe sind archäologisch dokumentiert.",
+    "Die Quellen sichern Lageprinzip, Abstieg und Materialbefund, aber keine vollständige Bauaufnahme des Zustands von 1933."
+  ],
+  "abgeleitet": [
+    "Arbeitsmodell mit 18 einzeln modellierten Stufen, 1,20 bis 1,30 m lichter Breite, etwa 2,02 m Abstieg und 7,56 m Treppenlauf.",
+    "Stützwände aus verschiedenformatigen Sandsteinquadern, Rundbogenlaibung und Eichentür übersetzen den beschriebenen Kellerzugang in reale Geometrie.",
+    "Zweiflügelige Holzabdeckung mit Eisenbändern dient als reversible Rekonstruktionsvariante und ist nicht als sicherer Zustand von 1933 zu lesen.",
+    "Die Stellprobe führt vom westlichen Anschluss am Haupthaus ostwärts entlang der südlichen Remisenwand und hält 0,19 m Abstand zur Fassadenprojektion."
+  ],
+  "offen": [
+    "Exakte Länge, Breite, Stufenzahl, Gefälle, Wandstärken, Gewölbeform und Türlage des Kellerhalses im Jahr 1933.",
+    "Ob 1933 eine hölzerne Abdeckung, ein anderes Schutzdach oder ein vollständig überdeckter Gang vorhanden war.",
+    "Historische Gelände- und Pflasterhöhen sowie der genaue Anschluss an den Remisenkeller.",
+    "Vereinbarkeit mit der im Bestandsmodell gesetzten Brunnenfassung; deren genaue Lage im Zieljahr ist ebenfalls nicht vermessen."
+  ],
+  "integration": "Als eigenständiges, austauschbares Untergrundmodul einsetzen. Für die Spielfassung Gelände entlang der Außenwände schneiden; bis zur Vermessung weder Brunnen noch Kellerhals dauerhaft verschmelzen.",
+  "pruefung": {
+    "dreiecke": 2218,
+    "nullflaechen": 0,
+    "materialien": 9,
+    "bytes": 558840,
+    "sha256": "5215a8e37e2b72dffd75628374ac4dbd82c1d88e50f6659503417b072ab554b1",
+    "render": "Three.js r128 in Chromium WebGL2; Studio-, Prüflicht-, Augenhöhen-, Hof-, Draufsicht- und Dämmerungsansicht tatsächlich gerendert.",
+    "geometrie": "GLB 2.0 geladen; 9 Teilgeometrien, endliche Grenzen, 0 Nullflächen. AABB zur Remisenfassade ohne Überschneidung."
+  },
+  "lizenz": "Eigene Modellgeometrie und prozedurale Werkstoffe CC0 1.0; Quellen nur verlinkt, nicht eingebettet."
+}
