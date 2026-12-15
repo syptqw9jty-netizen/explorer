@@ -1,0 +1,148 @@
+{
+  "id": "MOD-BUSDORF-KREUZGANG-01",
+  "datei": "MOD-BUSDORF-KREUZGANG-01.glb",
+  "zweck": "Busdorfkirche · Kreuzgang und Kapellenanbau",
+  "einsatzort": "Paderborn · Busdorfkirche · Kreuzgang und Kapellenanbau",
+  "stand": "15.12.2026",
+  "masse_m": [
+    25.3115,
+    7.7065,
+    48.786
+  ],
+  "grenzen_lokal": [
+    [
+      9.021,
+      -0.139,
+      -73.534
+    ],
+    [
+      34.3325,
+      7.5675,
+      -24.748
+    ]
+  ],
+  "pivot": [
+    963.6971,
+    0,
+    -375.2194
+  ],
+  "ausrichtung": {
+    "rotation_y_rad": -1.48365,
+    "einheit": "m, +Y oben, +Z Westfront im Kirchenmodell bzw. Hausfront. Einbaulage gemäß Register, Höhe lokal auf Gelände beziehen."
+  },
+  "huellrechteck_welt_xz": [
+    [
+      989.136,
+      -368.387
+    ],
+    [
+      991.339,
+      -343.171
+    ],
+    [
+      1039.94,
+      -347.417
+    ],
+    [
+      1037.737,
+      -372.633
+    ]
+  ],
+  "quelle": {
+    "Adressbuch 1933/34, PDF-Blatt 9, Am Busdorf": "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=9",
+    "Projektregister": "https://github.com/syptqw9jty-netizen/explorer/blob/b109bfe94fa53148a15ad4de34014bb7e6c7f7a5/daemmerungsrand/w/gk/reg.json",
+    "Ludorff, Kreis Paderborn, 1899, S. 121–123 und Tafeln 87–90, Aufnahmen 1897": "https://digital.ub.uni-paderborn.de/download/pdf/365562.pdf#page=310",
+    "Hohmann, Die inneren Stadträume Paderborns, S. 145–147": "https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=145",
+    "Diözesanmuseum, Pilgerblatt Busdorfkirche, Seite 2": "https://dioezesanmuseum-paderborn.de/wp-content/uploads/2019/01/pilgerflyer_pb_busdorf.pdf#page=2"
+  },
+  "belegt": [
+    "Ludorff, S. 121–123 und Tafel 90. Zwei rechtwinklige Flügel mit Durchgang zur Kirche, Säulen auf Brüstungen und Gruppen von Rundbögen. Hohmann beschreibt den Abbruch von West- und Südflügel bis auf eine etwa 1 m hohe Mauer 1844 und deren Wiederherstellung erst nach dem Krieg."
+  ],
+  "ableitung": [
+    "Zwölf Felder mit 36 Bögen, 48 Säulenschäften, Blattkapitellen, Pfeilern, unterschiedlich starkem Mauerwerk und gewölbten Gängen. Innenliegende Bodenbahn und Übergang an z −26,75. Dach und Mauerkrone nach Bildvergleich und Schnitt."
+  ],
+  "vorschlag": [
+    "Zwölf Felder mit 36 Bögen, 48 Säulenschäften, Blattkapitellen, Pfeilern, unterschiedlich starkem Mauerwerk und gewölbten Gängen. Innenliegende Bodenbahn und Übergang an z −26,75. Dach und Mauerkrone nach Bildvergleich und Schnitt."
+  ],
+  "offen": [
+    "Einzelne Verschlüsse, Wege zum Garten, historische Ausstattung des Anbaus, Dachfarbe sowie genaue Abmessungen von Kapitellen und Gewölben bleiben ungesichert. Der Anschluss an die Südkapelle setzt CHOR-01 voraus."
+  ],
+  "integration": "Ersetzt P05b/Busdorf_Kreuzgang komplett. Ausrichtung nach Kirchengrundriss und Kirchenanker, NICHT den Altanker des separaten Kreuzgangs verwenden. Westlicher Anschlag an HALLE-01, östliches Dach am Kapellenanbau verschnitten. Die obere und untere Kante der Deckplatten vor dem Einbau dem Gelände anpassen. Alle Kirchenbauteile am gemeinsamen, unverschobenen Anker P05a/Busdorf, Rotation −1,48365 rad. Vorhalle WESTPORTAL-01 und WESTTURM-01 beibehalten. Höhen erst an das Gelände anpassen.",
+  "pruefung": {
+    "dreiecke": 35232,
+    "nullflaechen": 0,
+    "materialien": 14,
+    "bytes": 4204680,
+    "sha256": "f8976039f2f0cd1c0563489c3fca14156bd903985d35dd5a2cdb6c2c94df40ed",
+    "licht": "Three.js r128 in Chromium WebGL2, Sonne und Hemisphäre, 60 Grad vertikal bei 1,70 m. Tag und Dämmerung auf dem Rechner geprüft. Keine Live-Spielabnahme.",
+    "kameras": {
+      "vorschau.jpg": {
+        "pos": [
+          67.67675018310547,
+          46,
+          -24.140997886657715
+        ],
+        "target": [
+          21.67675018310547,
+          2,
+          -49.140997886657715
+        ],
+        "ortho": 44,
+        "evening": false,
+        "range": 36.08,
+        "sun": [
+          0.85,
+          0.64,
+          0.41
+        ],
+        "studio": true
+      },
+      "spiellicht.jpg": {
+        "pos": [
+          21.9,
+          1.7,
+          -51.8
+        ],
+        "target": [
+          14.35,
+          1.91,
+          -55.89
+        ],
+        "ortho": null,
+        "evening": false,
+        "range": 35.2,
+        "sun": [
+          0.85,
+          0.64,
+          0.41
+        ],
+        "studio": false
+      },
+      "MOD-BUSDORF-KREUZGANG-01-Abend.jpg": {
+        "pos": [
+          21.9,
+          1.7,
+          -51.8
+        ],
+        "target": [
+          14.35,
+          1.91,
+          -55.89
+        ],
+        "ortho": null,
+        "evening": true,
+        "range": 35.2,
+        "sun": [
+          0.49,
+          0.31,
+          -0.85
+        ],
+        "studio": false
+      }
+    },
+    "ao": "16 Richtungen je Dreiecksecke, Distanzgewichtung 0,52 m. AO im Rotkanal einer ORM-Rampe über TEXCOORD_1 interpoliert, keine flächenaufgelöste 30-Texel-Karte. Bei Bedarf neu backen."
+  },
+  "lizenz": "Eigene Anteile CC0 1.0, siehe LIZENZ.txt",
+  "altbestand_dreiecke": 12380,
+  "faktor": 2.85
+}

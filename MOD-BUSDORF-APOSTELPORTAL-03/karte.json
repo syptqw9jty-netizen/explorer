@@ -1,0 +1,136 @@
+{
+  "id": "MOD-BUSDORF-APOSTELPORTAL-03",
+  "datei": "MOD-BUSDORF-APOSTELPORTAL-03.glb",
+  "zweck": "Busdorfkirche · Apostelportal 03",
+  "einsatzort": "Paderborn · Busdorfkirche · Apostelportal 03",
+  "stand": "15.12.2026",
+  "masse_m": [
+    2.978,
+    6.397,
+    0.8191
+  ],
+  "grenzen_lokal": [
+    [
+      -7.969,
+      -0.036,
+      -12.997
+    ],
+    [
+      -4.991,
+      6.361,
+      -12.1778
+    ]
+  ],
+  "pivot": [
+    963.6971,
+    0,
+    -375.2194
+  ],
+  "ausrichtung": {
+    "rotation_y_rad": -1.48365,
+    "einheit": "m, +Y oben, +Z Westfront im Kirchenmodell bzw. Hausfront. Einbaulage gemäß Register, Höhe lokal auf Gelände beziehen."
+  },
+  "huellrechteck_welt_xz": [
+    [
+      975.135,
+      -384.218
+    ],
+    [
+      975.394,
+      -381.251
+    ],
+    [
+      976.21,
+      -381.323
+    ],
+    [
+      975.951,
+      -384.289
+    ]
+  ],
+  "quelle": {
+    "Adressbuch 1933/34, PDF-Blatt 9, Am Busdorf": "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=9",
+    "Projektregister": "https://github.com/syptqw9jty-netizen/explorer/blob/b109bfe94fa53148a15ad4de34014bb7e6c7f7a5/daemmerungsrand/w/gk/reg.json",
+    "Ludorff, Kreis Paderborn, 1899, S. 121–123 und Tafeln 87–90, Aufnahmen 1897": "https://digital.ub.uni-paderborn.de/download/pdf/365562.pdf#page=310",
+    "Hohmann, Die inneren Stadträume Paderborns, S. 145–147": "https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=145",
+    "Diözesanmuseum, Pilgerblatt Busdorfkirche, Seite 2": "https://dioezesanmuseum-paderborn.de/wp-content/uploads/2019/01/pilgerflyer_pb_busdorf.pdf#page=2"
+  },
+  "belegt": [
+    "Ludorff, Tafel 89 Nr. 1–2. Flügel mit je zwei Füllungen unter geradem Sturz, gegliederte Steinrippen und drei Nischen, umlaufender Blattbesatz. Laut Pilgerblatt Maria und Kind zwischen Petrus und Andreas am ehemaligen Westzugang des nördlichen Seitenschiffs."
+  ],
+  "ableitung": [
+    "Achse aus Grundriss und Westfenster auf x −6,48 m gelegt. Grundprofil und Türproportion nach Foto. Die stark vereinfachten Standfiguren und äußeren Spitzen von 02 ersetzt. Je Figur jetzt eigener Faltenwurf in zwei Richtungen, Schuhe, Finger, Augen, Haarsträhnen, Attribut, gegliederte Konsole und durchbrochener Baldachin. Mehr als doppelte Detailtiefe in Figuren und Nischen."
+  ],
+  "vorschlag": [
+    "Achse aus Grundriss und Westfenster auf x −6,48 m gelegt. Grundprofil und Türproportion nach Foto. Die stark vereinfachten Standfiguren und äußeren Spitzen von 02 ersetzt. Je Figur jetzt eigener Faltenwurf in zwei Richtungen, Schuhe, Finger, Augen, Haarsträhnen, Attribut, gegliederte Konsole und durchbrochener Baldachin. Mehr als doppelte Detailtiefe in Figuren und Nischen."
+  ],
+  "offen": [
+    "Kopfhaltung, Attribute im Einzelnen, Farbe, Maßstab der Figuren, Schleifen des Maßwerks, Handgriff, Türblatt und Zustand 1933 sind Annäherungen. Das Foto belegt keine langen Zierbänder. Kein Befund einer originalen Bemalung."
+  ],
+  "integration": "Ersetzt ausschließlich APOSTELPORTAL-01 und -02. An die Öffnung der HALLE-01, kein zweiter Zugang an der Nordwand. Mittenachse lokal (−6,48, 0, −12,63). Die fünf Archivoltenstäbe, drei Kielbogenfelder, drei Konsolen und die Krabben sind eigene Geometrie. Alle Kirchenbauteile am gemeinsamen, unverschobenen Anker P05a/Busdorf, Rotation −1,48365 rad. Vorhalle WESTPORTAL-01 und WESTTURM-01 beibehalten. Höhen erst an das Gelände anpassen.",
+  "pruefung": {
+    "dreiecke": 36270,
+    "nullflaechen": 0,
+    "materialien": 8,
+    "bytes": 4090252,
+    "sha256": "30e533f7df8d081829a44e0b6d9d977f75de980d66ac8f94e233dff0580b6294",
+    "licht": "Three.js r128 in Chromium WebGL2, Sonne und Hemisphäre, 60 Grad vertikal bei 1,70 m. Tag und Dämmerung auf dem Rechner geprüft. Keine Live-Spielabnahme.",
+    "kameras": {
+      "vorschau.jpg": {
+        "pos": [
+          -10.480000019073486,
+          4,
+          -0.5874247550964355
+        ],
+        "target": [
+          -6.480000019073486,
+          3.1625000312924385,
+          -12.587424755096436
+        ],
+        "ortho": 7.4844900695979595,
+        "evening": false,
+        "range": 15,
+        "sun": null,
+        "studio": true
+      },
+      "spiellicht.jpg": {
+        "pos": [
+          -7.120000019073486,
+          1.7,
+          -6.687424755096435
+        ],
+        "target": [
+          -6.480000019073486,
+          3.1625000312924385,
+          -12.587424755096436
+        ],
+        "ortho": null,
+        "evening": false,
+        "range": 10,
+        "sun": null,
+        "studio": false
+      },
+      "MOD-BUSDORF-APOSTELPORTAL-03-Abend.jpg": {
+        "pos": [
+          -7.120000019073486,
+          1.7,
+          -6.687424755096435
+        ],
+        "target": [
+          -6.480000019073486,
+          3.1625000312924385,
+          -12.587424755096436
+        ],
+        "ortho": null,
+        "evening": true,
+        "range": 10,
+        "sun": null,
+        "studio": false
+      }
+    },
+    "ao": "16 Richtungen je Dreiecksecke, Distanzgewichtung 0,52 m. AO im Rotkanal einer ORM-Rampe über TEXCOORD_1 interpoliert, keine flächenaufgelöste 30-Texel-Karte. Bei Bedarf neu backen."
+  },
+  "lizenz": "Eigene Anteile CC0 1.0, siehe LIZENZ.txt",
+  "vorgaenger_dreiecke": 29709,
+  "detailvergleich": "Die Modellierungstiefe betrifft Bauteile und Ausarbeitung. Das Dreiecksbudget für das Portal wurde nicht verdoppelt."
+}

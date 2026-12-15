@@ -1,0 +1,135 @@
+{
+  "id": "MOD-BUSDORF-HALLE-01",
+  "datei": "MOD-BUSDORF-HALLE-01.glb",
+  "zweck": "Busdorfkirche · Halle, Westfront und Turmfuß",
+  "einsatzort": "Paderborn · Busdorfkirche · Halle, Westfront und Turmfuß",
+  "stand": "15.12.2026",
+  "masse_m": [
+    23.3919,
+    21.9505,
+    33.385
+  ],
+  "grenzen_lokal": [
+    [
+      -13.1113,
+      -0.195,
+      -38.369
+    ],
+    [
+      10.2806,
+      21.7555,
+      -4.984
+    ]
+  ],
+  "pivot": [
+    963.6971,
+    0,
+    -375.2194
+  ],
+  "ausrichtung": {
+    "rotation_y_rad": -1.48365,
+    "einheit": "m, +Y oben, +Z Westfront im Kirchenmodell bzw. Hausfront. Einbaulage gemäß Register, Höhe lokal auf Gelände beziehen."
+  },
+  "huellrechteck_welt_xz": [
+    [
+      967.521,
+      -388.715
+    ],
+    [
+      969.557,
+      -365.412
+    ],
+    [
+      1002.815,
+      -368.317
+    ],
+    [
+      1000.779,
+      -391.62
+    ]
+  ],
+  "quelle": {
+    "Adressbuch 1933/34, PDF-Blatt 9, Am Busdorf": "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=9",
+    "Projektregister": "https://github.com/syptqw9jty-netizen/explorer/blob/b109bfe94fa53148a15ad4de34014bb7e6c7f7a5/daemmerungsrand/w/gk/reg.json",
+    "Ludorff, Kreis Paderborn, 1899, S. 121–123 und Tafeln 87–90, Aufnahmen 1897": "https://digital.ub.uni-paderborn.de/download/pdf/365562.pdf#page=310",
+    "Hohmann, Die inneren Stadträume Paderborns, S. 145–147": "https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=145",
+    "Diözesanmuseum, Pilgerblatt Busdorfkirche, Seite 2": "https://dioezesanmuseum-paderborn.de/wp-content/uploads/2019/01/pilgerflyer_pb_busdorf.pdf#page=2"
+  },
+  "belegt": [
+    "Ludorff S. 121–123, Tafeln 87 und 89. Dreischiffige dreijochige Halle, Anbauten im Norden, rechteckige dreibahnige Kapellenfenster mit Erkern. Westlich drei Bahnen im Norden, Rundfenster mit Vierpass im Süden. Spitzbogige und flachbogige Fenster im Schiff."
+  ],
+  "ableitung": [
+    "Grundriss in das Längsmaß des Projektankers übersetzt. Halle von z −12,63 bis −38,13 m, Traufe 12,85 m, First 21,68 m. Treppen, Fenstermaßwerk, Widerlager, Dachhaut und Quaderlagen auf Sicht modelliert."
+  ],
+  "vorschlag": [
+    "Grundriss in das Längsmaß des Projektankers übersetzt. Halle von z −12,63 bis −38,13 m, Traufe 12,85 m, First 21,68 m. Treppen, Fenstermaßwerk, Widerlager, Dachhaut und Quaderlagen auf Sicht modelliert."
+  ],
+  "offen": [
+    "Eingriffe von 1897 bis 1933, exakte Dachöffnungen und südliche Fenster noch zu prüfen. Außenhülle mit Laibungen, ohne Innenraum. Keine amtliche Einmessung."
+  ],
+  "integration": "HALLE-01, CHOR-01 und APOSTELPORTAL-03 ersetzen gemeinsam mit Turm und Vorhalle den alten P05a/Busdorf-LOD0. Turmschaft ab y 13,05. Aussparung Nordportal bei x −6,48 und z −12,63. Das Loch im Einzelmodell ist der Anschluss für das Portal. Keine Überlagerung mit dem Altbau. Alle Kirchenbauteile am gemeinsamen, unverschobenen Anker P05a/Busdorf, Rotation −1,48365 rad. Vorhalle WESTPORTAL-01 und WESTTURM-01 beibehalten. Höhen erst an das Gelände anpassen.",
+  "pruefung": {
+    "dreiecke": 23008,
+    "nullflaechen": 0,
+    "materialien": 14,
+    "bytes": 2749448,
+    "sha256": "e3ba0b135c95247f833618046050d8eafeffa51c639df47c16acd06b00571a09",
+    "licht": "Three.js r128 in Chromium WebGL2, Sonne und Hemisphäre, 60 Grad vertikal bei 1,70 m. Tag und Dämmerung auf dem Rechner geprüft. Keine Live-Spielabnahme.",
+    "kameras": {
+      "vorschau.jpg": {
+        "pos": [
+          -39.41537141799927,
+          21,
+          11.323500156402588
+        ],
+        "target": [
+          -1.4153714179992676,
+          9,
+          -21.676499843597412
+        ],
+        "ortho": 35,
+        "evening": false,
+        "range": 28.7,
+        "sun": null,
+        "studio": true
+      },
+      "spiellicht.jpg": {
+        "pos": [
+          -18.415371417999268,
+          1.7,
+          0.3235001564025879
+        ],
+        "target": [
+          -4.415371417999268,
+          7,
+          -21.676499843597412
+        ],
+        "ortho": null,
+        "evening": false,
+        "range": 28.0,
+        "sun": null,
+        "studio": false
+      },
+      "MOD-BUSDORF-HALLE-01-Abend.jpg": {
+        "pos": [
+          -18.415371417999268,
+          1.7,
+          0.3235001564025879
+        ],
+        "target": [
+          -4.415371417999268,
+          7,
+          -21.676499843597412
+        ],
+        "ortho": null,
+        "evening": true,
+        "range": 28.0,
+        "sun": null,
+        "studio": false
+      }
+    },
+    "ao": "16 Richtungen je Dreiecksecke, Distanzgewichtung 0,52 m. AO im Rotkanal einer ORM-Rampe über TEXCOORD_1 interpoliert, keine flächenaufgelöste 30-Texel-Karte. Bei Bedarf neu backen."
+  },
+  "lizenz": "Eigene Anteile CC0 1.0, siehe LIZENZ.txt",
+  "altbau_gesamt_dreiecke": 8424
+}
