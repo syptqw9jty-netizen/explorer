@@ -51,6 +51,13 @@ function kaAus(f,o){var i,q,L=null;for(i=0;i<ZB.length;i++)if(ZB[i].ka&&ZB[i].ka
 
 Nicht geprüft: Dämmerung, Kollision im Lauf, Figurenwege, Story-Punkte (`gemeinde.haus`, Pfeiler 1,04 m vor der neuen Sperre).
 
+## Am Busdorf, dritte Lieferung (02–03 Uhr) · Eckenschatten verbessert (Aufbereitung 15.12., 03:20)
+Küsterei (8), Pfarrhaus (10), Hardehauser Hof (11), Busdorfkirche Chor, Halle, Kreuzgang, Apostelportal 02/03, Kapellenerker, Wege, Nordgarten, Klosterbäume.
+Validator 0/0. Alle mit 256-px-Eckenschatten geliefert (graue Flecken und Schlieren auf ganzen Wänden): fein nachgebacken, Vergleich `pruef/zu-busdorf09-eckenschatten.jpg`.
+- Besser und abgelegt (Zweig `aufbereitung`, `w/zu/bereit/bd09/`): Küsterei, Pfarrhaus, Hardehauser Hof, Chor, Halle, Kreuzgang, Apostelportal 03.
+- **Wie geliefert lassen:** Apostelportal 02 (Nachbacken macht den Bogen schwarz), Kapellenerker, Wege, Nordgarten, Klosterbäume (Kleinteile, Laub).
+- Lage nicht geprüft (Einbau liegt bei der Runden-Sitzung, St. Vincenz ist dort seit v13-144).
+
 ## Am Busdorf, zweite Lieferung (21–00 Uhr) · geprüft (Aufbereitung 15.12., 01:45) · Lageentscheidung offen
 Häuser 2, 3, 4, 4a, 7/9, Nordmauer, Kasseler Straße 1/3, Busdorfkirche Westturm, Westvorhalle, Apostelportal, Gartensaum, Kronenbaum.
 Validator 0/0, Eckenschatten von ChatGPT (192–2048 px). Westturm ohne Eckenschatten geliefert: hier gebacken (sauber). Apostelportal: Backen misslang
