@@ -1,0 +1,156 @@
+{
+  "id": "MOD-BUSDORF-KLOSTERBAEUME-01",
+  "datei": "MOD-BUSDORF-KLOSTERBAEUME-01.glb",
+  "zweck": "Busdorfkirche · Wintergehölze am Kreuzgang",
+  "einsatzort": "Paderborn · Busdorfkirche · Wintergehölze am Kreuzgang",
+  "stand": "15.12.2026",
+  "masse_m": [
+    17.993,
+    14.5751,
+    48.1654
+  ],
+  "grenzen_lokal": [
+    [
+      17.8026,
+      -0.2804,
+      -57.9753
+    ],
+    [
+      35.7955,
+      14.2947,
+      -9.8098
+    ]
+  ],
+  "pivot": [
+    963.6971,
+    0,
+    -375.2194
+  ],
+  "ausrichtung": {
+    "rotation_y_rad": -1.48365,
+    "einheit": "m, +Y oben, +Z Westfront im Kirchenmodell bzw. Hausfront. Einbaulage gemäß Register, Höhe lokal auf Gelände beziehen."
+  },
+  "huellrechteck_welt_xz": [
+    [
+      975.019,
+      -358.338
+    ],
+    [
+      976.585,
+      -340.414
+    ],
+    [
+      1024.568,
+      -344.606
+    ],
+    [
+      1023.002,
+      -362.53
+    ]
+  ],
+  "quelle": {
+    "Adressbuch 1933/34, PDF-Blatt 9, Am Busdorf": "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=9",
+    "Projektregister": "https://github.com/syptqw9jty-netizen/explorer/blob/b109bfe94fa53148a15ad4de34014bb7e6c7f7a5/daemmerungsrand/w/gk/reg.json",
+    "Ludorff, Kreis Paderborn, 1899, S. 121–123 und Tafeln 87–90, Aufnahmen 1897": "https://digital.ub.uni-paderborn.de/download/pdf/365562.pdf#page=310",
+    "Hohmann, Die inneren Stadträume Paderborns, S. 145–147": "https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=145",
+    "Diözesanmuseum, Pilgerblatt Busdorfkirche, Seite 2": "https://dioezesanmuseum-paderborn.de/wp-content/uploads/2019/01/pilgerflyer_pb_busdorf.pdf#page=2"
+  },
+  "belegt": [
+    "Bäume auf den Außenansichten bei Ludorff, insbesondere Tafeln 88 und 90."
+  ],
+  "ableitung": [
+    "Zwei Baumstandorte im Hof, drei im südlichen Umfeld als gestalterische Stellprobe. Fünf unterschiedliche Verzweigungen mit Wurzelansätzen, Stamm, Seitenästen und Feinreisig."
+  ],
+  "vorschlag": [
+    "Zwei Baumstandorte im Hof, drei im südlichen Umfeld als gestalterische Stellprobe. Fünf unterschiedliche Verzweigungen mit Wurzelansätzen, Stamm, Seitenästen und Feinreisig."
+  ],
+  "offen": [
+    "Weder Anzahl noch Baumart, Alter oder genaue Standorte 1933 sind gesichert. Die drei südlichen Standorte sind freie Annahmen."
+  ],
+  "integration": "Optionaler separater Vorschlag zu WEGE-01 und KREUZGANG-01. Stammachsen mit Weg- und Hauslage prüfen. Für die Ferne vorhandene Vegetationsstufe verwenden. Alle Kirchenbauteile am gemeinsamen, unverschobenen Anker P05a/Busdorf, Rotation −1,48365 rad. Vorhalle WESTPORTAL-01 und WESTTURM-01 beibehalten. Höhen erst an das Gelände anpassen.",
+  "pruefung": {
+    "dreiecke": 28932,
+    "nullflaechen": 0,
+    "materialien": 3,
+    "bytes": 3448696,
+    "sha256": "7f074e9cbf17302fa9d6b706c00ebf69d8ea587878b4c1c7ea30b90f01753229",
+    "licht": "Three.js r128 in Chromium WebGL2, Sonne und Hemisphäre, 60 Grad vertikal bei 1,70 m. Tag und Dämmerung auf dem Rechner geprüft. Keine Live-Spielabnahme.",
+    "kameras": {
+      "vorschau.jpg": {
+        "pos": [
+          -21.20094394683838,
+          20,
+          -17.892558574676514
+        ],
+        "target": [
+          26.79905605316162,
+          4,
+          -33.892558574676514
+        ],
+        "ortho": 35,
+        "evening": false,
+        "range": 28.7,
+        "sun": null,
+        "studio": true
+      },
+      "spiellicht.jpg": {
+        "pos": [
+          22.1,
+          1.7,
+          -41.25
+        ],
+        "target": [
+          23.74,
+          2.372,
+          -52
+        ],
+        "ortho": null,
+        "evening": false,
+        "range": 28.0,
+        "sun": null,
+        "studio": false
+      },
+      "MOD-BUSDORF-KLOSTERBAEUME-01-Abend.jpg": {
+        "pos": [
+          22.1,
+          1.7,
+          -41.25
+        ],
+        "target": [
+          23.74,
+          2.372,
+          -52
+        ],
+        "ortho": null,
+        "evening": true,
+        "range": 28.0,
+        "sun": null,
+        "studio": false
+      }
+    },
+    "ao": "16 Richtungen je Dreiecksecke, Distanzgewichtung 0,52 m. AO im Rotkanal einer ORM-Rampe über TEXCOORD_1 interpoliert, keine flächenaufgelöste 30-Texel-Karte. Bei Bedarf neu backen."
+  },
+  "lizenz": "Eigene Anteile CC0 1.0, siehe LIZENZ.txt",
+  "stammachsen_lokal_xz": [
+    [
+      27.27,
+      -54.51
+    ],
+    [
+      20.24,
+      -50.384
+    ],
+    [
+      26.56,
+      -24.47
+    ],
+    [
+      32.25,
+      -34.683
+    ],
+    [
+      23.65,
+      -13.019
+    ]
+  ]
+}

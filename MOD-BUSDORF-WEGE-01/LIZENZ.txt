@@ -1,0 +1,11 @@
+MOD-BUSDORF-WEGE-01 · Busdorfkirche · Vorplatz, Schwellen und Weganschlüsse
+
+MOD-BUSDORF-WEGE-01.glb enthält selbst erzeugte Geometrie und prozedural erzeugte Werkstoffe. vorschau.jpg und spiellicht.jpg sind eigene Renderings. Eigene Anteile unter CC0 1.0, soweit eigene Rechte bestehen.
+https://creativecommons.org/publicdomain/zero/1.0/deed.de
+
+Standort und ggf. Öffnungsmaße nach dem Projektbestand. Keine Archivbilder, Scans oder Fremdtexturen eingebettet. Für die Quellen gelten die Rechte der Anbieter.
+Adressbuch 1933/34, PDF-Blatt 9, Am Busdorf  https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=9
+Projektregister  https://github.com/syptqw9jty-netizen/explorer/blob/b109bfe94fa53148a15ad4de34014bb7e6c7f7a5/daemmerungsrand/w/gk/reg.json
+Ludorff, Kreis Paderborn, 1899, S. 121–123 und Tafeln 87–90, Aufnahmen 1897  https://digital.ub.uni-paderborn.de/download/pdf/365562.pdf#page=310
+Hohmann, Die inneren Stadträume Paderborns, S. 145–147  https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=145
+Diözesanmuseum, Pilgerblatt Busdorfkirche, Seite 2  https://dioezesanmuseum-paderborn.de/wp-content/uploads/2019/01/pilgerflyer_pb_busdorf.pdf#page=2

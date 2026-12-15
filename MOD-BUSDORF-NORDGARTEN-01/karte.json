@@ -1,0 +1,134 @@
+{
+  "id": "MOD-BUSDORF-NORDGARTEN-01",
+  "datei": "MOD-BUSDORF-NORDGARTEN-01.glb",
+  "zweck": "Busdorfkirche · Einfriedung der Nordansicht und Winterbäume",
+  "einsatzort": "Paderborn · Busdorfkirche · Einfriedung der Nordansicht und Winterbäume",
+  "stand": "15.12.2026",
+  "masse_m": [
+    12.262,
+    15.0109,
+    31.4856
+  ],
+  "grenzen_lokal": [
+    [
+      -31.0102,
+      -0.2796,
+      -52.2369
+    ],
+    [
+      -18.7482,
+      14.7313,
+      -20.7512
+    ]
+  ],
+  "pivot": [
+    963.6971,
+    0,
+    -375.2194
+  ],
+  "ausrichtung": {
+    "rotation_y_rad": -1.48365,
+    "einheit": "m, +Y oben, +Z Westfront im Kirchenmodell bzw. Hausfront. Einbaulage gemäß Register, Höhe lokal auf Gelände beziehen."
+  },
+  "huellrechteck_welt_xz": [
+    [
+      981.671,
+      -407.918
+    ],
+    [
+      982.738,
+      -395.703
+    ],
+    [
+      1014.104,
+      -398.443
+    ],
+    [
+      1013.037,
+      -410.658
+    ]
+  ],
+  "quelle": {
+    "Adressbuch 1933/34, PDF-Blatt 9, Am Busdorf": "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=9",
+    "Projektregister": "https://github.com/syptqw9jty-netizen/explorer/blob/b109bfe94fa53148a15ad4de34014bb7e6c7f7a5/daemmerungsrand/w/gk/reg.json",
+    "Ludorff, Kreis Paderborn, 1899, S. 121–123 und Tafeln 87–90, Aufnahmen 1897": "https://digital.ub.uni-paderborn.de/download/pdf/365562.pdf#page=310",
+    "Hohmann, Die inneren Stadträume Paderborns, S. 145–147": "https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=145",
+    "Diözesanmuseum, Pilgerblatt Busdorfkirche, Seite 2": "https://dioezesanmuseum-paderborn.de/wp-content/uploads/2019/01/pilgerflyer_pb_busdorf.pdf#page=2"
+  },
+  "belegt": [
+    "Tafel 87 zeigt Bruchsteinsockel, dicht stehende spitze Latten, höheren Mauerabschnitt mit bekröntem Pfeiler und Bäume vor dem nördlichen Kirchenbau."
+  ],
+  "ableitung": [
+    "Anordnung nach Sichtachse zur Kirche. Mauer in separatem Abschnitt mit Pfeiler und Kugelabschluss. Eigene Holzprofile, Nägel, Astgabeln und Wurzelgeometrie."
+  ],
+  "vorschlag": [
+    "Anordnung nach Sichtachse zur Kirche. Mauer in separatem Abschnitt mit Pfeiler und Kugelabschluss. Eigene Holzprofile, Nägel, Astgabeln und Wurzelgeometrie."
+  ],
+  "offen": [
+    "Aufnahme 1897. Fortbestand, Grundstückszuordnung, Länge, Rücksprünge, Arten und Baumpositionen für 1933 ungeklärt."
+  ],
+  "integration": "Getrennte Sichtprobe für die Nordseite der Kirche. Nicht mit dem Synagogengarten zwischen Nr. 1 und 3 verwechseln. Freien Durchgang und Kameraposition prüfen. Alle Kirchenbauteile am gemeinsamen, unverschobenen Anker P05a/Busdorf, Rotation −1,48365 rad. Vorhalle WESTPORTAL-01 und WESTTURM-01 beibehalten. Höhen erst an das Gelände anpassen.",
+  "pruefung": {
+    "dreiecke": 27130,
+    "nullflaechen": 0,
+    "materialien": 9,
+    "bytes": 3245120,
+    "sha256": "c7c80e089c1412f5a0905980d8316009cf64698e4abf4e54be4f64b162dc7ddd",
+    "licht": "Three.js r128 in Chromium WebGL2, Sonne und Hemisphäre, 60 Grad vertikal bei 1,70 m. Tag und Dämmerung auf dem Rechner geprüft. Keine Live-Spielabnahme.",
+    "kameras": {
+      "vorschau.jpg": {
+        "pos": [
+          27.120811462402344,
+          18,
+          -19.494056701660156
+        ],
+        "target": [
+          -24.879188537597656,
+          5,
+          -36.494056701660156
+        ],
+        "ortho": 27,
+        "evening": false,
+        "range": 22.139999999999997,
+        "sun": null,
+        "studio": true
+      },
+      "spiellicht.jpg": {
+        "pos": [
+          -14,
+          1.7,
+          -27
+        ],
+        "target": [
+          -20,
+          2.1,
+          -36
+        ],
+        "ortho": null,
+        "evening": false,
+        "range": 21.6,
+        "sun": null,
+        "studio": false
+      },
+      "MOD-BUSDORF-NORDGARTEN-01-Abend.jpg": {
+        "pos": [
+          -14,
+          1.7,
+          -27
+        ],
+        "target": [
+          -20,
+          2.1,
+          -36
+        ],
+        "ortho": null,
+        "evening": true,
+        "range": 21.6,
+        "sun": null,
+        "studio": false
+      }
+    },
+    "ao": "16 Richtungen je Dreiecksecke, Distanzgewichtung 0,52 m. AO im Rotkanal einer ORM-Rampe über TEXCOORD_1 interpoliert, keine flächenaufgelöste 30-Texel-Karte. Bei Bedarf neu backen."
+  },
+  "lizenz": "Eigene Anteile CC0 1.0, siehe LIZENZ.txt"
+}

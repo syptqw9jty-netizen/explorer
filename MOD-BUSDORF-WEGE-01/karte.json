@@ -1,0 +1,189 @@
+{
+  "id": "MOD-BUSDORF-WEGE-01",
+  "datei": "MOD-BUSDORF-WEGE-01.glb",
+  "zweck": "Busdorfkirche · Vorplatz, Schwellen und Weganschlüsse",
+  "einsatzort": "Paderborn · Busdorfkirche · Vorplatz, Schwellen und Weganschlüsse",
+  "stand": "15.12.2026",
+  "masse_m": [
+    81.8,
+    0.169,
+    89.52
+  ],
+  "grenzen_lokal": [
+    [
+      -37.0,
+      -0.077,
+      -81.0
+    ],
+    [
+      44.8,
+      0.092,
+      8.52
+    ]
+  ],
+  "pivot": [
+    963.6971,
+    0,
+    -375.2194
+  ],
+  "ausrichtung": {
+    "rotation_y_rad": -1.48365,
+    "einheit": "m, +Y oben, +Z Westfront im Kirchenmodell bzw. Hausfront. Einbaulage gemäß Register, Höhe lokal auf Gelände beziehen."
+  },
+  "huellrechteck_welt_xz": [
+    [
+      951.989,
+      -411.337
+    ],
+    [
+      959.109,
+      -329.848
+    ],
+    [
+      1048.289,
+      -337.639
+    ],
+    [
+      1041.169,
+      -419.129
+    ]
+  ],
+  "quelle": {
+    "Adressbuch 1933/34, PDF-Blatt 9, Am Busdorf": "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=9",
+    "Projektregister": "https://github.com/syptqw9jty-netizen/explorer/blob/b109bfe94fa53148a15ad4de34014bb7e6c7f7a5/daemmerungsrand/w/gk/reg.json",
+    "Ludorff, Kreis Paderborn, 1899, S. 121–123 und Tafeln 87–90, Aufnahmen 1897": "https://digital.ub.uni-paderborn.de/download/pdf/365562.pdf#page=310",
+    "Hohmann, Die inneren Stadträume Paderborns, S. 145–147": "https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=145",
+    "Diözesanmuseum, Pilgerblatt Busdorfkirche, Seite 2": "https://dioezesanmuseum-paderborn.de/wp-content/uploads/2019/01/pilgerflyer_pb_busdorf.pdf#page=2"
+  },
+  "belegt": [
+    "Ludorffs Grundriss und Tafeln 87–90 zeigen die Zugänge und den Hof. Im Adressbuch stehen Küster und Pfarrer bei 8 und 10. Das Projektregister gibt deren Hauslage vor."
+  ],
+  "ableitung": [
+    "An die tatsächlichen Türmittelpunkte der Modelle 8, 10 und 11 sowie die West- und Seitenzugänge anschließende Wege mit Bandsteinen, Platten und Rinnen. Die Querverbindung aus der starren Aufstellprobe 05 würde durch die Kirche und den Kreuzgang führen. Sie ist in der privaten Ansicht 09 am Rand dieses Moduls ausgeschnitten."
+  ],
+  "vorschlag": [
+    "An die tatsächlichen Türmittelpunkte der Modelle 8, 10 und 11 sowie die West- und Seitenzugänge anschließende Wege mit Bandsteinen, Platten und Rinnen. Die Querverbindung aus der starren Aufstellprobe 05 würde durch die Kirche und den Kreuzgang führen. Sie ist in der privaten Ansicht 09 am Rand dieses Moduls ausgeschnitten."
+  ],
+  "offen": [
+    "Entwurf der Freiflächen. Keine vermessene Wegeführung für 1933. Beläge, Gefälle, Gartenumriss und Gussroste offen. Bis zur Flurkarte einzeln schaltbar lassen."
+  ],
+  "integration": "Optionale lokale Bodenprobe zur Kirche und den drei Häusern. Trottoir, Randstein und Pflaster der Aufstellprobe innerhalb des angegebenen Polygons ausschneiden. Im Spiel erst nach Höhenabgleich und Prüfung des Wegeverlaufs einsetzen. Alle Kirchenbauteile am gemeinsamen, unverschobenen Anker P05a/Busdorf, Rotation −1,48365 rad. Vorhalle WESTPORTAL-01 und WESTTURM-01 beibehalten. Höhen erst an das Gelände anpassen.",
+  "pruefung": {
+    "dreiecke": 12060,
+    "nullflaechen": 0,
+    "materialien": 14,
+    "bytes": 1523216,
+    "sha256": "0cfdaabc7c82508e10b096a1a02f1db904897e0dfb3f4f82b8784abec67c8fa5",
+    "licht": "Three.js r128 in Chromium WebGL2, Sonne und Hemisphäre, 60 Grad vertikal bei 1,70 m. Tag und Dämmerung auf dem Rechner geprüft. Keine Live-Spielabnahme.",
+    "kameras": {
+      "vorschau.jpg": {
+        "pos": [
+          -6.100000381469727,
+          81,
+          -23.239999771118164
+        ],
+        "target": [
+          3.8999996185302734,
+          0,
+          -36.239999771118164
+        ],
+        "ortho": 111.00480056762696,
+        "evening": false,
+        "range": 91.0239364654541,
+        "sun": null,
+        "studio": true
+      },
+      "spiellicht.jpg": {
+        "pos": [
+          -6.3,
+          1.7,
+          -8.6
+        ],
+        "target": [
+          -6.35,
+          0.025,
+          -11.78
+        ],
+        "ortho": null,
+        "evening": false,
+        "range": 88.80384045410158,
+        "sun": null,
+        "studio": false
+      },
+      "MOD-BUSDORF-WEGE-01-Abend.jpg": {
+        "pos": [
+          -6.3,
+          1.7,
+          -8.6
+        ],
+        "target": [
+          -6.35,
+          0.025,
+          -11.78
+        ],
+        "ortho": null,
+        "evening": true,
+        "range": 88.80384045410158,
+        "sun": null,
+        "studio": false
+      }
+    },
+    "ao": "16 Richtungen je Dreiecksecke, Distanzgewichtung 0,52 m. AO im Rotkanal einer ORM-Rampe über TEXCOORD_1 interpoliert, keine flächenaufgelöste 30-Texel-Karte. Bei Bedarf neu backen."
+  },
+  "lizenz": "Eigene Anteile CC0 1.0, siehe LIZENZ.txt",
+  "grenze_lokal_xz": [
+    [
+      -21.8,
+      1.8
+    ],
+    [
+      -11.1,
+      5.75
+    ],
+    [
+      -3.73,
+      6.69
+    ],
+    [
+      4.85,
+      8.52
+    ],
+    [
+      25.8,
+      6.44
+    ],
+    [
+      44.8,
+      -1.0
+    ],
+    [
+      44.8,
+      -44.0
+    ],
+    [
+      36.0,
+      -72.0
+    ],
+    [
+      13.8,
+      -81.0
+    ],
+    [
+      -37.0,
+      -80.6
+    ],
+    [
+      -37.0,
+      -34.2
+    ],
+    [
+      -25.65,
+      -14.5
+    ],
+    [
+      -21.8,
+      1.8
+    ]
+  ],
+  "terrain": "Bodenflächen −0,020 bis −0,009 m, Bandsteine und Schwellen leicht erhaben. Die Aussparungen unter Gebäuden benötigen einen Untergrund."
+}
