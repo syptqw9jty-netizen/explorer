@@ -1,0 +1,14 @@
+MOD-BUSDORF-APOSTELPORTAL-02 · Busdorfkirche · Apostelportal · korrigierte Fassung
+
+MOD-BUSDORF-APOSTELPORTAL-02.glb enthält ausschließlich selbst erzeugte Geometrie und selbst gesetzte Werkstoffe. vorschau.jpg und spiellicht.jpg sind eigene Renderings. Fremde Fotografien sind nicht im Asset enthalten; karte.json verlinkt nur die benutzten Belege.
+
+Eigene Anteile freigegeben unter CC0 1.0, soweit eigene Rechte bestehen.
+https://creativecommons.org/publicdomain/zero/1.0/deed.de
+Für verlinkte Unterlagen gelten die Rechte der jeweiligen Anbieter.
+
+Diözesanmuseum Paderborn · https://dioezesanmuseum-paderborn.de/wp-content/uploads/2019/01/pilgerflyer_pb_busdorf.pdf#page=2
+Pastoralverbund Paderborn Nord-Ost-West · https://www.pv-paderborn-now.de/orte-einrichtungen/kirchen/paderborn/st-petrus-und-andreas-busdorf/
+Bildindex der Kunst und Architektur · https://www.bildindex.de/document/obj20720152
+Wikimedia Commons · https://commons.wikimedia.org/wiki/Category:Apostelportal_(Busdorfkirche)
+
+Revisionshinweis: Diese Fassung 02 ersetzt Fassung 01 für die Integration. Fassung 01 und 02 nicht gleichzeitig laden.

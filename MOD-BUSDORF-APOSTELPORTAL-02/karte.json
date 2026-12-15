@@ -1,0 +1,62 @@
+{
+  "id": "MOD-BUSDORF-APOSTELPORTAL-02",
+  "datei": "MOD-BUSDORF-APOSTELPORTAL-02.glb",
+  "zweck": "Korrigiertes gotisches Apostelportal der Busdorfkirche an der westlichen Stirnseite des nördlichen Seitenschiffs · Ersatz für Fassung 01",
+  "einsatzort": "Am Busdorf · Busdorfkirche St. Petrus und Andreas · westliche Stirnseite des nördlichen Seitenschiffs",
+  "stand": "15.12.2026",
+  "massstab": "Meter, Y oben, Portalfront +Z",
+  "min_xyz": [-10.0494, -0.0100, -12.1400],
+  "max_xyz": [-5.6142, 5.8001, -11.0800],
+  "masse_m": [4.4352, 5.8101, 1.0600],
+  "pivot": [963.6971, 0, -375.2194],
+  "ausrichtung": {
+    "rotation_y_rad": -1.48365,
+    "bezug": "Gleicher registrierter Kirchenpivot wie P05a/Busdorf, MOD-BUSDORF-WESTPORTAL-01 und MOD-BUSDORF-WESTTURM-01. Der Asset-Root selbst liegt bei 0/0/0.",
+    "korrektur_gegenueber_01": "Fassung 01 lag irrtümlich an der Nordwand. Fassung 02 ist um 90 Grad korrigiert und westwärts in der zurückgesetzten Stirnwand des nördlichen Seitenschiffs angeordnet. 01 und 02 nicht gleichzeitig laden."
+  },
+  "quelle": {
+    "Dioezesanmuseum_Paderborn": "https://dioezesanmuseum-paderborn.de/wp-content/uploads/2019/01/pilgerflyer_pb_busdorf.pdf#page=2",
+    "Pastoralverbund_Paderborn_Nord_Ost_West": "https://www.pv-paderborn-now.de/orte-einrichtungen/kirchen/paderborn/st-petrus-und-andreas-busdorf/",
+    "Bildindex_Kunst_Architektur": "https://www.bildindex.de/document/obj20720152",
+    "Wikimedia_Commons_Apostelportal": "https://commons.wikimedia.org/wiki/Category:Apostelportal_(Busdorfkirche)",
+    "Wikimedia_Frontaldetail": "https://commons.wikimedia.org/wiki/File:Busdorfkirche_Paderborn-4.jpg"
+  },
+  "belegt": [
+    "Das Diözesanmuseum bezeichnet das ehemalige Hauptportal ausdrücklich als Apostelportal an der westlichen Stirnseite des nördlichen Seitenschiffs.",
+    "Das Portal entstand Anfang des 15. Jahrhunderts; die Figuren werden als Petrus mit Schlüssel, Maria mit Kind und Andreas mit Schrägkreuz beschrieben.",
+    "Frontal- und Schrägansichten belegen gestufte Spitzbogenarchivolten, Baldachine, Konsolen, ein rot gefasstes Tympanon, eine zweiflügelige Holztür sowie schmiedeeiserne Langbänder.",
+    "Der Kirchenbau ist eine dreischiffige gotische Hallenkirche; die nördlichen Kapellen wurden in der Mitte des 15. Jahrhunderts angefügt."
+  ],
+  "ableitung": [
+    "Die Portalachse x = -7,85 m und die westliche Wandebene z = -12,20 m wurden aus dem vorhandenen Kirchenmodell Am_Busdorf_05 abgenommen.",
+    "Portalbreite, Höhe, Staffelung der drei Archivolten, Gewändetiefe und Türfeldteilung wurden aus den Bildproportionen in Meter übertragen.",
+    "Die drei Figuren sind schematische Spielgeometrie mit belegten Attributen; Gesichter, Falten und Baldachindetails sind keine behauptete bildhauerische Kopie.",
+    "Werksteinfarben, Patina, Putzspuren und die rote Tympanonfassung dienen der Lesbarkeit im Spiellicht; sie sind keine gesicherte Farbrekonstruktion für 1933."
+  ],
+  "offen": [
+    "Eine vermessene Bauaufnahme mit Profilquerschnitten, Steinlagen und exakten Portalmaßen fehlt.",
+    "Der Zustand von Tür, Eisenbeschlägen, Rotfassung und Skulpturen im Jahr 1933 ist aus den verfügbaren Ansichten nicht vollständig bestimmbar.",
+    "Die exakte Tiefe der Stirnwandbucht und der Anschluss an den Westturm müssen bei einer späteren Gesamtüberarbeitung des Kirchenbestands vermessen werden.",
+    "Fassung 01 bleibt aus Revisionsgründen erhalten, darf in der Spielszenen-Integration aber nicht gemeinsam mit Fassung 02 geladen werden."
+  ],
+  "integration": {
+    "bezug": "Am_Busdorf_05.glb · eingebetteter Kirchenbestand",
+    "ersatzbereich_lokal": {"x": [-10.06, -5.60], "y": [-0.05, 5.82], "z": [-12.15, -11.05]},
+    "bestandswand": "Die vorhandene westliche Stirnwand liegt im geprüften Bereich bei z = -12,20 bis -12,33 m.",
+    "ueberlappung": "Kein Dreiecks-AABB des Bestands schneidet das Modulvolumen. Die Rückseite des Moduls endet bei z = -12,14 m und hält damit 0,06 m Abstand zur Bestandswandebene z = -12,20 m.",
+    "hinweis": "Die Lage wurde zusätzlich in drei tatsächlichen Quartiersrenderings geprüft. Bei Integration Fassung 01 deaktivieren; Fassung 02 additiv am registrierten Kirchenpivot laden."
+  },
+  "pruefung": {
+    "sha256": "4ccb19ccff32ffd1b7025d906a3c17ffa8fc17c6f8ae66710ac37de66e03ef4c",
+    "bytes": 1563888,
+    "vertices": 57354,
+    "dreiecke": 29709,
+    "degenerierte_dreiecke": 0,
+    "primitives": 9,
+    "materialien": 9,
+    "detailvergleich": "Fassung 02 besitzt 29.709 Dreiecke gegenüber 14.189 Dreiecken in Fassung 01 (Faktor 2,09). Die Mehrgeometrie steckt in Archivoltenprofilen, Gewänden, Kapitellen, Falten, Attributen, Türfeldern und Beschlägen; nicht in bloßer Unterteilung.",
+    "rendering": "vorschau.jpg und spiellicht.jpg wurden nach der finalen Geometriebereinigung aus dem gelieferten GLB in Blender Eevee gerendert.",
+    "lageprobe": "Zusätzliche Renderings zeigen Nahansicht, Westfront und Quartierszusammenhang mit Westturm und Vincenzkapelle."
+  },
+  "lizenz": "Eigene Anteile CC0 1.0, siehe LIZENZ.txt"
+}
