@@ -2,6 +2,15 @@
 
 Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF.md` · Wegweiser: `WEGWEISER.md`
 
+## Kamp 17, Hotel Löffelmann (Aufbereitungs-Sitzung, 15.12. 02:15) · ohne neue Versionsnummer
+- MOD-KAMP17-01 als Zubau (`w/zu/kamp17.glb`) genau auf Lage und Drehung des Registerhauses P04/KAM17, das dafür entfällt (Ausnahme in `GK.reg` nur noch für KAM13).
+  Schnitt `G` = Registerkasten, Sperre aus der Karte an `ZBK`.
+- Neu `kaKlemm` (vor `fensterOrte`): Fünf Bestandsblöcke in t022, die 0,6–4,5 m ins Hotel ragten, werden an der Hauswand gestaucht statt halb geschnitten
+  (vorher: halbe Wand und schwebender Fensterrahmen an der Ostecke, `pruef/zu-kamp17-spiel.jpg`). t022 hat verschränkte Puffer, daher `getX/setXYZ`.
+- Geprüft im Spiel: Tag (lokale Kopie, alle Kameras) und Dämmerung mit dem Stand von main (`pruef/zu-kamp17-live.jpg`); keine Seitenfehler.
+  Im Dämmerungslauf brach der Testbrowser nach dem dritten Bild ab (Speicher von SwiftShader, im Tageslauf mit gleichem Inhalt nicht).
+- Offen laut Karte: Bauflucht und Gehweg (BEL-KAMP-FLUCHT-01), Anschluss Kamp 19. Nicht geprüft: Figuren, Kollision im Lauf.
+
 ## Am Busdorf: Nahdetails 02 (Aufbereitungs-Sitzung, 15.12. 02:55) · ohne neue Versionsnummer, nur drei Zubauten
 - MOD-BUSDORF-FACHWERK-02, MOD-KASSELER5-02, MOD-SYNAGOGE-MAUER-02 (Rahmen, Gesimse, Rinnen, Fallrohre, Geländer) als `w/zu/bd/*_02.glb`,
   gleiche Lage wie die Häuser aus v13-141, `dep` auf das Haus, sichtbar bis 60 m. Eckenschatten wie geliefert.

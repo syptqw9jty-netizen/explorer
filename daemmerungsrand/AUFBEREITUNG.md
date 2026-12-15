@@ -12,7 +12,7 @@ git mv -f daemmerungsrand/w/zu/bereit/eckhaus.glb daemmerungsrand/w/zu/eckhaus.g
 
 ## Ergebnis der Aufbereitungs-Sitzung 14.12. 20:45 – 15.12. 04:45
 Live (ohne eigene Versionsnummer, nur Dateien bzw. Zubauten): KTX2 für die 15 Dateien aus v13-136/137; Nahdetails 02 am Busdorf (Fachwerk, Gemeindehaus, Mauer).
-Einbaufertig, im Spiel (lokale Kopie) geprüft: **Kamp 17** mit Stauchung der Nachbarblöcke (`kaKlemm`, unten). Geprüft und dokumentiert: Am Busdorf zweite Lieferung
+Live: **Kamp 17** mit Stauchung der Nachbarblöcke (`kaKlemm`, unten). Geprüft und dokumentiert: Am Busdorf zweite Lieferung
 (Lageentscheidung Register/Vorschlag offen), Theodorianum 05 (Lage, Gewicht). Nachgeprüft: Schlechtendahl in der Dämmerung.
 Offen bei Nils: Haltemarke `busdorf.halt` (St. Vincenz, Dachring), Vorrang Theodorianum, Lage der Busdorf-Häuser 2 und 4a.
 Hinweis: Fenster der ChatGPT-Leitbauten leuchten in der Standard-Dämmerung kaum (Schlechtendahl, ebenso Eckhaus in `pruef/r11-strecke-daemmerung.jpg`), die Kachelfenster schon.
@@ -78,7 +78,7 @@ Validator 0/0, Eckenschatten von ChatGPT (192–2048 px). Westturm ohne Eckensch
 - Die Vorschlagsumrisse liegen nahe am Bestandskörper, aber nicht deckungsgleich (Turm/Turmanbau ragen in den heutigen Hof, Gymnasialflügel 1–3 m versetzt).
 - Für das Spiel zu schwer, solange alles auf einmal lädt: Fern-/Nahstufe nötig (außen allein 359.000 Dreiecke).
 
-## Kamp 17 (MOD-KAMP17-01) · einbaufertig, im Spiel geprüft (Aufbereitung 15.12., 00:50) · nicht live
+## Kamp 17 (MOD-KAMP17-01) · **live seit 15.12. 02:15** (Einbau wie hier beschrieben)
 - Modell steht genau auf Lage und Drehung des Registerhauses P04/KAM17 (617,958 / −123,561, 0,17219 rad). Einbau als Tausch:
   `ZB`-Eintrag mit `G` = Registerkasten, `P04/KAM17` aus der Ausnahme in `GK.reg` nehmen (`||e.k==='P04/KAM17'` streichen), Sperre aus der Karte an `ZBK` hängen.
 - Befund im ersten Lauf (nur Schnitt `G`): Der 14,6 m hohe Block östlich (t022, Putz sand 72–83 + Ziegel 53–56) ragt bis 4 m ins Hotel; der Schnitt nach
