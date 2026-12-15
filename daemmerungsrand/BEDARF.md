@@ -209,3 +209,8 @@ Stand 03:50 · MOD-THEODORIANUM-05 · im Spiel eingebaut und geprüft, NICHT ver
 - Last: Schon neun Module (188.000 Dreiecke) bringen den Testbrowser dort zum Abbruch, weil am Kamp auch Rathaus 03, Platzzeile 03 und Marienplatz Süd geladen sind. Bitte: eine Nahstufe mit höchstens 60.000 Dreiecken und höchstens sechs Texturen zu 1024 px für den Außenbau, dazu eine Fernstufe unter 8.000 Dreiecken.
 - Gleiches gilt für Rathaus 03 und Platzzeile 03: bitte je eine Fernstufe und gemeinsame Atlanten (Rathaus: elf AO-Karten zu 2048 px sind zu viel).
 
+## 15.12., 04:45 · Theodorianum ist eingebaut (13.145) – was jetzt fehlt
+- Eingebaut: neun Außenbau-Module am Lagevorschlag, Altbestand in t022 über Dreieckslisten ausgeblendet, fünf Kachelhäuser im Hof entfernt.
+- Bitte liefern: (1) eine echte Fernstufe unter 5.000 Dreiecken – vorläufig steht eine von mir vereinfachte mit 21.700; (2) Anschluss des Turmflügels an den Nachbartrakt (ragt rund 7 m hinein);
+  (3) Hofgitter, Madonna, Bauplastik als eigene kleine Module unter 20.000 Dreiecken; (4) alle Texturen höchstens 1024 px, besser gleich KTX2.
+- Allgemein für alle künftigen Lieferungen: je Baugruppe höchstens rund 30 MB Bilddaten unkomprimiert; die Zubauten der Nacht haben den Testbrowser am Kamp überlastet.

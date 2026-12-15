@@ -284,6 +284,36 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Entscheidung: nicht veröffentlicht. Nötig von ChatGPT: geodätisch eingepasste Lage, Dreiecksliste des alten Sonderbaus nur für die Theodorianum-Teile, Aussage zu den Häusern am Kamp vor dem Hof, eine Fernstufe und eine leichte Nahstufe.
 - Kamp 17 (Hotel Löffelmann): von der zweiten Sitzung um 02:10 selbst veröffentlicht (`b109bfe`, in v13-143 enthalten). Mein eigener Lauf: bei Tag gut; in der Dämmerung erschien das Modell in einem Lauf nicht (keine Fehlermeldung) – Nachprüfung in Runde 28.
 
+## Runde 28 (03:50–04:45) · v13-145 · Last gesenkt, Theodorianum mit entfernten Althäusern
+- Rückschritt gefunden: Der veröffentlichte Stand 13.144 verlor am Kamp in der Dämmerung im Testbrowser sofort den Grafikkontext (Lauf r78). Ursache nach Nachrechnung: unkomprimierte Texturen der Zubauten von heute Nacht (Platzzeile 03 rund 278 MB, Rathaus 03 rund 120 MB, Busdorf rund 308 MB im Grafikspeicher).
+- Behoben, Stufe 1: Texturen von Rathaus 03 (fünf Module) und Platzzeile 03 (MP01, MP0305, RP19, zwölf Dateien in `pz3/texturen/`) auf höchstens 1024 px verkleinert. Geometrie unverändert.
+- Theodorianum (Auftrag Nils 03:51 „die alten Häuser weg“): neun schlanke Module (188.000 Dreiecke, Texturen 512 px) am Lagevorschlag 575 / −85. Altbestand ausgeblendet über
+  genaue Dreieckslisten in Kachel t022 (`ausK`: „Sonderbau“ 298–317, 374–399, 448–453; „Schiefer“ 76–86, 106–107, 114) und zwölf Schnittflächen (`KK`) für die fünf Kachelhäuser im Hof. Neue Funktion `kaAus`. Schalter `?theo=0`.
+- Geprüft im Testbrowser (Lauf r79, Dämmerung, übliche Einstellung ohne Abschaltungen): kein Kontextverlust, 789 Texturen, 1,22 Mio. Dreiecke, alle Kamp-Häuser und das Theodorianum in der Nahstufe, Hof begehbar (Belegung 0), Baukörper gesperrt (1). Bild: `pruef/r28-theodorianum.jpg`.
+- Nicht geprüft: Bilder/s und Grafikspeicher auf echter Grafikkarte (nur Vagon), Umschalten beim Gehen, Figuren im Hof, erhöhte Fernblicke.
+- Taglauf r80 (übliche Einstellung): kein Kontextverlust, keine Fehler, 682 Texturen; Hof, Blick vom Kamp und Rückseite sauber (`pruef/r28-theodorianum-tag.jpg`).
+- Fernstufe `theo/fern.glb` (21.700 Dreiecke, 1,3 MB, von mir aus Wänden, Dach, Scheiben und Hofflächen der Lieferung vereinfacht; steht bis 330 m), damit das Gebäude aus der Ferne nicht fehlt.
+- Bekannte Mängel: Turmflügel ragt rund 7 m in den Nachbartrakt des alten Sonderbaus; Bauplastik, Figuren, Madonna-Details, Hofgitter und Innenräume der Lieferung sind noch nicht eingebaut; jenseits von 330 m fehlt das Gebäude.
+- KTX2 für Rathaus 03, Platzzeile 03 und Theodorianum: Umwandlung läuft im Arbeitsordner, noch nicht eingebaut und nicht geprüft.
+
+## Abschluss der Nacht 14./15. Dezember (Stand 05:00)
+**Veröffentlicht (13.136 bis 13.145)**
+- Kamp 15 und 11 · Dom Nord und Ost (sieben Module) · Dom einheitlich (Stein, Dach, Werkstein über alle Teile) · Platzzeile 03 (Rathausplatz 2–12, 19) · Marienplatz 1, 3–5 ·
+  Busdorf Teil 1 (Kasseler 5, Fachwerk, Mauer) · Chorhaus am Ostchor entfernt · Dom-Turm (27 Module) · St. Vincenz mit verlegtem Haltepunkt · Rathaus 03 · Theodorianum mit Fernstufe, Althäuser entfernt · Texturen von Rathaus 03 und Platzzeile 03 auf 1024 px.
+**Nur auf Vagon prüfbar**
+- Bildrate, Grafikspeicher und Nachladeruckler. Der Testbrowser hat bei 13.144 am Kamp den Grafikkontext verloren; nach der Texturverkleinerung (13.145) nicht mehr. Ob eine echte Grafikkarte Reserven hat, zeigt erst Vagon.
+- Erhöhte Blicke über Dom und Stadt (im Testbrowser nicht haltbar), Umschalten zwischen Fern- und Nahstufe beim Gehen.
+- Fahrt B und Szene 06c am Busdorf mit dem verlegten Haltepunkt im laufenden Spiel; Figuren im Theodorianum-Hof.
+**Schalter zum Eingrenzen (Web-Fassung am Rechner)**
+- `?zb=0` alle Zubauten · `?theo=0` · `?turm=0` · `?domnah=0` · `?domstein=0` · `?pz=0` · `?rh=1` (Rathaus 01) bzw. `?rh=0` (altes Rathaus) · `?mp2=0` · `?lb=0`.
+**Offen**
+- KTX2 für Rathaus 03, Platzzeile 03, Theodorianum (umgewandelt im Arbeitsordner, nicht eingebaut, nicht geprüft), danach Busdorf und Dom-Turm. Das ist der eigentliche Hebel gegen die Speicherlast.
+- Rathaus 03 ist schlichter als das alte Rathaus (Giebelzier, Wappen, Ziegeldach, Gauben, Patina) – Wünsche stehen in `BEDARF.md`.
+- Nicht eingebaut: Synagoge Dachring, Busdorf Häuser 2/3/4/4a/7/9, Nordmauer, Westvorhalle und Westturm der Busdorfkirche, Kasseler 1/3, Theodorianum Innenräume/Figuren/Madonna/Gitter, Domstudie Kern/Dächer/Innen/Glocken.
+- Kleinigkeiten: Schildzeichen Café Wiemuth, Kachelecke t046 an St. Vincenz, Turmflügel des Theodorianums steckt 7 m im Nachbartrakt.
+**Lehre der Nacht**
+- Ich habe zehn Stände veröffentlicht und die Summe der Last erst beim elften gemessen. Künftig nach jedem Einbau ein Dämmerungslauf am dichtesten Punkt (Kamp/Rathausplatz) in üblicher Einstellung, und jede Lieferung vor dem Einbau auf 1024 px bzw. KTX2 bringen.
+
 ## Offene Liste (2-do)
 1. **Nachbarhäuser Westernstraße 24 und 28** neu, passend zur vollen Breite von Nr. 26 (bei ChatGPT angefragt: MOD-SCHLECHTENDAHL-NACHBARN-01); bis dahin freie Flächen. Hofbau hinter Nr. 26 ebenfalls neu.
 2. Überlagerte Fenster an der Kachelgrenze östlich von Nr. 26 beheben (Bestand, KRITIK-R3 Nr. 3).
