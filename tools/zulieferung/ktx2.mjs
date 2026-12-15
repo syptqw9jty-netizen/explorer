@@ -1,4 +1,5 @@
 // node ktx.mjs in.glb out.glb — alle Texturen nach KTX2 (UASTC, Mipmaps), Farbe sRGB, Normalen/ORM linear
+// MODUS=mix: Farbkarten als ETC1S (kleiner, für stark gepackte JPG-Lieferungen), Normalen/ORM weiter UASTC
 import { NodeIO } from '@gltf-transform/core';
 import { ALL_EXTENSIONS, KHRTextureBasisu } from '@gltf-transform/extensions';
 import { encodeToKTX2 } from './node_modules/ktx2-encoder/dist/node/index.js';
@@ -13,7 +14,8 @@ for (const t of doc.getRoot().listTextures()) {
   if (t.getMimeType() === 'image/ktx2') continue;
   const s = slots(t); const farbe = s.some(n => /baseColor|emissive/.test(n)); const normal = s.some(n => /normal/.test(n));
   const img = t.getImage(); a += img.byteLength;
-  const k = await encodeToKTX2(img, { isUASTC: true, generateMipmap: true, isInputSRGB: farbe, isSetKTX2SRGBTransferFunc: farbe, isNormalMap: normal, needSupercompression: true, enableRDO: !normal, rdoQualityLevel: Number(process.env.RDO || 1.0), uastcLDRQualityLevel: 2, imageDecoder: dec });
+  const etc = process.env.MODUS === 'mix' && !normal && farbe;
+  const k = await encodeToKTX2(img, etc ? { isUASTC: false, generateMipmap: true, isInputSRGB: true, isSetKTX2SRGBTransferFunc: true, qualityLevel: Number(process.env.Q || 230), compressionLevel: 2, imageDecoder: dec } : { isUASTC: true, generateMipmap: true, isInputSRGB: farbe, isSetKTX2SRGBTransferFunc: farbe, isNormalMap: normal, needSupercompression: true, enableRDO: !normal, rdoQualityLevel: Number(process.env.RDO || 1.0), uastcLDRQualityLevel: 2, imageDecoder: dec });
   t.setImage(k); t.setMimeType('image/ktx2'); b += k.byteLength;
 }
 doc.createExtension(KHRTextureBasisu).setRequired(true);

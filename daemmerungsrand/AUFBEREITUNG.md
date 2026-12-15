@@ -50,12 +50,35 @@ function kaAus(f,o){var i,q,L=null;for(i=0;i<ZB.length;i++)if(ZB[i].ka&&ZB[i].ka
 
 Nicht geprüft: Dämmerung, Kollision im Lauf, Figurenwege, Story-Punkte (`gemeinde.haus`, Pfeiler 1,04 m vor der neuen Sperre).
 
-## Kamp 17 (MOD-KAMP17-01) · Lage geprüft
-- Modell steht genau auf Lage und Drehung des Registerhauses P04/KAM17 (617,958 / −123,561, 0,17219 rad), das heute dort steht.
-  Einbau damit als Tausch: `ZB`-Eintrag mit `G` = Registerkasten, `P04/KAM17` aus der Ausnahme in `GK.reg` nehmen, Sperre aus der Karte.
-- Bestandsblöcke in t022: zwei ganz innen (Werkstein 78–89 + Ziegel 49–52, Putz hell 210–221 + Schiefer 139–142), fünf ragen 0,6–4,3 m hinein
-  (Putz grau 102–113/Ziegel dunkel 34–37, Putz sand 72–83/Ziegel 53–56, Putz hell 514–525 und 526–537, Putz sand 418–439). Vorschlag: diese Blöcke
-  an der Hauswand stauchen statt schneiden (`tools/zulieferung/klemm.py` rechnet die Ebenen).
+## Kamp 17 (MOD-KAMP17-01) · einbaufertig, im Spiel geprüft (Aufbereitung 15.12., 00:50) · nicht live
+- Modell steht genau auf Lage und Drehung des Registerhauses P04/KAM17 (617,958 / −123,561, 0,17219 rad). Einbau als Tausch:
+  `ZB`-Eintrag mit `G` = Registerkasten, `P04/KAM17` aus der Ausnahme in `GK.reg` nehmen (`||e.k==='P04/KAM17'` streichen), Sperre aus der Karte an `ZBK` hängen.
+- Befund im ersten Lauf (nur Schnitt `G`): Der 14,6 m hohe Block östlich (t022, Putz sand 72–83 + Ziegel 53–56) ragt bis 4 m ins Hotel; der Schnitt nach
+  Dreiecksmitte lässt halbe Wände und einen schwebenden Fensterrahmen stehen. Vier weitere Blöcke ragen 0,6–4,5 m hinein (Westseite, Hof).
+- Lösung `kaKlemm`: Diese Blöcke werden vor `fensterOrte` an der Hauswand gestaucht (alle Eckpunkte diesseits der Wandebene + 5 cm auf die Ebene).
+  Danach liegen sie außerhalb von `G` und bleiben ganz. Im Spiel: 54 Eckpunkte verschoben, keine offenen Wände, keine Seitenfehler (`pruef/zu-kamp17-spiel.jpg`).
+  Ebenen rechnet `tools/zulieferung/klemm.py` aus Grundriss und Blockliste. Wichtig: t022 hat verschränkte Puffer (`InterleavedBufferAttribute`), daher `getX/setXYZ`.
+- Einbausatz:
+```js
+function kaKlemm(f,o){var L=[],i,q,j;for(i=0;i<ZB.length;i++)if(ZB[i].kl)ZB[i].kl.forEach(function(e){if(e.k===f)L.push(e)});if(!L.length)return;
+  var g=o.geometry,p=g&&g.attributes.position,ix=g&&g.index;if(!p)return;var mn=o.material&&o.material.name;
+  var a=p.isInterleavedBufferAttribute?p.data.array:p.array,k=p.normalized?(a instanceof Int16Array?32767:a instanceof Int8Array?127:a instanceof Uint16Array?65535:255):1,M=o.matrixWorld,Mi=null,w=new V3(),c=0;
+  L.forEach(function(e){var r=e.m[mn];if(!r)return;var mv={};r.forEach(function(b){for(i=b[0];i<=b[1];i++)for(q=0;q<3;q++)mv[ix?ix.getX(i*3+q):i*3+q]=1});
+    if(!Mi)Mi=new THREE.Matrix3().setFromMatrix4(M).invert();
+    for(j in mv){j=+j;var x=p.getX(j),y=p.getY(j),z=p.getZ(j);w.set(x/k,y/k,z/k).applyMatrix4(M);var d=w.x*e.n[0]+w.z*e.n[1]-e.c;if(d>=0)continue;var dw=new V3(-d*e.n[0],0,-d*e.n[1]).applyMatrix3(Mi).multiplyScalar(k);
+      x+=dw.x;y+=dw.y;z+=dw.z;if(k!==1){x=Math.round(x);y=Math.round(y);z=Math.round(z)}p.setXYZ(j,x,y,z);c++}});
+  if(c){if(p.isInterleavedBufferAttribute)p.data.needsUpdate=true;else p.needsUpdate=true;g.boundingSphere=null;g.boundingBox=null;window.__kakl=(window.__kakl||0)+c}}
+/* Aufruf (vor var FWo=fensterOrte(g.scene);): */ if(ZBan)g.scene.traverse(function(o){if(o.isMesh)try{kaKlemm(best.f,o)}catch(x){window.__hdErr='kakl '+x}});
+{f:'w/zu/kamp17.glb',x:617.958,y:.16,z:-123.561,r:0.1721937273236659,weit:150,hy:10,G:[[605.64286,-121.185747],[630.351958,-125.483056],[626.81199,-145.83752],[602.102892,-141.540212]],kl:[{k: 't022.glb', m: {'Putz grau': [[102, 113]], 'Ziegel dunkel': [[34, 37]]}, n: [-0.985211, 0.171344], c: -617.4006}, {k: 't022.glb', m: {'Putz sand': [[72, 83]], 'Ziegel': [[53, 56]]}, n: [0.985211, -0.171344], c: 642.5806}, {k: 't022.glb', m: {'Putz hell': [[514, 525]]}, n: [-0.171344, -0.985211], c: 36.3302}, {k: 't022.glb', m: {'Putz hell': [[526, 537]]}, n: [-0.171344, -0.985211], c: 36.3302}, {k: 't022.glb', m: {'Putz sand': [[418, 439]]}, n: [0.985211, -0.171344], c: 642.5806}]}
+/* an ZBK anhängen: */ [[[608.75613,-121.96065],[630.31255,-125.70965],[626.81199,-145.83752],[602.10289,-141.54021],[605.05515,-124.56502]],[[619.401977,-123.837506],[622.12116,-124.310416],[622.250525,-123.566581],[619.531342,-123.093672]],[[608.749273,-122.000055],[630.305695,-125.749063],[630.367379,-125.394387],[608.810957,-121.645379]]]
+```
+- Dateien: `w/zu/bereit/kamp17.glb` (geliefert, 4,5 MB), `w/zu/bereit/ktx2/kamp17.glb` (5,8 MB).
+- Nicht geprüft: Dämmerung, Figuren, Kamp 19 (Registerhaus steht wegen Schutzzone nicht), offene Punkte der Karte (Bauflucht, Gehweg).
+
+## KTX2 bei stark gepackten Lieferungen (Befund 15.12., 01:00)
+- ChatGPTs neue Lieferungen (Am Busdorf, Platzzeile, Marienplatz Süd) haben JPG-Texturen um 150 KB je 2048er-Karte. KTX2 (UASTC) macht daraus 3,5–10-mal größere Dateien:
+  Fachwerk 4,7 → 17,5 MB, Vincenz 4,9 → 21,2 MB. Stärkeres RDO (3,0) spart nur 8 %, Farbkarten als ETC1S (`MODUS=mix`) nur 16 %, weil Normalen und ORM überwiegen.
+- Empfehlung: diese Dateien vorerst als JPG lassen (Pages-Grenze 1 GB, `w/` heute 520 MB); KTX2 erst, wenn Vagon Grafikspeicher als Engpass zeigt.
 
 ## Was mit jedem Modell geschah
 Alle Dateien: Khronos-Validator 0 Fehler, 0 Warnungen. Positionen, Dreiecke, Knoten, Materialnamen und Extras
