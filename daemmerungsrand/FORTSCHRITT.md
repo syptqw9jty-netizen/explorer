@@ -15,7 +15,7 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Haus Schlechtendahl (Westernstraße 26) steht am Rechner (`LBH`): Modell 0,5 m rechts der Vergleichsmitte, alter Körper und sein Hinterbau weichen (`bs`),
   der rechte Nachbar rückt 2 m ins Freie (`ver`, `lbVersatz`). Der Versatz läuft vor `fensterOrte`, damit Wandfenster, Bauteile und Fußlinien die neue Lage sehen
   (erster Versuch danach: gezeichnete Fenster blieben an der alten Stelle, behoben). Kollision: `lbOcc` (Haus und Freitreppe gesperrt, alte Fläche frei).
-  Links verschwindet nur die Traufe des Modells in der höheren Nachbarwand. Geprüft im Spiel (Prüfmodus, feste Kameras, mit KTX2): `pruef/zu-schlechtendahl-spiel.jpg` (links erster Versuch, rechts Endstand). Dämmerung nicht geprüft.
+  Links verschwindet nur die Traufe des Modells in der höheren Nachbarwand. Geprüft im Spiel (Prüfmodus, feste Kameras, mit KTX2): `pruef/zu-schlechtendahl-spiel.jpg` (links erster Versuch, rechts Endstand). Dämmerung am 15.12. 02:10 nachgeprüft (`pruef/zu-schlechtendahl-daemmerung.jpg`): keine Fehler, versetzter Nachbar sauber; die Fenster von Nr. 26 leuchten abends nicht, die der Nachbarn schon.
 - KTX2: `KTX2Loader.js` + `w/zu/basis/`, `LD.setKTX2Loader` gleich nach dem Lader. Alle 15 Dateien in `w/zu/` als KTX2 (`?v=` erhöht). Ohne Lader (Handy) werden
   diese Dateien ohnehin nicht geladen. Dateien zusammen 50 → 114 MB, Grafikspeicher rund ein Viertel.
 - Kamp 15 nicht eingebaut: Die Lieferung steht 4–5 m vor der Flucht der Bestandsblöcke in `t022` (einfache Kästen ohne Fenster). Zurücksetzen würde
