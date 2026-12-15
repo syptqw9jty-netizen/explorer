@@ -101,6 +101,7 @@ function kaKlemm(f,o){var L=[],i,q,j;for(i=0;i<ZB.length;i++)if(ZB[i].kl)ZB[i].k
 /* an ZBK anhängen: */ [[[608.75613,-121.96065],[630.31255,-125.70965],[626.81199,-145.83752],[602.10289,-141.54021],[605.05515,-124.56502]],[[619.401977,-123.837506],[622.12116,-124.310416],[622.250525,-123.566581],[619.531342,-123.093672]],[[608.749273,-122.000055],[630.305695,-125.749063],[630.367379,-125.394387],[608.810957,-121.645379]]]
 ```
 - Dateien: `w/zu/bereit/kamp17.glb` (geliefert, 4,5 MB), `w/zu/bereit/ktx2/kamp17.glb` (5,8 MB).
+- Gleiches Verfahren für **Kamp 11** vorbereitet (drei Hinterhausblöcke ragen 1,8–5,7 m in den Grundriss, heute halb geschnitten): `kl:[{k: 't022.glb', m: {'Putz hell': [[198, 209]], 'Schiefer': [[135, 138]]}, n: [0.155969, -0.987762], c: 221.2289}, {k: 't022.glb', m: {'Putz sand': [[60, 71]]}, n: [0.987762, 0.155969], c: 559.2756}, {k: 't022.glb', m: {'Werkstein': [[60, 77]], 'Fenster': [[1550, 1562], [1564, 1564], [1566, 1566], [1600, 1600], [1604, 1604], [1608, 1608]]}, n: [-0.987762, -0.155969], c: -547.3756}]` am `kamp11`-Eintrag. Im Spiel geladen ohne Fehler; Wirkung nur von hinten/oben sichtbar, im Luftbild nicht eindeutig zu beurteilen, deshalb **nicht live**.
 - Nicht geprüft: Dämmerung, Figuren, Kamp 19 (Registerhaus steht wegen Schutzzone nicht), offene Punkte der Karte (Bauflucht, Gehweg).
 
 ## KTX2 bei stark gepackten Lieferungen (Befund 15.12., 01:00)
@@ -181,3 +182,9 @@ Einbau in `hdTueren`/`hdGruppe`: `td=q.d+.047` und `O.scale.set(1,1,1)`. Verglei
 - `aobake.py in.glb out.glb [--neu] [--max 2048] [--zusatz bestand.glb]`: Eckenschatten backen (xatlas + Embree, ~20 s je Haus)
 - `tuerflach.py`, `vergleich.py` (Lieferung gegen Aufbereitung), `val.mjs` (Validator), `render/` (Spiel-Licht r128, Kachelschnitt)
 - Einrichten: `pip install --break-system-packages xatlas embreex`, `npm i gltf-validator playwright-core`
+- `kachelprobe.py cfg.json plan.png`: Lage neuer Modelle gegen **alle** Kacheln im Umkreis (zusammenhängende Blöcke, ganz innen / ragt hinein) und gegen Registerhäuser (`w/gk/reg.json`).
+- `ausblendprobe.py cfg.json plan.json out.png`: prüft Ausblendlisten (Material + Dreiecksbereiche) samt vorhandener Schnitte: Löcher und Durchstoßungen.
+- `klemm.py cfg.json`: Ebenen für `kaKlemm` (Blöcke an der Hauswand stauchen). `bodenhoehe.py x,z …`: Bodenhöhe aus t000.
+- `spiel/spieltest.mjs "<query>" präfix '<kameras>'` mit `SEITE=…`: echtes Spiel im Prüfmodus, feste Kameras. Für Zubauten eine Testkopie mit
+  `window.__ZB=ZB` und `if(window.__zbt)zbTick()` im `__cam`-Zweig verwenden (sonst läuft `zbTick` in SwiftShader nur etwa jede Minute); Kamera-Feld `bis` wartet auf eine Bedingung.
+- `ktx2.mjs in out` (UASTC; `RDO=`, `MODUS=mix` für ETC1S-Farbkarten).
