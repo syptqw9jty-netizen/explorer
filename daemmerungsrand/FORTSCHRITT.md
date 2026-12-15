@@ -15,7 +15,7 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - MOD-BUSDORF-FACHWERK-02, MOD-KASSELER5-02, MOD-SYNAGOGE-MAUER-02 (Rahmen, Gesimse, Rinnen, Fallrohre, Geländer) als `w/zu/bd/*_02.glb`,
   gleiche Lage wie die Häuser aus v13-141, `dep` auf das Haus, sichtbar bis 60 m. Eckenschatten wie geliefert.
 - Geprüft im Spiel (Prüfmodus, Tag, ohne Figuren, `pruef/zu-busdorf-nahdetails.jpg`): alle sechs Teile geladen und sichtbar, keine Seitenfehler.
-- Nicht eingebaut: Dachring 02 und Vincenz 02 (warten wie ihre 01-Fassungen). Nicht geprüft: Dämmerung, Umschalten im Gehen.
+- Nicht eingebaut: Dachring 02 und Vincenz 02 (warten wie ihre 01-Fassungen). Dämmerung um 03:10 mit dem Stand von main nachgeprüft: keine Fehler. Nicht geprüft: Umschalten im Gehen.
 
 ## KTX2 für v13-136/137 (Aufbereitungs-Sitzung, 14.12. 21:45) · ohne neue Versionsnummer, nur Dateitausch
 - 15 Dateien in `w/zu/` als KTX2 (Dom Nordwest, Langhaus Nord, Meinolphus, Sakristei, Ostchor, Hasenkamp, Dachreiter samt Fernstufen, Kamp 11, Kamp 15, Rathaus außen), `?v=2`.
