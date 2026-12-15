@@ -1,0 +1,42 @@
+{
+  "id": "MOD-JENNY-ROSENBAUM-01",
+  "zweck": "Jenny Rosenbaum · Figurenstudie, März 1933",
+  "einsatzort": "Paderborn, noch keine Platzierung",
+  "masse_m": null,
+  "pivot": "Rig des jeweiligen Modells",
+  "ausrichtung": "glTF Y oben",
+  "quelle": [
+    "Jenny_Rosenbaum/Jenny_Rosenbaum_Browser.glb",
+    "Jenny_Rosenbaum/Jenny_Rosenbaum_Detail.glb",
+    "Gesichter_Jenny_Fritz_v03/Jenny/Jenny_Kopf.glb"
+  ],
+  "lizenz": "Eigene Erzeugung, siehe LIZENZ.txt",
+  "vorschlag": true,
+  "offen": "Arbeitsstand. Aussehen, Kleidung und Maße angenähert. Browser und Detail alternativ verwenden. Budget, Animation und Maßstab vor Einbau prüfen. Kopf v03 separat, noch nicht in den Körper eingepasst.",
+  "dateien": {
+    "Jenny_Rosenbaum_Browser.glb": {
+      "bytes": 8260800,
+      "dreiecke": 55530,
+      "clips": 1
+    },
+    "Jenny_Rosenbaum_Detail.glb": {
+      "bytes": 12179608,
+      "dreiecke": 98326,
+      "clips": 1,
+      "original_sha256": "c5da8ea570ea4ca7197fcc4aff7b3e1cac55fd68e0ddba887bf801ae715be0ce",
+      "externe_puffer_sha256": {
+        "Jenny_Rosenbaum_Detail.1.bin": "ee2249dbf0ec677645b458adb3d9b5de1db78615c16cc865857a5080a24482a9"
+      }
+    },
+    "Jenny_Kopf.glb": {
+      "bytes": 10059220,
+      "dreiecke": 114490,
+      "clips": 0,
+      "original_sha256": "3b9059a2eeac1fd836982e21e7277e634a0e2910390f51ac6e847a8ae0fa1d8f",
+      "externe_puffer_sha256": {
+        "Jenny_Kopf.1.bin": "2ae20e21bef5bf9792df09b89e713a3ebdad09fc4bc86076a93e4b2446e6c80b"
+      }
+    }
+  },
+  "ladehinweis": "GLB mit zugehörigen .bin-Dateien im selben Ordner laden. Alle BufferViews sind bytegleich zum Original. Große Dateien nur als Werkstattstand."
+}

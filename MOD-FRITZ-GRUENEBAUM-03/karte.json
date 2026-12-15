@@ -1,0 +1,38 @@
+{
+  "id": "MOD-FRITZ-GRUENEBAUM-03",
+  "zweck": "Fritz Grünebaum · Figurenstudie, März 1933",
+  "einsatzort": "Paderborn, noch keine Platzierung",
+  "masse_m": null,
+  "pivot": "Rig des jeweiligen Modells",
+  "ausrichtung": "glTF Y oben",
+  "quelle": [
+    "Charaktere_1933_Arbeitsstand/Fritz_Gruenebaum_v03/Fritz_Gruenebaum_Browser_v03.glb",
+    "Charaktere_1933_Arbeitsstand/Fritz_Gruenebaum_v03/Fritz_Gruenebaum_Detail_v03.glb",
+    "Gesichter_Jenny_Fritz_v03/Fritz/Fritz_Kopf.glb"
+  ],
+  "lizenz": "Eigene Erzeugung, siehe LIZENZ.txt",
+  "vorschlag": true,
+  "offen": "Arbeitsstand. Aussehen, Kleidung und Maße angenähert. Browser und Detail alternativ verwenden. Budget, Animation und Maßstab vor Einbau prüfen. Kopf v03 separat, noch nicht in den Körper eingepasst.",
+  "dateien": {
+    "Fritz_Gruenebaum_Browser_v03.glb": {
+      "bytes": 5659476,
+      "dreiecke": 44232,
+      "clips": 1
+    },
+    "Fritz_Gruenebaum_Detail_v03.glb": {
+      "bytes": 11890548,
+      "dreiecke": 109986,
+      "clips": 1,
+      "original_sha256": "d67a0908280a146b85f7a08981baa017e3a85217073600e8d8a98286b79e7aac",
+      "externe_puffer_sha256": {
+        "Fritz_Gruenebaum_Detail_v03.1.bin": "578748d150269b4619688aabcf5c519073ed99128407e8dde2e9128cfa079104"
+      }
+    },
+    "Fritz_Kopf.glb": {
+      "bytes": 12096404,
+      "dreiecke": 114390,
+      "clips": 0
+    }
+  },
+  "ladehinweis": "GLB mit zugehörigen .bin-Dateien im selben Ordner laden. Alle BufferViews sind bytegleich zum Original. Große Dateien nur als Werkstattstand."
+}

@@ -1,0 +1,8 @@
+{
+  "bust_height_m": 0.35,
+  "status": "technisch angenommener Arbeitsmassstab; keine historische Messung",
+  "front": "GLB +Z",
+  "up": "GLB +Y",
+  "rig": false,
+  "facial_morphs": false
+}

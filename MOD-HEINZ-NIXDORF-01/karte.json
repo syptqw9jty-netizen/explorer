@@ -1,0 +1,33 @@
+{
+  "id": "MOD-HEINZ-NIXDORF-01",
+  "zweck": "Heinz Nixdorf · Figurenstudie, März 1933",
+  "einsatzort": "Paderborn, noch keine Platzierung",
+  "masse_m": null,
+  "pivot": "Rig des jeweiligen Modells",
+  "ausrichtung": "glTF Y oben",
+  "quelle": [
+    "Heinz_Nixdorf_1933/Heinz_Nixdorf_Browser.glb",
+    "Heinz_Nixdorf_1933/Heinz_Nixdorf_Detail.glb"
+  ],
+  "lizenz": "Eigene Erzeugung, siehe LIZENZ.txt",
+  "vorschlag": true,
+  "offen": "Arbeitsstand. Aussehen, Kleidung und Maße angenähert. Browser und Detail alternativ verwenden. Budget, Animation und Maßstab vor Einbau prüfen.",
+  "dateien": {
+    "Heinz_Nixdorf_Browser.glb": {
+      "bytes": 7559020,
+      "dreiecke": 44074,
+      "clips": 3
+    },
+    "Heinz_Nixdorf_Detail.glb": {
+      "bytes": 11145416,
+      "dreiecke": 112495,
+      "clips": 3,
+      "original_sha256": "03c4a0d208c0fe8869f31f6627c6329e31d2d65a2ee71f135ef8dee52eedf213",
+      "externe_puffer_sha256": {
+        "Heinz_Nixdorf_Detail.1.bin": "c7d841a5554a3d0246b53622c9ba0e93d7e8b6bb3858ef12059b90bab222d7fe",
+        "Heinz_Nixdorf_Detail.2.bin": "766784cb1bcc015383799228ebbf8f3a7d8ee79a0fc57494097f3d467e227f84"
+      }
+    }
+  },
+  "ladehinweis": "GLB mit zugehörigen .bin-Dateien im selben Ordner laden. Alle BufferViews sind bytegleich zum Original. Große Dateien nur als Werkstattstand."
+}

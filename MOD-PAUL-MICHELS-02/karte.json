@@ -1,0 +1,37 @@
+{
+  "id": "MOD-PAUL-MICHELS-02",
+  "zweck": "Paul Michels · Figurenstudie, März 1933",
+  "einsatzort": "Paderborn, noch keine Platzierung",
+  "masse_m": null,
+  "pivot": "Rig des jeweiligen Modells",
+  "ausrichtung": "glTF Y oben",
+  "quelle": [
+    "Charaktere_1933_Arbeitsstand/Paul_Michels/Paul_Michels_Browser.glb",
+    "Charaktere_1933_Arbeitsstand/Paul_Michels/Paul_Michels_Detail.glb"
+  ],
+  "lizenz": "Eigene Erzeugung, siehe LIZENZ.txt",
+  "vorschlag": true,
+  "offen": "Arbeitsstand. Aussehen, Kleidung und Maße angenähert. Browser und Detail alternativ verwenden. Budget, Animation und Maßstab vor Einbau prüfen.",
+  "dateien": {
+    "Paul_Michels_Browser.glb": {
+      "bytes": 4742760,
+      "dreiecke": 58108,
+      "clips": 1,
+      "original_sha256": "6165b2459d2091fb78abea58f286fb9c491c3ce4e79aa8608c1b32b836d99b52",
+      "externe_puffer_sha256": {
+        "Paul_Michels_Browser.1.bin": "963fef1cec57fc3747c17097ce17854f0bfbfadb6a1f2638a9569e3f608723bd"
+      }
+    },
+    "Paul_Michels_Detail.glb": {
+      "bytes": 8511236,
+      "dreiecke": 126154,
+      "clips": 1,
+      "original_sha256": "c867667e752616da1015b151535d0ebf5182a25ad13d2013d1d9768e88eb8837",
+      "externe_puffer_sha256": {
+        "Paul_Michels_Detail.1.bin": "3d7cf8e782a97cd31cf8fd259a685051cfd8a3ab33ab4f3c20bdc8226c4720c0",
+        "Paul_Michels_Detail.2.bin": "3b80afcc8305c524b8802066dfe51cae9622b503e0b0c4adbe5067cea35bc61f"
+      }
+    }
+  },
+  "ladehinweis": "GLB mit zugehörigen .bin-Dateien im selben Ordner laden. Alle BufferViews sind bytegleich zum Original. Große Dateien nur als Werkstattstand."
+}
