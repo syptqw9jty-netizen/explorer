@@ -1,0 +1,181 @@
+{
+  "id": "MOD-BUSDORF-KAPELLENERKER-01",
+  "datei": "MOD-BUSDORF-KAPELLENERKER-01.glb",
+  "zweck": "Busdorfkirche · Zweiseitige Kapellenerker der Nordseite",
+  "einsatzort": "Paderborn · Busdorfkirche · Zweiseitige Kapellenerker der Nordseite",
+  "stand": "15.12.2026",
+  "masse_m": [
+    0.7534,
+    3.164,
+    9.826
+  ],
+  "grenzen_lokal": [
+    [
+      -12.861,
+      0.746,
+      -24.633
+    ],
+    [
+      -12.1076,
+      3.91,
+      -14.807
+    ]
+  ],
+  "pivot": [
+    963.6971,
+    0,
+    -375.2194
+  ],
+  "ausrichtung": {
+    "rotation_y_rad": -1.48365,
+    "einheit": "m, +Y oben, +Z Westfront im Kirchenmodell bzw. Hausfront. Einbaulage gemäß Register, Höhe lokal auf Gelände beziehen."
+  },
+  "huellrechteck_welt_xz": [
+    [
+      977.329,
+      -389.32
+    ],
+    [
+      977.394,
+      -388.57
+    ],
+    [
+      987.183,
+      -389.425
+    ],
+    [
+      987.117,
+      -390.176
+    ]
+  ],
+  "quelle": {
+    "Adressbuch 1933/34, PDF-Blatt 9, Am Busdorf": "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=9",
+    "Projektregister": "https://github.com/syptqw9jty-netizen/explorer/blob/b109bfe94fa53148a15ad4de34014bb7e6c7f7a5/daemmerungsrand/w/gk/reg.json",
+    "Ludorff, Kreis Paderborn, 1899, S. 121–123 und Tafeln 87–90, Aufnahmen 1897": "https://digital.ub.uni-paderborn.de/download/pdf/365562.pdf#page=310",
+    "Hohmann, Die inneren Stadträume Paderborns, S. 145–147": "https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=145",
+    "Diözesanmuseum, Pilgerblatt Busdorfkirche, Seite 2": "https://dioezesanmuseum-paderborn.de/wp-content/uploads/2019/01/pilgerflyer_pb_busdorf.pdf#page=2"
+  },
+  "belegt": [
+    "Ludorff S. 123 und Tafel 89 Nr. 3. Zwei zweiseitige Erker auf Konsolen an den Nordkapellen. Je zwei spitzbogige Fenster mit Maßwerk. Auf dem Foto sind Rauten, Querstege, mehrlagige Gewände, mittlere Kante und Blechhaube zu unterscheiden."
+  ],
+  "ableitung": [
+    "Gerichtete Fassungen mit profilierten Konsolen, getrennten seitlichen Laibungen, modelliertem Bleinetz, Beschlagstiften und Blechfalzen. Je Achse eine Ausladung von etwa 0,66 m. Fenster im Modell 1,87 m hoch, lichte Breite 0,454 m."
+  ],
+  "vorschlag": [
+    "Gerichtete Fassungen mit profilierten Konsolen, getrennten seitlichen Laibungen, modelliertem Bleinetz, Beschlagstiften und Blechfalzen. Je Achse eine Ausladung von etwa 0,66 m. Fenster im Modell 1,87 m hoch, lichte Breite 0,454 m."
+  ],
+  "offen": [
+    "Verhältnis der lichten zu den äußeren Maßen, exakte Position beider Erker, Rautenabstand und Fensterfarbe 1933 offen. Die Form einer Ansicht wurde auf das zweite Exemplar übertragen."
+  ],
+  "integration": "Detailersatz für zwei vereinfachte Erker der neuen HALLE-01. Erst die 1.896 Dreiecke aus der unten exakt benannten GLB-Fassung ausblenden, dann beide Erker gemeinsam laden. Die Modellkarten beziehen sich auf das Rohmodell vor Optimierung. Die übrigen Teile der Halle bleiben stehen. Alle Kirchenbauteile am gemeinsamen, unverschobenen Anker P05a/Busdorf, Rotation −1,48365 rad. Vorhalle WESTPORTAL-01 und WESTTURM-01 beibehalten. Höhen erst an das Gelände anpassen.",
+  "pruefung": {
+    "dreiecke": 11924,
+    "nullflaechen": 0,
+    "materialien": 7,
+    "bytes": 1439228,
+    "sha256": "23c65355e294be9281dc1ce4acd9e54c7d0f0140a892f5dfb64e6edc467facb5",
+    "licht": "Three.js r128 in Chromium WebGL2, Sonne und Hemisphäre, 60 Grad vertikal bei 1,70 m. Tag und Dämmerung auf dem Rechner geprüft. Keine Live-Spielabnahme.",
+    "kameras": {
+      "vorschau.jpg": {
+        "pos": [
+          -33.484304904937744,
+          6,
+          -7.71999979019165
+        ],
+        "target": [
+          -12.484304904937744,
+          2.3,
+          -19.71999979019165
+        ],
+        "ortho": 6.9,
+        "evening": false,
+        "range": 15,
+        "sun": null,
+        "studio": true
+      },
+      "spiellicht.jpg": {
+        "pos": [
+          -15.72,
+          1.7,
+          -14.79
+        ],
+        "target": [
+          -12.52,
+          2.24,
+          -15.47
+        ],
+        "ortho": null,
+        "evening": false,
+        "range": 10,
+        "sun": null,
+        "studio": false
+      },
+      "MOD-BUSDORF-KAPELLENERKER-01-Abend.jpg": {
+        "pos": [
+          -15.72,
+          1.7,
+          -14.79
+        ],
+        "target": [
+          -12.52,
+          2.24,
+          -15.47
+        ],
+        "ortho": null,
+        "evening": true,
+        "range": 10,
+        "sun": null,
+        "studio": false
+      }
+    },
+    "ao": "16 Richtungen je Dreiecksecke, Distanzgewichtung 0,52 m. AO im Rotkanal einer ORM-Rampe über TEXCOORD_1 interpoliert, keine flächenaufgelöste 30-Texel-Karte. Bei Bedarf neu backen."
+  },
+  "lizenz": "Eigene Anteile CC0 1.0, siehe LIZENZ.txt",
+  "ersatz_von": "MOD-BUSDORF-HALLE-01",
+  "basis_sha256": "e3ba0b135c95247f833618046050d8eafeffa51c639df47c16acd06b00571a09",
+  "aus0_einheit": "Je Material und je Bereich [erstes Dreieck ab 0, Anzahl Dreiecke]. Dreiecksnummern innerhalb der jeweiligen Primitive. Leere Primitive verwerfen.",
+  "aus0": {
+    "HALLE-01_Stein": [
+      [
+        2512,
+        1160
+      ]
+    ],
+    "HALLE-01_Kante": [
+      [
+        2128,
+        504
+      ]
+    ],
+    "HALLE-01_Blei": [
+      [
+        480,
+        48
+      ]
+    ],
+    "HALLE-01_Blech": [
+      [
+        104,
+        56
+      ]
+    ],
+    "HALLE-01_Rauten": [
+      [
+        0,
+        128
+      ]
+    ]
+  },
+  "alt_dreiecke": 1896,
+  "faktor": 6.29,
+  "achsen_lokal_xz": [
+    [
+      -12.2,
+      -15.47
+    ],
+    [
+      -12.2,
+      -23.97
+    ]
+  ]
+}
