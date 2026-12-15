@@ -1,0 +1,173 @@
+{
+  "version": 7,
+  "standorte": "Vorschlag für 1933. Keine nachgewiesenen Lampenpunkte.",
+  "quellasset": "https://polyhaven.com/a/street_lamp_01",
+  "position_gruppe_xyz": [
+    575,
+    1.145,
+    -85
+  ],
+  "drehung_y_gruppe_rad": 3.016580274820314,
+  "mastmodul": "kamplicht.glb",
+  "einzelmodell": "wiederverwendung/Kamp_Laterne_07.glb",
+  "masten": [
+    {
+      "id": "TH07-A",
+      "lokal_xyz_m": [
+        3.1,
+        -0.78925,
+        30.88
+      ],
+      "welt_xyz_m": [
+        575.774527,
+        0.35575,
+        -116.025546
+      ],
+      "gehweghoehe_welt_m": 0.36475,
+      "rotation_lokal_rad": -0.282,
+      "drehung_welt_rad": 2.734580274820314,
+      "glasmitte_ueber_fuss_m": 3.3235,
+      "deckel_ueber_fuss_m": 3.8706,
+      "standflaeche_radius_m": 0.2,
+      "abstand_mitte_bord_m": 1.343,
+      "abstand_mitte_treppenfeld_m": 1.639,
+      "abstand_mitte_schulgrund_m": 2.089,
+      "punkte_unter_standring": 34,
+      "belagsprofil_min_max_lokal_m": [
+        -0.7853,
+        -0.7752
+      ]
+    },
+    {
+      "id": "TH07-B",
+      "lokal_xyz_m": [
+        -11.6,
+        -0.835636,
+        30.88
+      ],
+      "welt_xyz_m": [
+        590.35981,
+        0.309364,
+        -114.192647
+      ],
+      "gehweghoehe_welt_m": 0.336364,
+      "rotation_lokal_rad": 0.081,
+      "drehung_welt_rad": 3.097580274820314,
+      "glasmitte_ueber_fuss_m": 3.3235,
+      "deckel_ueber_fuss_m": 3.8706,
+      "standflaeche_radius_m": 0.2,
+      "abstand_mitte_bord_m": 0.769,
+      "abstand_mitte_treppenfeld_m": 16.26,
+      "abstand_mitte_schulgrund_m": 5.784,
+      "punkte_unter_standring": 34,
+      "belagsprofil_min_max_lokal_m": [
+        -0.8385,
+        -0.7932
+      ]
+    }
+  ],
+  "abstand_m": 14.7,
+  "fenster": [
+    {
+      "modul": "fenster_hof.glb",
+      "position_lokal_xyz_m": [
+        21.24483,
+        2.55,
+        21.51588
+      ],
+      "material": "K07_fenster_hof_Arbeitslicht",
+      "abend_emissive_linear": [
+        0.78,
+        0.355,
+        0.109
+      ]
+    },
+    {
+      "modul": "fenster_hof.glb",
+      "position_lokal_xyz_m": [
+        21.26199,
+        2.55,
+        16.17912
+      ],
+      "material": "K07_fenster_hof_Arbeitslicht",
+      "abend_emissive_linear": [
+        0.78,
+        0.355,
+        0.109
+      ]
+    },
+    {
+      "modul": "fenster_hof.glb",
+      "position_lokal_xyz_m": [
+        1.7366,
+        6.85,
+        4.85072
+      ],
+      "material": "K07_fenster_hof_Arbeitslicht",
+      "abend_emissive_linear": [
+        0.78,
+        0.355,
+        0.109
+      ]
+    },
+    {
+      "modul": "fenster_hof.glb",
+      "position_lokal_xyz_m": [
+        13.90193,
+        6.95,
+        2.7519
+      ],
+      "material": "K07_fenster_hof_Flurlicht",
+      "abend_emissive_linear": [
+        0.33,
+        0.16,
+        0.051
+      ]
+    },
+    {
+      "modul": "fenster_hof.glb",
+      "position_lokal_xyz_m": [
+        16.109,
+        5.65,
+        30.7216
+      ],
+      "material": "K07_fenster_hof_Flurlicht",
+      "abend_emissive_linear": [
+        0.33,
+        0.16,
+        0.051
+      ]
+    },
+    {
+      "modul": "fenster_rueck.glb",
+      "position_lokal_xyz_m": [
+        25.01824,
+        2.55,
+        34.019
+      ],
+      "material": "K07_fenster_rueck_Arbeitslicht",
+      "abend_emissive_linear": [
+        0.78,
+        0.355,
+        0.109
+      ]
+    },
+    {
+      "modul": "fenster_rueck.glb",
+      "position_lokal_xyz_m": [
+        18.876,
+        6.95,
+        34.019
+      ],
+      "material": "K07_fenster_rueck_Flurlicht",
+      "abend_emissive_linear": [
+        0.33,
+        0.16,
+        0.051
+      ]
+    }
+  ],
+  "fenster_gesamt_scheiben": 188,
+  "helligkeit": "abend_emissive_linear × 2,2 × GLU.value, am Tag 0",
+  "lichtpool": "Keine eingebettete Lichtquelle. Im Spiel bestehende LAT-Verwaltung verwenden. Der externe Betrachter bildet zwei nahe Poollichter nach."
+}

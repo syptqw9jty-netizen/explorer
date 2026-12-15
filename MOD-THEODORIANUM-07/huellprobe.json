@@ -1,0 +1,15 @@
+{
+  "waende": {
+    "anzahl": 257288,
+    "ohne_nahen_treffer": 0,
+    "schritt_xz_m": 0.116,
+    "schritt_y_m": 0.122,
+    "max_abstand_ab_wandachse_innen_m": 0.56
+  },
+  "daecher": {
+    "anzahl": 77999,
+    "ohne_treffer_ab_13_85_m": 0,
+    "raster_m": 0.134
+  },
+  "verfahren": "Erster Dreieckstreffer in beide Flächenrichtungen auf GLB-Außenmodulen einschließlich Glas und Türen. Waagerechte Strahlen um den vereinigten Gebäudegrundriss, senkrechte Strahlen über dem Grundriss. Ohne Dekor und Raumausstattung. Keine Aussage über Einzelspalten zwischen Proben oder topologisch geschlossene Volumen."
+}

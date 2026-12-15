@@ -1,0 +1,15 @@
+MOD-THEODORIANUM-07 · Nachweis für alle Dateien
+
+Eigenanteile an Schule, Gelände, Materialkarten, Modellansichten, Skizzen, eigenen Bauquellen und Texten stehen unter CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Josh Dean, Street Lamp 01, Poly Haven, CC0
+https://polyhaven.com/a/street_lamp_01
+https://polyhaven.com/license
+Ausgangsdatei im Projekt daemmerungsrand/v/m/ph_street_lamp_01.glb
+Git-Blob 40edd7549756d3610946f008cabc51026e8d003d
+Gilt für bauquelle/ph_street_lamp_01.glb, kamplicht.glb, wiederverwendung/Kamp_Laterne_07.glb, K07_Guss.jpg und K07_Laternenglas.png sowie deren Verwendung in den Gesamtdateien und Renderings. Überarbeitete Materialien, Größenstufen und Instanzen. K07-Fensterkarten sind eigene Erzeugnisse.
+
+viewer/three.min.js, GLTFLoader.js und OrbitControls.js stehen unter MIT. Three.js authors, vollständiger Text in viewer/LICENSE.txt.
+Die PDF verwendet Inter unter SIL OFL 1.1, siehe quellen/Inter-OFL.txt.
+Historische Fotografien sind ausschließlich verlinkt. Rechte der jeweiligen Anbieter bleiben bestehen. Kartenwerte, Prüfausschnitte und Masken der bestehenden Stadt bleiben Projektbestand. Externe Build-Abhängigkeiten sind nicht Gegenstand der CC0-Erklärung.

@@ -1,0 +1,17 @@
+﻿ID;Stufe;Ort;X;Y Vorschlag;Z;Fläche;Tramachse m;Abstand zu nächstem Vorschlag m;LEB;Modell;Entscheidung
+TH07-A;Theo;Theodorianum · Aufgang;575,774527;0,35575;-116,025546;7_4;3,06;14,7;;MOD-THEODORIANUM-07;Im Prüfmodell enthalten. Fußhöhe gilt nur für den neuen Gehweg. Kein zweites Modell setzen.
+TH07-B;Theo;Theodorianum · seitliche Mauer;590,35981;0,309364;-114,192647;7_4;4,283;13,398;;MOD-THEODORIANUM-07;Im Prüfmodell enthalten. Fußhöhe gilt nur für den neuen Gehweg. Kein zweites Modell setzen.
+W1;A;Westernstraße · Bürgerhaus;98,25;0,125;-55,25;5_5;4,912;82,312;;MOD-WESTERN-01;Vor dem linken Frontabschnitt. Die Mittelachse der Tür freihalten. Zuerst Bildtyp und Oberleitung prüfen.
+W2;A;Westernstraße 26 · Schlechtendahl;172,75;0,125;-90,25;5_5;4,671;82,312;3;MOD-SCHLECHTENDAHL-01;Seitlicher Versatz zur Freitreppe. Nur bei bestätigter Lage des Hauses und nach Abgleich der Stufen.
+K5;A;Kamp · Übergang 15 zu 17;603,75;0,125;-113,75;7_4;4,565;13,398;;MOD-KAMP15-03;Fortsetzung des Theo-Paars am gegenüberliegenden Straßenrand der Hauszeile. Zwischen den Ladenachsen prüfen.
+K7;B;Kamp 17 · Hotel Löffelmann;618,75;0,125;-113,75;7_4;4,55;15,0;;MOD-KAMP17-01;Straßenrand gegenüber dem Hotel. Vorfahrt, Wagen und Zugang im Abendbild prüfen. Bei zu gleichmäßiger Reihung diesen Punkt streichen.
+K1;B;Kamp 1 und 3;536,25;0,125;-134,75;7_4;3,317;43,735;;MOD-KAMP01-01 + MOD-KAMP03-01;Westlicher Zugang zum Kamp. Nur einen Mast für beide Häuser prüfen. Den Straßenentwurf der 06 hier zurückhalten.
+N1;B;Rathausplatz · westliche Nordzeile;453,75;0,125;-196,75;6_4;3,971;35,43;;MOD-PLATZZEILE-01;Westliche Ladenzeile aus der Platzmitte prüfen. Durchgang und Sicht auf Auslagen bewahren.
+N2;B;Rathausplatz · östliche Nordzeile;488,25;0,125;-209,25;6_4;6,841;36,695;1;MOD-PLATZZEILE-01;Die östlichen Schaufenster aus der Laubenachse kontrollieren. Zuerst vorhandene Streuung an diesem Rand prüfen.
+MP;B;Marienplatz · Platzrand;380,75;0,125;-167,75;6_4;9,831;51,325;2;BEL-MARIENPLATZ-01;Platzmitte und Fahrbewegung freihalten. Bei bestehender Laterne im Umfeld diese zuerst prüfen.
+M2;B;Marienplatz · Nordseite;418,75;0,125;-202,25;6_4;4,841;35,43;;MOD-HEINRICHSDORFF-01 + MOD-HEISING-02 + MOD-SPARKASSE-01;Auf die Giebelfront und den Arkadenzugang achten. Die geänderte Aufstellung der Häuser im laufenden Spiel gegenprüfen.
+EC;C;Westerntor · Eckhaus;14,25;0,125;-32,75;5_5;23,835;86,961;4;BEL-ECKHAUS-01;Rand der Insel als Sichtprobe. Weit von der Linie, deshalb bei aktiver Gleisregel kein regulärer Zufallstreffer. Keine zusätzliche Laterne mitten auf der Insel.
+KA;C;Kasseler Straße 5 · Am Bogen;842,25;0,125;-382,75;8_3;241,475;15,042;;MOD-KASSELER5-02 + MOD-SYNAGOGE-MAUER-02;Nur öffentlicher Straßenraum. Keinen Bezug zum Synagogenportal behaupten. Zaun und Eingang bei endgültiger Lage ausnehmen.
+BU;B;Am Busdorf · Fachwerk;856,75;0,125;-378,75;8_3;240,54;15,042;;MOD-BUSDORF-FACHWERK-02;Erster Testpunkt im östlichen Quartier. Im Straßenraum bleiben. Fenster und Hauszugänge bei Augenhöhe vergleichen.
+VI;C;Am Busdorf · Vincenz;875,25;0,125;-382,25;8_3;248,898;18,828;;MOD-VINCENZ-WEST-02;Als Alternative zu BU im gleichen Abendbild bewerten. Zufahrten und Passanten haben Vorrang.
+BK;C;Busdorfkirche · westlicher Zugang;961,75;0,125;-382,75;8_3;287,555;86,501;;MOD-BUSDORF-KIRCHE-12 + MOD-BUSDORF-WEGE-01;Überlagerung mit dem Rahmen der neuen Wege. Bis zur Prüfung von Stufen, Mauern und Baumkronen zurückstellen.

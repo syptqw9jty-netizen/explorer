@@ -1,0 +1,2450 @@
+[
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -10.374,
+      2.55,
+      -28.548
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -3.873,
+      2.55,
+      -29.623
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -10.374,
+      6.95,
+      -28.548
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -3.873,
+      6.95,
+      -29.623
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -10.374,
+      11.35,
+      -28.548
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -3.873,
+      11.35,
+      -29.623
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      0.5,
+      2.55,
+      -27.263
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      1.347,
+      2.55,
+      -22.183
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      2.27,
+      2.55,
+      -16.642
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      3.194,
+      2.55,
+      -11.101
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      0.5,
+      6.95,
+      -27.263
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      1.347,
+      6.95,
+      -22.183
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      2.27,
+      6.95,
+      -16.642
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      3.194,
+      6.95,
+      -11.101
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      0.5,
+      11.35,
+      -27.263
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      1.347,
+      11.35,
+      -22.183
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      2.27,
+      11.35,
+      -16.642
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      3.194,
+      11.35,
+      -11.101
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -11.086,
+      2.55,
+      -7.659
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -11.71,
+      2.55,
+      -12.276
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -12.334,
+      2.55,
+      -16.894
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -12.99,
+      2.55,
+      -21.742
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -13.582,
+      2.55,
+      -26.129
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -11.086,
+      6.95,
+      -7.659
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -11.71,
+      6.95,
+      -12.276
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -12.334,
+      6.95,
+      -16.894
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -12.99,
+      6.95,
+      -21.742
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -13.582,
+      6.95,
+      -26.129
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -11.086,
+      11.35,
+      -7.659
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -11.71,
+      11.35,
+      -12.276
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -12.334,
+      11.35,
+      -16.894
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -12.99,
+      11.35,
+      -21.742
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -13.582,
+      11.35,
+      -26.129
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -10.999,
+      2.55,
+      -4.214
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -10.999,
+      6.95,
+      -4.214
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -10.999,
+      11.35,
+      -4.214
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -14.215,
+      2.55,
+      5.457
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -15.047,
+      2.55,
+      -0.315
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -14.215,
+      6.95,
+      5.457
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -15.047,
+      6.95,
+      -0.315
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -14.215,
+      11.35,
+      5.457
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -15.047,
+      11.35,
+      -0.315
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -9.1,
+      2.55,
+      7.072
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -9.1,
+      6.95,
+      7.072
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -9.1,
+      11.35,
+      7.072
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      6.694,
+      2.55,
+      -7.625
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      10.656,
+      2.55,
+      -8.274
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      14.617,
+      2.55,
+      -8.923
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      18.579,
+      2.55,
+      -9.572
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      22.54,
+      2.55,
+      -10.221
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      26.501,
+      2.55,
+      -10.87
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      30.463,
+      2.55,
+      -11.519
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      6.694,
+      6.95,
+      -7.625
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      10.656,
+      6.95,
+      -8.274
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      14.617,
+      6.95,
+      -8.923
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      18.579,
+      6.95,
+      -9.572
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      22.54,
+      6.95,
+      -10.221
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      26.501,
+      6.95,
+      -10.87
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      30.463,
+      6.95,
+      -11.519
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      6.694,
+      11.35,
+      -7.625
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      10.656,
+      11.35,
+      -8.274
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      14.617,
+      11.35,
+      -8.923
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      18.579,
+      11.35,
+      -9.572
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      22.54,
+      11.35,
+      -10.221
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      26.501,
+      11.35,
+      -10.87
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      30.463,
+      11.35,
+      -11.519
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      18.851,
+      2.55,
+      1.808
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      13.883,
+      2.55,
+      2.638
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      18.851,
+      6.95,
+      1.808
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      13.883,
+      6.95,
+      2.638
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      8.623,
+      6.95,
+      3.518
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      18.851,
+      11.35,
+      1.808
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      13.883,
+      11.35,
+      2.638
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      8.623,
+      11.35,
+      3.518
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      34.624,
+      2.55,
+      2.138
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      34.611,
+      2.55,
+      6.282
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      34.599,
+      2.55,
+      10.425
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      34.586,
+      2.55,
+      14.568
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      34.574,
+      2.55,
+      18.712
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      34.561,
+      2.55,
+      22.855
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      34.549,
+      2.55,
+      26.998
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      34.536,
+      2.55,
+      31.142
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      34.624,
+      6.95,
+      2.138
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      34.611,
+      6.95,
+      6.282
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      34.599,
+      6.95,
+      10.425
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      34.586,
+      6.95,
+      14.568
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      34.574,
+      6.95,
+      18.712
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      34.561,
+      6.95,
+      22.855
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      34.549,
+      6.95,
+      26.998
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      34.536,
+      6.95,
+      31.142
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      34.624,
+      11.35,
+      2.138
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      34.611,
+      11.35,
+      6.282
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      34.599,
+      11.35,
+      10.425
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      34.586,
+      11.35,
+      14.568
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      34.574,
+      11.35,
+      18.712
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      34.561,
+      11.35,
+      22.855
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      34.549,
+      11.35,
+      26.998
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      34.536,
+      11.35,
+      31.142
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      30.83,
+      2.55,
+      33.904
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      25.018,
+      2.55,
+      33.904
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      30.83,
+      6.95,
+      33.904
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      25.018,
+      6.95,
+      33.904
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      30.83,
+      11.35,
+      33.904
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      25.018,
+      11.35,
+      33.904
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      21.346,
+      2.55,
+      25.786
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      21.36,
+      2.55,
+      21.516
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      21.377,
+      2.55,
+      16.179
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      21.391,
+      2.55,
+      11.91
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      21.346,
+      6.95,
+      25.786
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      21.36,
+      6.95,
+      21.516
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      21.377,
+      6.95,
+      16.179
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      21.391,
+      6.95,
+      11.91
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      21.346,
+      11.35,
+      25.786
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      21.36,
+      11.35,
+      21.516
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      21.377,
+      11.35,
+      16.179
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      21.391,
+      11.35,
+      11.91
+    ],
+    "breite_m": 2.0,
+    "hoehe_m": 2.12,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -2.668,
+      2.4,
+      -5.506
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      0.692,
+      2.4,
+      -6.142
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -2.668,
+      6.85,
+      -5.506
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      0.692,
+      6.85,
+      -6.142
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -2.668,
+      11.35,
+      -5.506
+    ],
+    "breite_m": 1.55,
+    "hoehe_m": 3.01,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      0.692,
+      11.35,
+      -6.142
+    ],
+    "breite_m": 1.55,
+    "hoehe_m": 3.01,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -2.668,
+      15.75,
+      -5.506
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      0.692,
+      15.75,
+      -6.142
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -2.668,
+      19.65,
+      -5.506
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      0.692,
+      19.65,
+      -6.142
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -3.102,
+      23.5,
+      -5.423
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      1.037,
+      23.5,
+      -6.208
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      4.432,
+      2.4,
+      -3.225
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      4.928,
+      2.4,
+      0.417
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      4.432,
+      6.85,
+      -3.225
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      4.928,
+      6.85,
+      0.417
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      4.432,
+      11.35,
+      -3.225
+    ],
+    "breite_m": 1.55,
+    "hoehe_m": 3.01,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      4.928,
+      11.35,
+      0.417
+    ],
+    "breite_m": 1.55,
+    "hoehe_m": 3.01,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      4.432,
+      15.75,
+      -3.225
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      4.928,
+      15.75,
+      0.417
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      4.432,
+      19.65,
+      -3.225
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      4.928,
+      19.65,
+      0.417
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      4.368,
+      23.5,
+      -3.696
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      4.978,
+      23.5,
+      0.792
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      1.713,
+      6.85,
+      4.738
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -1.24,
+      6.85,
+      5.366
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      1.713,
+      11.35,
+      4.738
+    ],
+    "breite_m": 1.55,
+    "hoehe_m": 3.01,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -1.24,
+      11.35,
+      5.366
+    ],
+    "breite_m": 1.55,
+    "hoehe_m": 3.01,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      1.713,
+      15.75,
+      4.738
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -1.24,
+      15.75,
+      5.366
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      1.713,
+      19.65,
+      4.738
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -1.24,
+      19.65,
+      5.366
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      2.612,
+      23.5,
+      4.547
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -1.484,
+      23.5,
+      5.418
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -2.608,
+      2.51,
+      5.658
+    ],
+    "breite_m": 1.48,
+    "hoehe_m": 2.06,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -4.883,
+      2.4,
+      2.428
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -5.413,
+      2.4,
+      -1.284
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -4.883,
+      6.85,
+      2.428
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -5.413,
+      6.85,
+      -1.284
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -4.883,
+      11.35,
+      2.428
+    ],
+    "breite_m": 1.55,
+    "hoehe_m": 3.01,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -5.413,
+      11.35,
+      -1.284
+    ],
+    "breite_m": 1.55,
+    "hoehe_m": 3.01,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -4.883,
+      15.75,
+      2.428
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -5.413,
+      15.75,
+      -1.284
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -4.883,
+      19.65,
+      2.428
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -5.413,
+      19.65,
+      -1.284
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -4.814,
+      23.5,
+      2.909
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -5.468,
+      23.5,
+      -1.667
+    ],
+    "breite_m": 1.46,
+    "hoehe_m": 1.34,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      18.876,
+      2.55,
+      3.484
+    ],
+    "breite_m": 1.76,
+    "hoehe_m": 1.76,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      18.876,
+      6.95,
+      3.484
+    ],
+    "breite_m": 1.76,
+    "hoehe_m": 1.76,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      18.876,
+      11.35,
+      3.484
+    ],
+    "breite_m": 1.76,
+    "hoehe_m": 1.76,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      18.876,
+      15.8,
+      3.484
+    ],
+    "breite_m": 1.76,
+    "hoehe_m": 1.76,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      19.032,
+      6.95,
+      8.684
+    ],
+    "breite_m": 1.76,
+    "hoehe_m": 1.76,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      19.032,
+      11.35,
+      8.684
+    ],
+    "breite_m": 1.76,
+    "hoehe_m": 1.76,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      19.032,
+      15.8,
+      8.684
+    ],
+    "breite_m": 1.76,
+    "hoehe_m": 1.76,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      16.328,
+      2.17,
+      6.5
+    ],
+    "breite_m": 0.97,
+    "hoehe_m": 1.88,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Einzelfenster mit Sprossen"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      16.328,
+      5.65,
+      6.5
+    ],
+    "breite_m": 0.97,
+    "hoehe_m": 1.88,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Einzelfenster mit Sprossen"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      16.328,
+      11.35,
+      6.5
+    ],
+    "breite_m": 1.76,
+    "hoehe_m": 1.76,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      16.328,
+      15.8,
+      6.5
+    ],
+    "breite_m": 1.76,
+    "hoehe_m": 1.76,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      18.876,
+      6.95,
+      28.6
+    ],
+    "breite_m": 1.76,
+    "hoehe_m": 1.76,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      18.876,
+      11.35,
+      28.6
+    ],
+    "breite_m": 1.76,
+    "hoehe_m": 1.76,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      18.876,
+      15.8,
+      28.6
+    ],
+    "breite_m": 1.76,
+    "hoehe_m": 1.76,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      18.876,
+      2.55,
+      33.904
+    ],
+    "breite_m": 1.76,
+    "hoehe_m": 1.76,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      18.876,
+      6.95,
+      33.904
+    ],
+    "breite_m": 1.76,
+    "hoehe_m": 1.76,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      18.876,
+      11.35,
+      33.904
+    ],
+    "breite_m": 1.76,
+    "hoehe_m": 1.76,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      18.876,
+      15.8,
+      33.904
+    ],
+    "breite_m": 1.76,
+    "hoehe_m": 1.76,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      16.224,
+      5.65,
+      30.722
+    ],
+    "breite_m": 0.97,
+    "hoehe_m": 1.88,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Einzelfenster mit Sprossen"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      16.224,
+      11.35,
+      31.252
+    ],
+    "breite_m": 1.76,
+    "hoehe_m": 1.76,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      16.224,
+      15.8,
+      31.252
+    ],
+    "breite_m": 1.76,
+    "hoehe_m": 1.76,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      21.04,
+      15.3,
+      18.831
+    ],
+    "breite_m": 1.8,
+    "hoehe_m": 1.64,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      27.924,
+      15.3,
+      34.232
+    ],
+    "breite_m": 1.8,
+    "hoehe_m": 1.64,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Doppelfenster mit Steinpfosten"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      22.3,
+      15.37,
+      13.12
+    ],
+    "breite_m": 0.5,
+    "hoehe_m": 0.61,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Einzelfenster mit Sprossen"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      22.3,
+      15.37,
+      24.34
+    ],
+    "breite_m": 0.5,
+    "hoehe_m": 0.61,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Einzelfenster mit Sprossen"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -105.306,
+      3.3,
+      -28.236
+    ],
+    "breite_m": 1.3,
+    "hoehe_m": 2.4,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Einzelfenster mit Sprossen"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -102.835,
+      3.3,
+      -28.808
+    ],
+    "breite_m": 1.3,
+    "hoehe_m": 2.4,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Einzelfenster mit Sprossen"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -100.364,
+      3.3,
+      -29.38
+    ],
+    "breite_m": 1.3,
+    "hoehe_m": 2.4,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Einzelfenster mit Sprossen"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -97.893,
+      3.3,
+      -29.952
+    ],
+    "breite_m": 1.3,
+    "hoehe_m": 2.4,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Einzelfenster mit Sprossen"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -95.684,
+      3.3,
+      -27.392
+    ],
+    "breite_m": 1.3,
+    "hoehe_m": 2.4,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Einzelfenster mit Sprossen"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -95.181,
+      3.3,
+      -23.754
+    ],
+    "breite_m": 1.3,
+    "hoehe_m": 2.4,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Einzelfenster mit Sprossen"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -94.677,
+      3.3,
+      -20.116
+    ],
+    "breite_m": 1.3,
+    "hoehe_m": 2.4,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Einzelfenster mit Sprossen"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -94.174,
+      3.3,
+      -16.478
+    ],
+    "breite_m": 1.3,
+    "hoehe_m": 2.4,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Einzelfenster mit Sprossen"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -95.774,
+      3.3,
+      -13.383
+    ],
+    "breite_m": 1.3,
+    "hoehe_m": 2.4,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Einzelfenster mit Sprossen"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -98.176,
+      3.3,
+      -12.834
+    ],
+    "breite_m": 1.3,
+    "hoehe_m": 2.4,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Einzelfenster mit Sprossen"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -100.578,
+      3.3,
+      -12.284
+    ],
+    "breite_m": 1.3,
+    "hoehe_m": 2.4,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Einzelfenster mit Sprossen"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -102.981,
+      3.3,
+      -11.735
+    ],
+    "breite_m": 1.3,
+    "hoehe_m": 2.4,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Einzelfenster mit Sprossen"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -105.196,
+      3.3,
+      -14.294
+    ],
+    "breite_m": 1.3,
+    "hoehe_m": 2.4,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Einzelfenster mit Sprossen"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -105.768,
+      3.3,
+      -17.909
+    ],
+    "breite_m": 1.3,
+    "hoehe_m": 2.4,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Einzelfenster mit Sprossen"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -106.34,
+      3.3,
+      -21.524
+    ],
+    "breite_m": 1.3,
+    "hoehe_m": 2.4,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Einzelfenster mit Sprossen"
+  },
+  {
+    "type": "fenster",
+    "position_xyz": [
+      -106.912,
+      3.3,
+      -25.139
+    ],
+    "breite_m": 1.3,
+    "hoehe_m": 2.4,
+    "lage": "Rekonstruktion nach Plan und Fotografien",
+    "teilung": "Einzelfenster mit Sprossen"
+  }
+]

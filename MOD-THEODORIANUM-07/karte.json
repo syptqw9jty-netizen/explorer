@@ -1,0 +1,2421 @@
+{
+  "id": "MOD-THEODORIANUM-07",
+  "version": 7,
+  "zweck": "Quellenbasierte Zulieferfassung des Theodorianums vor der Kriegszerstörung, Zieljahr 1933, mit Innenräumen.",
+  "einsatzort": "Kamp 4; Schulbau am historischen Jesuitenkolleg",
+  "status": "Zulieferung für die Prüfung. Keine Spielintegration. Fahrbahn 06 gesperrt.",
+  "masse_m": [
+    54.7954,
+    40.953,
+    80.5813
+  ],
+  "pivot": "Gemeinsamer Ursprung der 05 nahe Turmmitte. Der Unterbau reicht unter die lokale Nullhöhe.",
+  "ausrichtung": "+Y oben, +Z zum Kamp / ungefähr Nord, +X ungefähr West",
+  "position_xyz_vorschlag": [
+    575,
+    1.145,
+    -85
+  ],
+  "rotation_y_rad_vorschlag": 3.016580274820314,
+  "position_freigegeben": false,
+  "belegt": "1912: Grundrissordnung, Raumfunktionen, 18 Klassenräume, vier Treppen; Bibliothek mit Eisenkonstruktion, Aula mit Holzdecke. Um 1930: Äußere Ansichten. Historisch sichtbare Natursteinmauer unter der eisernen Einfriedung mit gemauerten Pfeilern (Q12).",
+  "vorschlag": "Farbwerte, Materialausführung und Verwitterung, Details von Skulpturen und Türen, Außenstufen, Pflaster, Bepflanzung und Einfriedungsmaße, Möbel und Nebenbauten sind Annäherungen. Die 84 cm am Tor, die fünf Steigungen, die genaue Torposition, der Straßenquerschnitt, der Anschluss des Nebenausgangs und die Steinlagen sind modelliert und historisch ungesichert. Lichtpunkte, Modelltyp, Farbe, Betriebszeiten und Fensterauswahl sind Vorschläge.",
+  "offen": [
+    "Grundrissänderungen 1912 bis 1933 nicht raumweise geprüft",
+    "Kein vollständiges bauhistorisches Aufmaß",
+    "Rückseitenöffnungen nicht vollständig fotografisch gesichert",
+    "Keller unbekannt; nicht modelliert",
+    "Portalschmuck und Figuren nicht bildhauerisch exakt",
+    "Theologische Fakultät und Marktkirchen-Innenraum nicht Teil des Schulgebäudes",
+    "Zusatz-Turnhalle nur hypothetisch ausgebaut",
+    "Lage und Niveau im Bestand vor Einbau prüfen",
+    "Keine Spielkollision, Raum-Trigger oder Türanimation implementiert",
+    "Nicht im laufenden Spiel und nicht auf dem iPhone geprüft",
+    "Lokale Straßenanpassung der Kachel t000 und Abgleich mit den Höhenrastern nötig.",
+    "Überschneidung am rückwärtigen Flügel in t022, Sonderbau 318 und 319.",
+    "Fahrbahn-Entwurf überschneidet die Grundrisse von Kamp 3 und 11. Im Spiel gesperrt.",
+    "Keine punktgenauen Lichtnachweise am Kamp. Fahrzeughüllkurve und laufende Requisiten prüfen."
+  ],
+  "lizenz": "Eigenanteile und Poly Haven CC0. Betrachterbibliotheken MIT. Kartengrundlage Projektbestand.",
+  "quelle": [
+    {
+      "id": "Q01",
+      "titel": "Festschrift des Gymnasiums Theodorianum, 1912",
+      "url": "https://digital.ub.uni-paderborn.de/ihd/content/structure/3432249"
+    },
+    {
+      "id": "Q02",
+      "titel": "Lageplan des ehemaligen Jesuiten-Collegiums, 1912",
+      "url": "https://digital.ub.uni-paderborn.de/ihd/content/zoom/3433822"
+    },
+    {
+      "id": "Q03",
+      "titel": "Erdgeschoss nach dem Umbau, S.104",
+      "url": "https://digital.ub.uni-paderborn.de/ihd/content/zoom/3433816"
+    },
+    {
+      "id": "Q04",
+      "titel": "Erstes Obergeschoss nach dem Umbau, S.106",
+      "url": "https://digital.ub.uni-paderborn.de/ihd/content/zoom/3433818"
+    },
+    {
+      "id": "Q05",
+      "titel": "Zweites Obergeschoss nach dem Umbau, S.108",
+      "url": "https://digital.ub.uni-paderborn.de/ihd/content/zoom/3433820"
+    },
+    {
+      "id": "Q06",
+      "titel": "Theodorianum, Ansichtskarte 1930",
+      "url": "https://commons.wikimedia.org/wiki/File:1930-Theodorianum.jpg"
+    },
+    {
+      "id": "Q07",
+      "titel": "Theodorianum, zweite Ansicht 1930",
+      "url": "https://commons.wikimedia.org/wiki/File:1930-Theodorianum-1.jpg"
+    },
+    {
+      "id": "Q08",
+      "titel": "Dehio: Paderborn, Kolleggebäude",
+      "url": "https://de.dehio.org/bauwerk/paderborn-kolleggebaeude"
+    },
+    {
+      "id": "Q09",
+      "titel": "Gymnasium Theodorianum und Deutsche Stiftung Denkmalschutz, Wassererlebnis Paderborn",
+      "url": "https://denkmal-aktiv.de/schulprojekt/26-27-theodorianum-wassererlebnis-paderborn-kulturerbe-europas/"
+    },
+    {
+      "id": "Q10",
+      "titel": "Westfalenhöfe, Abschnitt Schwarze Madonna",
+      "url": "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0000_h"
+    },
+    {
+      "id": "Q11",
+      "titel": "Klaus Hohmann, Das Theodorianische Ensemble, S. 50–51",
+      "url": "https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=59"
+    },
+    {
+      "id": "Q12",
+      "titel": "Albert Ludorff, Nordansicht, 1894, Tafel 79, veröffentlicht 1899",
+      "url": "https://commons.wikimedia.org/wiki/File:Ludorff-PB-Paderborn-Gymnasium,_Nordansicht.jpg",
+      "nutzung": "Eisengitter, Pfeiler und sichtbarer Natursteinunterbau. Bildauswertung über Theo_Kamp_Hoehenanalyse.pdf."
+    },
+    {
+      "id": "Q13",
+      "titel": "A. Savin, Blick vom Kamp, Mai 2024",
+      "url": "https://commons.wikimedia.org/wiki/File:Paderborn_Gymnasium_Theodorianum_asv2024-05_img5.jpg",
+      "nutzung": "Hinweis auf den Niveauunterschied und die Richtung des Gefälles. Kein Beleg für die Torstufen von 1933."
+    },
+    {
+      "id": "Q14",
+      "titel": "Projektstand Paderborn 1933, westerntor.html und Kartenkacheln",
+      "url": "https://github.com/syptqw9jty-netizen/explorer/tree/main/daemmerungsrand",
+      "nutzung": "Quellstand 03d7b5cf, Aufstellung der 05 und Masken. Kachelstände in kachelprobe.json. Keine Änderung am Spiel."
+    },
+    {
+      "id": "Q15",
+      "titel": "Klaus Hohmann, Chronik, PDF S. 10",
+      "url": "https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=10",
+      "nutzung": "Umstellung der Straßenbeleuchtung ab 1926, zuerst Bahnhof- und Westernstraße, Abschluss 1965. Keine Aussage zu einzelnen Laternen am Kamp."
+    },
+    {
+      "id": "Q16",
+      "titel": "Lakmann, S. 25",
+      "url": "https://digital.ub.uni-paderborn.de/download/pdf/6219477.pdf#page=28",
+      "nutzung": "Gasglühlicht im Stadtgebiet ab 1894."
+    },
+    {
+      "id": "Q17",
+      "titel": "Street Lamp 01",
+      "url": "https://polyhaven.com/a/street_lamp_01",
+      "nutzung": "CC0. Projektvorlage aus daemmerungsrand/v/m/ph_street_lamp_01.glb, Git-Objekt 40edd7549756d3610946f008cabc51026e8d003d. Kein lokaler Typennachweis."
+    },
+    {
+      "id": "Q18",
+      "titel": "Rathaus und Theo um 1930",
+      "url": "https://commons.wikimedia.org/wiki/File:1930-vor-Rathaus-und-Theo.JPG",
+      "nutzung": "Straßenraum und Blickachse. Kein sicherer Standortnachweis."
+    },
+    {
+      "id": "Q19",
+      "titel": "Theodorianum um 1930",
+      "url": "https://commons.wikimedia.org/wiki/File:1930-Theodorianum-1.jpg",
+      "nutzung": "Ansicht im Vergleich zu Q06 und Q12, keine eindeutige Zuordnung des Leuchtentyps."
+    }
+  ],
+  "module": [
+    {
+      "datei": "anschluesse.glb",
+      "bytes": 1448344,
+      "sha256": "6c141566ed324d4c284a3de5247b82b91443ab8a07438b71f4b4d473ac1a3f76",
+      "dreiecke": 5524,
+      "mesh_dreiecke": 5524,
+      "primitive": 8,
+      "aabb_m": [
+        [
+          -14.294500350952148,
+          -0.0020000000949949026,
+          -30.89449691772461
+        ],
+        [
+          36.32973861694336,
+          26.75200080871582,
+          34.68296432495117
+        ]
+      ],
+      "ao_materialien": 8,
+      "materialien": 8,
+      "bilder": 13,
+      "bildgroessen": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "aussen.glb",
+      "bytes": 1719920,
+      "sha256": "c17da5fdc7ba80cbbec04cfcd96abcd984530a0f18c26eb091fd272e35e08fd5",
+      "dreiecke": 7160,
+      "mesh_dreiecke": 7160,
+      "primitive": 3,
+      "aabb_m": [
+        [
+          -15.946840286254883,
+          0.0,
+          -30.713394165039062
+        ],
+        [
+          35.08749771118164,
+          26.649999618530273,
+          34.359500885009766
+        ]
+      ],
+      "ao_materialien": 3,
+      "materialien": 3,
+      "bilder": 7,
+      "bildgroessen": [
+        [
+          1024,
+          1024
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "baumreihe.glb",
+      "bytes": 2470296,
+      "sha256": "ea8bb9a4fb2c2b8dd8720ac597b6e30aed075e7ba032144e46a7c05faf53c572",
+      "dreiecke": 28536,
+      "mesh_dreiecke": 28536,
+      "primitive": 1,
+      "aabb_m": [
+        [
+          -9.443802833557129,
+          0.035999998450279236,
+          20.434032440185547
+        ],
+        [
+          16.43374252319336,
+          7.382513046264648,
+          33.364418029785156
+        ]
+      ],
+      "ao_materialien": 1,
+      "materialien": 1,
+      "bilder": 4,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "dach.glb",
+      "bytes": 3745808,
+      "sha256": "dc46f56e9a0929869a9e7955b622bfd5cae889afd9b8a86111fd8ed2f5c3e566",
+      "dreiecke": 41230,
+      "mesh_dreiecke": 41230,
+      "primitive": 10,
+      "aabb_m": [
+        [
+          -16.143310546875,
+          0.1202579215168953,
+          -30.94424819946289
+        ],
+        [
+          35.43804931640625,
+          39.369998931884766,
+          34.58661651611328
+        ]
+      ],
+      "ao_materialien": 10,
+      "materialien": 10,
+      "bilder": 15,
+      "bildgroessen": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "erdgeschoss.glb",
+      "bytes": 1625108,
+      "sha256": "63ea5ef96d02b2ed1bf7d778bd69821ef3824970f24ca974ee0f85e25dbd288c",
+      "dreiecke": 12292,
+      "mesh_dreiecke": 12292,
+      "primitive": 11,
+      "aabb_m": [
+        [
+          -15.496000289916992,
+          0.7200000286102295,
+          -30.784000396728516
+        ],
+        [
+          34.63199996948242,
+          5.159999847412109,
+          33.90399932861328
+        ]
+      ],
+      "ao_materialien": 11,
+      "materialien": 11,
+      "bilder": 13,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "erstes_og.glb",
+      "bytes": 2147232,
+      "sha256": "449565fb574837b38fa82bb54e0bd826e1e00a98560cd6e0d7e177e7ae3f4acf",
+      "dreiecke": 19300,
+      "mesh_dreiecke": 19300,
+      "primitive": 10,
+      "aabb_m": [
+        [
+          -15.496000289916992,
+          5.119999885559082,
+          -30.263999938964844
+        ],
+        [
+          34.63199996948242,
+          9.5600004196167,
+          33.90399932861328
+        ]
+      ],
+      "ao_materialien": 10,
+      "materialien": 10,
+      "bilder": 13,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "fenster_hof.glb",
+      "bytes": 2885768,
+      "sha256": "209375cd846849c4ddaa5c4de378289b6a8a85a367ff5bdc55723ba478f37493",
+      "dreiecke": 31600,
+      "mesh_dreiecke": 31600,
+      "primitive": 7,
+      "aabb_m": [
+        [
+          -10.207415580749512,
+          1.034500002861023,
+          -28.51856803894043
+        ],
+        [
+          22.184999465942383,
+          24.327499389648438,
+          32.3120002746582
+        ]
+      ],
+      "ao_materialien": 7,
+      "materialien": 7,
+      "bilder": 7,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          128,
+          128
+        ]
+      ]
+    },
+    {
+      "datei": "fenster_rueck.glb",
+      "bytes": 4338144,
+      "sha256": "5e5eeea7e52f381a6641e951d3de18205c1aaba0fafe0376299dd94d191fd01d",
+      "dreiecke": 50496,
+      "mesh_dreiecke": 50496,
+      "primitive": 6,
+      "aabb_m": [
+        [
+          -15.769341468811035,
+          1.2944999933242798,
+          -30.368423461914062
+        ],
+        [
+          35.187232971191406,
+          24.327499389648438,
+          34.79199981689453
+        ]
+      ],
+      "ao_materialien": 6,
+      "materialien": 6,
+      "bilder": 7,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          128,
+          128
+        ]
+      ]
+    },
+    {
+      "datei": "figuren_mitte.glb",
+      "bytes": 1372136,
+      "sha256": "09380ba798c6f9307f5271ce8a7b46033527420dbd3a46173bd74dd133ffdd0e",
+      "dreiecke": 16540,
+      "mesh_dreiecke": 16540,
+      "primitive": 2,
+      "aabb_m": [
+        [
+          20.446800231933594,
+          11.204866409301758,
+          13.675085067749023
+        ],
+        [
+          21.10498809814453,
+          13.486370086669922,
+          23.952173233032227
+        ]
+      ],
+      "ao_materialien": 2,
+      "materialien": 2,
+      "bilder": 7,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "figuren_turm.glb",
+      "bytes": 1657628,
+      "sha256": "f67d0b94e9c8b34671588a4b66cd46cf71adedf40fc1dd388ce6b325d05d5b43",
+      "dreiecke": 22106,
+      "mesh_dreiecke": 22106,
+      "primitive": 2,
+      "aabb_m": [
+        [
+          15.327821731567383,
+          7.014466762542725,
+          8.111884117126465
+        ],
+        [
+          16.128021240234375,
+          13.326842308044434,
+          29.548049926757812
+        ]
+      ],
+      "ao_materialien": 2,
+      "materialien": 2,
+      "bilder": 7,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "fluegel.glb",
+      "bytes": 354368,
+      "sha256": "877d2cf8c2ff0ec1e94241ceddafae918e7d182a61c117cf84472144731f69ef",
+      "dreiecke": 2368,
+      "mesh_dreiecke": 2368,
+      "primitive": 5,
+      "aabb_m": [
+        [
+          20.972890853881836,
+          0.906000018119812,
+          17.990550994873047
+        ],
+        [
+          21.2531681060791,
+          3.6440000534057617,
+          19.671812057495117
+        ]
+      ],
+      "ao_materialien": 5,
+      "materialien": 5,
+      "bilder": 4,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "gehsteig.glb",
+      "bytes": 1673424,
+      "sha256": "e1c1dc635240adfd85c67ca00add976b9093955dd1f1f2870c9d47654bfc8331",
+      "dreiecke": 10834,
+      "mesh_dreiecke": 10834,
+      "primitive": 5,
+      "aabb_m": [
+        [
+          -14.0,
+          -1.5829999446868896,
+          20.695999145507812
+        ],
+        [
+          36.5,
+          -0.5750455856323242,
+          40.23114013671875
+        ]
+      ],
+      "ao_materialien": 0,
+      "materialien": 5,
+      "bilder": 3,
+      "bildgroessen": [
+        [
+          768,
+          768
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          768,
+          768
+        ]
+      ]
+    },
+    {
+      "datei": "gitter.glb",
+      "bytes": 1608312,
+      "sha256": "0ba79380f2928e5ec22e2462155a1eafd79cf37723db5893beaf29ee1a178aca",
+      "dreiecke": 15584,
+      "mesh_dreiecke": 15584,
+      "primitive": 3,
+      "aabb_m": [
+        [
+          -8.569196701049805,
+          -0.004999999888241291,
+          25.81080436706543
+        ],
+        [
+          16.740737915039062,
+          2.7330000400543213,
+          34.43074035644531
+        ]
+      ],
+      "ao_materialien": 3,
+      "materialien": 3,
+      "bilder": 3,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "hof.glb",
+      "bytes": 2763836,
+      "sha256": "615e7426e629787205f71005e45a5bdc144f4a229876445747d199605c3593ae",
+      "dreiecke": 8907,
+      "mesh_dreiecke": 8907,
+      "primitive": 6,
+      "aabb_m": [
+        [
+          -11.0,
+          -0.14499999582767487,
+          1.4199999570846558
+        ],
+        [
+          21.639999389648438,
+          2.3420000076293945,
+          33.900001525878906
+        ]
+      ],
+      "ao_materialien": 6,
+      "materialien": 6,
+      "bilder": 10,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "hofdetails.glb",
+      "bytes": 1326560,
+      "sha256": "e2154cf79616e59c1114ba20d6edbb4ea113fade35ff460c656936c77fe800c7",
+      "dreiecke": 12328,
+      "mesh_dreiecke": 12328,
+      "primitive": 9,
+      "aabb_m": [
+        [
+          -6.929865837097168,
+          0.007499999832361937,
+          2.429093599319458
+        ],
+        [
+          20.735261917114258,
+          0.17098861932754517,
+          31.120988845825195
+        ]
+      ],
+      "ao_materialien": 9,
+      "materialien": 9,
+      "bilder": 4,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "kampfahrbahn.glb",
+      "bytes": 881876,
+      "sha256": "85bd82fd8ac77e9918f4ddb81685ee9cd2e93c787605d7f2e99dde98e8c9ba2c",
+      "dreiecke": 806,
+      "mesh_dreiecke": 806,
+      "primitive": 3,
+      "aabb_m": [
+        [
+          -14.0,
+          -1.3550000190734863,
+          31.145000457763672
+        ],
+        [
+          36.5,
+          -0.6850000023841858,
+          49.63703155517578
+        ]
+      ],
+      "ao_materialien": 0,
+      "materialien": 3,
+      "bilder": 6,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          768,
+          768
+        ]
+      ]
+    },
+    {
+      "datei": "kamplicht.glb",
+      "bytes": 449996,
+      "sha256": "a025f97ec917e06ad81d666ec99e6205d038d98c6e25819c06996c1188d4f542",
+      "dreiecke": 8568,
+      "mesh_dreiecke": 4284,
+      "primitive": 6,
+      "aabb_m": [
+        [
+          -11.966669943114512,
+          -0.8356378562292326,
+          30.59687784066538
+        ],
+        [
+          3.4919155641717063,
+          3.081374303817749,
+          31.163112904004016
+        ]
+      ],
+      "ao_materialien": 0,
+      "materialien": 3,
+      "bilder": 2,
+      "bildgroessen": [
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "madonna.glb",
+      "bytes": 1473060,
+      "sha256": "f434e460ec895cd334061a53eb4144826f95b0da6c9b1db26187dd0d4f59624c",
+      "dreiecke": 20070,
+      "mesh_dreiecke": 20070,
+      "primitive": 2,
+      "aabb_m": [
+        [
+          3.613325595855713,
+          1.1748600006103516,
+          15.913325309753418
+        ],
+        [
+          4.9866743087768555,
+          4.135401248931885,
+          17.28667449951172
+        ]
+      ],
+      "ao_materialien": 2,
+      "materialien": 2,
+      "bilder": 4,
+      "bildgroessen": [
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "nebenbauten.glb",
+      "bytes": 914208,
+      "sha256": "4b8f78bd3aa1fbfd29861b6fb6902b6ecdda2b9dba27ad86ee3195148aa68d26",
+      "dreiecke": 3954,
+      "mesh_dreiecke": 3954,
+      "primitive": 7,
+      "aabb_m": [
+        [
+          -107.663818359375,
+          0.0,
+          -30.699241638183594
+        ],
+        [
+          -93.47120666503906,
+          10.529999732971191,
+          -11.004548072814941
+        ]
+      ],
+      "ao_materialien": 7,
+      "materialien": 7,
+      "bilder": 13,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "plastik.glb",
+      "bytes": 1787412,
+      "sha256": "16b84c816b6e0c6ea62a40a09a2de8c1e778454ef10f2bf241b11211bde7f1d9",
+      "dreiecke": 23486,
+      "mesh_dreiecke": 23486,
+      "primitive": 3,
+      "aabb_m": [
+        [
+          20.446800231933594,
+          2.4248666763305664,
+          13.619010925292969
+        ],
+        [
+          21.10498809814453,
+          9.144272804260254,
+          24.009458541870117
+        ]
+      ],
+      "ao_materialien": 3,
+      "materialien": 3,
+      "bilder": 7,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "portal.glb",
+      "bytes": 3965832,
+      "sha256": "b40400cfd41608f4891815fa080ebba580a9d5e83a5413687f02018adbd79bd1",
+      "dreiecke": 35494,
+      "mesh_dreiecke": 35494,
+      "primitive": 8,
+      "aabb_m": [
+        [
+          -0.9008341431617737,
+          0.0,
+          3.509244918823242
+        ],
+        [
+          21.32746696472168,
+          8.960000038146973,
+          28.48200035095215
+        ]
+      ],
+      "ao_materialien": 8,
+      "materialien": 8,
+      "bilder": 7,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "rueckfassaden.glb",
+      "bytes": 978444,
+      "sha256": "264a43a7225e385394cd45ce5f17c1aeeaec305ab0946f5b3490388a188b30c8",
+      "dreiecke": 4774,
+      "mesh_dreiecke": 4774,
+      "primitive": 3,
+      "aabb_m": [
+        [
+          -15.946840286254883,
+          0.0,
+          -30.713394165039062
+        ],
+        [
+          35.08749771118164,
+          26.649999618530273,
+          34.359500885009766
+        ]
+      ],
+      "ao_materialien": 3,
+      "materialien": 3,
+      "bilder": 7,
+      "bildgroessen": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "stifter.glb",
+      "bytes": 860164,
+      "sha256": "35c531745869a7638eedf566e5af7cec03812a58d9e348eb0fe36d009ede12cc",
+      "dreiecke": 11000,
+      "mesh_dreiecke": 11000,
+      "primitive": 2,
+      "aabb_m": [
+        [
+          20.28675651550293,
+          4.729571342468262,
+          18.451717376708984
+        ],
+        [
+          20.895896911621094,
+          6.615307331085205,
+          19.206708908081055
+        ]
+      ],
+      "ao_materialien": 2,
+      "materialien": 2,
+      "bilder": 4,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "stuetzmauer.glb",
+      "bytes": 2078996,
+      "sha256": "a5bdbb4f79996517e8cd553ccac03d1346f0d11f1211b1f49b2b48e5536567ec",
+      "dreiecke": 15652,
+      "mesh_dreiecke": 15652,
+      "primitive": 3,
+      "aabb_m": [
+        [
+          -11.188498497009277,
+          -1.2999999523162842,
+          6.781530857086182
+        ],
+        [
+          16.814964294433594,
+          0.3149999976158142,
+          34.50496292114258
+        ]
+      ],
+      "ao_materialien": 0,
+      "materialien": 3,
+      "bilder": 3,
+      "bildgroessen": [
+        [
+          768,
+          768
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          768,
+          768
+        ]
+      ]
+    },
+    {
+      "datei": "treppen.glb",
+      "bytes": 1893804,
+      "sha256": "3ad633ac7636b8fdfb546c50dd949c3bb3ad653157ad992f33bdb5855ef6a980",
+      "dreiecke": 6528,
+      "mesh_dreiecke": 6528,
+      "primitive": 4,
+      "aabb_m": [
+        [
+          -4.679999828338623,
+          0.8500000238418579,
+          -6.210999965667725
+        ],
+        [
+          20.351999282836914,
+          26.3799991607666,
+          33.474998474121094
+        ]
+      ],
+      "ao_materialien": 4,
+      "materialien": 4,
+      "bilder": 7,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          2048,
+          2048
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "unterbau.glb",
+      "bytes": 1481396,
+      "sha256": "bab895bb7b350d242c3209944a7861883a10db6a8769406a3c9d8d7f92194abc",
+      "dreiecke": 9102,
+      "mesh_dreiecke": 9102,
+      "primitive": 3,
+      "aabb_m": [
+        [
+          -16.00861930847168,
+          -1.3700000047683716,
+          -30.78484535217285
+        ],
+        [
+          38.65209197998047,
+          0.017999999225139618,
+          34.36600112915039
+        ]
+      ],
+      "ao_materialien": 0,
+      "materialien": 3,
+      "bilder": 3,
+      "bildgroessen": [
+        [
+          768,
+          768
+        ],
+        [
+          768,
+          768
+        ],
+        [
+          768,
+          768
+        ]
+      ]
+    },
+    {
+      "datei": "werkdetails.glb",
+      "bytes": 2344960,
+      "sha256": "5fab427cb0d5c98179ea0741bb122636e8f2eb9d33630973f75399a8cfe3ff77",
+      "dreiecke": 21840,
+      "mesh_dreiecke": 21840,
+      "primitive": 3,
+      "aabb_m": [
+        [
+          -16.035425186157227,
+          0.009999999776482582,
+          -30.801692962646484
+        ],
+        [
+          35.176998138427734,
+          26.694000244140625,
+          34.44900131225586
+        ]
+      ],
+      "ao_materialien": 3,
+      "materialien": 3,
+      "bilder": 5,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    },
+    {
+      "datei": "zweites_og.glb",
+      "bytes": 1833764,
+      "sha256": "2ed93decc1aac2830ab6e9a6a109eb2b9c554d20d39bea39899da36de59cf44a",
+      "dreiecke": 14794,
+      "mesh_dreiecke": 14794,
+      "primitive": 9,
+      "aabb_m": [
+        [
+          -15.496000289916992,
+          9.520000457763672,
+          -30.314556121826172
+        ],
+        [
+          34.63199996948242,
+          16.8799991607666,
+          33.90399932861328
+        ]
+      ],
+      "ao_materialien": 9,
+      "materialien": 9,
+      "bilder": 13,
+      "bildgroessen": [
+        [
+          512,
+          512
+        ],
+        [
+          1024,
+          1024
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          512,
+          512
+        ]
+      ]
+    }
+  ],
+  "dreiecke_hauptbau": 456919,
+  "dreiecke_mit_zusatz": 460873,
+  "raeume": 29,
+  "klassenraeume": 18,
+  "fenster_eintraege": 204,
+  "tuer_eintraege": 31,
+  "geschosshoehen_m": [
+    0.9,
+    5.3,
+    9.7
+  ],
+  "treppenkerne": 4,
+  "ao": {
+    "verfahren": "Cycles AO Bake, getrennte UV-Atlas-Karte",
+    "aufloesung_max_px": 2048,
+    "gltf": "occlusionTexture, TEXCOORD_1",
+    "staerke": 0.65,
+    "zusatz06": "Kontaktverschattung der neuen Module über 72 Richtungen und lokale Strahlschnitte, in linearen Vertexfarben."
+  },
+  "licht": "licht.json",
+  "texturen": {
+    "max_px": 2048,
+    "dateiformat": "JPEG und PNG",
+    "eigene_erzeugung": false,
+    "rauheit": "MR-Karten enthalten Rauheit im Grünkanal.",
+    "hinweis06": "K06_Kalkstein und K06_Kleinpflaster in 768 und 512 px. Drei Materialkarten je Satz. Die GLBs betten die Bilder ein.",
+    "hinweis07": "Leuchtenmaterialien aus Poly Haven CC0, vier selbst erzeugte Emissionskarten für Glas. Bilddaten in jedem GLB eingebettet."
+  },
+  "regelstand": "5",
+  "auftrag": "Abendlicht am erhöhten Theo mit zwei Straßenlaternen und sieben Scheiben in vier Fenstergruppen.",
+  "aabb_m": [
+    [
+      -16.143310546875,
+      -1.5829999446868896,
+      -30.94424819946289
+    ],
+    [
+      38.65209197998047,
+      39.369998931884766,
+      49.63703155517578
+    ]
+  ],
+  "test": {
+    "format": "Khronos glTF Validator",
+    "glb_dateien": 28,
+    "fehler": 0,
+    "warnungen": 0,
+    "webgl_fehler": 0,
+    "three_js": "r128",
+    "bericht": "testbericht.json"
+  },
+  "tangenten": "KHR_mesh_quantization für Tangenten und komprimierte Normalen. Zweite UV-Karte für AO.",
+  "ersetzt": "MOD-THEODORIANUM-05 als Prüfmodell einschließlich Höhenentwurf 06. Keine automatische Ablösung des Spielbestands.",
+  "aenderung": "Vollständiger Höhenentwurf 06, zwei Instanzen einer Projektlaterne und zwei neu gruppierte Fensterdateien.",
+  "ladereihenfolge_aussen": [
+    "aussen.glb",
+    "rueckfassaden.glb",
+    "fenster_hof.glb",
+    "fenster_rueck.glb",
+    "werkdetails.glb",
+    "dach.glb",
+    "anschluesse.glb",
+    "portal.glb",
+    "plastik.glb",
+    "figuren_mitte.glb",
+    "figuren_turm.glb",
+    "stifter.glb",
+    "fluegel.glb",
+    "hof.glb",
+    "hofdetails.glb",
+    "madonna.glb",
+    "gitter.glb",
+    "baumreihe.glb",
+    "stuetzmauer.glb",
+    "unterbau.glb",
+    "gehsteig.glb",
+    "kampfahrbahn.glb",
+    "kamplicht.glb"
+  ],
+  "optional": [
+    "baumreihe.glb",
+    "nebenbauten.glb"
+  ],
+  "hof_lokal_xz_m": {
+    "madonna": [
+      4.3,
+      16.6
+    ],
+    "wegekreuzung": [
+      11.4,
+      18.831696
+    ],
+    "unsicherheit": "Fotobasierte Schätzung nach Q01. Siehe analyse.md."
+  },
+  "huellprobe": {
+    "waende": {
+      "anzahl": 257288,
+      "ohne_nahen_treffer": 0,
+      "schritt_xz_m": 0.116,
+      "schritt_y_m": 0.122,
+      "max_abstand_ab_wandachse_innen_m": 0.56
+    },
+    "daecher": {
+      "anzahl": 77999,
+      "ohne_treffer_ab_13_85_m": 0,
+      "raster_m": 0.134
+    },
+    "verfahren": "Erster Dreieckstreffer in beide Flächenrichtungen auf GLB-Außenmodulen einschließlich Glas und Türen. Waagerechte Strahlen um den vereinigten Gebäudegrundriss, senkrechte Strahlen über dem Grundriss. Ohne Dekor und Raumausstattung. Keine Aussage über Einzelspalten zwischen Proben oder topologisch geschlossene Volumen."
+  },
+  "aussen_dreiecke": 404005,
+  "wegedaten": "hofwege.json",
+  "vorheriger_auftrag": "Theodorianum 1933 als separate Zulieferung mit Innenräumen, Rundumkontrolle und Überarbeitung der Skulpturen und des Hofs.",
+  "position_xyz_bestand": [
+    575,
+    0.14,
+    -85
+  ],
+  "hoehenprofil": "hoehenprofil.json",
+  "sperrflaechen_welt_xz_m": [
+    [
+      [
+        570.525693,
+        -90.01768
+      ],
+      [
+        570.525366,
+        -90.101677
+      ],
+      [
+        554.356776,
+        -89.443036
+      ],
+      [
+        554.468784,
+        -90.311749
+      ],
+      [
+        559.752538,
+        -90.574355
+      ],
+      [
+        560.245952,
+        -96.419223
+      ],
+      [
+        555.247175,
+        -96.348818
+      ],
+      [
+        557.729999,
+        -115.605184
+      ],
+      [
+        562.804385,
+        -114.967498
+      ],
+      [
+        563.562232,
+        -120.998066
+      ],
+      [
+        544.63427,
+        -123.376699
+      ],
+      [
+        540.18526,
+        -88.865747
+      ],
+      [
+        538.89504,
+        -76.815747
+      ],
+      [
+        569.915398,
+        -77.975448
+      ],
+      [
+        570.855293,
+        -54.570431
+      ],
+      [
+        585.626294,
+        -55.145561
+      ],
+      [
+        585.40366,
+        -79.060688
+      ],
+      [
+        590.340903,
+        -79.293792
+      ],
+      [
+        590.114898,
+        -91.747389
+      ],
+      [
+        580.052021,
+        -90.8258
+      ],
+      [
+        570.525693,
+        -90.01768
+      ]
+    ],
+    [
+      [
+        586.264265,
+        -109.760374
+      ],
+      [
+        579.148256,
+        -111.440762
+      ],
+      [
+        579.297639,
+        -112.073363
+      ],
+      [
+        586.413649,
+        -110.392975
+      ]
+    ],
+    [
+      [
+        579.074013,
+        -111.469523
+      ],
+      [
+        573.186126,
+        -114.742206
+      ],
+      [
+        573.501914,
+        -115.310341
+      ],
+      [
+        579.389802,
+        -112.037659
+      ]
+    ],
+    [
+      [
+        569.75151,
+        -116.652358
+      ],
+      [
+        563.002516,
+        -120.403141
+      ],
+      [
+        563.31827,
+        -120.971295
+      ],
+      [
+        570.067264,
+        -117.220513
+      ]
+    ],
+    [
+      [
+        586.513226,
+        -109.403423
+      ],
+      [
+        585.691725,
+        -109.860299
+      ],
+      [
+        586.148601,
+        -110.6818
+      ],
+      [
+        586.970102,
+        -110.224924
+      ]
+    ],
+    [
+      [
+        582.955221,
+        -110.243617
+      ],
+      [
+        582.13372,
+        -110.700493
+      ],
+      [
+        582.590596,
+        -111.521994
+      ],
+      [
+        583.412097,
+        -111.065118
+      ]
+    ],
+    [
+      [
+        579.397216,
+        -111.083811
+      ],
+      [
+        578.575715,
+        -111.540686
+      ],
+      [
+        579.032591,
+        -112.362188
+      ],
+      [
+        579.854092,
+        -111.905312
+      ]
+    ],
+    [
+      [
+        576.453273,
+        -112.720152
+      ],
+      [
+        575.631771,
+        -113.177028
+      ],
+      [
+        576.088647,
+        -113.998529
+      ],
+      [
+        576.910149,
+        -113.541653
+      ]
+    ],
+    [
+      [
+        573.509329,
+        -114.356493
+      ],
+      [
+        572.687828,
+        -114.813369
+      ],
+      [
+        573.144703,
+        -115.63487
+      ],
+      [
+        573.966205,
+        -115.177995
+      ]
+    ],
+    [
+      [
+        570.074698,
+        -116.266654
+      ],
+      [
+        569.253197,
+        -116.72353
+      ],
+      [
+        569.710072,
+        -117.545031
+      ],
+      [
+        570.531574,
+        -117.088155
+      ]
+    ],
+    [
+      [
+        566.700201,
+        -118.142045
+      ],
+      [
+        565.878699,
+        -118.598921
+      ],
+      [
+        566.335575,
+        -119.420422
+      ],
+      [
+        567.157076,
+        -118.963547
+      ]
+    ],
+    [
+      [
+        563.325704,
+        -120.017437
+      ],
+      [
+        562.504202,
+        -120.474312
+      ],
+      [
+        562.961078,
+        -121.295814
+      ],
+      [
+        563.782579,
+        -120.838938
+      ]
+    ],
+    [
+      [
+        573.510916,
+        -115.351105
+      ],
+      [
+        573.110653,
+        -115.57371
+      ],
+      [
+        573.885397,
+        -116.966767
+      ],
+      [
+        574.285661,
+        -116.744162
+      ]
+    ],
+    [
+      [
+        570.497579,
+        -117.026964
+      ],
+      [
+        570.097316,
+        -117.24957
+      ],
+      [
+        570.87206,
+        -118.642626
+      ],
+      [
+        571.272324,
+        -118.420021
+      ]
+    ],
+    [
+      [
+        586.664547,
+        -90.393014
+      ],
+      [
+        586.230938,
+        -110.040405
+      ],
+      [
+        586.530865,
+        -110.047024
+      ],
+      [
+        586.964474,
+        -90.399633
+      ]
+    ],
+    [
+      [
+        575.99453,
+        -116.02555
+      ],
+      [
+        575.96505,
+        -115.91555
+      ],
+      [
+        575.88453,
+        -115.83502
+      ],
+      [
+        575.77453,
+        -115.80555
+      ],
+      [
+        575.66453,
+        -115.83502
+      ],
+      [
+        575.584,
+        -115.91555
+      ],
+      [
+        575.55453,
+        -116.02555
+      ],
+      [
+        575.584,
+        -116.13555
+      ],
+      [
+        575.66453,
+        -116.21607
+      ],
+      [
+        575.77453,
+        -116.24555
+      ],
+      [
+        575.88453,
+        -116.21607
+      ],
+      [
+        575.96505,
+        -116.13555
+      ]
+    ],
+    [
+      [
+        590.57981,
+        -114.19265
+      ],
+      [
+        590.55034,
+        -114.08265
+      ],
+      [
+        590.46981,
+        -114.00212
+      ],
+      [
+        590.35981,
+        -113.97265
+      ],
+      [
+        590.24981,
+        -114.00212
+      ],
+      [
+        590.16928,
+        -114.08265
+      ],
+      [
+        590.13981,
+        -114.19265
+      ],
+      [
+        590.16928,
+        -114.30265
+      ],
+      [
+        590.24981,
+        -114.38317
+      ],
+      [
+        590.35981,
+        -114.41265
+      ],
+      [
+        590.46981,
+        -114.38317
+      ],
+      [
+        590.55034,
+        -114.30265
+      ]
+    ]
+  ],
+  "nebenbau_separat": {
+    "modul": "nebenbauten.glb",
+    "position_xyz": [
+      575,
+      0.14,
+      -85
+    ],
+    "hinweis": "Optional, im Betrachter ausgeschaltet. Auf eigenem Bodenniveau einpassen."
+  },
+  "geaendert_gegenueber_05": [
+    "hof.glb",
+    "fenster_hof.glb",
+    "fenster_rueck.glb"
+  ],
+  "neu_gegenueber_05": [
+    "stuetzmauer.glb",
+    "unterbau.glb",
+    "gehsteig.glb",
+    "kampfahrbahn.glb",
+    "kamplicht.glb"
+  ],
+  "hinweis_laden": "Außenliste ausschließlich zur isolierten Prüfung. Im Spiel kampfahrbahn.glb zurückhalten. Den gemeinsamen Höhenwechsel nur mit der Bodenanpassung umsetzen. Einzelmast und Doppelmodell sind Alternativen.",
+  "anschluss": "anschluss07.json",
+  "mastsperren": "Letzte zwei Polygone. Standfuß plus 2 cm als Näherung. Für die Spielfigur zusätzlich Abstand halten.",
+  "mittlere_helligkeit_0_255": {
+    "anschluesse.glb": {
+      "TH_Putz": 142.88,
+      "TH_Werkstein": 100.93,
+      "TH_Schiefer": 58.76,
+      "TH_Holz": 58.09,
+      "TH_Messing": 139.46,
+      "TH_Sockel": 79.84,
+      "TH_Patina": 95.95,
+      "TH_Gusseisen": 64.55
+    },
+    "aussen.glb": {
+      "TH_Putz": 142.88,
+      "TH_Werkstein": 100.93,
+      "TH_Sockel": 79.84
+    },
+    "baumreihe.glb": {
+      "TH_Rinde": 55.92
+    },
+    "dach.glb": {
+      "TH_Putz": 142.88,
+      "TH_Werkstein": 100.93,
+      "TH_Schiefer": 58.76,
+      "TH_Dach": 64.26,
+      "TH_Holz": 58.09,
+      "TH_Eisen": 107.28,
+      "TH_Messing": 139.46,
+      "TH_Sockel": 79.84,
+      "TH_Patina": 95.95,
+      "TH_Gusseisen": 64.55
+    },
+    "erdgeschoss.glb": {
+      "TH_Werkstein": 100.93,
+      "TH_Holz": 58.09,
+      "TH_Boden": 135.07,
+      "TH_Dielen": 79.89,
+      "TH_Innenputz": 201.15,
+      "TH_Taefelung": 109.12,
+      "TH_Eisen": 107.28,
+      "TH_Messing": 139.46,
+      "TH_Tafel": 65.93,
+      "TH_Papier": 198.68,
+      "TH_Scheibe_Innen": 193.22
+    },
+    "erstes_og.glb": {
+      "TH_Holz": 58.09,
+      "TH_Boden": 135.07,
+      "TH_Dielen": 79.89,
+      "TH_Innenputz": 201.15,
+      "TH_Taefelung": 109.12,
+      "TH_Buecher": 81.3,
+      "TH_Eisen": 107.28,
+      "TH_Messing": 139.46,
+      "TH_Tafel": 65.93,
+      "TH_Scheibe_Innen": 193.22
+    },
+    "fenster_hof.glb": {
+      "TH_Werkstein": 100.93,
+      "TH_Rahmen": 188.4,
+      "TH_Eisen": 107.28,
+      "TH_Scheibe": 77.49,
+      "TH_Brustfeld": 172.06,
+      "K07_fenster_hof_Arbeitslicht": 77.49,
+      "K07_fenster_hof_Flurlicht": 77.49
+    },
+    "fenster_rueck.glb": {
+      "TH_Werkstein": 100.93,
+      "TH_Rahmen": 188.4,
+      "TH_Eisen": 107.28,
+      "TH_Scheibe": 77.49,
+      "K07_fenster_rueck_Arbeitslicht": 77.49,
+      "K07_fenster_rueck_Flurlicht": 77.49
+    },
+    "figuren_mitte.glb": {
+      "TH_Werkstein": 100.93,
+      "TH_Skulptur": 160.33
+    },
+    "figuren_turm.glb": {
+      "TH_Werkstein": 100.93,
+      "TH_Skulptur": 160.33
+    },
+    "fluegel.glb": {
+      "TH_Holz": 58.09,
+      "TH_Messing": 139.46,
+      "TH_Vertiefung": 48.96,
+      "TH_Eiche": 39.51,
+      "TH_Gusseisen": 64.55
+    },
+    "gehsteig.glb": {
+      "TH_K06_Fuge": 117.73,
+      "TH_K06_Platten": 158.06,
+      "TH_K06_Haustein": 179.06,
+      "TH_K06_Basalt": 123.12,
+      "TH_K06_Eisen": 50.36
+    },
+    "gitter.glb": {
+      "TH_Werkstein": 100.93,
+      "TH_Sockel": 79.84,
+      "TH_Gusseisen": 64.55
+    },
+    "hof.glb": {
+      "TH_Werkstein": 100.93,
+      "TH_Pflaster": 131.58,
+      "TH_Sockel": 79.84,
+      "TH_Portalstein": 73.45,
+      "TH_Winterrasen": 86.88,
+      "TH_Grauwacke": 76.73
+    },
+    "hofdetails.glb": {
+      "TH_Werkstein": 100.93,
+      "TH_Sockel": 79.84,
+      "TH_Vertiefung": 48.96,
+      "TH_Gusseisen": 64.55,
+      "TH_HalmeAlt": 106.49,
+      "TH_Laub": 83.39,
+      "TH_LaubDunkel": 73.66,
+      "TH_HalmeWinter": 88.88,
+      "TH_Grauwacke": 76.73
+    },
+    "kampfahrbahn.glb": {
+      "TH_K06_Kopfstein": 124.63,
+      "TH_K06_Basalt": 123.12,
+      "TH_K06_Haustein": 179.06
+    },
+    "kamplicht.glb": {
+      "K07_Eisenguss": 48.54,
+      "K07_Laternenglas": 48.81,
+      "K07_Leuchtkoerper": 48.54
+    },
+    "madonna.glb": {
+      "TH_Vertiefung": 48.96,
+      "TH_Bronzeguss": 89.07
+    },
+    "nebenbauten.glb": {
+      "TH_Putz": 166.71,
+      "TH_Werkstein": 171.75,
+      "TH_Dach": 73.97,
+      "TH_Holz": 58.09,
+      "TH_Rahmen": 188.4,
+      "TH_Dielen": 79.89,
+      "TH_Scheibe": 170.92
+    },
+    "plastik.glb": {
+      "TH_Werkstein": 100.93,
+      "TH_Skulptur": 160.33,
+      "TH_Vertiefung": 48.96
+    },
+    "portal.glb": {
+      "TH_Werkstein": 100.93,
+      "TH_Holz": 58.09,
+      "TH_Messing": 139.46,
+      "TH_Sockel": 79.84,
+      "TH_Portalstein": 73.45,
+      "TH_Vertiefung": 48.96,
+      "TH_Eiche": 39.51,
+      "TH_Gusseisen": 64.55
+    },
+    "rueckfassaden.glb": {
+      "TH_Putz": 142.88,
+      "TH_Werkstein": 100.93,
+      "TH_Sockel": 79.84
+    },
+    "stifter.glb": {
+      "TH_Werkstein": 100.93,
+      "TH_Portalstein": 73.45
+    },
+    "stuetzmauer.glb": {
+      "TH_K06_Fuge": 117.73,
+      "TH_K06_Bruchstein": 171.82,
+      "TH_K06_Haustein": 179.06
+    },
+    "treppen.glb": {
+      "TH_Werkstein": 171.75,
+      "TH_Holz": 58.09,
+      "TH_Dielen": 79.89,
+      "TH_Eisen": 107.28
+    },
+    "unterbau.glb": {
+      "TH_K06_Fuge": 117.73,
+      "TH_K06_Basalt": 123.12,
+      "TH_K06_Haustein": 179.06
+    },
+    "werkdetails.glb": {
+      "TH_Werkstein": 100.93,
+      "TH_Messing": 139.46,
+      "TH_Zifferblatt": 68.08
+    },
+    "zweites_og.glb": {
+      "TH_Holz": 58.09,
+      "TH_Boden": 135.07,
+      "TH_Dielen": 79.89,
+      "TH_Innenputz": 201.15,
+      "TH_Taefelung": 109.12,
+      "TH_Eisen": 107.28,
+      "TH_Messing": 139.46,
+      "TH_Tafel": 65.93,
+      "TH_Skulptur": 160.33
+    }
+  },
+  "helligkeit_methode": "Mittel der sRGB-Luma 709 aus 96×96 Farbmuster mit linearem Farbfaktor. Ohne Licht, Eckfarben und Emission."
+}

@@ -1,0 +1,31 @@
+{
+  "geometrie": "Dreiecke der GLBs in Draufsicht, deren vertikaler Bereich das Intervall 0,105 bis 2,05 m schneidet. Abstand der Wegmitte zu Hindernissen auf dem Anmarsch bis einen Meter vor dem Ziel, zusätzlich Kontrolle der Mittellinie bis zum letzten Punkt.",
+  "wege": {
+    "Kamp zum Hauptportal": {
+      "abstand_bis_1m_vor_treppe_m": 1.1069,
+      "mittellinie_mindestabstand_m": 0.107
+    },
+    "Kamp zum linken Treppenturm": {
+      "abstand_bis_1m_vor_treppe_m": 0.8521,
+      "mittellinie_mindestabstand_m": 0.2632
+    },
+    "Kamp zum rechten Treppenturm": {
+      "abstand_bis_1m_vor_treppe_m": 0.9218,
+      "mittellinie_mindestabstand_m": 0.2185
+    },
+    "Kamp zum Querflügel": {
+      "abstand_bis_1m_vor_treppe_m": 0.7989,
+      "mittellinie_mindestabstand_m": 0.28
+    },
+    "Kamp zum Uhrturm": {
+      "abstand_bis_1m_vor_treppe_m": 0.6789,
+      "mittellinie_mindestabstand_m": 0.2859
+    },
+    "Querweg vor dem Turm": {
+      "abstand_bis_1m_vor_treppe_m": 0.7677,
+      "mittellinie_mindestabstand_m": 0.2859
+    }
+  },
+  "gepruefte_dreiecke": 43386,
+  "keine_spielkollision": true
+}

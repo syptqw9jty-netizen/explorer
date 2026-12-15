@@ -1,0 +1,84 @@
+{
+  "format": {
+    "format": "Khronos glTF Validator",
+    "glb_dateien": 28,
+    "fehler": 0,
+    "warnungen": 0,
+    "webgl_fehler": 0,
+    "three_js": "r128",
+    "bericht": "testbericht.json"
+  },
+  "maximal_bytes": 4338144,
+  "maximal_dreiecke": 50496,
+  "baugruppe_inkl_turnhalle": 460873,
+  "aussen_mit_masten": 404005,
+  "einzellaterne": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 0,
+    "numHints": 0,
+    "messages": [],
+    "truncated": false
+  },
+  "rundgang": {
+    "walk": true,
+    "modelle": 27,
+    "licht": false,
+    "kamera": [
+      -2.04,
+      0.5750000000000006,
+      47.65
+    ],
+    "ziel": [
+      10.1888685,
+      1.687210149130634,
+      22.915923499999998
+    ],
+    "webgl": 0,
+    "neueModuleSichtbar": [
+      [
+        "kamplicht",
+        true
+      ],
+      [
+        "stuetzmauer",
+        true
+      ],
+      [
+        "unterbau",
+        true
+      ],
+      [
+        "gehsteig",
+        true
+      ],
+      [
+        "kampfahrbahn",
+        true
+      ]
+    ],
+    "jsFehler": []
+  },
+  "lichtbilder": 14,
+  "lichtwechsel": "6 Materialgruppen und 2 Vorschauquellen. Abend 07 aktiv, Tag, Studio und Abend 06 aus.",
+  "blender": {
+    "version": "4.3.2",
+    "mesh_objekte": 29,
+    "bilder_gepackt": 198,
+    "dreiecke": 460873,
+    "lichter": 0
+  },
+  "externe_einzeldatei": {
+    "datei": "Theodorianum_Kamp_07.glb",
+    "sha256": "9632f2577fd3d06085820a062ddbbfbc6da4814269892035992d9556ce4ed9c0",
+    "bytes": 31848952,
+    "three": {
+      "fehler": 0,
+      "module": 24,
+      "dreiecke": 404005,
+      "sichtbar": 398441,
+      "three": "128"
+    }
+  },
+  "grenzen": "Keine Laufzeitintegration. Vorherige Weg-, Hüll- und Niveauprüfungen betreffen den unveränderten Höhenentwurf, nicht die neuen Masten. Separate Prüfung in anschluss07.json."
+}

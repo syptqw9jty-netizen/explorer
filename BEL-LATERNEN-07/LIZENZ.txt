@@ -1,0 +1,8 @@
+BEL-LATERNEN-07
+Eigene Texte, Auswahl, Diagramme und Auswertung unter CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+Spielkoordinaten und abgeleitete Prüfgeometrie bleiben Projektbestand.
+Die Vorschau enthält die CC0-Laterne von Josh Dean, Poly Haven.
+https://polyhaven.com/a/street_lamp_01
+Die PDF nutzt Inter unter SIL OFL 1.1. Siehe ../MOD-THEODORIANUM-07/quellen/Inter-OFL.txt.
+Rechte an verlinkten Fotografien und Publikationen bleiben bei den Urhebern.

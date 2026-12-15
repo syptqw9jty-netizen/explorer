@@ -1,0 +1,304 @@
+{
+  "status": "Zulieferung für die Prüfung. Keine Spielintegration. Fahrbahn 06 gesperrt.",
+  "position_xyz": [
+    575,
+    1.145,
+    -85
+  ],
+  "rotation_y_rad": 3.016580274820314,
+  "massstab": 1,
+  "frontpunkte_lokal_xz_m": [
+    [
+      -8.12,
+      26.26
+    ],
+    [
+      -0.85,
+      27.04
+    ],
+    [
+      5.4,
+      29.553
+    ],
+    [
+      9.046,
+      31.02
+    ],
+    [
+      16.21,
+      33.9
+    ],
+    [
+      34.528,
+      33.904
+    ]
+  ],
+  "frontpunkte_welt_xz_vorschlag": [
+    [
+      586.3309,
+      -110.0426
+    ],
+    [
+      579.2149,
+      -111.723
+    ],
+    [
+      573.327,
+      -114.9957
+    ],
+    [
+      569.8924,
+      -116.9058
+    ],
+    [
+      563.1434,
+      -120.6566
+    ],
+    [
+      544.9688,
+      -122.9446
+    ]
+  ],
+  "polygone_welt_xz_vorschlag": {
+    "Turm": [
+      [
+        580.272,
+        -79.411
+      ],
+      [
+        570.236,
+        -78.786
+      ],
+      [
+        570.127,
+        -89.595
+      ],
+      [
+        580.086,
+        -90.44
+      ]
+    ],
+    "Turmanbau": [
+      [
+        589.947,
+        -79.663
+      ],
+      [
+        580.246,
+        -79.205
+      ],
+      [
+        580.086,
+        -90.44
+      ],
+      [
+        589.736,
+        -91.324
+      ]
+    ],
+    "Turmflügel": [
+      [
+        585.236,
+        -55.518
+      ],
+      [
+        571.226,
+        -54.972
+      ],
+      [
+        570.287,
+        -78.36
+      ],
+      [
+        585.019,
+        -78.814
+      ]
+    ],
+    "Nordflügel": [
+      [
+        570.184,
+        -78.373
+      ],
+      [
+        539.327,
+        -77.219
+      ],
+      [
+        540.535,
+        -88.493
+      ],
+      [
+        570.14,
+        -89.699
+      ]
+    ],
+    "Gymnasialflügel": [
+      [
+        553.938,
+        -89.219
+      ],
+      [
+        540.56,
+        -88.699
+      ],
+      [
+        544.969,
+        -122.945
+      ],
+      [
+        558.074,
+        -121.298
+      ]
+    ],
+    "Treppe Süd": [
+      [
+        559.395,
+        -90.944
+      ],
+      [
+        554.016,
+        -90.677
+      ],
+      [
+        554.574,
+        -95.952
+      ],
+      [
+        559.824,
+        -96.026
+      ]
+    ],
+    "Treppe Nord": [
+      [
+        562.469,
+        -115.4
+      ],
+      [
+        557.206,
+        -116.061
+      ],
+      [
+        557.867,
+        -121.324
+      ],
+      [
+        563.13,
+        -120.662
+      ]
+    ]
+  },
+  "bestand": "Die bisherige Aufstellung hat Y 0,14 m. Höhenvariante in 07 wie 06, Mastpunkte in licht.json.",
+  "beleg": "Ausrichtung grob an P05a/Markt (Marktkirche) im Bestand orientiert; Translation ist noch nicht geodätisch eingepasst.",
+  "was_weichen_muesste": "Vor einem Geländeschnitt alle Sperrflächen samt Kamp 3 und 11 sowie den Tramverlauf abgleichen. Keine pauschale Entfernung von Häusern oder alten Fahrwegen.",
+  "funktionen": "Die gelesene Spielversion enthält keine namentlich erkennbare Theodorianum-Innenraumszene. Das ist kein Nachweis, dass im Zielbereich keine verdeckte Funktion liegt.",
+  "verlauf": "Höhendaten, Stufenkanten und Sperrflächen in hoehenprofil.json. Gebäudeflächen in XZ unverändert.",
+  "hoehenprofil": "hoehenprofil.json",
+  "kachelprobe": {
+    "verfahren": "Kachelgeometrie am Lagevorschlag in der XZ-Ebene. Nahe Dreiecke per AABB. Vergleich der Fahrbahn t000 mit Grundriss und Treppenfeld. Für Hochbauten werden wandartige Dreiecke mit y_min unter 1,17 und y_max über 1,4 m betrachtet. Vereinfachte 05-Ausblendung über Masken und Dreieckslisten. Keine vollständige Laufzeit- oder Kollisionssimulation.",
+    "kacheln": {
+      "t000": {
+        "sha": "ab6b91f811c7e0959044755868407d1ff5381211",
+        "nahe_dreiecke": 56,
+        "restliche_wandkontakte": [],
+        "bisherige_fahrbahn_m2": {
+          "schulkoerper_mit_hof": 47.033,
+          "treppe_mit_wangen": 4.36
+        },
+        "vorschlag_fahrbahn_m2": {
+          "schulkoerper_mit_hof": 0.0,
+          "treppe_mit_wangen": 0.0
+        },
+        "freie_wegstrecke_vor_stufen_m": 1.661,
+        "alte_fahrbahn_entfernung_tormitte_m": 0.805,
+        "kuerzester_querschnitt_x_konstant_m": 4.235
+      },
+      "t022": {
+        "sha": "f843df3d27fe49546bbe0edd83e2fe0e05fbed25",
+        "nahe_dreiecke": 966,
+        "restliche_wandkontakte": [
+          {
+            "material": "Sonderbau",
+            "dreieck": 318,
+            "zone": [
+              "Unterbau"
+            ],
+            "mitte_lokal_xz": [
+              -17.663,
+              -20.44
+            ]
+          },
+          {
+            "material": "Sonderbau",
+            "dreieck": 319,
+            "zone": [
+              "Unterbau"
+            ],
+            "mitte_lokal_xz": [
+              -13.518,
+              -21.179
+            ]
+          }
+        ]
+      },
+      "t023": {
+        "sha": "28bc64a96dfd020a41747879266e06ee0a565a11",
+        "nahe_dreiecke": 0,
+        "restliche_wandkontakte": []
+      },
+      "t028": {
+        "sha": "8b3867d9e597ad714c61901d508e436cc66b03cc",
+        "nahe_dreiecke": 0,
+        "restliche_wandkontakte": []
+      }
+    },
+    "bestehendes_hoehenraster": [
+      {
+        "ort": "Tormitte",
+        "welt_xz": [
+          571.6097006943652,
+          -115.9507622178875
+        ],
+        "kachel": "7_4.png",
+        "hoehe_aus_raster_m": 0.125
+      },
+      {
+        "ort": "Antritt",
+        "welt_xz": [
+          572.4797080670961,
+          -117.51511037435921
+        ],
+        "kachel": "7_4.png",
+        "hoehe_aus_raster_m": 0.015
+      },
+      {
+        "ort": "Hofkreuzung",
+        "welt_xz": [
+          566.0370321605063,
+          -105.10616775381669
+        ],
+        "kachel": "7_4.png",
+        "hoehe_aus_raster_m": 0.0
+      },
+      {
+        "ort": "Mauer links",
+        "welt_xz": [
+          586.3309135541831,
+          -110.04261164550594
+        ],
+        "kachel": "7_4.png",
+        "hoehe_aus_raster_m": 0.125
+      },
+      {
+        "ort": "Mauer rechts",
+        "welt_xz": [
+          563.1433906602061,
+          -120.65662512021451
+        ],
+        "kachel": "7_4.png",
+        "hoehe_aus_raster_m": 0.015
+      }
+    ],
+    "hinweis": "Die Kacheln sind nur Prüfquellen. Spielflächen, Höhenraster, Nachbarschaft am Turmflügel und Sperren vor Einbau abgleichen."
+  },
+  "pruefung_07": "anschluss07.json"
+}

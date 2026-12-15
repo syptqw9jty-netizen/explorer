@@ -1,0 +1,420 @@
+[
+  {
+    "position_xyz": [
+      21.368464000000003,
+      2.275,
+      18.831695999999997
+    ],
+    "lichtmass_m": [
+      1.69,
+      2.75
+    ],
+    "offen_grad": [
+      0,
+      0
+    ],
+    "beleg": "Portal haupt nach Bild und Plan, Türblätter und Beschlag rekonstruiert"
+  },
+  {
+    "position_xyz": [
+      0.52,
+      2.32,
+      4.992
+    ],
+    "lichtmass_m": [
+      1.7,
+      2.84
+    ],
+    "offen_grad": [
+      0,
+      0
+    ],
+    "beleg": "Portal turm nach Bild und Plan, Türblätter und Beschlag rekonstruiert"
+  },
+  {
+    "position_xyz": [
+      8.622639999999999,
+      2.225,
+      3.51832
+    ],
+    "lichtmass_m": [
+      1.53,
+      2.65
+    ],
+    "offen_grad": [
+      0,
+      0
+    ],
+    "beleg": "Portal quer nach Bild und Plan, Türblätter und Beschlag rekonstruiert"
+  },
+  {
+    "position_xyz": [
+      19.448,
+      2.09,
+      8.62576
+    ],
+    "lichtmass_m": [
+      1.23,
+      2.38
+    ],
+    "offen_grad": [
+      0,
+      0
+    ],
+    "beleg": "Portal seite nach Bild und Plan, Türblätter und Beschlag rekonstruiert"
+  },
+  {
+    "position_xyz": [
+      19.1412,
+      2.09,
+      28.599999999999998
+    ],
+    "lichtmass_m": [
+      1.23,
+      2.38
+    ],
+    "offen_grad": [
+      0,
+      0
+    ],
+    "beleg": "Portal seite nach Bild und Plan, Türblätter und Beschlag rekonstruiert"
+  },
+  {
+    "position_xyz": [
+      34.81271977785229,
+      2.15,
+      -4.010464583079858
+    ],
+    "lichtmass_m": [
+      1.146,
+      2.5
+    ],
+    "offen_grad": 0,
+    "beleg": "Türlage nach Grundriss, Blatt und Beschläge Vorschlag"
+  },
+  {
+    "position_xyz": [
+      24.648,
+      2.14,
+      3.5609599999999997
+    ],
+    "lichtmass_m": [
+      1.05,
+      2.48
+    ],
+    "offen_grad": 74,
+    "beleg": "Türlage nach Grundriss, Blatt und Beschläge Vorschlag"
+  },
+  {
+    "position_xyz": [
+      24.648,
+      2.14,
+      11.36512
+    ],
+    "lichtmass_m": [
+      1.05,
+      2.48
+    ],
+    "offen_grad": 74,
+    "beleg": "Türlage nach Grundriss, Blatt und Beschläge Vorschlag"
+  },
+  {
+    "position_xyz": [
+      24.648,
+      2.14,
+      19.45008
+    ],
+    "lichtmass_m": [
+      1.05,
+      2.48
+    ],
+    "offen_grad": 74,
+    "beleg": "Türlage nach Grundriss, Blatt und Beschläge Vorschlag"
+  },
+  {
+    "position_xyz": [
+      24.648,
+      2.14,
+      27.593279999999996
+    ],
+    "lichtmass_m": [
+      1.05,
+      2.48
+    ],
+    "offen_grad": 74,
+    "beleg": "Türlage nach Grundriss, Blatt und Beschläge Vorschlag"
+  },
+  {
+    "position_xyz": [
+      15.288,
+      2.14,
+      -0.7904
+    ],
+    "lichtmass_m": [
+      1.05,
+      2.48
+    ],
+    "offen_grad": 74,
+    "beleg": "Türlage nach Grundriss, Blatt und Beschläge Vorschlag"
+  },
+  {
+    "position_xyz": [
+      26.769600000000004,
+      2.14,
+      -2.68736
+    ],
+    "lichtmass_m": [
+      1.05,
+      2.48
+    ],
+    "offen_grad": 74,
+    "beleg": "Türlage nach Grundriss, Blatt und Beschläge Vorschlag"
+  },
+  {
+    "position_xyz": [
+      -5.393439999999999,
+      2.14,
+      -24.02816
+    ],
+    "lichtmass_m": [
+      1.05,
+      2.48
+    ],
+    "offen_grad": 74,
+    "beleg": "Türlage nach Grundriss, Blatt und Beschläge Vorschlag"
+  },
+  {
+    "position_xyz": [
+      -4.1236,
+      2.14,
+      -16.5464
+    ],
+    "lichtmass_m": [
+      1.05,
+      2.48
+    ],
+    "offen_grad": 74,
+    "beleg": "Türlage nach Grundriss, Blatt und Beschläge Vorschlag"
+  },
+  {
+    "position_xyz": [
+      -2.85376,
+      2.14,
+      -9.06464
+    ],
+    "lichtmass_m": [
+      1.05,
+      2.48
+    ],
+    "offen_grad": 74,
+    "beleg": "Türlage nach Grundriss, Blatt und Beschläge Vorschlag"
+  },
+  {
+    "position_xyz": [
+      24.648,
+      6.54,
+      3.5609599999999997
+    ],
+    "lichtmass_m": [
+      1.05,
+      2.48
+    ],
+    "offen_grad": 74,
+    "beleg": "Türlage nach Grundriss, Blatt und Beschläge Vorschlag"
+  },
+  {
+    "position_xyz": [
+      24.648,
+      6.54,
+      11.36512
+    ],
+    "lichtmass_m": [
+      1.05,
+      2.48
+    ],
+    "offen_grad": 74,
+    "beleg": "Türlage nach Grundriss, Blatt und Beschläge Vorschlag"
+  },
+  {
+    "position_xyz": [
+      24.648,
+      6.54,
+      19.45008
+    ],
+    "lichtmass_m": [
+      1.05,
+      2.48
+    ],
+    "offen_grad": 74,
+    "beleg": "Türlage nach Grundriss, Blatt und Beschläge Vorschlag"
+  },
+  {
+    "position_xyz": [
+      24.648,
+      6.54,
+      27.593279999999996
+    ],
+    "lichtmass_m": [
+      1.05,
+      2.48
+    ],
+    "offen_grad": 74,
+    "beleg": "Türlage nach Grundriss, Blatt und Beschläge Vorschlag"
+  },
+  {
+    "position_xyz": [
+      15.288,
+      6.54,
+      -0.7904
+    ],
+    "lichtmass_m": [
+      1.05,
+      2.48
+    ],
+    "offen_grad": 74,
+    "beleg": "Türlage nach Grundriss, Blatt und Beschläge Vorschlag"
+  },
+  {
+    "position_xyz": [
+      26.769600000000004,
+      6.54,
+      -2.68736
+    ],
+    "lichtmass_m": [
+      1.05,
+      2.48
+    ],
+    "offen_grad": 74,
+    "beleg": "Türlage nach Grundriss, Blatt und Beschläge Vorschlag"
+  },
+  {
+    "position_xyz": [
+      30.6072,
+      6.54,
+      -5.668
+    ],
+    "lichtmass_m": [
+      0.9,
+      2.48
+    ],
+    "offen_grad": 74,
+    "beleg": "Türlage nach Grundriss, Blatt und Beschläge Vorschlag"
+  },
+  {
+    "position_xyz": [
+      32.5312,
+      6.54,
+      -7.8624
+    ],
+    "lichtmass_m": [
+      0.85,
+      2.48
+    ],
+    "offen_grad": 74,
+    "beleg": "Türlage nach Grundriss, Blatt und Beschläge Vorschlag"
+  },
+  {
+    "position_xyz": [
+      -5.22912,
+      6.54,
+      0.3619199999999996
+    ],
+    "lichtmass_m": [
+      1.05,
+      2.48
+    ],
+    "offen_grad": 74,
+    "beleg": "Türlage nach Grundriss, Blatt und Beschläge Vorschlag"
+  },
+  {
+    "position_xyz": [
+      24.648,
+      10.94,
+      3.5609599999999997
+    ],
+    "lichtmass_m": [
+      1.05,
+      2.48
+    ],
+    "offen_grad": 74,
+    "beleg": "Türlage nach Grundriss, Blatt und Beschläge Vorschlag"
+  },
+  {
+    "position_xyz": [
+      24.648,
+      10.94,
+      11.36512
+    ],
+    "lichtmass_m": [
+      1.05,
+      2.48
+    ],
+    "offen_grad": 74,
+    "beleg": "Türlage nach Grundriss, Blatt und Beschläge Vorschlag"
+  },
+  {
+    "position_xyz": [
+      24.648,
+      10.94,
+      19.45008
+    ],
+    "lichtmass_m": [
+      1.05,
+      2.48
+    ],
+    "offen_grad": 74,
+    "beleg": "Türlage nach Grundriss, Blatt und Beschläge Vorschlag"
+  },
+  {
+    "position_xyz": [
+      24.648,
+      10.94,
+      27.593279999999996
+    ],
+    "lichtmass_m": [
+      1.05,
+      2.48
+    ],
+    "offen_grad": 74,
+    "beleg": "Türlage nach Grundriss, Blatt und Beschläge Vorschlag"
+  },
+  {
+    "position_xyz": [
+      15.288,
+      10.94,
+      -0.7904
+    ],
+    "lichtmass_m": [
+      1.05,
+      2.48
+    ],
+    "offen_grad": 74,
+    "beleg": "Türlage nach Grundriss, Blatt und Beschläge Vorschlag"
+  },
+  {
+    "position_xyz": [
+      26.769600000000004,
+      10.94,
+      -2.68736
+    ],
+    "lichtmass_m": [
+      1.05,
+      2.48
+    ],
+    "offen_grad": 74,
+    "beleg": "Türlage nach Grundriss, Blatt und Beschläge Vorschlag"
+  },
+  {
+    "position_xyz": [
+      -5.22912,
+      10.94,
+      0.3619199999999996
+    ],
+    "lichtmass_m": [
+      1.05,
+      2.48
+    ],
+    "offen_grad": 74,
+    "beleg": "Türlage nach Grundriss, Blatt und Beschläge Vorschlag"
+  }
+]

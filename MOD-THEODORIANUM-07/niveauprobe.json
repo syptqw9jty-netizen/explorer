@@ -1,0 +1,101 @@
+{
+  "verfahren": "Erster vertikaler Strahltreffer in den exportierten GLBs. Messung mit Embree, ohne Spielelogik. Lageangaben in Metern.",
+  "stufen": [
+    {
+      "abstand_vom_tor": 2.19,
+      "soll_y": -0.805,
+      "ist_y_mitte": -0.805,
+      "ist_y_min": -0.805,
+      "ist_y_max": -0.805
+    },
+    {
+      "abstand_vom_tor": 1.6,
+      "soll_y": -0.637,
+      "ist_y_mitte": -0.637,
+      "ist_y_min": -0.637,
+      "ist_y_max": -0.637
+    },
+    {
+      "abstand_vom_tor": 1.284,
+      "soll_y": -0.469,
+      "ist_y_mitte": -0.469,
+      "ist_y_min": -0.469,
+      "ist_y_max": -0.469
+    },
+    {
+      "abstand_vom_tor": 0.952,
+      "soll_y": -0.301,
+      "ist_y_mitte": -0.301,
+      "ist_y_min": -0.301,
+      "ist_y_max": -0.301
+    },
+    {
+      "abstand_vom_tor": 0.623,
+      "soll_y": -0.133,
+      "ist_y_mitte": -0.133,
+      "ist_y_min": -0.133,
+      "ist_y_max": -0.133
+    },
+    {
+      "abstand_vom_tor": 0.21,
+      "soll_y": 0.035,
+      "ist_y_mitte": 0.035,
+      "ist_y_min": 0.035,
+      "ist_y_max": 0.035
+    },
+    {
+      "abstand_vom_tor": -0.19,
+      "soll_y": 0.035,
+      "ist_y_mitte": 0.035,
+      "ist_y_min": 0.035,
+      "ist_y_max": 0.035
+    }
+  ],
+  "anstieg_m": 0.84,
+  "messlinien": 11,
+  "gepruefte_breite_m": 2.7,
+  "bodenproben": 5280,
+  "fehlende_bodentreffer": 0,
+  "max_einzelsprung_m": 0.165,
+  "kopffrei_bis_m": 2.05,
+  "hindernisse": 0,
+  "uebergang_hof_m": 0.0,
+  "mauer_inkl_gittersockel": [
+    {
+      "feld": 1,
+      "sichtbar_m": 1.012,
+      "abdeckung_lokal_m": 0.41,
+      "gehweg_lokal_m": -0.602
+    },
+    {
+      "feld": 2,
+      "sichtbar_m": 1.071,
+      "abdeckung_lokal_m": 0.41,
+      "gehweg_lokal_m": -0.661
+    },
+    {
+      "feld": 3,
+      "sichtbar_m": 1.132,
+      "abdeckung_lokal_m": 0.41,
+      "gehweg_lokal_m": -0.722
+    },
+    {
+      "feld": 4,
+      "sichtbar_m": 1.204,
+      "abdeckung_lokal_m": 0.41,
+      "gehweg_lokal_m": -0.794
+    },
+    {
+      "feld": 5,
+      "sichtbar_m": 1.242,
+      "abdeckung_lokal_m": 0.41,
+      "gehweg_lokal_m": -0.832
+    },
+    {
+      "feld": 6,
+      "sichtbar_m": 1.326,
+      "abdeckung_lokal_m": 0.41,
+      "gehweg_lokal_m": -0.916
+    }
+  ]
+}

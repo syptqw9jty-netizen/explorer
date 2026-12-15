@@ -1,0 +1,39 @@
+{
+  "walk": true,
+  "modelle": 27,
+  "licht": false,
+  "kamera": [
+    -2.04,
+    0.5750000000000006,
+    47.65
+  ],
+  "ziel": [
+    10.1888685,
+    1.687210149130634,
+    22.915923499999998
+  ],
+  "webgl": 0,
+  "neueModuleSichtbar": [
+    [
+      "kamplicht",
+      true
+    ],
+    [
+      "stuetzmauer",
+      true
+    ],
+    [
+      "unterbau",
+      true
+    ],
+    [
+      "gehsteig",
+      true
+    ],
+    [
+      "kampfahrbahn",
+      true
+    ]
+  ],
+  "jsFehler": []
+}

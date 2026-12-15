@@ -1,0 +1,706 @@
+{
+  "three": "128",
+  "module": [
+    "kamplicht",
+    "stuetzmauer",
+    "unterbau",
+    "gehsteig",
+    "kampfahrbahn",
+    "aussen",
+    "rueckfassaden",
+    "fenster_hof",
+    "fenster_rueck",
+    "werkdetails",
+    "dach",
+    "hof",
+    "portal",
+    "plastik",
+    "gitter",
+    "baumreihe",
+    "fluegel",
+    "erdgeschoss",
+    "erstes_og",
+    "zweites_og",
+    "anschluesse",
+    "figuren_mitte",
+    "figuren_turm",
+    "stifter",
+    "madonna",
+    "hofdetails",
+    "treppen"
+  ],
+  "pruefung": [
+    {
+      "intensity": [
+        1.464,
+        1.462225805009753
+      ],
+      "emissive": [
+        [
+          "K07_Laternenglas",
+          2.2
+        ],
+        [
+          "K07_Leuchtkoerper",
+          2.2
+        ],
+        [
+          "K07_fenster_hof_Arbeitslicht",
+          2.2
+        ],
+        [
+          "K07_fenster_hof_Flurlicht",
+          2.2
+        ],
+        [
+          "K07_fenster_rueck_Arbeitslicht",
+          2.2
+        ],
+        [
+          "K07_fenster_rueck_Flurlicht",
+          2.2
+        ]
+      ],
+      "calls": 140,
+      "triangles": 456925,
+      "error": 0,
+      "camera": [
+        -2.04,
+        0.5750000000000006,
+        47.65
+      ],
+      "target": [
+        -1.3,
+        4.35,
+        26.2
+      ],
+      "view": "laternen",
+      "licht": "abend",
+      "version": 7
+    },
+    {
+      "intensity": [
+        0,
+        0
+      ],
+      "emissive": [
+        [
+          "K07_Laternenglas",
+          0
+        ],
+        [
+          "K07_Leuchtkoerper",
+          0
+        ],
+        [
+          "K07_fenster_hof_Arbeitslicht",
+          0
+        ],
+        [
+          "K07_fenster_hof_Flurlicht",
+          0
+        ],
+        [
+          "K07_fenster_rueck_Arbeitslicht",
+          0
+        ],
+        [
+          "K07_fenster_rueck_Flurlicht",
+          0
+        ]
+      ],
+      "calls": 132,
+      "triangles": 448353,
+      "error": 0,
+      "camera": [
+        -2.04,
+        0.5750000000000006,
+        47.65
+      ],
+      "target": [
+        -1.3,
+        4.35,
+        26.2
+      ],
+      "view": "laternen",
+      "licht": "abend",
+      "version": 6
+    },
+    {
+      "intensity": [
+        0,
+        0
+      ],
+      "emissive": [
+        [
+          "K07_Laternenglas",
+          0
+        ],
+        [
+          "K07_Leuchtkoerper",
+          0
+        ],
+        [
+          "K07_fenster_hof_Arbeitslicht",
+          0
+        ],
+        [
+          "K07_fenster_hof_Flurlicht",
+          0
+        ],
+        [
+          "K07_fenster_rueck_Arbeitslicht",
+          0
+        ],
+        [
+          "K07_fenster_rueck_Flurlicht",
+          0
+        ]
+      ],
+      "calls": 138,
+      "triangles": 456921,
+      "error": 0,
+      "camera": [
+        -2.04,
+        0.5750000000000006,
+        47.65
+      ],
+      "target": [
+        -1.3,
+        4.35,
+        26.2
+      ],
+      "view": "laternen",
+      "licht": "tag",
+      "version": 7
+    },
+    {
+      "intensity": [
+        1.464,
+        1.4639569756258324
+      ],
+      "emissive": [
+        [
+          "K07_Laternenglas",
+          2.2
+        ],
+        [
+          "K07_Leuchtkoerper",
+          2.2
+        ],
+        [
+          "K07_fenster_hof_Arbeitslicht",
+          2.2
+        ],
+        [
+          "K07_fenster_hof_Flurlicht",
+          2.2
+        ],
+        [
+          "K07_fenster_rueck_Arbeitslicht",
+          2.2
+        ],
+        [
+          "K07_fenster_rueck_Flurlicht",
+          2.2
+        ]
+      ],
+      "calls": 135,
+      "triangles": 451359,
+      "error": 0,
+      "camera": [
+        6.05,
+        0.5879999999999994,
+        38.04
+      ],
+      "target": [
+        6.4,
+        1.66,
+        30.28
+      ],
+      "view": "lichtweg",
+      "licht": "abend",
+      "version": 7
+    },
+    {
+      "intensity": [
+        0,
+        0
+      ],
+      "emissive": [
+        [
+          "K07_Laternenglas",
+          0
+        ],
+        [
+          "K07_Leuchtkoerper",
+          0
+        ],
+        [
+          "K07_fenster_hof_Arbeitslicht",
+          0
+        ],
+        [
+          "K07_fenster_hof_Flurlicht",
+          0
+        ],
+        [
+          "K07_fenster_rueck_Arbeitslicht",
+          0
+        ],
+        [
+          "K07_fenster_rueck_Flurlicht",
+          0
+        ]
+      ],
+      "calls": 131,
+      "triangles": 447073,
+      "error": 0,
+      "camera": [
+        6.05,
+        0.5879999999999994,
+        38.04
+      ],
+      "target": [
+        6.4,
+        1.66,
+        30.28
+      ],
+      "view": "lichtweg",
+      "licht": "abend",
+      "version": 6
+    },
+    {
+      "intensity": [
+        0,
+        0
+      ],
+      "emissive": [
+        [
+          "K07_Laternenglas",
+          0
+        ],
+        [
+          "K07_Leuchtkoerper",
+          0
+        ],
+        [
+          "K07_fenster_hof_Arbeitslicht",
+          0
+        ],
+        [
+          "K07_fenster_hof_Flurlicht",
+          0
+        ],
+        [
+          "K07_fenster_rueck_Arbeitslicht",
+          0
+        ],
+        [
+          "K07_fenster_rueck_Flurlicht",
+          0
+        ]
+      ],
+      "calls": 134,
+      "triangles": 451357,
+      "error": 0,
+      "camera": [
+        6.05,
+        0.5879999999999994,
+        38.04
+      ],
+      "target": [
+        6.4,
+        1.66,
+        30.28
+      ],
+      "view": "lichtweg",
+      "licht": "tag",
+      "version": 7
+    },
+    {
+      "intensity": [
+        1.464,
+        0.5588288009600224
+      ],
+      "emissive": [
+        [
+          "K07_Laternenglas",
+          2.2
+        ],
+        [
+          "K07_Leuchtkoerper",
+          2.2
+        ],
+        [
+          "K07_fenster_hof_Arbeitslicht",
+          2.2
+        ],
+        [
+          "K07_fenster_hof_Flurlicht",
+          2.2
+        ],
+        [
+          "K07_fenster_rueck_Arbeitslicht",
+          2.2
+        ],
+        [
+          "K07_fenster_rueck_Flurlicht",
+          2.2
+        ]
+      ],
+      "calls": 119,
+      "triangles": 400019,
+      "error": 0,
+      "camera": [
+        15.239999999999998,
+        0.5579999999999992,
+        37.7
+      ],
+      "target": [
+        5.1,
+        1.33,
+        30.7
+      ],
+      "view": "strasse",
+      "licht": "abend",
+      "version": 7
+    },
+    {
+      "intensity": [
+        1.464,
+        1.464
+      ],
+      "emissive": [
+        [
+          "K07_Laternenglas",
+          2.2
+        ],
+        [
+          "K07_Leuchtkoerper",
+          2.2
+        ],
+        [
+          "K07_fenster_hof_Arbeitslicht",
+          2.2
+        ],
+        [
+          "K07_fenster_hof_Flurlicht",
+          2.2
+        ],
+        [
+          "K07_fenster_rueck_Arbeitslicht",
+          2.2
+        ],
+        [
+          "K07_fenster_rueck_Flurlicht",
+          2.2
+        ]
+      ],
+      "calls": 122,
+      "triangles": 441595,
+      "error": 0,
+      "camera": [
+        2.21,
+        1.77,
+        32.37
+      ],
+      "target": [
+        3.1,
+        2.52,
+        30.88
+      ],
+      "view": "leuchte",
+      "licht": "abend",
+      "version": 7
+    },
+    {
+      "intensity": [
+        0,
+        0
+      ],
+      "emissive": [
+        [
+          "K07_Laternenglas",
+          0
+        ],
+        [
+          "K07_Leuchtkoerper",
+          0
+        ],
+        [
+          "K07_fenster_hof_Arbeitslicht",
+          0
+        ],
+        [
+          "K07_fenster_hof_Flurlicht",
+          0
+        ],
+        [
+          "K07_fenster_rueck_Arbeitslicht",
+          0
+        ],
+        [
+          "K07_fenster_rueck_Flurlicht",
+          0
+        ]
+      ],
+      "calls": 121,
+      "triangles": 441593,
+      "error": 0,
+      "camera": [
+        2.21,
+        1.77,
+        32.37
+      ],
+      "target": [
+        3.1,
+        2.52,
+        30.88
+      ],
+      "view": "leuchte",
+      "licht": "tag",
+      "version": 7
+    },
+    {
+      "intensity": [
+        0,
+        0
+      ],
+      "emissive": [
+        [
+          "K07_Laternenglas",
+          0
+        ],
+        [
+          "K07_Leuchtkoerper",
+          0
+        ],
+        [
+          "K07_fenster_hof_Arbeitslicht",
+          0
+        ],
+        [
+          "K07_fenster_hof_Flurlicht",
+          0
+        ],
+        [
+          "K07_fenster_rueck_Arbeitslicht",
+          0
+        ],
+        [
+          "K07_fenster_rueck_Flurlicht",
+          0
+        ]
+      ],
+      "calls": 134,
+      "triangles": 451357,
+      "error": 0,
+      "camera": [
+        4.12,
+        0.5700000000000003,
+        39.17
+      ],
+      "target": [
+        7.85,
+        1.68,
+        30.21
+      ],
+      "view": "pruef",
+      "licht": "tag",
+      "version": 7
+    },
+    {
+      "intensity": [
+        1.464,
+        1.464
+      ],
+      "emissive": [
+        [
+          "K07_Laternenglas",
+          2.2
+        ],
+        [
+          "K07_Leuchtkoerper",
+          2.2
+        ],
+        [
+          "K07_fenster_hof_Arbeitslicht",
+          2.2
+        ],
+        [
+          "K07_fenster_hof_Flurlicht",
+          2.2
+        ],
+        [
+          "K07_fenster_rueck_Arbeitslicht",
+          2.2
+        ],
+        [
+          "K07_fenster_rueck_Flurlicht",
+          2.2
+        ]
+      ],
+      "calls": 135,
+      "triangles": 451359,
+      "error": 0,
+      "camera": [
+        4.12,
+        0.5700000000000003,
+        39.17
+      ],
+      "target": [
+        7.85,
+        1.68,
+        30.21
+      ],
+      "view": "pruef",
+      "licht": "abend",
+      "version": 7
+    },
+    {
+      "intensity": [
+        0,
+        0
+      ],
+      "emissive": [
+        [
+          "K07_Laternenglas",
+          0
+        ],
+        [
+          "K07_Leuchtkoerper",
+          0
+        ],
+        [
+          "K07_fenster_hof_Arbeitslicht",
+          0
+        ],
+        [
+          "K07_fenster_hof_Flurlicht",
+          0
+        ],
+        [
+          "K07_fenster_rueck_Arbeitslicht",
+          0
+        ],
+        [
+          "K07_fenster_rueck_Flurlicht",
+          0
+        ]
+      ],
+      "calls": 138,
+      "triangles": 456921,
+      "error": 0,
+      "camera": [
+        -11.800000000000004,
+        0.5299999999999994,
+        52.8
+      ],
+      "target": [
+        8.46,
+        10.48,
+        18.75
+      ],
+      "view": "gesamt",
+      "licht": "studio",
+      "version": 7
+    },
+    {
+      "intensity": [
+        1.464,
+        1.1347890630259871
+      ],
+      "emissive": [
+        [
+          "K07_Laternenglas",
+          2.2
+        ],
+        [
+          "K07_Leuchtkoerper",
+          2.2
+        ],
+        [
+          "K07_fenster_hof_Arbeitslicht",
+          2.2
+        ],
+        [
+          "K07_fenster_hof_Flurlicht",
+          2.2
+        ],
+        [
+          "K07_fenster_rueck_Arbeitslicht",
+          2.2
+        ],
+        [
+          "K07_fenster_rueck_Flurlicht",
+          2.2
+        ]
+      ],
+      "calls": 105,
+      "triangles": 367715,
+      "error": 0,
+      "camera": [
+        10.519999999999998,
+        1.6950000000000012,
+        22.64
+      ],
+      "target": [
+        7.05,
+        0.55,
+        30.62
+      ],
+      "view": "oben",
+      "licht": "abend",
+      "version": 7
+    },
+    {
+      "intensity": [
+        0.731319437892712,
+        1.3190805067603981
+      ],
+      "emissive": [
+        [
+          "K07_Laternenglas",
+          2.2
+        ],
+        [
+          "K07_Leuchtkoerper",
+          2.2
+        ],
+        [
+          "K07_fenster_hof_Arbeitslicht",
+          2.2
+        ],
+        [
+          "K07_fenster_hof_Flurlicht",
+          2.2
+        ],
+        [
+          "K07_fenster_rueck_Arbeitslicht",
+          2.2
+        ],
+        [
+          "K07_fenster_rueck_Flurlicht",
+          2.2
+        ]
+      ],
+      "calls": 140,
+      "triangles": 456925,
+      "error": 0,
+      "camera": [
+        -11.800000000000004,
+        0.5299999999999994,
+        52.8
+      ],
+      "target": [
+        8.46,
+        10.48,
+        18.75
+      ],
+      "view": "gesamt",
+      "licht": "abend",
+      "version": 7
+    }
+  ]
+}

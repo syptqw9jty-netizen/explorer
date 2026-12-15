@@ -1,0 +1,488 @@
+{
+  "id": "BEL-LATERNEN-07",
+  "zweck": "Prüfliste zur Wiederverwendung des Straßenmodells. Kein automatischer Platzierungsauftrag.",
+  "einsatzort": "Paderborn 1933",
+  "masse_m": null,
+  "pivot": "Weltkoordinaten XZ am Mastfuß, +Y oben",
+  "ausrichtung": "X nach Osten, Z entspricht negativem Projekt-Nordwert",
+  "kachel_m": null,
+  "quelle": "QUELLEN.md",
+  "lizenz": "Eigene Analyse CC0. Kartendaten bleiben Projektbestand.",
+  "belegt": "Straßenbeleuchtung, schrittweise Umstellung ab 1926. Keine punktgenauen Nachweise.",
+  "vorschlag": "Zwei Positionen im Theo-Prüfmodell und 14 weitere Prüfpunkte.",
+  "offen": "Historische Bauart, Tagessteuerung, genaue Standorte, dynamische Hindernisse und Abnahme im Spiel.",
+  "einzelmodell": "../MOD-THEODORIANUM-07/wiederverwendung/Kamp_Laterne_07.glb",
+  "spielcode_geaendert": false,
+  "stufen": {
+    "Theo": "nur Prüfmodell",
+    "A": "zuerst ansehen",
+    "B": "zweite Sichtprobe",
+    "C": "zurückstellen"
+  },
+  "punkte": [
+    {
+      "id": "TH07-A",
+      "ort": "Theodorianum · Aufgang",
+      "stufe": "Theo",
+      "projekt": "MOD-THEODORIANUM-07",
+      "welt_xz_m": [
+        575.774527,
+        -116.025546
+      ],
+      "fuss_y_vorschlag_m": 0.35575,
+      "raster_y_alt_m": 0.125,
+      "kachel": "7_4",
+      "distanz_rastersperre_untergrenze_m": 2.196,
+      "abstand_masken_m": 4.37,
+      "abstand_gehwegrand_alt_m": 0.433,
+      "abstand_fahrweg_alt_m": 0.433,
+      "abstand_linie_m": 3.06,
+      "leb_kreise": [],
+      "lage_wege_busdorf_rahmen": false,
+      "automatisch_setzen": false,
+      "historisch": "Punkt und Typ offen",
+      "entscheidung": "Im Prüfmodell enthalten. Fußhöhe gilt nur für den neuen Gehweg. Kein zweites Modell setzen.",
+      "naechste_id": "TH07-B",
+      "abstand_naechster_m": 14.7
+    },
+    {
+      "id": "TH07-B",
+      "ort": "Theodorianum · seitliche Mauer",
+      "stufe": "Theo",
+      "projekt": "MOD-THEODORIANUM-07",
+      "welt_xz_m": [
+        590.35981,
+        -114.192647
+      ],
+      "fuss_y_vorschlag_m": 0.309364,
+      "raster_y_alt_m": 0.125,
+      "kachel": "7_4",
+      "distanz_rastersperre_untergrenze_m": 1.646,
+      "abstand_masken_m": 7.242,
+      "abstand_gehwegrand_alt_m": 1.223,
+      "abstand_fahrweg_alt_m": 1.223,
+      "abstand_linie_m": 4.283,
+      "leb_kreise": [],
+      "lage_wege_busdorf_rahmen": false,
+      "automatisch_setzen": false,
+      "historisch": "Punkt und Typ offen",
+      "entscheidung": "Im Prüfmodell enthalten. Fußhöhe gilt nur für den neuen Gehweg. Kein zweites Modell setzen.",
+      "naechste_id": "K5",
+      "abstand_naechster_m": 13.398
+    },
+    {
+      "id": "W1",
+      "ort": "Westernstraße · Bürgerhaus",
+      "stufe": "A",
+      "projekt": "MOD-WESTERN-01",
+      "welt_xz_m": [
+        98.25,
+        -55.25
+      ],
+      "fuss_y_vorschlag_m": 0.125,
+      "raster_y_alt_m": 0.125,
+      "kachel": "5_5",
+      "distanz_rastersperre_untergrenze_m": 2.146,
+      "abstand_masken_m": 325.412,
+      "abstand_gehwegrand_alt_m": 0.91,
+      "abstand_fahrweg_alt_m": 0.911,
+      "abstand_linie_m": 4.912,
+      "leb_kreise": [],
+      "lage_wege_busdorf_rahmen": false,
+      "automatisch_setzen": false,
+      "historisch": "Punkt und Typ offen",
+      "entscheidung": "Vor dem linken Frontabschnitt. Die Mittelachse der Tür freihalten. Zuerst Bildtyp und Oberleitung prüfen.",
+      "fassade_m": 3.181,
+      "frontmitte_m": 6.961,
+      "naechste_id": "W2",
+      "abstand_naechster_m": 82.312
+    },
+    {
+      "id": "W2",
+      "ort": "Westernstraße 26 · Schlechtendahl",
+      "stufe": "A",
+      "projekt": "MOD-SCHLECHTENDAHL-01",
+      "welt_xz_m": [
+        172.75,
+        -90.25
+      ],
+      "fuss_y_vorschlag_m": 0.125,
+      "raster_y_alt_m": 0.125,
+      "kachel": "5_5",
+      "distanz_rastersperre_untergrenze_m": 2.196,
+      "abstand_masken_m": 244.451,
+      "abstand_gehwegrand_alt_m": 0.67,
+      "abstand_fahrweg_alt_m": 0.671,
+      "abstand_linie_m": 4.671,
+      "leb_kreise": [
+        3
+      ],
+      "lage_wege_busdorf_rahmen": false,
+      "automatisch_setzen": false,
+      "historisch": "Punkt und Typ offen",
+      "entscheidung": "Seitlicher Versatz zur Freitreppe. Nur bei bestätigter Lage des Hauses und nach Abgleich der Stufen.",
+      "fassade_m": 2.979,
+      "frontmitte_m": 6.454,
+      "naechste_id": "W1",
+      "abstand_naechster_m": 82.312
+    },
+    {
+      "id": "K5",
+      "ort": "Kamp · Übergang 15 zu 17",
+      "stufe": "A",
+      "projekt": "MOD-KAMP15-03",
+      "welt_xz_m": [
+        603.75,
+        -113.75
+      ],
+      "fuss_y_vorschlag_m": 0.125,
+      "raster_y_alt_m": 0.125,
+      "kachel": "7_4",
+      "distanz_rastersperre_untergrenze_m": 2.146,
+      "abstand_masken_m": 7.139,
+      "abstand_gehwegrand_alt_m": 0.711,
+      "abstand_fahrweg_alt_m": 0.711,
+      "abstand_linie_m": 4.565,
+      "leb_kreise": [],
+      "lage_wege_busdorf_rahmen": false,
+      "automatisch_setzen": false,
+      "historisch": "Punkt und Typ offen",
+      "entscheidung": "Fortsetzung des Theo-Paars am gegenüberliegenden Straßenrand der Hauszeile. Zwischen den Ladenachsen prüfen.",
+      "naechste_id": "TH07-B",
+      "abstand_naechster_m": 13.398
+    },
+    {
+      "id": "K7",
+      "ort": "Kamp 17 · Hotel Löffelmann",
+      "stufe": "B",
+      "projekt": "MOD-KAMP17-01",
+      "welt_xz_m": [
+        618.75,
+        -113.75
+      ],
+      "fuss_y_vorschlag_m": 0.125,
+      "raster_y_alt_m": 0.125,
+      "kachel": "7_4",
+      "distanz_rastersperre_untergrenze_m": 2.146,
+      "abstand_masken_m": 9.572,
+      "abstand_gehwegrand_alt_m": 0.634,
+      "abstand_fahrweg_alt_m": 0.634,
+      "abstand_linie_m": 4.55,
+      "leb_kreise": [],
+      "lage_wege_busdorf_rahmen": false,
+      "automatisch_setzen": false,
+      "historisch": "Punkt und Typ offen",
+      "entscheidung": "Straßenrand gegenüber dem Hotel. Vorfahrt, Wagen und Zugang im Abendbild prüfen. Bei zu gleichmäßiger Reihung diesen Punkt streichen.",
+      "naechste_id": "K5",
+      "abstand_naechster_m": 15.0
+    },
+    {
+      "id": "K1",
+      "ort": "Kamp 1 und 3",
+      "stufe": "B",
+      "projekt": "MOD-KAMP01-01 + MOD-KAMP03-01",
+      "welt_xz_m": [
+        536.25,
+        -134.75
+      ],
+      "fuss_y_vorschlag_m": 0.125,
+      "raster_y_alt_m": 0.125,
+      "kachel": "7_4",
+      "distanz_rastersperre_untergrenze_m": 2.146,
+      "abstand_masken_m": 7.141,
+      "abstand_gehwegrand_alt_m": 0.745,
+      "abstand_fahrweg_alt_m": 0.745,
+      "abstand_linie_m": 3.317,
+      "leb_kreise": [],
+      "lage_wege_busdorf_rahmen": false,
+      "automatisch_setzen": false,
+      "historisch": "Punkt und Typ offen",
+      "entscheidung": "Westlicher Zugang zum Kamp. Nur einen Mast für beide Häuser prüfen. Den Straßenentwurf der 06 hier zurückhalten.",
+      "naechste_id": "TH07-A",
+      "abstand_naechster_m": 43.735
+    },
+    {
+      "id": "N1",
+      "ort": "Rathausplatz · westliche Nordzeile",
+      "stufe": "B",
+      "projekt": "MOD-PLATZZEILE-01",
+      "welt_xz_m": [
+        453.75,
+        -196.75
+      ],
+      "fuss_y_vorschlag_m": 0.125,
+      "raster_y_alt_m": 0.125,
+      "kachel": "6_4",
+      "distanz_rastersperre_untergrenze_m": 1.767,
+      "abstand_masken_m": 11.607,
+      "abstand_gehwegrand_alt_m": 0.537,
+      "abstand_fahrweg_alt_m": 0.537,
+      "abstand_linie_m": 3.971,
+      "leb_kreise": [],
+      "lage_wege_busdorf_rahmen": false,
+      "automatisch_setzen": false,
+      "historisch": "Punkt und Typ offen",
+      "entscheidung": "Westliche Ladenzeile aus der Platzmitte prüfen. Durchgang und Sicht auf Auslagen bewahren.",
+      "naechste_id": "M2",
+      "abstand_naechster_m": 35.43
+    },
+    {
+      "id": "N2",
+      "ort": "Rathausplatz · östliche Nordzeile",
+      "stufe": "B",
+      "projekt": "MOD-PLATZZEILE-01",
+      "welt_xz_m": [
+        488.25,
+        -209.25
+      ],
+      "fuss_y_vorschlag_m": 0.125,
+      "raster_y_alt_m": 0.125,
+      "kachel": "6_4",
+      "distanz_rastersperre_untergrenze_m": 2.146,
+      "abstand_masken_m": 4.616,
+      "abstand_gehwegrand_alt_m": 0.552,
+      "abstand_fahrweg_alt_m": 0.552,
+      "abstand_linie_m": 6.841,
+      "leb_kreise": [
+        1
+      ],
+      "lage_wege_busdorf_rahmen": false,
+      "automatisch_setzen": false,
+      "historisch": "Punkt und Typ offen",
+      "entscheidung": "Die östlichen Schaufenster aus der Laubenachse kontrollieren. Zuerst vorhandene Streuung an diesem Rand prüfen.",
+      "naechste_id": "N1",
+      "abstand_naechster_m": 36.695
+    },
+    {
+      "id": "MP",
+      "ort": "Marienplatz · Platzrand",
+      "stufe": "B",
+      "projekt": "BEL-MARIENPLATZ-01",
+      "welt_xz_m": [
+        380.75,
+        -167.75
+      ],
+      "fuss_y_vorschlag_m": 0.125,
+      "raster_y_alt_m": 0.125,
+      "kachel": "6_4",
+      "distanz_rastersperre_untergrenze_m": 17.401,
+      "abstand_masken_m": 29.099,
+      "abstand_gehwegrand_alt_m": 0.72,
+      "abstand_fahrweg_alt_m": 0.72,
+      "abstand_linie_m": 9.831,
+      "leb_kreise": [
+        2
+      ],
+      "lage_wege_busdorf_rahmen": false,
+      "automatisch_setzen": false,
+      "historisch": "Punkt und Typ offen",
+      "entscheidung": "Platzmitte und Fahrbewegung freihalten. Bei bestehender Laterne im Umfeld diese zuerst prüfen.",
+      "naechste_id": "M2",
+      "abstand_naechster_m": 51.325
+    },
+    {
+      "id": "M2",
+      "ort": "Marienplatz · Nordseite",
+      "stufe": "B",
+      "projekt": "MOD-HEINRICHSDORFF-01 + MOD-HEISING-02 + MOD-SPARKASSE-01",
+      "welt_xz_m": [
+        418.75,
+        -202.25
+      ],
+      "fuss_y_vorschlag_m": 0.125,
+      "raster_y_alt_m": 0.125,
+      "kachel": "6_4",
+      "distanz_rastersperre_untergrenze_m": 5.831,
+      "abstand_masken_m": 23.927,
+      "abstand_gehwegrand_alt_m": 0.677,
+      "abstand_fahrweg_alt_m": 0.677,
+      "abstand_linie_m": 4.841,
+      "leb_kreise": [],
+      "lage_wege_busdorf_rahmen": false,
+      "automatisch_setzen": false,
+      "historisch": "Punkt und Typ offen",
+      "entscheidung": "Auf die Giebelfront und den Arkadenzugang achten. Die geänderte Aufstellung der Häuser im laufenden Spiel gegenprüfen.",
+      "naechste_id": "N1",
+      "abstand_naechster_m": 35.43
+    },
+    {
+      "id": "EC",
+      "ort": "Westerntor · Eckhaus",
+      "stufe": "C",
+      "projekt": "BEL-ECKHAUS-01",
+      "welt_xz_m": [
+        14.25,
+        -32.75
+      ],
+      "fuss_y_vorschlag_m": 0.125,
+      "raster_y_alt_m": 0.125,
+      "kachel": "5_5",
+      "distanz_rastersperre_untergrenze_m": 4.174,
+      "abstand_masken_m": 412.362,
+      "abstand_gehwegrand_alt_m": 0.971,
+      "abstand_fahrweg_alt_m": 2.179,
+      "abstand_linie_m": 23.835,
+      "leb_kreise": [
+        4
+      ],
+      "lage_wege_busdorf_rahmen": false,
+      "automatisch_setzen": false,
+      "historisch": "Punkt und Typ offen",
+      "entscheidung": "Rand der Insel als Sichtprobe. Weit von der Linie, deshalb bei aktiver Gleisregel kein regulärer Zufallstreffer. Keine zusätzliche Laterne mitten auf der Insel.",
+      "naechste_id": "W1",
+      "abstand_naechster_m": 86.961
+    },
+    {
+      "id": "KA",
+      "ort": "Kasseler Straße 5 · Am Bogen",
+      "stufe": "C",
+      "projekt": "MOD-KASSELER5-02 + MOD-SYNAGOGE-MAUER-02",
+      "welt_xz_m": [
+        842.25,
+        -382.75
+      ],
+      "fuss_y_vorschlag_m": 0.125,
+      "raster_y_alt_m": 0.125,
+      "kachel": "8_3",
+      "distanz_rastersperre_untergrenze_m": 1.882,
+      "abstand_masken_m": 1.884,
+      "abstand_gehwegrand_alt_m": 0.543,
+      "abstand_fahrweg_alt_m": 0.543,
+      "abstand_linie_m": 241.475,
+      "leb_kreise": [],
+      "lage_wege_busdorf_rahmen": false,
+      "automatisch_setzen": false,
+      "historisch": "Punkt und Typ offen",
+      "entscheidung": "Nur öffentlicher Straßenraum. Keinen Bezug zum Synagogenportal behaupten. Zaun und Eingang bei endgültiger Lage ausnehmen.",
+      "naechste_id": "BU",
+      "abstand_naechster_m": 15.042
+    },
+    {
+      "id": "BU",
+      "ort": "Am Busdorf · Fachwerk",
+      "stufe": "B",
+      "projekt": "MOD-BUSDORF-FACHWERK-02",
+      "welt_xz_m": [
+        856.75,
+        -378.75
+      ],
+      "fuss_y_vorschlag_m": 0.125,
+      "raster_y_alt_m": 0.125,
+      "kachel": "8_3",
+      "distanz_rastersperre_untergrenze_m": 2.146,
+      "abstand_masken_m": 4.458,
+      "abstand_gehwegrand_alt_m": 1.015,
+      "abstand_fahrweg_alt_m": 1.015,
+      "abstand_linie_m": 240.54,
+      "leb_kreise": [],
+      "lage_wege_busdorf_rahmen": false,
+      "automatisch_setzen": false,
+      "historisch": "Punkt und Typ offen",
+      "entscheidung": "Erster Testpunkt im östlichen Quartier. Im Straßenraum bleiben. Fenster und Hauszugänge bei Augenhöhe vergleichen.",
+      "naechste_id": "KA",
+      "abstand_naechster_m": 15.042
+    },
+    {
+      "id": "VI",
+      "ort": "Am Busdorf · Vincenz",
+      "stufe": "C",
+      "projekt": "MOD-VINCENZ-WEST-02",
+      "welt_xz_m": [
+        875.25,
+        -382.25
+      ],
+      "fuss_y_vorschlag_m": 0.125,
+      "raster_y_alt_m": 0.125,
+      "kachel": "8_3",
+      "distanz_rastersperre_untergrenze_m": 2.146,
+      "abstand_masken_m": 3.614,
+      "abstand_gehwegrand_alt_m": 0.784,
+      "abstand_fahrweg_alt_m": 0.784,
+      "abstand_linie_m": 248.898,
+      "leb_kreise": [],
+      "lage_wege_busdorf_rahmen": false,
+      "automatisch_setzen": false,
+      "historisch": "Punkt und Typ offen",
+      "entscheidung": "Als Alternative zu BU im gleichen Abendbild bewerten. Zufahrten und Passanten haben Vorrang.",
+      "naechste_id": "BU",
+      "abstand_naechster_m": 18.828
+    },
+    {
+      "id": "BK",
+      "ort": "Busdorfkirche · westlicher Zugang",
+      "stufe": "C",
+      "projekt": "MOD-BUSDORF-KIRCHE-12 + MOD-BUSDORF-WEGE-01",
+      "welt_xz_m": [
+        961.75,
+        -382.75
+      ],
+      "fuss_y_vorschlag_m": 0.125,
+      "raster_y_alt_m": 0.125,
+      "kachel": "8_3",
+      "distanz_rastersperre_untergrenze_m": 2.646,
+      "abstand_masken_m": 63.104,
+      "abstand_gehwegrand_alt_m": 3.749,
+      "abstand_fahrweg_alt_m": 3.749,
+      "abstand_linie_m": 287.555,
+      "leb_kreise": [],
+      "lage_wege_busdorf_rahmen": true,
+      "automatisch_setzen": false,
+      "historisch": "Punkt und Typ offen",
+      "entscheidung": "Überlagerung mit dem Rahmen der neuen Wege. Bis zur Prüfung von Stufen, Mauern und Baumkronen zurückstellen.",
+      "naechste_id": "VI",
+      "abstand_naechster_m": 86.501
+    }
+  ],
+  "bereiche_ohne_punkt": [
+    {
+      "ort": "Bahnhof und Bahnhofstraße",
+      "bezug": "Bahnhofsvorplatz",
+      "grund": "Für die Straße ist der frühe Wechsel zu elektrischem Licht belegt. Der Vorplatz hat im Prüfradius keinen passenden Gehwegtreffer. Mastform und Haltestellenbild zuerst klären."
+    },
+    {
+      "ort": "Westerntor · Inselmitte",
+      "bezug": "Westerntor",
+      "grund": "Die Mitte liegt im Fahrweg. EC dient nur als Randstudie. Verkehrsinsel, Leitungsmasten und Beleuchtung nicht gleichsetzen."
+    },
+    {
+      "ort": "Marienplatz 1, 3 und 5",
+      "bezug": "MP01 + MP0305",
+      "grund": "Gehweg- und Platzkante neu bestimmen. Kein sicherer Plattenstreifen im Suchfeld."
+    },
+    {
+      "ort": "Rathausplatz 19, 17, 15",
+      "bezug": "Café Wiemuth, Baumhoer, Thumann · RING 12–10",
+      "grund": "Vorerst nur Grenze 19/17 seitlich des Cafés untersuchen. Lage der Türen und Auslagen nach dem Geländeabgleich neu prüfen."
+    },
+    {
+      "ort": "Rathausplatz 13 und 11",
+      "bezug": "RING 9–8",
+      "grund": "Schaufenster und Neubaufront frei lassen. Die alte Sperrkarte schneidet Teile des Vorfelds."
+    },
+    {
+      "ort": "Rathausplatz 9",
+      "bezug": "Schöningh · RING 7",
+      "grund": "Übergang zum Rathaus als zweite Suchstelle bevorzugen. Bis zur bestätigten Platzkante keine feste Mastposition."
+    },
+    {
+      "ort": "Rathaus · Lauben",
+      "bezug": "MOD-RATHAUS-03",
+      "grund": "Keinen Straßenmast zwischen die Laubensäulen setzen. Durchgang, Sicht und vorhandene Fensterwirkung von N2 aus prüfen."
+    },
+    {
+      "ort": "Kamp 11",
+      "bezug": "Haus de Wolf · MOD-KAMP11-01",
+      "grund": "Kein dritter Mast zum Theo-Paar. Bestandstrasse nähert sich dem Gebäudeumriss auf 0,46 m. Vor einer Straßenanpassung die gesamte Fahrkurve prüfen."
+    },
+    {
+      "ort": "Markt und Dom",
+      "bezug": "Dom, Paradiesportal, Hasenkamp",
+      "grund": "Die gewählten Suchfelder liefern keine geeignete Gehwegfläche. Die Marktstände und Portale bleiben frei. Keine Vervielfachung entlang der Strebepfeiler."
+    },
+    {
+      "ort": "Höfe, Gärten und Eingänge",
+      "bezug": "Theo, Synagoge, Busdorfkloster",
+      "grund": "Der Straßentyp ist für diese Räume nicht belegt. Keine symmetrischen Torpaare, Masten im Kreuzgang oder Beleuchtung an der Sakralfassade ableiten."
+    }
+  ]
+}
