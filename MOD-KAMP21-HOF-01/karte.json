@@ -1,0 +1,361 @@
+{
+  "aabb_m": [
+    [
+      -4.149,
+      -0.01,
+      -9.9265
+    ],
+    [
+      4.149,
+      10.5895,
+      1.9535
+    ]
+  ],
+  "normalenfehler": 0,
+  "dreiecke": 9397,
+  "nutzdaten_bytes": 1221296,
+  "materialien": 9,
+  "ao_materialien": 9,
+  "ohne_ao_deckend": [],
+  "abend_materialien": [
+    "K21H_Putz",
+    "K21H_Werkstein",
+    "K21H_Ziegel",
+    "K21H_Holz",
+    "K21H_Fensterglas",
+    "K21H_Eisen",
+    "K21H_Schatten",
+    "K21H_Brot",
+    "K21H_Schrift"
+  ],
+  "max_textur_px": 2048,
+  "bilder": 14,
+  "gpu_mit_mips_bytes": 14751061,
+  "id": "MOD-KAMP21-HOF-01",
+  "zweck": "Versandseite der Dampf-Bäckerei Fr. Ostermann mit Brotgestell",
+  "einsatzort": "Kamp 21, Paderborn, Hofbau hinter dem Vorderhaus",
+  "masse_m": [
+    8.298,
+    10.5995,
+    11.88
+  ],
+  "baukoerper_m": [
+    7.68,
+    9.53,
+    9.68
+  ],
+  "pivot": [
+    0,
+    0,
+    0
+  ],
+  "ausrichtung": "Y hoch, +Z zum Hof, geometrische Giebelmitte am Fußpunkt. Meter.",
+  "position_xyz": [
+    650.321949,
+    0.16,
+    -152.511574
+  ],
+  "rotation_y_rad": 0.38049932068714626,
+  "frontpunkte_xz": [
+    [
+      646.756589,
+      -151.085459
+    ],
+    [
+      653.88731,
+      -153.937689
+    ]
+  ],
+  "kachel_m": null,
+  "quelle": [
+    "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=25",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0066"
+  ],
+  "lizenz": "CC0-1.0 GLB",
+  "belegt_oder_vorschlag": "Historische Ansicht mit angenommener Fortdauer 1933",
+  "belegt": "Bäckermeister Ostermann am Kamp 21 im Einwohnerbuch 1933/34. Schrift und Versandfront auf der Aufnahme der 1920er.",
+  "vorschlag": "Fortbestand 1933, Brotmengen, Farbgebung, Schriftart, Profilquerschnitte, Maße, Eindeckung, Lage und Rückbaukörper",
+  "offen": "Foto von 1933, rechter Anschluss, Hofausrichtung und Parzelle, Durchwegung und Bodenniveau",
+  "regelstand": 5,
+  "licht": "K21H_Fensterglas abends [0.19,0.106,0.045] linear, übrige Materialien und Tag passiv. Keine Lampen.",
+  "mittlere_helligkeit_0_255": {
+    "K21H_Putz": 174.9,
+    "K21H_Werkstein": 175.1,
+    "K21H_Ziegel": 51.7,
+    "K21H_Holz": 76.0,
+    "K21H_Fensterglas": 115.4,
+    "K21H_Eisen": 65.1,
+    "K21H_Schatten": 39.7,
+    "K21H_Brot": 133.0,
+    "K21H_Schrift": 145.3
+  },
+  "messung_helligkeit": "Albedo in sRGB mit Farbwert vor Vertexfarbe, AO und Beleuchtung",
+  "ao": {
+    "strahlen": 32,
+    "reichweite_m": 1.15,
+    "staerke": 0.96,
+    "boden_y": 0.0,
+    "materialien": {
+      "K21H_Putz": {
+        "kante_px": 864,
+        "flaeche_m2": 336.3,
+        "texel_pro_m": 37.2,
+        "abgetastet": 565970,
+        "belegung": 0.758,
+        "rot_mittel": 128.3,
+        "rot_p05": 6,
+        "sekunden": 2.8
+      },
+      "K21H_Werkstein": {
+        "kante_px": 544,
+        "flaeche_m2": 131.7,
+        "texel_pro_m": 37.5,
+        "abgetastet": 193258,
+        "belegung": 0.653,
+        "rot_mittel": 147.9,
+        "rot_p05": 6,
+        "sekunden": 3.9
+      },
+      "K21H_Ziegel": {
+        "kante_px": 448,
+        "flaeche_m2": 92.7,
+        "texel_pro_m": 36.8,
+        "abgetastet": 174858,
+        "belegung": 0.871,
+        "rot_mittel": 169.1,
+        "rot_p05": 13,
+        "sekunden": 4.6
+      },
+      "K21H_Holz": {
+        "kante_px": 576,
+        "flaeche_m2": 153.3,
+        "texel_pro_m": 36.8,
+        "abgetastet": 192477,
+        "belegung": 0.58,
+        "rot_mittel": 120.2,
+        "rot_p05": 2,
+        "sekunden": 5.8
+      },
+      "K21H_Fensterglas": {
+        "kante_px": 160,
+        "flaeche_m2": 10.1,
+        "texel_pro_m": 39.7,
+        "abgetastet": 18218,
+        "belegung": 0.712,
+        "rot_mittel": 83.4,
+        "rot_p05": 2,
+        "sekunden": 5.9
+      },
+      "K21H_Eisen": {
+        "kante_px": 352,
+        "flaeche_m2": 53.3,
+        "texel_pro_m": 38.1,
+        "abgetastet": 43289,
+        "belegung": 0.349,
+        "rot_mittel": 115.3,
+        "rot_p05": 2,
+        "sekunden": 6.2
+      },
+      "K21H_Schatten": {
+        "kante_px": 128,
+        "flaeche_m2": 5.1,
+        "texel_pro_m": 44.6,
+        "abgetastet": 14404,
+        "belegung": 0.879,
+        "rot_mittel": 38.9,
+        "rot_p05": 2,
+        "sekunden": 6.3
+      },
+      "K21H_Brot": {
+        "kante_px": 160,
+        "flaeche_m2": 9.6,
+        "texel_pro_m": 40.7,
+        "abgetastet": 5401,
+        "belegung": 0.211,
+        "rot_mittel": 78.2,
+        "rot_p05": 9,
+        "sekunden": 6.6
+      },
+      "K21H_Schrift": {
+        "kante_px": 128,
+        "flaeche_m2": 2.7,
+        "texel_pro_m": 61.4,
+        "abgetastet": 16128,
+        "belegung": 0.984,
+        "rot_mittel": 242.1,
+        "rot_p05": 208,
+        "sekunden": 6.6
+      }
+    },
+    "sekunden": 6.6
+  },
+  "basis": {
+    "main": "c6fe1eb3ca27228994548962c652a6b8099ac4bf",
+    "zulieferung": "e60e742346b8129ac25b02d9d64b4d94d5447603",
+    "t022": "f843df3d27fe49546bbe0edd83e2fe0e05fbed25",
+    "t023": "28bc64a96dfd020a41747879266e06ee0a565a11",
+    "reg": "d1b7e8a66d1b46690fac9669128fefeb1d603c20",
+    "KAM21_LOD0": "972c1302ae746e421ee111230b27e537f3f5b2a6"
+  },
+  "einbau_freigegeben": false,
+  "einbau_bedingung": "Hofanker mit historischem Kataster abgleichen, Abweichung Nordost/Nordwest prüfen, Zugang und Kollision vor Einbau abnehmen. P04/KAM21 behalten. Keine Löschung.",
+  "sperre_xz": [
+    [
+      [
+        646.648884,
+        -150.870054
+      ],
+      [
+        642.946184,
+        -160.126992
+      ],
+      [
+        650.411158,
+        -163.112921
+      ],
+      [
+        654.113857,
+        -153.855982
+      ]
+    ],
+    [
+      [
+        651.001581,
+        -150.650902
+      ],
+      [
+        650.258813,
+        -152.507861
+      ],
+      [
+        652.988542,
+        -153.59973
+      ],
+      [
+        653.73131,
+        -151.742772
+      ]
+    ]
+  ],
+  "grenzen_xz": [
+    [
+      647.195187,
+      -149.156917
+    ],
+    [
+      642.783144,
+      -160.187252
+    ],
+    [
+      650.487665,
+      -163.268997
+    ],
+    [
+      654.899709,
+      -152.238663
+    ]
+  ],
+  "lod": "Nur Rechner im Nahbereich des Hofs, 44 m ein, 54 m aus. Mobil unverändert.",
+  "register_abstand_xz_m": {
+    "P04/KAM19": 7.0424,
+    "P04/KAM21": 6.4165,
+    "P04/KAM23": 8.8689,
+    "P04/GRU12": 14.2937,
+    "P04/GRU14": 14.3943
+  },
+  "pruefboxen": {
+    "koordinaten": "KAM21 lokal x und Tiefe ab Front, y Weltmeter",
+    "grenzen_xxyydd": [
+      [
+        -4.64,
+        3.68,
+        0.16,
+        10.8,
+        18.4,
+        30.3
+      ],
+      [
+        -4.61,
+        3.65,
+        0.16,
+        10.8,
+        16.56,
+        18.39
+      ]
+    ],
+    "treffer_t022_t023": 0
+  },
+  "test": {
+    "browser": "Chromium, SwiftShader, Three.js r128, 1280 × 768. Lokale Kamera XYZ, Ziel XYZ, FOV vertikal",
+    "tag_abend": [
+      1.52,
+      1.7,
+      10.22,
+      0,
+      4.78,
+      0,
+      60
+    ],
+    "studio": [
+      6.47,
+      6,
+      14.6,
+      0,
+      4.88,
+      -1.62,
+      43
+    ],
+    "hof": [
+      -1.73,
+      1.7,
+      7.89,
+      -0.16,
+      4.35,
+      0,
+      60
+    ],
+    "lage": [
+      6,
+      39,
+      12,
+      0,
+      0,
+      3,
+      52
+    ],
+    "schrift": [
+      -1.9,
+      6.59,
+      4.89,
+      -0.32,
+      6.6,
+      0,
+      52
+    ],
+    "versand": [
+      1.88,
+      1.7,
+      3.43,
+      1.33,
+      1.944,
+      0.45,
+      60
+    ],
+    "webgl_fehler": 0,
+    "validator_fehler": 0,
+    "validator_warnungen": 0,
+    "validator_info": "8 × IMAGE_NPOT_DIMENSIONS, WebGL2 empfohlen",
+    "spiel": "ungeprüft"
+  },
+  "sha256": {
+    "LIZENZ.txt": "1a144e7b2b8fc746c2fd8f298774e7a0b8af31701a82ab6116c89d7a110eed33",
+    "abend.jpg": "92fc85f0d6e4496de3956f4b1f2b022938f31784bc93eb4407eb6c7859d70e41",
+    "analyse.md": "7eb046cb568a381bfed7c98897b96f3d31dc7b140db7318f34d8d79420777319",
+    "backhaus.glb": "2ca9135b317f3f57c20d45229f3167f2684a8b788ebe7d8b901703d24381f92c",
+    "lage.jpg": "481a87e0d5bdba6d2d9245dcca3c2d760cca683485a966e40710c1ea76a7eb41",
+    "schrift.jpg": "a77c3cbbe3271861c2e5d5cfbd86d65ec7bc0631f37e44153bf5d7d0de3d250f",
+    "studio.jpg": "894b5a0a7b6a259aed3750ff8fe8e865344bbe75697ac5df51900121a07c25df",
+    "versand.jpg": "44f10440212a53b83358207c331909989878b1a53e9f5b79738571aefedb5526",
+    "vorschau.jpg": "ad43c6199ef67835026dc83eb41b8dac1561b8f3d4a32b50d27fe2bfa8bf805e"
+  }
+}

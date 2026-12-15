@@ -1,0 +1,203 @@
+{
+  "kontakte": [],
+  "varianten": [
+    {
+      "fern": [
+        "RP09",
+        "RP13",
+        "RP17"
+      ],
+      "fugen": [
+        {
+          "paar": "RP09-RP11",
+          "winkel": -50,
+          "proben": 32400,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP09-RP11",
+          "winkel": 0,
+          "proben": 32400,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP09-RP11",
+          "winkel": 50,
+          "proben": 32400,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP11-RP13",
+          "winkel": -50,
+          "proben": 28620,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP11-RP13",
+          "winkel": 0,
+          "proben": 28620,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP11-RP13",
+          "winkel": 50,
+          "proben": 28620,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP13-RP15",
+          "winkel": -50,
+          "proben": 28620,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP13-RP15",
+          "winkel": 0,
+          "proben": 28620,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP13-RP15",
+          "winkel": 50,
+          "proben": 28620,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP15-RP17",
+          "winkel": -50,
+          "proben": 41400,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP15-RP17",
+          "winkel": 0,
+          "proben": 41400,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP15-RP17",
+          "winkel": 50,
+          "proben": 41400,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP17-RP19",
+          "winkel": -50,
+          "proben": 45720,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP17-RP19",
+          "winkel": 0,
+          "proben": 45720,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP17-RP19",
+          "winkel": 50,
+          "proben": 45720,
+          "fehlend": 0
+        }
+      ]
+    },
+    {
+      "fern": [
+        "RP11",
+        "RP15",
+        "RP19"
+      ],
+      "fugen": [
+        {
+          "paar": "RP09-RP11",
+          "winkel": -50,
+          "proben": 32400,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP09-RP11",
+          "winkel": 0,
+          "proben": 32400,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP09-RP11",
+          "winkel": 50,
+          "proben": 32400,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP11-RP13",
+          "winkel": -50,
+          "proben": 28620,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP11-RP13",
+          "winkel": 0,
+          "proben": 28620,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP11-RP13",
+          "winkel": 50,
+          "proben": 28620,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP13-RP15",
+          "winkel": -50,
+          "proben": 28620,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP13-RP15",
+          "winkel": 0,
+          "proben": 28620,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP13-RP15",
+          "winkel": 50,
+          "proben": 28620,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP15-RP17",
+          "winkel": -50,
+          "proben": 41400,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP15-RP17",
+          "winkel": 0,
+          "proben": 41400,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP15-RP17",
+          "winkel": 50,
+          "proben": 41400,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP17-RP19",
+          "winkel": -50,
+          "proben": 45720,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP17-RP19",
+          "winkel": 0,
+          "proben": 45720,
+          "fehlend": 0
+        },
+        {
+          "paar": "RP17-RP19",
+          "winkel": 50,
+          "proben": 45720,
+          "fehlend": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "dreiecke": 17541,
+  "vorher": 17538,
+  "umfeld_nach_schnitt": 43,
+  "vergleich": [
+    {
+      "material": "Ziegel",
+      "index": 488,
+      "innen_int16_mm": 2.018369557978887,
+      "innen_float32_mm": 0.002355140514410502,
+      "fehler_int16_mm": 2.5639796897301075,
+      "fehler_float32_mm": 0.0031022342983247925,
+      "delta_xyz_m": [
+        [
+          1.44e-05,
+          0.0,
+          5.8246200000000005e-05
+        ],
+        [
+          1.44e-05,
+          0.0,
+          5.8246200000000005e-05
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "innen_mit_zugabe_mm": 0.0
+    },
+    {
+      "material": "Ziegel",
+      "index": 488,
+      "innen_int16_mm": 2.018369557978887,
+      "innen_float32_mm": 0.002355140514410502,
+      "fehler_int16_mm": 2.5639796897301075,
+      "fehler_float32_mm": 0.0031022342983247925,
+      "delta_xyz_m": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.44e-05,
+          0.0,
+          5.8246200000000005e-05
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "innen_mit_zugabe_mm": 0.0
+    },
+    {
+      "material": "Ziegel",
+      "index": 488,
+      "innen_int16_mm": 2.018369557978887,
+      "innen_float32_mm": 0.002355140514410502,
+      "fehler_int16_mm": 2.5639796897301075,
+      "fehler_float32_mm": 0.002805371845551548,
+      "delta_xyz_m": [
+        [
+          1.44e-05,
+          0.0,
+          5.8246200000000005e-05
+        ],
+        [
+          1.44e-05,
+          0.0,
+          5.8246200000000005e-05
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "innen_mit_zugabe_mm": 0.0
+    },
+    {
+      "material": "Putz sand",
+      "index": 780,
+      "innen_int16_mm": 0.24407311389082173,
+      "innen_float32_mm": 0.0,
+      "fehler_int16_mm": 1.6601549386088124,
+      "fehler_float32_mm": 0.0031022512147117634,
+      "delta_xyz_m": [
+        [
+          1.44e-05,
+          0.0,
+          5.8246200000000005e-05
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.44e-05,
+          0.0,
+          5.8246200000000005e-05
+        ]
+      ],
+      "innen_mit_zugabe_mm": 0.0
+    },
+    {
+      "material": "Putz sand",
+      "index": 781,
+      "innen_int16_mm": 0.24407311389082173,
+      "innen_float32_mm": 0.0,
+      "fehler_int16_mm": 1.6601549386088124,
+      "fehler_float32_mm": 0.0031022512147117634,
+      "delta_xyz_m": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.44e-05,
+          0.0,
+          5.8246200000000005e-05
+        ],
+        [
+          1.44e-05,
+          0.0,
+          5.8246200000000005e-05
+        ]
+      ],
+      "innen_mit_zugabe_mm": 0.0
+    },
+    {
+      "material": "Putz sand",
+      "index": 781,
+      "innen_int16_mm": 0.24407311389082173,
+      "innen_float32_mm": 0.0,
+      "fehler_int16_mm": 1.37123545731636,
+      "fehler_float32_mm": 0.0031022512147117634,
+      "delta_xyz_m": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.44e-05,
+          0.0,
+          5.8246200000000005e-05
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "innen_mit_zugabe_mm": 0.0
+    },
+    {
+      "material": "Putz sand",
+      "index": 782,
+      "innen_int16_mm": 0.5970601330742831,
+      "innen_float32_mm": 0.0,
+      "fehler_int16_mm": 1.2478643609004556,
+      "fehler_float32_mm": 0.0027969414528880602,
+      "delta_xyz_m": [
+        [
+          1.44e-05,
+          0.0,
+          5.8246200000000005e-05
+        ],
+        [
+          1.44e-05,
+          0.0,
+          5.8246200000000005e-05
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "innen_mit_zugabe_mm": 0.0
+    },
+    {
+      "material": "Putz sand",
+      "index": 782,
+      "innen_int16_mm": 0.5970601330742831,
+      "innen_float32_mm": 0.0,
+      "fehler_int16_mm": 1.2478643609004556,
+      "fehler_float32_mm": 0.0027969414528880602,
+      "delta_xyz_m": [
+        [
+          1.44e-05,
+          0.0,
+          5.8246200000000005e-05
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "innen_mit_zugabe_mm": 0.0
+    },
+    {
+      "material": "Putz sand",
+      "index": 783,
+      "innen_int16_mm": 0.5970601330742831,
+      "innen_float32_mm": 0.0,
+      "fehler_int16_mm": 1.2478643609004556,
+      "fehler_float32_mm": 0.0027969414528880602,
+      "delta_xyz_m": [
+        [
+          1.44e-05,
+          0.0,
+          5.8246200000000005e-05
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.44e-05,
+          0.0,
+          5.8246200000000005e-05
+        ]
+      ],
+      "innen_mit_zugabe_mm": 0.0
+    },
+    {
+      "material": "Putz sand",
+      "index": 787,
+      "innen_int16_mm": 0.5970601330742831,
+      "innen_float32_mm": 0.0,
+      "fehler_int16_mm": 0.8180418943716389,
+      "fehler_float32_mm": 0.0028053718456205567,
+      "delta_xyz_m": [
+        [
+          1.44e-05,
+          0.0,
+          5.8246200000000005e-05
+        ],
+        [
+          1.44e-05,
+          0.0,
+          5.8246200000000005e-05
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "innen_mit_zugabe_mm": 0.0
+    },
+    {
+      "material": "Putz sand",
+      "index": 787,
+      "innen_int16_mm": 0.5970601330742831,
+      "innen_float32_mm": 0.0,
+      "fehler_int16_mm": 0.8180418943716389,
+      "fehler_float32_mm": 0.0028053718456205567,
+      "delta_xyz_m": [
+        [
+          1.44e-05,
+          0.0,
+          5.8246200000000005e-05
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "innen_mit_zugabe_mm": 0.0
+    }
+  ],
+  "haus": {
+    "RP17": {
+      "intervall_m": [
+        -3.5289138971276186,
+        3.553167600887985
+      ],
+      "strahlen": 293820,
+      "fehlend": 0,
+      "kontakte": 0,
+      "kantenpunkte": 0
+    },
+    "RP15": {
+      "intervall_m": [
+        -4.535416188179407,
+        4.535416188179379
+      ],
+      "strahlen": 341939,
+      "fehlend": 0,
+      "kontakte": 0,
+      "kantenpunkte": 0
+    },
+    "RP13": {
+      "intervall_m": [
+        -4.58393935387458,
+        4.583939353874584
+      ],
+      "strahlen": 243005,
+      "fehlend": 0,
+      "kontakte": 0,
+      "kantenpunkte": 0
+    },
+    "RP11": {
+      "intervall_m": [
+        -5.554277630799506,
+        5.554277630799532
+      ],
+      "strahlen": 511060,
+      "fehlend": 0,
+      "kontakte": 0,
+      "kantenpunkte": 0
+    },
+    "RP09": {
+      "intervall_m": [
+        -7.627745407392652,
+        7.627745407392652
+      ],
+      "strahlen": 451696,
+      "fehlend": 0,
+      "kontakte": 0,
+      "kantenpunkte": 0
+    },
+    "RP19": {
+      "intervall_m": [
+        -5.566192594583845,
+        5.566192594583845
+      ],
+      "strahlen": 564291,
+      "fehlend": 0,
+      "kontakte": 0,
+      "kantenpunkte": 0
+    }
+  }
+}

@@ -1,0 +1,143 @@
+[
+  {
+    "links": "RP09",
+    "rechts": "RP11",
+    "winkel": 0,
+    "max_y_m": 7.37,
+    "strahlen": 32400,
+    "fehlend": 0,
+    "fehlhoehen": []
+  },
+  {
+    "links": "RP09",
+    "rechts": "RP11",
+    "winkel": -50,
+    "max_y_m": 7.37,
+    "strahlen": 32400,
+    "fehlend": 0,
+    "fehlhoehen": []
+  },
+  {
+    "links": "RP09",
+    "rechts": "RP11",
+    "winkel": 50,
+    "max_y_m": 7.37,
+    "strahlen": 32400,
+    "fehlend": 0,
+    "fehlhoehen": []
+  },
+  {
+    "links": "RP11",
+    "rechts": "RP13",
+    "winkel": 0,
+    "max_y_m": 6.52,
+    "strahlen": 28620,
+    "fehlend": 0,
+    "fehlhoehen": []
+  },
+  {
+    "links": "RP11",
+    "rechts": "RP13",
+    "winkel": -50,
+    "max_y_m": 6.52,
+    "strahlen": 28620,
+    "fehlend": 0,
+    "fehlhoehen": []
+  },
+  {
+    "links": "RP11",
+    "rechts": "RP13",
+    "winkel": 50,
+    "max_y_m": 6.52,
+    "strahlen": 28620,
+    "fehlend": 0,
+    "fehlhoehen": []
+  },
+  {
+    "links": "RP13",
+    "rechts": "RP15",
+    "winkel": 0,
+    "max_y_m": 6.52,
+    "strahlen": 28620,
+    "fehlend": 0,
+    "fehlhoehen": []
+  },
+  {
+    "links": "RP13",
+    "rechts": "RP15",
+    "winkel": -50,
+    "max_y_m": 6.52,
+    "strahlen": 28620,
+    "fehlend": 0,
+    "fehlhoehen": []
+  },
+  {
+    "links": "RP13",
+    "rechts": "RP15",
+    "winkel": 50,
+    "max_y_m": 6.52,
+    "strahlen": 28620,
+    "fehlend": 0,
+    "fehlhoehen": []
+  },
+  {
+    "links": "RP15",
+    "rechts": "RP17",
+    "winkel": 0,
+    "max_y_m": 9.37,
+    "strahlen": 41400,
+    "fehlend": 0,
+    "fehlhoehen": []
+  },
+  {
+    "links": "RP15",
+    "rechts": "RP17",
+    "winkel": -50,
+    "max_y_m": 9.37,
+    "strahlen": 41400,
+    "fehlend": 0,
+    "fehlhoehen": []
+  },
+  {
+    "links": "RP15",
+    "rechts": "RP17",
+    "winkel": 50,
+    "max_y_m": 9.37,
+    "strahlen": 41400,
+    "fehlend": 0,
+    "fehlhoehen": []
+  },
+  {
+    "links": "RP17",
+    "rechts": "RP19",
+    "winkel": 0,
+    "max_y_m": 10.32,
+    "strahlen": 45720,
+    "fehlend": 0,
+    "fehlhoehen": []
+  },
+  {
+    "links": "RP17",
+    "rechts": "RP19",
+    "winkel": -50,
+    "max_y_m": 10.32,
+    "strahlen": 45720,
+    "fehlend": 0,
+    "fehlhoehen": []
+  },
+  {
+    "links": "RP17",
+    "rechts": "RP19",
+    "winkel": 50,
+    "max_y_m": 10.32,
+    "strahlen": 45720,
+    "fehlend": 0,
+    "fehlhoehen": []
+  },
+  {
+    "haus": "RP09",
+    "seite": "Jühenplatz",
+    "strahlen": 143990,
+    "fehlend": 0
+  }
+]

@@ -1,0 +1,10 @@
+MOD-KAMP21-HOF-01
+backhaus.glb — eigene Geometrie, Farbwerte, Anordnung, Waren, Schriftsatz und gebackene AO. Eigene Beiträge CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+MAT-PUTZ-01 — Poly Haven, Rob Tuytel, CC0, https://polyhaven.com/a/plastered_wall_04
+MAT-DACHZIEGEL-01 — eigene Dachprofile mit Feinkorn aus Poly Haven, Amal Kumar, CC0, https://polyhaven.com/a/clay_roof_tiles_02
+https://polyhaven.com/license
+Schrift als eigene gerasterte Beschriftung mit Liberation Serif Bold (SIL OFL 1.1). Keine Schriftdatei enthalten. https://github.com/liberation-fonts/liberation-fonts
+analyse.md, karte.json, abend.jpg, vorschau.jpg, versand.jpg, schrift.jpg und studio.jpg — eigene Dokumentation, Messungen und Modellaufnahmen, CC0 1.0.
+lage.jpg — eigene Browseraufnahmen mit Projektbestand. Rechte am umgebenden Projektbestand bleiben unberührt.
+Keine historischen Fotos, fremden Modelle oder Scans als Texturen oder Dateien enthalten.

@@ -1,0 +1,62 @@
+{
+  "id": "MOD-RATHAUSPLATZ-SUED-10-FERN",
+  "datei": "Sued_Fern.glb",
+  "pivot_welt_xyz_m": [
+    446.25,
+    0.16,
+    -166.95
+  ],
+  "rotation_y_rad": 0,
+  "sperren": "Keine zusätzlichen Sperren. Sperrflächen aus den Nahmodellen beibehalten.",
+  "haeuser": [
+    {
+      "id": "RP09",
+      "knoten": "RP09_fern",
+      "dreiecke": 646
+    },
+    {
+      "id": "RP11",
+      "knoten": "RP11_fern",
+      "dreiecke": 378
+    },
+    {
+      "id": "RP13",
+      "knoten": "RP13_fern",
+      "dreiecke": 830
+    },
+    {
+      "id": "RP15",
+      "knoten": "RP15_fern",
+      "dreiecke": 288
+    },
+    {
+      "id": "RP17",
+      "knoten": "RP17_fern",
+      "dreiecke": 288
+    },
+    {
+      "id": "RP19",
+      "knoten": "RP19_fern",
+      "dreiecke": 175
+    }
+  ],
+  "dreiecke": 2605,
+  "materialien": [
+    {
+      "material": "RP_Fern09",
+      "mittlere_helligkeit_0_255": 110.2
+    }
+  ],
+  "bytes": 575132,
+  "sha256": "035ac5c17a129291d43078d961185d21ce3aa7d341c84a12ff1fe6c37b0902ef",
+  "zweck": "Vereinfachte Darstellung ab größerer Entfernung",
+  "einsatzort": "Rathausplatz Süd Nr. 9 bis 19",
+  "einheit": "m",
+  "oben": "+Y",
+  "lizenz": "LIZENZ.txt",
+  "quelle": "Eigene Nahmodelle 09, verkleinerte Projektionskarten 10",
+  "offen": "Umschaltabstände und Bildrate im Spiel prüfen",
+  "vorschlag": "Projektionsbilder ersetzen die Fenstergeometrie und den größten Teil der Fassadendetails.",
+  "textur_max_px": 768,
+  "texel": 737280
+}

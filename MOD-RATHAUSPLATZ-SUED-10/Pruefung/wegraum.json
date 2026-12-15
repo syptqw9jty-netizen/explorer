@@ -1,0 +1,44 @@
+{
+  "RP09": {
+    "dreiecke": 14009,
+    "vorsprung_m": 0.8723939524653282,
+    "material": "Steinprofil",
+    "min_abstand_m": 0.7176060475346718,
+    "standard_abstand_m": 1.7776060475346718
+  },
+  "RP11": {
+    "dreiecke": 27474,
+    "vorsprung_m": 0.3890898242794314,
+    "material": "Dachanschluss",
+    "min_abstand_m": 1.2009101757205687,
+    "standard_abstand_m": 2.2609101757205687
+  },
+  "RP13": {
+    "dreiecke": 22023,
+    "vorsprung_m": 0.45483661738614267,
+    "material": "Dachanschluss",
+    "min_abstand_m": 1.1351633826138574,
+    "standard_abstand_m": 2.195163382613857
+  },
+  "RP15": {
+    "dreiecke": 24150,
+    "vorsprung_m": 0.48865219585950215,
+    "material": "EG_Stein",
+    "min_abstand_m": 1.1013478041404978,
+    "standard_abstand_m": 2.161347804140498
+  },
+  "RP17": {
+    "dreiecke": 15380,
+    "vorsprung_m": 0.48849999904631214,
+    "material": "EG_Stein",
+    "min_abstand_m": 1.101500000953688,
+    "standard_abstand_m": 2.161500000953688
+  },
+  "RP19": {
+    "dreiecke": 18678,
+    "vorsprung_m": 0.6369962737734739,
+    "material": "Sockel",
+    "min_abstand_m": 0.9530037262265262,
+    "standard_abstand_m": 2.013003726226526
+  }
+}

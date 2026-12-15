@@ -1,0 +1,199 @@
+{
+  "kacheln": {
+    "t000": {
+      "gesamt": 50985,
+      "umfeld": 0,
+      "verbleibend": 0
+    },
+    "t012": {
+      "gesamt": 77257,
+      "umfeld": 0,
+      "verbleibend": 0
+    },
+    "t013": {
+      "gesamt": 4370,
+      "umfeld": 0,
+      "verbleibend": 0
+    },
+    "t022": {
+      "gesamt": 17538,
+      "umfeld": 205,
+      "verbleibend": 40
+    },
+    "t023": {
+      "gesamt": 29403,
+      "umfeld": 67,
+      "verbleibend": 0
+    },
+    "t028": {
+      "gesamt": 3986,
+      "umfeld": 0,
+      "verbleibend": 0
+    }
+  },
+  "schnitte": [
+    {
+      "haus": "RP13",
+      "kachel": "t022",
+      "material": "Ziegel",
+      "index": 488,
+      "treffer": 6,
+      "von": [
+        470.14563094369765,
+        5.33947261780383,
+        -160.54374488380347
+      ],
+      "bis": [
+        470.29998827839063,
+        5.3665131614867025,
+        -160.46184143335722
+      ],
+      "nach_zuschnitt": 0
+    },
+    {
+      "haus": "RP13",
+      "kachel": "t022",
+      "material": "Putz sand",
+      "index": 780,
+      "treffer": 22,
+      "von": [
+        470.14563093940575,
+        0.16,
+        -160.54374488380347
+      ],
+      "bis": [
+        470.2890513962258,
+        2.497554751639007,
+        -160.46184143090625
+      ],
+      "nach_zuschnitt": 0
+    },
+    {
+      "haus": "RP13",
+      "kachel": "t022",
+      "material": "Putz sand",
+      "index": 781,
+      "treffer": 50,
+      "von": [
+        470.14563093940575,
+        2.412432385745823,
+        -160.54374488380347
+      ],
+      "bis": [
+        470.2890513962258,
+        5.33947261780383,
+        -160.46184143090625
+      ],
+      "nach_zuschnitt": 0
+    },
+    {
+      "haus": "RP11",
+      "kachel": "t022",
+      "material": "Ziegel",
+      "index": 488,
+      "treffer": 8,
+      "von": [
+        470.28907308900045,
+        5.33947261780383,
+        -161.84733188909883
+      ],
+      "bis": [
+        475.8966094521919,
+        6.366463268526878,
+        -160.5000025328474
+      ],
+      "nach_zuschnitt": 1
+    },
+    {
+      "haus": "RP11",
+      "kachel": "t022",
+      "material": "Putz sand",
+      "index": 780,
+      "treffer": 24,
+      "von": [
+        470.28907308900045,
+        0.16,
+        -160.87254373560054
+      ],
+      "bis": [
+        470.8648083375823,
+        2.7629999256134035,
+        -160.5437572719466
+      ],
+      "nach_zuschnitt": 0
+    },
+    {
+      "haus": "RP11",
+      "kachel": "t022",
+      "material": "Putz sand",
+      "index": 781,
+      "treffer": 34,
+      "von": [
+        470.28907308900045,
+        2.4975676266523776,
+        -160.8725438006653
+      ],
+      "bis": [
+        470.86480845151664,
+        5.33947261780383,
+        -160.5437572719466
+      ],
+      "nach_zuschnitt": 0
+    },
+    {
+      "haus": "RP11",
+      "kachel": "t022",
+      "material": "Putz sand",
+      "index": 782,
+      "treffer": 4,
+      "von": [
+        475.89660949393766,
+        0.16,
+        -161.8473318161908
+      ],
+      "bis": [
+        475.89660949393766,
+        1.372729296627846,
+        -161.8473318161908
+      ],
+      "nach_zuschnitt": 0
+    },
+    {
+      "haus": "RP11",
+      "kachel": "t022",
+      "material": "Putz sand",
+      "index": 783,
+      "treffer": 48,
+      "von": [
+        475.7775631130174,
+        1.3727292966278468,
+        -162.05524380540368
+      ],
+      "bis": [
+        475.89660949393766,
+        5.33947261780383,
+        -161.8473318161908
+      ],
+      "nach_zuschnitt": 0
+    },
+    {
+      "haus": "RP11",
+      "kachel": "t022",
+      "material": "Putz sand",
+      "index": 787,
+      "treffer": 4,
+      "von": [
+        475.8966094521919,
+        5.33947261780383,
+        -161.84733188909883
+      ],
+      "bis": [
+        475.8966094521919,
+        6.366463268526878,
+        -161.84733188909883
+      ],
+      "nach_zuschnitt": 0
+    }
+  ],
+  "methode": "Offene Kanten gegen Dreiecksinneres in beide Richtungen nach RCUT. Koplanare, tangentiale und vollständig eingeschlossene Geometrie nicht erfasst. Keine weiteren Laufzeitfilter."
+}

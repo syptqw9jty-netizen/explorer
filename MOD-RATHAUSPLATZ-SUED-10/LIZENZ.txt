@@ -1,0 +1,12 @@
+Eigene neue Modelle, prozedurale Materialbilder, Dokumentation und eigene Ergänzungen CC0 1.0.
+https://creativecommons.org/publicdomain/zero/1.0/
+Koordinaten, Hilfsprogramme und das in der Umgebung dargestellte Café stammen aus dem Projekt syptqw9jty-netizen/explorer. Bestehende Rechte bleiben unberührt. Keine Archivaufnahmen enthalten. Die HTML-Ansicht enthält Three.js mit MIT-Lizenz.
+
+Schildkorrektur siehe MOD-RP19-SCHILD-01/LIZENZ.txt. Für Three.js gilt die mitgelieferte MIT-Lizenz in Werkstatt/Three-Lizenz.txt. Die Schnittdaten sind Anwendungshinweise zur bestehenden Projektgeometrie.
+
+Neue Hofgeometrie und eigene Ergänzungen CC0 1.0. Für die Café-Variante siehe MOD-RP19-HOF-01. Die Kachelgeometrie in den Prüfaufnahmen stammt aus dem Projektbestand. Keine vollständige Kachel enthalten.
+Ergänzungen an den Dächern und eigenes Muster des Prüfbelags in der Wegansicht ebenfalls CC0 1.0.
+
+Neue eigene Ausstattung, Materialkarten und Fernfassung aus Stand 09 ebenfalls CC0 1.0. Projektkoordinaten und Rechte an bestehenden Bezeichnungen bleiben unberührt.
+
+Eigene reduzierte Materialkarten, Modelle und eigene Ergänzungen ebenfalls CC0 1.0. Three.js unter MIT, siehe Rundgang.html.

@@ -1,0 +1,1818 @@
+{
+  "id": "MOD-RATHAUSPLATZ-SUED-10",
+  "zweck": "Sechs Nahmodelle mit reduziertem Texturspeicher",
+  "einsatzort": "Rathausplatz Süd Nr. 9 bis 19",
+  "einheit": "m",
+  "front": "+Z",
+  "oben": "+Y",
+  "haeuser": [
+    {
+      "id": "RP17",
+      "anschrift": "Rathausplatz 17",
+      "datei": "models/RP17.glb",
+      "ring": 11,
+      "frontbreite_m": 7.10633520177593,
+      "pivot_welt_xyz_m": [
+        446.25,
+        0.16,
+        -166.95
+      ],
+      "rotation_y_rad": -2.900026946494464,
+      "sperre_xz": [
+        [
+          449.7,
+          -167.8
+        ],
+        [
+          442.8,
+          -166.1
+        ],
+        [
+          445.7,
+          -154.4
+        ],
+        [
+          452.6,
+          -156.1
+        ]
+      ],
+      "tiefe_m": 12.0,
+      "lokal": [
+        [
+          -3.5531676008879685,
+          1.3833773291544322e-14
+        ],
+        [
+          3.553167600887962,
+          1.3762700770188315e-14
+        ],
+        [
+          3.536281259814491,
+          -12.05403313631933
+        ],
+        [
+          -3.570053941961487,
+          -12.05403313631937
+        ]
+      ],
+      "eg": [
+        [
+          -2.363,
+          0.57,
+          1.954,
+          2.291
+        ],
+        [
+          2.363,
+          0.57,
+          1.954,
+          2.291
+        ]
+      ],
+      "portal": [
+        0.0,
+        0,
+        1.35,
+        2.983
+      ],
+      "traufhoehe": 10.382,
+      "first": 15.202,
+      "oberfenster": [
+        [
+          -2.37,
+          4.397,
+          1.535,
+          1.867
+        ],
+        [
+          -2.37,
+          7.596,
+          1.535,
+          1.867
+        ],
+        [
+          0,
+          4.397,
+          1.535,
+          1.867
+        ],
+        [
+          0,
+          7.596,
+          1.535,
+          1.867
+        ],
+        [
+          2.37,
+          4.397,
+          1.535,
+          1.867
+        ],
+        [
+          2.37,
+          7.596,
+          1.535,
+          1.867
+        ]
+      ],
+      "giebel": [
+        [
+          -0.663,
+          10.788,
+          1.019,
+          1.39
+        ],
+        [
+          0.663,
+          10.788,
+          1.019,
+          1.39
+        ]
+      ],
+      "sha256": "157a8c7628f9a7e9c74ccbfa3e72ed9afbf9af3dc057fc23b93d0884945b339b",
+      "dreiecke": 25494,
+      "bytes": 1987260,
+      "textur_max_px": 512,
+      "quelle": [
+        "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=42",
+        "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=169",
+        "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=172"
+      ],
+      "belegt": "Feinkost Alb. Baumhoer",
+      "vorschlag": "Proportionen nach Spiel und Bildinterpretation, Fensterteilung, Farben, Waren und Ausstattung. Schnittkäse, Obst, Würste, Gläser, Kellerlüfter und Fallrohranschluss nach eigenem Entwurf. Die Hofseite einschließlich der 8 Fenster ist ein eigener, historisch ungesicherter Entwurf. Die Form von Dachrinnen, Verbindungen und Rohrschellen ist eine Annahme. Der seitliche Abschluss ist an die Spielparzellen angepasst.",
+      "masse_m": [
+        7.10633520177593,
+        15.202,
+        12.0
+      ],
+      "pivot": "Frontmitte am Boden",
+      "ausrichtung": "Lokal +Z zum Platz, +Y nach oben.",
+      "aabb_lokal_m": [
+        [
+          -3.5702097415924072,
+          0.0,
+          -12.519033432006836
+        ],
+        [
+          3.5538928508758545,
+          15.875,
+          0.4884999990463257
+        ]
+      ],
+      "materialien": [
+        {
+          "material": "RP17_Feld",
+          "mittlere_helligkeit_0_255": 182.7
+        },
+        {
+          "material": "RP17_Tanne",
+          "mittlere_helligkeit_0_255": 58.3
+        },
+        {
+          "material": "RP17_Dachziegel",
+          "mittlere_helligkeit_0_255": 95.4
+        },
+        {
+          "material": "RP17_First",
+          "mittlere_helligkeit_0_255": 87.0
+        },
+        {
+          "material": "RP17_Ziegel",
+          "mittlere_helligkeit_0_255": 80.0
+        },
+        {
+          "material": "RP17_Sockel",
+          "mittlere_helligkeit_0_255": 115.9
+        },
+        {
+          "material": "RP17_Fensterglas",
+          "mittlere_helligkeit_0_255": 86.8
+        },
+        {
+          "material": "RP17_Rahmen",
+          "mittlere_helligkeit_0_255": 196.3
+        },
+        {
+          "material": "RP17_Fach",
+          "mittlere_helligkeit_0_255": 48.6
+        },
+        {
+          "material": "RP17_Leiste",
+          "mittlere_helligkeit_0_255": 135.8
+        },
+        {
+          "material": "RP17_Eisen",
+          "mittlere_helligkeit_0_255": 64.9
+        },
+        {
+          "material": "RP17_Zink",
+          "mittlere_helligkeit_0_255": 104.7
+        },
+        {
+          "material": "RP17_Wohnglas",
+          "mittlere_helligkeit_0_255": 69.8
+        },
+        {
+          "material": "RP17_Tuerholz",
+          "mittlere_helligkeit_0_255": 49.2
+        },
+        {
+          "material": "RP17_Laibung",
+          "mittlere_helligkeit_0_255": 85.0
+        },
+        {
+          "material": "RP17_Ladenglas",
+          "mittlere_helligkeit_0_255": 116.3
+        },
+        {
+          "material": "RP17_Messing",
+          "mittlere_helligkeit_0_255": 168.1
+        },
+        {
+          "material": "RP17_Schaufensterglas",
+          "mittlere_helligkeit_0_255": 177.6
+        },
+        {
+          "material": "RP17_Werkstein",
+          "mittlere_helligkeit_0_255": 200.1
+        },
+        {
+          "material": "RP17_Sandstein",
+          "mittlere_helligkeit_0_255": 162.5
+        },
+        {
+          "material": "RP17_EG_Holz",
+          "mittlere_helligkeit_0_255": 60.9
+        },
+        {
+          "material": "RP17_EG_Metall",
+          "mittlere_helligkeit_0_255": 108.1
+        },
+        {
+          "material": "RP17_EG_Stoff",
+          "mittlere_helligkeit_0_255": 117.8
+        },
+        {
+          "material": "RP17_EG_Stein",
+          "mittlere_helligkeit_0_255": 86.0
+        },
+        {
+          "material": "RP17_EG_Glasur",
+          "mittlere_helligkeit_0_255": 99.1
+        },
+        {
+          "material": "RP17_EG_Papier",
+          "mittlere_helligkeit_0_255": 156.7
+        },
+        {
+          "material": "RP17_EG_Samt",
+          "mittlere_helligkeit_0_255": 91.1
+        },
+        {
+          "material": "RP17_EG_Licht",
+          "mittlere_helligkeit_0_255": 235.8
+        },
+        {
+          "material": "RP17_Hof_Stein",
+          "mittlere_helligkeit_0_255": 96.9
+        },
+        {
+          "material": "RP17_Hof_Holz",
+          "mittlere_helligkeit_0_255": 103.0
+        },
+        {
+          "material": "RP17_Hof_Feld",
+          "mittlere_helligkeit_0_255": 165.2
+        },
+        {
+          "material": "RP17_Dachanschluss",
+          "mittlere_helligkeit_0_255": 98.9
+        }
+      ],
+      "texel": 680192
+    },
+    {
+      "id": "RP15",
+      "anschrift": "Rathausplatz 15",
+      "datei": "models/RP15.glb",
+      "ring": 10,
+      "frontbreite_m": 9.167878707749168,
+      "pivot_welt_xyz_m": [
+        454.15,
+        0.16,
+        -168.9
+      ],
+      "rotation_y_rad": -2.8992594869367805,
+      "sperre_xz": [
+        [
+          458.6,
+          -170.0
+        ],
+        [
+          449.7,
+          -167.8
+        ],
+        [
+          452.6,
+          -156.1
+        ],
+        [
+          461.4,
+          -158.3
+        ]
+      ],
+      "tiefe_m": 12.0,
+      "lokal": [
+        [
+          -4.583939353874611,
+          -6.850517204924422e-15
+        ],
+        [
+          4.583939353874556,
+          -6.916248300427519e-15
+        ],
+        [
+          4.576303999804991,
+          -12.054042546024508
+        ],
+        [
+          -4.494496634774603,
+          -12.030045718948854
+        ]
+      ],
+      "eg": [
+        [
+          -3.032,
+          0.57,
+          2.624,
+          2.219
+        ],
+        [
+          3.032,
+          0.57,
+          2.624,
+          2.219
+        ]
+      ],
+      "portal": [
+        0.0,
+        0,
+        1.35,
+        2.875
+      ],
+      "traufhoehe": 9.437,
+      "first": 14.846,
+      "oberfenster": [
+        [
+          -3.165,
+          4.024,
+          1.281,
+          1.777
+        ],
+        [
+          -3.165,
+          6.918,
+          1.281,
+          1.777
+        ],
+        [
+          -1.055,
+          4.024,
+          1.281,
+          1.777
+        ],
+        [
+          -1.055,
+          6.918,
+          1.281,
+          1.777
+        ],
+        [
+          1.055,
+          4.024,
+          1.281,
+          1.777
+        ],
+        [
+          1.055,
+          6.918,
+          1.281,
+          1.777
+        ],
+        [
+          3.165,
+          4.024,
+          1.281,
+          1.777
+        ],
+        [
+          3.165,
+          6.918,
+          1.281,
+          1.777
+        ]
+      ],
+      "giebel": [
+        [
+          -0.877,
+          9.788,
+          1.143,
+          1.569
+        ],
+        [
+          0.877,
+          9.788,
+          1.143,
+          1.569
+        ]
+      ],
+      "sha256": "5c25e52adb68b71a090ed17993cd6f37e78bbb6de4d4f5ceec3fcb6aa9ec3f50",
+      "dreiecke": 34759,
+      "bytes": 2681656,
+      "textur_max_px": 512,
+      "quelle": [
+        "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=42",
+        "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=167"
+      ],
+      "belegt": "Bäckermeister Carl Thumann",
+      "vorschlag": "Proportionen nach Spiel und Bildinterpretation, Fensterteilung, Farben, Waren und Ausstattung. Brotsorten, Brezeln, Torten, Lüfter und Regenablauf nach eigenem Entwurf. Die Hofseite einschließlich der 11 Fenster ist ein eigener, historisch ungesicherter Entwurf. Die Form von Dachrinnen, Verbindungen und Rohrschellen ist eine Annahme. Der seitliche Abschluss ist an die Spielparzellen angepasst.",
+      "masse_m": [
+        9.167878707749168,
+        14.846,
+        12.0
+      ],
+      "pivot": "Frontmitte am Boden",
+      "ausrichtung": "Lokal +Z zum Platz, +Y nach oben.",
+      "aabb_lokal_m": [
+        [
+          -4.585524559020996,
+          0.0,
+          -12.791705131530762
+        ],
+        [
+          4.58406400680542,
+          15.519000053405762,
+          0.4884999990463257
+        ]
+      ],
+      "materialien": [
+        {
+          "material": "RP15_Feld",
+          "mittlere_helligkeit_0_255": 164.8
+        },
+        {
+          "material": "RP15_Tanne",
+          "mittlere_helligkeit_0_255": 58.3
+        },
+        {
+          "material": "RP15_Dachziegel",
+          "mittlere_helligkeit_0_255": 95.5
+        },
+        {
+          "material": "RP15_First",
+          "mittlere_helligkeit_0_255": 87.0
+        },
+        {
+          "material": "RP15_Ziegel",
+          "mittlere_helligkeit_0_255": 80.0
+        },
+        {
+          "material": "RP15_Sockel",
+          "mittlere_helligkeit_0_255": 114.4
+        },
+        {
+          "material": "RP15_Wohnglas",
+          "mittlere_helligkeit_0_255": 70.5
+        },
+        {
+          "material": "RP15_Rahmen",
+          "mittlere_helligkeit_0_255": 196.4
+        },
+        {
+          "material": "RP15_Fach",
+          "mittlere_helligkeit_0_255": 64.3
+        },
+        {
+          "material": "RP15_Leiste",
+          "mittlere_helligkeit_0_255": 135.9
+        },
+        {
+          "material": "RP15_Eisen",
+          "mittlere_helligkeit_0_255": 64.1
+        },
+        {
+          "material": "RP15_Zink",
+          "mittlere_helligkeit_0_255": 103.4
+        },
+        {
+          "material": "RP15_Fensterglas",
+          "mittlere_helligkeit_0_255": 87.6
+        },
+        {
+          "material": "RP15_Sandstein",
+          "mittlere_helligkeit_0_255": 160.4
+        },
+        {
+          "material": "RP15_Laibung",
+          "mittlere_helligkeit_0_255": 83.9
+        },
+        {
+          "material": "RP15_Tuerholz",
+          "mittlere_helligkeit_0_255": 75.8
+        },
+        {
+          "material": "RP15_Ladenglas",
+          "mittlere_helligkeit_0_255": 116.3
+        },
+        {
+          "material": "RP15_Messing",
+          "mittlere_helligkeit_0_255": 168.1
+        },
+        {
+          "material": "RP15_Schaufensterglas",
+          "mittlere_helligkeit_0_255": 177.6
+        },
+        {
+          "material": "RP15_Werkstein",
+          "mittlere_helligkeit_0_255": 197.5
+        },
+        {
+          "material": "RP15_EG_Holz",
+          "mittlere_helligkeit_0_255": 74.5
+        },
+        {
+          "material": "RP15_EG_Metall",
+          "mittlere_helligkeit_0_255": 107.8
+        },
+        {
+          "material": "RP15_EG_Stoff",
+          "mittlere_helligkeit_0_255": 145.4
+        },
+        {
+          "material": "RP15_EG_Stein",
+          "mittlere_helligkeit_0_255": 85.9
+        },
+        {
+          "material": "RP15_EG_Glasur",
+          "mittlere_helligkeit_0_255": 165.4
+        },
+        {
+          "material": "RP15_EG_Papier",
+          "mittlere_helligkeit_0_255": 158.9
+        },
+        {
+          "material": "RP15_EG_Samt",
+          "mittlere_helligkeit_0_255": 90.8
+        },
+        {
+          "material": "RP15_EG_Licht",
+          "mittlere_helligkeit_0_255": 235.8
+        },
+        {
+          "material": "RP15_Hof_Stein",
+          "mittlere_helligkeit_0_255": 97.9
+        },
+        {
+          "material": "RP15_Hof_Holz",
+          "mittlere_helligkeit_0_255": 107.4
+        },
+        {
+          "material": "RP15_Hof_Feld",
+          "mittlere_helligkeit_0_255": 147.6
+        },
+        {
+          "material": "RP15_Dachanschluss",
+          "mittlere_helligkeit_0_255": 97.6
+        }
+      ],
+      "texel": 680192
+    },
+    {
+      "id": "RP13",
+      "anschrift": "Rathausplatz 13",
+      "datei": "models/RP13.glb",
+      "ring": 9,
+      "frontbreite_m": 9.04709898254679,
+      "pivot_welt_xyz_m": [
+        463.0,
+        0.16,
+        -171.05
+      ],
+      "rotation_y_rad": -2.907337439995542,
+      "sperre_xz": [
+        [
+          467.4,
+          -172.1
+        ],
+        [
+          458.6,
+          -170.0
+        ],
+        [
+          461.4,
+          -158.3
+        ],
+        [
+          470.3,
+          -160.5
+        ]
+      ],
+      "tiefe_m": 12.0,
+      "lokal": [
+        [
+          -4.523549491273393,
+          -1.377284935489488e-14
+        ],
+        [
+          4.523549491273399,
+          -1.3872591848971206e-14
+        ],
+        [
+          4.515812204422154,
+          -12.03037572706655
+        ],
+        [
+          -4.651767387666265,
+          -11.956318838632775
+        ]
+      ],
+      "eg": [
+        [
+          -3.036,
+          0.54,
+          2.728,
+          2.419
+        ],
+        [
+          3.036,
+          0.54,
+          2.728,
+          2.419
+        ]
+      ],
+      "portal": [
+        0,
+        0,
+        1.35,
+        3.013
+      ],
+      "traufhoehe": 6.622,
+      "first": 12.376,
+      "oberfenster": [
+        [
+          -3.526,
+          4.147,
+          1.273,
+          1.882
+        ],
+        [
+          -2.015,
+          4.147,
+          1.273,
+          1.882
+        ],
+        [
+          2.015,
+          4.147,
+          1.273,
+          1.882
+        ],
+        [
+          3.526,
+          4.147,
+          1.273,
+          1.882
+        ]
+      ],
+      "giebel": [
+        [
+          -1.623,
+          6.965,
+          1.134,
+          1.442
+        ],
+        [
+          1.623,
+          6.965,
+          1.134,
+          1.442
+        ]
+      ],
+      "sha256": "4f6e1beb8f33fef666e41793e272dc13dec80fdeb19ccae5163800c01fe47dcd",
+      "dreiecke": 38180,
+      "bytes": 2937952,
+      "textur_max_px": 512,
+      "quelle": [
+        "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=41",
+        "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=60",
+        "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=173",
+        "https://pb.westfalenhoefe.de/lib/exe/fetch.php?media=wiki:kr_paderborn:paderborn_stadt:pdb161:x._pdb161_rathausplatz_4_.jpg",
+        "https://pb.westfalenhoefe.de/lib/exe/fetch.php?media=wiki:kr_paderborn:paderborn_stadt:pdb5.rathaus:x._luftbild_rathaus_pb_1930er.jpg",
+        "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0162"
+      ],
+      "belegt": "Anhäuser & Hammerschlag, Korsettgeschäft",
+      "vorschlag": "Bildzuordnung und Maßübertragung. Ein Obergeschoss, zwei Paare zur Platzseite, Giebel mit Krüppelwalm, links zwei Fenster und eine Gaube. Farben, Warenauswahl, Tuch, Leuchten und Relief sind Annahmen. Die Hofseite einschließlich der 3 Fenster ist ein eigener, historisch ungesicherter Entwurf. Die Form von Dachrinnen, Verbindungen und Rohrschellen ist eine Annahme. Der seitliche Abschluss ist an die Spielparzellen angepasst. Spulen, Träger und hängende Stoffproben sind Vorschläge. Die Seitenvitrine ist durch Nr. 11 verdeckt.",
+      "masse_m": [
+        9.04709898254679,
+        12.376,
+        12.0
+      ],
+      "pivot": "Frontmitte am Boden",
+      "ausrichtung": "Lokal +Z zum Platz, +Y nach oben.",
+      "aabb_lokal_m": [
+        [
+          -4.653017997741699,
+          0.0,
+          -12.483930587768555
+        ],
+        [
+          4.52367639541626,
+          13.048999786376953,
+          1.1710000038146973
+        ]
+      ],
+      "seite_links": {
+        "z_mitte_auslage": -2.389,
+        "breite": 1.854,
+        "sichtbar": "Vollständig nur in separat gerendertem Versatzversuch"
+      },
+      "materialien": [
+        {
+          "material": "RP13_Feld",
+          "mittlere_helligkeit_0_255": 141.2
+        },
+        {
+          "material": "RP13_Spitzenglas",
+          "mittlere_helligkeit_0_255": 105.5
+        },
+        {
+          "material": "RP13_Rahmen",
+          "mittlere_helligkeit_0_255": 196.4
+        },
+        {
+          "material": "RP13_Fasche",
+          "mittlere_helligkeit_0_255": 87.5
+        },
+        {
+          "material": "RP13_Werkstein",
+          "mittlere_helligkeit_0_255": 199.6
+        },
+        {
+          "material": "RP13_Leiste",
+          "mittlere_helligkeit_0_255": 135.9
+        },
+        {
+          "material": "RP13_Eisen",
+          "mittlere_helligkeit_0_255": 64.8
+        },
+        {
+          "material": "RP13_Zink",
+          "mittlere_helligkeit_0_255": 104.5
+        },
+        {
+          "material": "RP13_Tanne",
+          "mittlere_helligkeit_0_255": 58.3
+        },
+        {
+          "material": "RP13_Sockelleiste",
+          "mittlere_helligkeit_0_255": 67.0
+        },
+        {
+          "material": "RP13_Tuerholz",
+          "mittlere_helligkeit_0_255": 48.5
+        },
+        {
+          "material": "RP13_Schaufensterglas",
+          "mittlere_helligkeit_0_255": 177.6
+        },
+        {
+          "material": "RP13_Ladenglas",
+          "mittlere_helligkeit_0_255": 116.3
+        },
+        {
+          "material": "RP13_Dachziegel",
+          "mittlere_helligkeit_0_255": 87.9
+        },
+        {
+          "material": "RP13_First",
+          "mittlere_helligkeit_0_255": 87.0
+        },
+        {
+          "material": "RP13_Ziegel",
+          "mittlere_helligkeit_0_255": 80.0
+        },
+        {
+          "material": "RP13_Sockel",
+          "mittlere_helligkeit_0_255": 115.6
+        },
+        {
+          "material": "RP13_Fensterglas",
+          "mittlere_helligkeit_0_255": 85.5
+        },
+        {
+          "material": "RP13_Wohnglas",
+          "mittlere_helligkeit_0_255": 68.7
+        },
+        {
+          "material": "RP13_Laibung",
+          "mittlere_helligkeit_0_255": 84.8
+        },
+        {
+          "material": "RP13_Messing",
+          "mittlere_helligkeit_0_255": 168.1
+        },
+        {
+          "material": "RP13_Sandstein",
+          "mittlere_helligkeit_0_255": 162.1
+        },
+        {
+          "material": "RP13_Auslagenlicht",
+          "mittlere_helligkeit_0_255": 147.4
+        },
+        {
+          "material": "RP13_EG_Holz",
+          "mittlere_helligkeit_0_255": 61.9
+        },
+        {
+          "material": "RP13_EG_Metall",
+          "mittlere_helligkeit_0_255": 125.5
+        },
+        {
+          "material": "RP13_EG_Stoff",
+          "mittlere_helligkeit_0_255": 136.6
+        },
+        {
+          "material": "RP13_EG_Stein",
+          "mittlere_helligkeit_0_255": 78.9
+        },
+        {
+          "material": "RP13_EG_Glasur",
+          "mittlere_helligkeit_0_255": 147.3
+        },
+        {
+          "material": "RP13_EG_Papier",
+          "mittlere_helligkeit_0_255": 201.7
+        },
+        {
+          "material": "RP13_EG_Licht",
+          "mittlere_helligkeit_0_255": 235.8
+        },
+        {
+          "material": "RP13_EG_Samt",
+          "mittlere_helligkeit_0_255": 55.6
+        },
+        {
+          "material": "RP13_Hof_Stein",
+          "mittlere_helligkeit_0_255": 90.3
+        },
+        {
+          "material": "RP13_Hof_Holz",
+          "mittlere_helligkeit_0_255": 89.0
+        },
+        {
+          "material": "RP13_Hof_Feld",
+          "mittlere_helligkeit_0_255": 129.3
+        },
+        {
+          "material": "RP13_Dachanschluss",
+          "mittlere_helligkeit_0_255": 99.4
+        },
+        {
+          "material": "RP13_Auslage09",
+          "mittlere_helligkeit_0_255": 106.9
+        }
+      ],
+      "texel": 717312
+    },
+    {
+      "id": "RP11",
+      "anschrift": "Rathausplatz 11",
+      "datei": "models/RP11.glb",
+      "ring": 8,
+      "frontbreite_m": 11.229425630903872,
+      "pivot_welt_xyz_m": [
+        472.85,
+        0.16,
+        -173.45
+      ],
+      "rotation_y_rad": -2.898773814318335,
+      "sperre_xz": [
+        [
+          478.3,
+          -174.8
+        ],
+        [
+          467.4,
+          -172.1
+        ],
+        [
+          470.3,
+          -160.5
+        ],
+        [
+          481.1,
+          -163.1
+        ]
+      ],
+      "tiefe_m": 12.0,
+      "lokal": [
+        [
+          -5.614712815451912,
+          2.056044243518856e-14
+        ],
+        [
+          5.614712815451961,
+          2.0572210651086816e-14
+        ],
+        [
+          5.588887808053346,
+          -11.956978425546835
+        ],
+        [
+          -5.519427443326081,
+          -12.030000860260103
+        ]
+      ],
+      "eg": [
+        [
+          -4.18,
+          0.54,
+          2.478,
+          2.419
+        ],
+        [
+          -1.39,
+          0.54,
+          2.478,
+          2.419
+        ],
+        [
+          4.18,
+          0.54,
+          2.478,
+          2.419
+        ]
+      ],
+      "portal": [
+        1.398,
+        0,
+        1.35,
+        2.996
+      ],
+      "traufhoehe": 11.5,
+      "first": 17.05,
+      "oberfenster": [
+        [
+          -4.18,
+          4.03,
+          1.55,
+          1.87
+        ],
+        [
+          -4.18,
+          6.61,
+          1.55,
+          1.87
+        ],
+        [
+          -4.18,
+          9.19,
+          1.55,
+          1.87
+        ],
+        [
+          -1.39,
+          4.03,
+          1.55,
+          1.87
+        ],
+        [
+          -1.39,
+          6.61,
+          1.55,
+          1.87
+        ],
+        [
+          -1.39,
+          9.19,
+          1.55,
+          1.87
+        ],
+        [
+          1.39,
+          4.03,
+          1.55,
+          1.87
+        ],
+        [
+          1.39,
+          6.61,
+          1.55,
+          1.87
+        ],
+        [
+          1.39,
+          9.19,
+          1.55,
+          1.87
+        ],
+        [
+          4.18,
+          4.03,
+          1.55,
+          1.87
+        ],
+        [
+          4.18,
+          6.61,
+          1.55,
+          1.87
+        ],
+        [
+          4.18,
+          9.19,
+          1.55,
+          1.87
+        ]
+      ],
+      "giebel": [
+        [
+          -3.61,
+          12.04,
+          1.001,
+          1.15
+        ],
+        [
+          -1.21,
+          12.04,
+          1.001,
+          1.15
+        ],
+        [
+          1.21,
+          12.04,
+          1.001,
+          1.15
+        ],
+        [
+          3.61,
+          12.04,
+          1.001,
+          1.15
+        ]
+      ],
+      "sha256": "1115ff6bf411edc00c0823804337f4851250db21b2bcacfed75e0e0e93e3f4d0",
+      "dreiecke": 41775,
+      "bytes": 2998924,
+      "textur_max_px": 512,
+      "quelle": [
+        "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=41",
+        "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=132",
+        "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=140",
+        "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=172",
+        "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=177",
+        "https://pb.westfalenhoefe.de/lib/exe/fetch.php?media=wiki:kr_paderborn:paderborn_stadt:pdb161:x._pdb161_rathausplatz_4_.jpg",
+        "https://pb.westfalenhoefe.de/lib/exe/fetch.php?media=wiki:kr_paderborn:paderborn_stadt:pdb5.rathaus:x._luftbild_rathaus_pb_1930er.jpg",
+        "https://pb.westfalenhoefe.de/lib/exe/fetch.php?media=wiki:kr_paderborn:paderborn_stadt:pdb161:x._pdb161_rathausplatz_10_.jpg"
+      ],
+      "belegt": "Rathaus-Schänke, Paul Schmandt, Lebensmittel und Samenhandel",
+      "vorschlag": "Provisorischer Neubaukörper und Ladenaufteilung. Schalenwaage, gezeichnete Blüten auf Saatguttüten, Regale, Teller, Brezeln, Glocke und Beschläge sind freie Entwürfe. Die Hofseite einschließlich der 8 Fenster ist ein eigener, historisch ungesicherter Entwurf. Die Form von Dachrinnen, Verbindungen und Rohrschellen ist eine Annahme. Der seitliche Abschluss ist an die Spielparzellen angepasst. Saatgutschaufeln, Regalstützen und der Fliesenfries sind Vorschläge.",
+      "masse_m": [
+        11.229425630903872,
+        17.05,
+        12.0
+      ],
+      "pivot": "Frontmitte am Boden",
+      "ausrichtung": "Lokal +Z zum Platz, +Y nach oben.",
+      "aabb_lokal_m": [
+        [
+          -5.6156816482543945,
+          0.0,
+          -12.758485794067383
+        ],
+        [
+          5.615160942077637,
+          17.12506866455078,
+          0.4480000138282776
+        ]
+      ],
+      "materialien": [
+        {
+          "material": "RP11_Feld",
+          "mittlere_helligkeit_0_255": 186.4
+        },
+        {
+          "material": "RP11_Schiefer",
+          "mittlere_helligkeit_0_255": 77.1
+        },
+        {
+          "material": "RP11_Zink",
+          "mittlere_helligkeit_0_255": 104.9
+        },
+        {
+          "material": "RP11_Ziegel",
+          "mittlere_helligkeit_0_255": 78.6
+        },
+        {
+          "material": "RP11_Sockel",
+          "mittlere_helligkeit_0_255": 116.1
+        },
+        {
+          "material": "RP11_Wohnglas",
+          "mittlere_helligkeit_0_255": 69.3
+        },
+        {
+          "material": "RP11_Rahmen",
+          "mittlere_helligkeit_0_255": 200.2
+        },
+        {
+          "material": "RP11_Fensterglas",
+          "mittlere_helligkeit_0_255": 86.2
+        },
+        {
+          "material": "RP11_Fasche",
+          "mittlere_helligkeit_0_255": 141.4
+        },
+        {
+          "material": "RP11_Werkstein",
+          "mittlere_helligkeit_0_255": 200.5
+        },
+        {
+          "material": "RP11_Leiste",
+          "mittlere_helligkeit_0_255": 136.8
+        },
+        {
+          "material": "RP11_Eisen",
+          "mittlere_helligkeit_0_255": 65.1
+        },
+        {
+          "material": "RP11_Laibung",
+          "mittlere_helligkeit_0_255": 85.2
+        },
+        {
+          "material": "RP11_Tuerholz",
+          "mittlere_helligkeit_0_255": 54.5
+        },
+        {
+          "material": "RP11_Ladenglas",
+          "mittlere_helligkeit_0_255": 116.3
+        },
+        {
+          "material": "RP11_Messing",
+          "mittlere_helligkeit_0_255": 168.1
+        },
+        {
+          "material": "RP11_Sandstein",
+          "mittlere_helligkeit_0_255": 162.9
+        },
+        {
+          "material": "RP11_Schaufensterglas",
+          "mittlere_helligkeit_0_255": 177.6
+        },
+        {
+          "material": "RP11_Sockelleiste",
+          "mittlere_helligkeit_0_255": 76.1
+        },
+        {
+          "material": "RP11_Auslagenlicht",
+          "mittlere_helligkeit_0_255": 147.4
+        },
+        {
+          "material": "RP11_EG_Holz",
+          "mittlere_helligkeit_0_255": 64.3
+        },
+        {
+          "material": "RP11_EG_Metall",
+          "mittlere_helligkeit_0_255": 121.5
+        },
+        {
+          "material": "RP11_EG_Stoff",
+          "mittlere_helligkeit_0_255": 121.4
+        },
+        {
+          "material": "RP11_EG_Stein",
+          "mittlere_helligkeit_0_255": 116.5
+        },
+        {
+          "material": "RP11_EG_Glasur",
+          "mittlere_helligkeit_0_255": 137.2
+        },
+        {
+          "material": "RP11_EG_Papier",
+          "mittlere_helligkeit_0_255": 141.2
+        },
+        {
+          "material": "RP11_EG_Licht",
+          "mittlere_helligkeit_0_255": 235.8
+        },
+        {
+          "material": "RP11_EG_Samt",
+          "mittlere_helligkeit_0_255": 80.4
+        },
+        {
+          "material": "RP11_Hof_Stein",
+          "mittlere_helligkeit_0_255": 85.2
+        },
+        {
+          "material": "RP11_Hof_Holz",
+          "mittlere_helligkeit_0_255": 114.5
+        },
+        {
+          "material": "RP11_Hof_Feld",
+          "mittlere_helligkeit_0_255": 168.5
+        },
+        {
+          "material": "RP11_Dachanschluss",
+          "mittlere_helligkeit_0_255": 95.8
+        },
+        {
+          "material": "RP11_Auslage09",
+          "mittlere_helligkeit_0_255": 83.9
+        }
+      ],
+      "texel": 675840
+    },
+    {
+      "id": "RP09",
+      "anschrift": "Rathausplatz 9",
+      "datei": "models/RP09.glb",
+      "ring": 7,
+      "frontbreite_m": 15.134397906755314,
+      "pivot_welt_xyz_m": [
+        485.65,
+        0.16,
+        -176.60000000000002
+      ],
+      "rotation_y_rad": -2.9014216457296205,
+      "sperre_xz": [
+        [
+          493.0,
+          -178.4
+        ],
+        [
+          478.3,
+          -174.8
+        ],
+        [
+          481.1,
+          -163.1
+        ],
+        [
+          495.9,
+          -166.8
+        ]
+      ],
+      "tiefe_m": 12.0,
+      "lokal": [
+        [
+          -7.567198953377681,
+          -2.0382725181752435e-14
+        ],
+        [
+          7.567198953377633,
+          -2.0545881075485937e-14
+        ],
+        [
+          7.630630614545425,
+          -12.030210988356043
+        ],
+        [
+          -7.624683896310984,
+          -11.95686813013074
+        ]
+      ],
+      "eg": [
+        [
+          -0.514,
+          1.036,
+          1.302,
+          1.991
+        ],
+        [
+          1.092,
+          1.036,
+          1.302,
+          1.991
+        ],
+        [
+          6.178,
+          1.036,
+          1.302,
+          1.991
+        ]
+      ],
+      "portal": [
+        -4.178,
+        0.42,
+        1.916,
+        2.748
+      ],
+      "traufhoehe": 7.41,
+      "first": 15.76,
+      "oberfenster": [
+        [
+          -4.178,
+          4.41,
+          1.22,
+          2.246
+        ],
+        [
+          -0.514,
+          4.41,
+          1.22,
+          2.246
+        ],
+        [
+          1.092,
+          4.41,
+          1.22,
+          2.246
+        ],
+        [
+          6.178,
+          4.41,
+          1.22,
+          2.246
+        ]
+      ],
+      "giebel": [
+        [
+          -2.686,
+          7.927,
+          1.001,
+          1.824
+        ],
+        [
+          -1.368,
+          7.927,
+          1.001,
+          1.824
+        ],
+        [
+          1.368,
+          7.927,
+          1.001,
+          1.824
+        ],
+        [
+          2.686,
+          7.927,
+          1.001,
+          1.824
+        ]
+      ],
+      "luft": [
+        [
+          -2.024,
+          10.567,
+          0.793,
+          0.806
+        ],
+        [
+          2.024,
+          10.567,
+          0.793,
+          0.806
+        ]
+      ],
+      "seite": [
+        [
+          -4.54,
+          1.036,
+          1.18,
+          1.991
+        ],
+        [
+          -4.54,
+          4.41,
+          1.18,
+          2.246
+        ],
+        [
+          -2.131,
+          1.036,
+          1.18,
+          1.991
+        ],
+        [
+          -2.131,
+          4.41,
+          1.18,
+          2.246
+        ],
+        [
+          -0.695,
+          1.036,
+          1.18,
+          1.991
+        ],
+        [
+          -0.695,
+          4.41,
+          1.18,
+          2.246
+        ],
+        [
+          2.527,
+          1.036,
+          1.18,
+          1.991
+        ],
+        [
+          2.527,
+          4.41,
+          1.18,
+          2.246
+        ],
+        [
+          4.37,
+          1.036,
+          1.18,
+          1.991
+        ],
+        [
+          4.37,
+          4.41,
+          1.18,
+          2.246
+        ]
+      ],
+      "sha256": "5ffe946472d3912d138a9d7aee5e5c2ce7cf8180aeb572d32df89bde47d243bd",
+      "dreiecke": 29616,
+      "bytes": 2574912,
+      "textur_max_px": 512,
+      "quelle": [
+        "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=41",
+        "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=142",
+        "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0160",
+        "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0159",
+        "https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=22",
+        "https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=48"
+      ],
+      "belegt": "Familie Schöningh, linkes Portal, zwei Fensterpaare im Giebel, Krüppelwalm",
+      "vorschlag": "Lichte Maße, Teilung der verdeckten Fassade, Materialfarben, Möbel, Türdekoration, rückwärtiger Abschluss Die Hofseite einschließlich der 13 Fenster ist ein eigener, historisch ungesicherter Entwurf. Die Form von Dachrinnen, Verbindungen und Rohrschellen ist eine Annahme. Der seitliche Abschluss ist an die Spielparzellen angepasst.",
+      "pivot": "Frontmitte am Boden",
+      "ausrichtung": "Lokal +Z zum Platz, +Y nach oben.",
+      "masse_m": [
+        15.134397906755314,
+        15.76,
+        12.0
+      ],
+      "aabb_lokal_m": [
+        [
+          -7.979609966278076,
+          0.0,
+          -12.466965675354004
+        ],
+        [
+          7.63185453414917,
+          16.433000564575195,
+          0.9319999814033508
+        ]
+      ],
+      "materialien": [
+        {
+          "material": "RP09_Feld",
+          "mittlere_helligkeit_0_255": 182.0
+        },
+        {
+          "material": "RP09_Wohnglas",
+          "mittlere_helligkeit_0_255": 70.0
+        },
+        {
+          "material": "RP09_Rahmen",
+          "mittlere_helligkeit_0_255": 49.9
+        },
+        {
+          "material": "RP09_Quader",
+          "mittlere_helligkeit_0_255": 139.0
+        },
+        {
+          "material": "RP09_Steinprofil",
+          "mittlere_helligkeit_0_255": 156.5
+        },
+        {
+          "material": "RP09_Leiste",
+          "mittlere_helligkeit_0_255": 135.9
+        },
+        {
+          "material": "RP09_Eisen",
+          "mittlere_helligkeit_0_255": 64.8
+        },
+        {
+          "material": "RP09_Zink",
+          "mittlere_helligkeit_0_255": 104.5
+        },
+        {
+          "material": "RP09_Fensterglas",
+          "mittlere_helligkeit_0_255": 87.0
+        },
+        {
+          "material": "RP09_Sandstein",
+          "mittlere_helligkeit_0_255": 162.1
+        },
+        {
+          "material": "RP09_Werkstein",
+          "mittlere_helligkeit_0_255": 199.6
+        },
+        {
+          "material": "RP09_Sockel",
+          "mittlere_helligkeit_0_255": 115.6
+        },
+        {
+          "material": "RP09_Tanne",
+          "mittlere_helligkeit_0_255": 58.3
+        },
+        {
+          "material": "RP09_Dachziegel",
+          "mittlere_helligkeit_0_255": 82.7
+        },
+        {
+          "material": "RP09_First",
+          "mittlere_helligkeit_0_255": 69.3
+        },
+        {
+          "material": "RP09_Ziegel",
+          "mittlere_helligkeit_0_255": 80.0
+        },
+        {
+          "material": "RP09_Schaufensterglas",
+          "mittlere_helligkeit_0_255": 177.6
+        },
+        {
+          "material": "RP09_Auslagenlicht",
+          "mittlere_helligkeit_0_255": 147.4
+        },
+        {
+          "material": "RP09_Schattenfuge",
+          "mittlere_helligkeit_0_255": 58.3
+        },
+        {
+          "material": "RP09_Eiche",
+          "mittlere_helligkeit_0_255": 64.1
+        },
+        {
+          "material": "RP09_EG_Samt",
+          "mittlere_helligkeit_0_255": 50.0
+        },
+        {
+          "material": "RP09_EG_Holz",
+          "mittlere_helligkeit_0_255": 56.7
+        },
+        {
+          "material": "RP09_EG_Stoff",
+          "mittlere_helligkeit_0_255": 92.2
+        },
+        {
+          "material": "RP09_EG_Metall",
+          "mittlere_helligkeit_0_255": 129.9
+        },
+        {
+          "material": "RP09_EG_Licht",
+          "mittlere_helligkeit_0_255": 236.6
+        },
+        {
+          "material": "RP09_EG_Glasur",
+          "mittlere_helligkeit_0_255": 88.7
+        },
+        {
+          "material": "RP09_EG_Papier",
+          "mittlere_helligkeit_0_255": 64.2
+        },
+        {
+          "material": "RP09_EG_Stein",
+          "mittlere_helligkeit_0_255": 150.0
+        },
+        {
+          "material": "RP09_Hof_Stein",
+          "mittlere_helligkeit_0_255": 97.2
+        },
+        {
+          "material": "RP09_Hof_Holz",
+          "mittlere_helligkeit_0_255": 105.3
+        },
+        {
+          "material": "RP09_Hof_Feld",
+          "mittlere_helligkeit_0_255": 160.7
+        },
+        {
+          "material": "RP09_Dachanschluss",
+          "mittlere_helligkeit_0_255": 103.4
+        }
+      ],
+      "texel": 759808
+    },
+    {
+      "id": "RP19",
+      "datei": "cafe/RP19.glb",
+      "anschrift": "Rathausplatz 19",
+      "frontbreite_m": 11.13238518916769,
+      "tiefe_m": 12,
+      "pivot_welt_xyz_m": [
+        437.4,
+        0.16,
+        -164.75
+      ],
+      "rotation_y_rad": -2.89661399046293,
+      "sperre_xz": [
+        [
+          442.8,
+          -166.1
+        ],
+        [
+          432.0,
+          -163.4
+        ],
+        [
+          434.9104275,
+          -151.75829
+        ],
+        [
+          445.7104275,
+          -154.45829
+        ]
+      ],
+      "kamera_welt_xz": [
+        433.27689,
+        -181.24242
+      ],
+      "hoehe_oberkante_m": 17.6,
+      "modellstand": "Hinter den gefalteten Vorhängen stehen Tische mit Schirmlampen und Gedecken. Die seitlichen Eingänge haben Fliesen, Leuchten, profilierte Türblätter und einen Schwellenrost.",
+      "gewerbe": "Café Wiemuth",
+      "beleg": "Das Adressbuch nennt Wiemuth. Das Foto um 1940 zeigt die drei Fenster zwischen zwei Eingängen und die gerafften Vorhänge.",
+      "quellen_pdf_seiten": [
+        42,
+        173
+      ],
+      "zweck": "Ersatz für RP19 im Platzring mit Schild und Hof. Statt der früheren Schildvariante einsetzen.",
+      "einsatzort": "Rathausplatz 19, RING[12]",
+      "masse_m": [
+        11.13238518916769,
+        17.6,
+        12
+      ],
+      "pivot": "Frontmitte am Boden",
+      "ausrichtung": "Front +Z, oben +Y",
+      "quelle": [
+        "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0165",
+        "https://pb.westfalenhoefe.de/lib/exe/fetch.php?media=wiki:kr_paderborn:paderborn_stadt:pdb165:x._pdb165_2_.jpg",
+        "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=42",
+        "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=173"
+      ],
+      "lizenz": "CC0 1.0 für Eigenanteile",
+      "belegt": "Name Café Wiemuth und Position des Schriftbandes über den drei Fenstern nach Foto.",
+      "vorschlag": "Eigene nachgezeichnete Buchstaben, Farbton und Spationierung. Die Leuchte verdeckt je nach Blickwinkel einzelne Buchstaben. Die Hofseite einschließlich der 19 Fenster ist ein eigener, historisch ungesicherter Entwurf. Die Form von Dachrinnen, Verbindungen und Rohrschellen ist eine Annahme. Der seitliche Abschluss ist an die Spielparzellen angepasst.",
+      "offen": "Gestalt der Hofseite, Materialfarben, Leuchten und Datierung der Aufnahme.",
+      "ersetzt_git_blob": "81c133ad2601fd7fcd0fc31c5946709fed625d1e",
+      "sha256": "5be6ca22345c78d35c721550aaeecdc61097aa18f42dcbaf4e110859a8f19b7a",
+      "dreiecke": 30475,
+      "bytes": 2598676,
+      "textur_max_px": 1024,
+      "aabb_lokal_m": [
+        [
+          -5.56618070602417,
+          0.0,
+          -12.46500015258789
+        ],
+        [
+          5.626192569732666,
+          17.600000381469727,
+          0.9089999794960022
+        ]
+      ],
+      "materialien": [
+        {
+          "material": "RP19_Kalkgrau",
+          "mittlere_helligkeit_0_255": 161.0
+        },
+        {
+          "material": "RP19_Schiefer",
+          "mittlere_helligkeit_0_255": 76.2
+        },
+        {
+          "material": "RP19_Werkstein",
+          "mittlere_helligkeit_0_255": 199.9
+        },
+        {
+          "material": "RP19_Sandstein",
+          "mittlere_helligkeit_0_255": 162.4
+        },
+        {
+          "material": "RP19_Zink",
+          "mittlere_helligkeit_0_255": 104.6
+        },
+        {
+          "material": "RP19_Wohnglas",
+          "mittlere_helligkeit_0_255": 68.9
+        },
+        {
+          "material": "RP19_Rahmen",
+          "mittlere_helligkeit_0_255": 197.2
+        },
+        {
+          "material": "RP19_Leiste",
+          "mittlere_helligkeit_0_255": 136.5
+        },
+        {
+          "material": "RP19_Fensterglas",
+          "mittlere_helligkeit_0_255": 85.6
+        },
+        {
+          "material": "RP19_Ziegel",
+          "mittlere_helligkeit_0_255": 80.0
+        },
+        {
+          "material": "RP19_Sockel",
+          "mittlere_helligkeit_0_255": 115.8
+        },
+        {
+          "material": "RP19_Laibung",
+          "mittlere_helligkeit_0_255": 84.9
+        },
+        {
+          "material": "RP19_Eiche",
+          "mittlere_helligkeit_0_255": 64.3
+        },
+        {
+          "material": "RP19_Schild19",
+          "mittlere_helligkeit_0_255": 90.0
+        },
+        {
+          "material": "RP19_Tanne",
+          "mittlere_helligkeit_0_255": 58.5
+        },
+        {
+          "material": "RP19_Ladenglas",
+          "mittlere_helligkeit_0_255": 116.3
+        },
+        {
+          "material": "RP19_Spitzenglas",
+          "mittlere_helligkeit_0_255": 208.2
+        },
+        {
+          "material": "RP19_Eisen",
+          "mittlere_helligkeit_0_255": 64.9
+        },
+        {
+          "material": "RP19_Auslagenlicht",
+          "mittlere_helligkeit_0_255": 147.4
+        },
+        {
+          "material": "RP19_EG_Samt",
+          "mittlere_helligkeit_0_255": 49.5
+        },
+        {
+          "material": "RP19_EG_Holz",
+          "mittlere_helligkeit_0_255": 72.1
+        },
+        {
+          "material": "RP19_EG_Stoff",
+          "mittlere_helligkeit_0_255": 157.5
+        },
+        {
+          "material": "RP19_EG_Glasur",
+          "mittlere_helligkeit_0_255": 190.3
+        },
+        {
+          "material": "RP19_EG_Metall",
+          "mittlere_helligkeit_0_255": 129.0
+        },
+        {
+          "material": "RP19_EG_Stein",
+          "mittlere_helligkeit_0_255": 141.2
+        },
+        {
+          "material": "RP19_EG_Licht",
+          "mittlere_helligkeit_0_255": 237.7
+        },
+        {
+          "material": "RP19_EG_Papier",
+          "mittlere_helligkeit_0_255": 219.0
+        },
+        {
+          "material": "RP19_Hof_Stein",
+          "mittlere_helligkeit_0_255": 106.4
+        },
+        {
+          "material": "RP19_Hof_Holz",
+          "mittlere_helligkeit_0_255": 119.6
+        },
+        {
+          "material": "RP19_Hof_Feld",
+          "mittlere_helligkeit_0_255": 141.1
+        },
+        {
+          "material": "RP19_Dachanschluss",
+          "mittlere_helligkeit_0_255": 95.1
+        }
+      ],
+      "texel": 795904,
+      "ring": 12
+    }
+  ],
+  "lizenz": "CC0 1.0 für eigene Arbeiten, siehe LIZENZ.txt",
+  "offen": "Für t022 sechs Schnittflächen und zwei eingeschlossene Fensterdreiecke prüfen. Siehe Pruefung/Hof.md. Höhen und Spiellast vor Ort abnehmen.",
+  "schnittvorschlag": "Pruefung/hofschnitt09.json",
+  "helligkeit": "Schätzwert der Grundfarbe als sRGB-Helligkeit unter Einbezug von Textur und mittlerer Vertexfarbe, ohne Beleuchtung, AO-Karte oder Selbstleuchten.",
+  "fern": "fern/karte.json"
+}

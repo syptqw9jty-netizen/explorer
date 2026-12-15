@@ -1,0 +1,105 @@
+{
+  "kacheln": {
+    "t000": "ab6b91f811c7e0959044755868407d1ff5381211",
+    "t012": "1e8d4a7ec14f1a611d99671bf3c5b8f2330c4a51",
+    "t013": "dc73a4fa0c378e14961f258ccbe986509ce0c279",
+    "t022": "f843df3d27fe49546bbe0edd83e2fe0e05fbed25",
+    "t023": "28bc64a96dfd020a41747879266e06ee0a565a11",
+    "t028": "8b3867d9e597ad714c61901d508e436cc66b03cc"
+  },
+  "ueberdeckung": [
+    {
+      "id": "RP15",
+      "kachel": "t022",
+      "material": "Ziegel dunkel",
+      "projektion_m2": 78.2747,
+      "nach_rcut_m2": 0.0,
+      "indizes": [
+        208,
+        209,
+        210,
+        211
+      ],
+      "rest": []
+    },
+    {
+      "id": "RP09",
+      "kachel": "t022",
+      "material": "Ziegel dunkel",
+      "projektion_m2": 0.096,
+      "nach_rcut_m2": 0.0,
+      "indizes": [
+        227
+      ],
+      "rest": []
+    },
+    {
+      "id": "RP15",
+      "kachel": "t022",
+      "material": "Ziegel",
+      "projektion_m2": 9.5087,
+      "nach_rcut_m2": 0.0,
+      "indizes": [
+        466,
+        467,
+        468
+      ],
+      "rest": []
+    },
+    {
+      "id": "RP13",
+      "kachel": "t022",
+      "material": "Ziegel",
+      "projektion_m2": 6.8834,
+      "nach_rcut_m2": 0.0036,
+      "indizes": [
+        463,
+        464,
+        465,
+        466,
+        488
+      ],
+      "rest": [
+        488
+      ]
+    },
+    {
+      "id": "RP11",
+      "kachel": "t022",
+      "material": "Ziegel",
+      "projektion_m2": 4.6756,
+      "nach_rcut_m2": 4.6756,
+      "indizes": [
+        488
+      ],
+      "rest": [
+        488
+      ]
+    },
+    {
+      "id": "RP19",
+      "kachel": "t022",
+      "material": "Ziegel",
+      "projektion_m2": 57.4509,
+      "nach_rcut_m2": 0.0,
+      "indizes": [
+        447,
+        448,
+        449,
+        450
+      ],
+      "rest": []
+    },
+    {
+      "id": "RP09",
+      "kachel": "t023",
+      "material": "Ziegel dunkel",
+      "projektion_m2": 6.379,
+      "nach_rcut_m2": 0.0,
+      "indizes": [
+        32
+      ],
+      "rest": []
+    }
+  ]
+}

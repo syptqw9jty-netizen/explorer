@@ -1,0 +1,122 @@
+[
+  {
+    "links": "RP19",
+    "rechts": "RP17",
+    "winkel": 0,
+    "strahlen": 58650,
+    "fehlend": 0,
+    "kantenabstand_m": 0.059215341441459304
+  },
+  {
+    "links": "RP19",
+    "rechts": "RP17",
+    "winkel": -50,
+    "strahlen": 58650,
+    "fehlend": 0,
+    "kantenabstand_m": 0.059215341441459304
+  },
+  {
+    "links": "RP19",
+    "rechts": "RP17",
+    "winkel": 50,
+    "strahlen": 58650,
+    "fehlend": 0,
+    "kantenabstand_m": 0.059215341441459304
+  },
+  {
+    "links": "RP17",
+    "rechts": "RP15",
+    "winkel": 0,
+    "strahlen": 53380,
+    "fehlend": 0,
+    "kantenabstand_m": 0.0
+  },
+  {
+    "links": "RP17",
+    "rechts": "RP15",
+    "winkel": -50,
+    "strahlen": 53380,
+    "fehlend": 0,
+    "kantenabstand_m": 0.0
+  },
+  {
+    "links": "RP17",
+    "rechts": "RP15",
+    "winkel": 50,
+    "strahlen": 53380,
+    "fehlend": 0,
+    "kantenabstand_m": 0.0
+  },
+  {
+    "links": "RP15",
+    "rechts": "RP13",
+    "winkel": 0,
+    "strahlen": 37400,
+    "fehlend": 0,
+    "kantenabstand_m": 0.0
+  },
+  {
+    "links": "RP15",
+    "rechts": "RP13",
+    "winkel": -50,
+    "strahlen": 37400,
+    "fehlend": 0,
+    "kantenabstand_m": 0.0
+  },
+  {
+    "links": "RP15",
+    "rechts": "RP13",
+    "winkel": 50,
+    "strahlen": 37400,
+    "fehlend": 0,
+    "kantenabstand_m": 0.0
+  },
+  {
+    "links": "RP13",
+    "rechts": "RP11",
+    "winkel": 0,
+    "strahlen": 37400,
+    "fehlend": 0,
+    "kantenabstand_m": 0.0
+  },
+  {
+    "links": "RP13",
+    "rechts": "RP11",
+    "winkel": -50,
+    "strahlen": 37400,
+    "fehlend": 0,
+    "kantenabstand_m": 0.0
+  },
+  {
+    "links": "RP13",
+    "rechts": "RP11",
+    "winkel": 50,
+    "strahlen": 37400,
+    "fehlend": 0,
+    "kantenabstand_m": 0.0
+  },
+  {
+    "links": "RP11",
+    "rechts": "RP09",
+    "winkel": 0,
+    "strahlen": 41820,
+    "fehlend": 0,
+    "kantenabstand_m": 0.0
+  },
+  {
+    "links": "RP11",
+    "rechts": "RP09",
+    "winkel": -50,
+    "strahlen": 41820,
+    "fehlend": 0,
+    "kantenabstand_m": 0.0
+  },
+  {
+    "links": "RP11",
+    "rechts": "RP09",
+    "winkel": 50,
+    "strahlen": 41820,
+    "fehlend": 0,
+    "kantenabstand_m": 0.0
+  }
+]
