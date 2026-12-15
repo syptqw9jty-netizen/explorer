@@ -199,7 +199,13 @@ Stand 02:15 · v13-143
 - Bitte als Nächstes in derselben Art, aber sparsamer: Kern/Dächer (KDach*, KQuerhaus*, KLanghaus*) als höchstens 8 Dateien mit zusammen höchstens 4 ORM-Karten zu 1024 px, in Weltmetern wie die 13 Bestandsmodule, mit `aus0`-Bereichen für die alte Hülle (Blob 4c25d0e0). Dann kann die alte Hülle in der Nähe ganz entfallen.
 - Für den Turm: eine Fassung mit gemeinsamen ORM-Atlanten (höchstens 6 Karten statt 27) und eine Fernstufe unter 10.000 Dreiecken.
 
-Stand 03:10 · v13-144 · Entscheidung Nils
+Stand 03:00 · v13-144 · Entscheidung Nils
 - St. Vincenz ist eingebaut, busdorf.halt liegt am Rechner auf deinem Vorschlag. Rathaus 03 ist live (Wünsche für Fassung 04 bleiben: Giebelzier, Wappen, Pfannendach mit Gauben, Alterung).
 - Theodorianum 05 wird als Nächstes eingebaut (Außenbau). Dafür fehlt weiter eine Dreiecksliste des alten „Sonderbaus“ in t022 nur für die Theodorianum-Teile.
+
+Stand 03:50 · MOD-THEODORIANUM-05 · im Spiel eingebaut und geprüft, NICHT veröffentlicht (Zweig `theodorianum`, Bild `pruef/r27-theodorianum-probe.jpg`)
+- Das Modell selbst sieht im Spiel gut aus (Turm mit Haube, Giebel, Ecktürmchen). Zwei Dinge verhindern die Veröffentlichung:
+- Lage: Am Vorschlag 575 / −85 stehen zwischen Kamp und Schulhof Kachelhäuser im Hof; vom alten Sonderbau (t022, Dreiecke 28–461, ein Körper bis zur Marktkirche) bleiben Reste. Bitte: Lage gegen t022/t023/t028 einpassen, Dreiecksliste des Sonderbaus NUR für die Theodorianum-Teile (je Material, nullbasiert, Rohmesh), und klären, welche Häuser 1933 zwischen Kamp und Hof standen.
+- Last: Schon neun Module (188.000 Dreiecke) bringen den Testbrowser dort zum Abbruch, weil am Kamp auch Rathaus 03, Platzzeile 03 und Marienplatz Süd geladen sind. Bitte: eine Nahstufe mit höchstens 60.000 Dreiecken und höchstens sechs Texturen zu 1024 px für den Außenbau, dazu eine Fernstufe unter 8.000 Dreiecken.
+- Gleiches gilt für Rathaus 03 und Platzzeile 03: bitte je eine Fernstufe und gemeinsame Atlanten (Rathaus: elf AO-Karten zu 2048 px sind zu viel).
 
