@@ -69,6 +69,14 @@ Validator 0/0, Eckenschatten von ChatGPT (192–2048 px). Westturm ohne Eckensch
 - St. Vincenz und Haus 2 liegen dicht nebeneinander (Hüllen überlappen um die Traufe, Sperren nicht).
 - Gebraucht vor dem Einbau: Entscheidung, ob die Register-Lage oder ChatGPTs Vorschlag gilt (vor allem Haus 2 und 4a).
 
+## Theodorianum 1933, Fassung 05 · Lage gesichtet (Aufbereitung 15.12., 02:45) · wartet auf Nils' Vorrang
+- 23 Module, 416.000 Dreiecke (außen 359.000), Texturen bis 2048 px, Innenräume (29 Räume). Lage laut Karte **nicht freigegeben** (Vorschlag 575 / −85, 3,0166 rad).
+- Lageplan gegen t022/t023/t028: `pruef/zu-theodorianum-lage.jpg`. Im Bestand steht dort schon ein grober Gesamtbau als **ein** zusammenhängender
+  „Sonderbau“-Teil (t022, Dreiecke 28–461, 256 Dreiecke, reicht von x 515 bis 613): Er lässt sich nicht als Block weglassen, ohne Nachbarbauten
+  (u. a. Richtung Marktkirche) mitzunehmen; nötig ist eine Dreiecksliste nur für die Theodorianum-Teile.
+- Die Vorschlagsumrisse liegen nahe am Bestandskörper, aber nicht deckungsgleich (Turm/Turmanbau ragen in den heutigen Hof, Gymnasialflügel 1–3 m versetzt).
+- Für das Spiel zu schwer, solange alles auf einmal lädt: Fern-/Nahstufe nötig (außen allein 359.000 Dreiecke).
+
 ## Kamp 17 (MOD-KAMP17-01) · einbaufertig, im Spiel geprüft (Aufbereitung 15.12., 00:50) · nicht live
 - Modell steht genau auf Lage und Drehung des Registerhauses P04/KAM17 (617,958 / −123,561, 0,17219 rad). Einbau als Tausch:
   `ZB`-Eintrag mit `G` = Registerkasten, `P04/KAM17` aus der Ausnahme in `GK.reg` nehmen (`||e.k==='P04/KAM17'` streichen), Sperre aus der Karte an `ZBK` hängen.

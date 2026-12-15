@@ -2,6 +2,12 @@
 
 Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF.md` · Wegweiser: `WEGWEISER.md`
 
+## Am Busdorf: Nahdetails 02 (Aufbereitungs-Sitzung, 15.12. 02:55) · ohne neue Versionsnummer, nur drei Zubauten
+- MOD-BUSDORF-FACHWERK-02, MOD-KASSELER5-02, MOD-SYNAGOGE-MAUER-02 (Rahmen, Gesimse, Rinnen, Fallrohre, Geländer) als `w/zu/bd/*_02.glb`,
+  gleiche Lage wie die Häuser aus v13-141, `dep` auf das Haus, sichtbar bis 60 m. Eckenschatten wie geliefert.
+- Geprüft im Spiel (Prüfmodus, Tag, ohne Figuren, `pruef/zu-busdorf-nahdetails.jpg`): alle sechs Teile geladen und sichtbar, keine Seitenfehler.
+- Nicht eingebaut: Dachring 02 und Vincenz 02 (warten wie ihre 01-Fassungen). Nicht geprüft: Dämmerung, Umschalten im Gehen.
+
 ## KTX2 für v13-136/137 (Aufbereitungs-Sitzung, 14.12. 21:45) · ohne neue Versionsnummer, nur Dateitausch
 - 15 Dateien in `w/zu/` als KTX2 (Dom Nordwest, Langhaus Nord, Meinolphus, Sakristei, Ostchor, Hasenkamp, Dachreiter samt Fernstufen, Kamp 11, Kamp 15, Rathaus außen), `?v=2`.
   Code sonst unverändert. Dateien zusammen 40 → 69 MB, Grafikspeicher rund ein Viertel.
