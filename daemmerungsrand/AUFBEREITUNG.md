@@ -50,6 +50,25 @@ function kaAus(f,o){var i,q,L=null;for(i=0;i<ZB.length;i++)if(ZB[i].ka&&ZB[i].ka
 
 Nicht geprüft: Dämmerung, Kollision im Lauf, Figurenwege, Story-Punkte (`gemeinde.haus`, Pfeiler 1,04 m vor der neuen Sperre).
 
+## Am Busdorf, zweite Lieferung (21–00 Uhr) · geprüft (Aufbereitung 15.12., 01:45) · Lageentscheidung offen
+Häuser 2, 3, 4, 4a, 7/9, Nordmauer, Kasseler Straße 1/3, Busdorfkirche Westturm, Westvorhalle, Apostelportal, Gartensaum, Kronenbaum.
+Validator 0/0, Eckenschatten von ChatGPT (192–2048 px). Westturm ohne Eckenschatten geliefert: hier gebacken (sauber). Apostelportal: Backen misslang
+(Vorderseite schwarz, vermutlich Normalen nach innen), daher **unverändert** lassen. Lageplan: `pruef/zu-busdorf2-lage.jpg` (violett: Registerhäuser).
+- Die fünf Häuser ersetzen **Registerhäuser** (`GK.reg`), nicht Kachelblöcke. ChatGPTs Vorschlag weicht teils stark vom Register ab:
+
+| Lieferung | Register | Register-Mitte Front | Vorschlag | Versatz | Anmerkung |
+|---|---|---|---|---|---|
+| Haus 2 Mutterhaus | P05b/BU2 | 873,0 / −354,0 | 912,5 / −384,2 | **49,8 m** | ganz anderer Ort, Zuordnung klären |
+| Haus 3 Wohnhaus | P05b/BU3 | 911,0 / −389,0 | 913,5 / −395,9 | 7,3 m | Register ragt 57 m² in die Fahrbahn, Vorschlag nicht |
+| Haus 4 Diensttrakt | P05b/BU4 | 907,0 / −360,0 | 908,5 / −361,9 | 2,4 m | |
+| Haus 4a | P05b/BU4a | 939,0 / −365,6 | 940,7 / −385,4 | **19,9 m** | |
+| Haus 7/9 Gesellenhaus | P05b/BU7_9 | 945,0 / −395,0 | 944,1 / −396,0 | 1,3 m | |
+
+- Sperrflächen der neuen Häuser überschneiden sich weder untereinander noch mit v13-141 (Kasseler 5 und Mauer berühren sich, 0,09 m²).
+- Westturm und Westvorhalle ersetzen Dreiecke im eingebetteten Kirchenmodell P05a/Busdorf; ChatGPT liefert die Bereiche je Primitive (`einbau.alte_primitive`).
+- St. Vincenz und Haus 2 liegen dicht nebeneinander (Hüllen überlappen um die Traufe, Sperren nicht).
+- Gebraucht vor dem Einbau: Entscheidung, ob die Register-Lage oder ChatGPTs Vorschlag gilt (vor allem Haus 2 und 4a).
+
 ## Kamp 17 (MOD-KAMP17-01) · einbaufertig, im Spiel geprüft (Aufbereitung 15.12., 00:50) · nicht live
 - Modell steht genau auf Lage und Drehung des Registerhauses P04/KAM17 (617,958 / −123,561, 0,17219 rad). Einbau als Tausch:
   `ZB`-Eintrag mit `G` = Registerkasten, `P04/KAM17` aus der Ausnahme in `GK.reg` nehmen (`||e.k==='P04/KAM17'` streichen), Sperre aus der Karte an `ZBK` hängen.

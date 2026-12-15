@@ -78,10 +78,24 @@ for n, p in cfg.get('punkte', {}).items():
     x, z = px(*p); d.ellipse([x - 5, z - 5, x + 5, z + 5], fill=(0, 0, 0)); d.text((x + 7, z - 6), n, fill=(0, 0, 0))
 for i in range(-int(R), int(R) + 1, 10):   # 10-m-Raster
     d.line([px(mx + i, mz - R), px(mx + i, mz + R)], fill=(225, 225, 225)); d.line([px(mx - R, mz + i), px(mx + R, mz + i)], fill=(225, 225, 225))
+reg = json.load(open('/home/claude/explorer/daemmerungsrand/w/gk/reg.json'))
+regtreffer = []
+for e in reg:
+    g4 = e.get('g')
+    if not g4 or g4[1] > mx + R or g4[3] < mx - R or g4[0] > mz + R or g4[2] < mz - R: pass
+    if not g4: continue
+    x0, z0, x1, z1 = g4
+    if x1 < mx - R or x0 > mx + R or z1 < mz - R or z0 > mz + R: continue
+    d.rectangle([px(x0, z0), px(x1, z1)], outline=(150, 60, 170), width=2); d.text((px(x0, z0)[0] + 2, px(x0, z0)[1] + 2), e['k'], fill=(150, 60, 170))
+    for m in cfg['modelle']:
+        G = m['G']; gx = [p[0] for p in G]; gz = [p[1] for p in G]
+        ox = min(x1, max(gx)) - max(x0, min(gx)); oz = min(z1, max(gz)) - max(z0, min(gz))
+        if ox > .5 and oz > .5: regtreffer.append((m['name'], e['k'], e.get('n', ''), round(ox, 1), round(oz, 1)))
 d.text((6, 6), f"Kacheln: {', '.join(t['f'] for t in tiles)} · rot: Teil ganz im Grundriss · orange: ragt nur hinein · blau: Modellhülle · grün: Sperre · Raster 10 m", fill=(0, 0, 0))
 im.save(out)
 json.dump(dict(kacheln=[t['f'] for t in tiles], modelle={m['name']: dict(G=[[round(float(a), 3), round(float(b), 3)] for a, b in m['G']], hoehe=m['hoehe']) for m in cfg['modelle']}, treffer=bericht),
           open(out.rsplit('.', 1)[0] + '.json', 'w'), ensure_ascii=False, indent=1)
+for t in regtreffer: print('Register', t)
 for n, L in bericht.items():
     print('==', n)
     for e in sorted(L, key=lambda e: (e['kachel'], e['material'], e['bereich'][0])):
