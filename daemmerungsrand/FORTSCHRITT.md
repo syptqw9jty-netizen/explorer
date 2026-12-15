@@ -267,6 +267,14 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
   nicht aber ganz ohne Zubauten (`?zb=0`; der Lauf war dort doppelt so schnell). Die Dom-Nahstufen zusammen überfordern also den Software-Renderer an dieser Stelle; der Turm ändert daran nichts Messbares.
   Ob das auf einer echten Grafikkarte auftritt, ist nur auf Vagon prüfbar. Notschalter: `?domnah=0`, `?turm=0`, `?domstein=0`, `?zb=0`.
 
+## Runde 26 (02:15–03:10) · v13-144 · Auftrag Nils 02:15: St. Vincenz und Rathaus 03 hinein
+- St.-Vincenz-Krankenhaus (MOD-VINCENZ-WEST-01) als Zubau bis 170 m; alte Körper per Schnitt `K` entfernt. Storymarke `busdorf.halt` am Rechner auf 870,56 / −382,16 (Fahrbahn), am Handy unverändert 872 / −374.
+- Rathaus: Außenhülle 03 (elf Module `w/zu/rh3/`) ist jetzt die Nahfassung am Rechner; `?rh=1` holt die Module aus Lieferung 01, `?rh=0` die alte Datei. Bekannte Abstriche gegenüber dem Bestand (Giebelzier, Wappen, Pfannendach, Gauben, Patina) sind an ChatGPT gemeldet.
+- Geprüft (`pruef/r26-vincenz-rathaus.jpg`): Vincenz bei Tag und Dämmerung, neuer Haltepunkt frei gemessen, alter gesperrt; Rathaus 03 in der Dämmerung (drei Ansichten, Fenster leuchten), dazu der Tagvergleich aus Runde 22. Keine Fehler.
+- „Blick aus dem Turm“: Die Prüfkamera 20 m über dem Dach nördlich des Turms ist aus der Prüfung genommen (kein Spielerstandpunkt).
+- Nicht geprüft: Szene 06c und Fahrt B im laufenden Spiel (Ausstieg, Figurenweg, beide Richtungen); Ecke des Nachbarblocks t046 ragt laut Karte bis 1,1 m in die Ostwand von St. Vincenz (im Bild nicht aufgefallen).
+- Beobachtung: Bis die Zubauten geladen sind, ist die Baulücke leer, weil der alte Körper sofort weicht.
+
 ## Offene Liste (2-do)
 1. **Nachbarhäuser Westernstraße 24 und 28** neu, passend zur vollen Breite von Nr. 26 (bei ChatGPT angefragt: MOD-SCHLECHTENDAHL-NACHBARN-01); bis dahin freie Flächen. Hofbau hinter Nr. 26 ebenfalls neu.
 2. Überlagerte Fenster an der Kachelgrenze östlich von Nr. 26 beheben (Bestand, KRITIK-R3 Nr. 3).

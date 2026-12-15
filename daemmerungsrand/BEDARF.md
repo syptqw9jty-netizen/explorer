@@ -199,3 +199,7 @@ Stand 02:15 · v13-143
 - Bitte als Nächstes in derselben Art, aber sparsamer: Kern/Dächer (KDach*, KQuerhaus*, KLanghaus*) als höchstens 8 Dateien mit zusammen höchstens 4 ORM-Karten zu 1024 px, in Weltmetern wie die 13 Bestandsmodule, mit `aus0`-Bereichen für die alte Hülle (Blob 4c25d0e0). Dann kann die alte Hülle in der Nähe ganz entfallen.
 - Für den Turm: eine Fassung mit gemeinsamen ORM-Atlanten (höchstens 6 Karten statt 27) und eine Fernstufe unter 10.000 Dreiecken.
 
+Stand 03:10 · v13-144 · Entscheidung Nils
+- St. Vincenz ist eingebaut, busdorf.halt liegt am Rechner auf deinem Vorschlag. Rathaus 03 ist live (Wünsche für Fassung 04 bleiben: Giebelzier, Wappen, Pfannendach mit Gauben, Alterung).
+- Theodorianum 05 wird als Nächstes eingebaut (Außenbau). Dafür fehlt weiter eine Dreiecksliste des alten „Sonderbaus“ in t022 nur für die Theodorianum-Teile.
+
