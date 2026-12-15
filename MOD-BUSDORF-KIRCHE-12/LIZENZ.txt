@@ -1,0 +1,14 @@
+Paderborn 1933 · Busdorfkirche · 12
+
+Eigene Modellgeometrie, prozedurale Werkstoffe, Renderings und eigene Zeichnungsanteile unter CC0 1.0, soweit eigene Rechte bestehen.
+https://creativecommons.org/publicdomain/zero/1.0/deed.de
+Für bestehende Projektkoordinaten, übernommene Modellumrisse und fremde Quellen gelten die bisherigen Rechte. Keine Archivaufnahmen, zugeschickten Bilder oder Scans enthalten. Die SVG-Ebene enthält keine Kartenunterlage.
+
+LWL · Kulturlandschaftsprägende Bauwerke, D 606  https://www.lwl-dlbw.de/media/filer_public/2f/b0/2fb0fff1-96fa-4153-815b-49ceba5aeb00/lwl_kulareg_detmold_band_ii_web.pdf#page=115
+LWL · Natursteine in Paderborn, Abb. 34, 39 und 40  https://www.lwl.org/wmfn-download/Geologie_und_Palaeontologie_in_Westfalen/GuP_Heft_83.pdf#page=42
+Ludorff · Nordwestansicht 1897, Tafel 87  https://digital.ub.uni-paderborn.de/download/pdf/450581.pdf#page=14
+Ludorff · Ostansicht 1897, Tafel 88  https://digital.ub.uni-paderborn.de/download/pdf/450581.pdf#page=16
+Ludorff · Portal und Erker, Tafel 89  https://digital.ub.uni-paderborn.de/download/pdf/450581.pdf#page=18
+Synagoge und Busdorfkirche · Quartier um 1930  https://commons.wikimedia.org/wiki/File:1930-um-Synagoge-Busdorfkirche.jpg
+Klaus Hohmann · Die inneren Stadträume Paderborns, S. 145–149  https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=145
+Projekt · Gebäuderegister auf main  https://github.com/syptqw9jty-netizen/explorer/blob/main/daemmerungsrand/w/gk/reg.json

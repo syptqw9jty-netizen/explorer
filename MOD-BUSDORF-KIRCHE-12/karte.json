@@ -1,0 +1,548 @@
+{
+  "id": "MOD-BUSDORF-KIRCHE-12",
+  "stand": "15.12.2026",
+  "zweck": "Busdorfkirche St. Petrus und Andreas mit Kreuzgang · Fassung 12 · Nahstufe",
+  "einsatzort": "Paderborn, Am Busdorf · P05a/Busdorf, einschließlich P05b/Busdorf_Kreuzgang",
+  "dateien": [
+    {
+      "datei": "01-VORHALLE.glb",
+      "dreiecke": 34398,
+      "bytes": 3517188,
+      "sha256": "61120cb625654551a30d988f76c99a9e93541eddd38705e7ba2da00ca7079653",
+      "aabb_m": [
+        [
+          -4.9685,
+          -0.072,
+          -6.103
+        ],
+        [
+          4.9685,
+          13.553,
+          0.821
+        ]
+      ],
+      "teile": [
+        "Vorhalle",
+        "FluegelNord",
+        "FluegelSued",
+        "Vorhallendach",
+        "VorhalleExtra"
+      ]
+    },
+    {
+      "datei": "02-TURM.glb",
+      "dreiecke": 41153,
+      "bytes": 4257712,
+      "sha256": "9f96652eb23cdba4797928886d017ea28d6015a2a5b0e8fe6e7e7984f82abc4e",
+      "aabb_m": [
+        [
+          -4.17,
+          10.36,
+          -13.01
+        ],
+        [
+          4.17,
+          30.3257,
+          -4.59
+        ]
+      ],
+      "teile": [
+        "Glockenturm"
+      ]
+    },
+    {
+      "datei": "03-APOSTEL.glb",
+      "dreiecke": 39370,
+      "bytes": 3858312,
+      "sha256": "c039d482baf32ada8b970b99e7ed56b2373b991d2e399a5618576c10542f840f",
+      "aabb_m": [
+        [
+          -7.969,
+          -0.036,
+          -12.997
+        ],
+        [
+          -4.991,
+          6.361,
+          -12.1778
+        ]
+      ],
+      "teile": [
+        "Apostel"
+      ]
+    },
+    {
+      "datei": "04-HALLE.glb",
+      "dreiecke": 33744,
+      "bytes": 3632236,
+      "sha256": "5a69056370373e578dc3fa64cfc531f5085bbe822c1cc6c1ce8e7cb95ce663af",
+      "aabb_m": [
+        [
+          -12.6866,
+          -0.195,
+          -54.1825
+        ],
+        [
+          10.9825,
+          21.7555,
+          -4.984
+        ]
+      ],
+      "teile": [
+        "Halle",
+        "Streben"
+      ]
+    },
+    {
+      "datei": "05-FENSTER.glb",
+      "dreiecke": 34164,
+      "bytes": 2814884,
+      "sha256": "9a0025452e522cfa65197da5519027f69ec67dcbd81c0789258f307c5d92e464",
+      "aabb_m": [
+        [
+          -12.42,
+          0.807,
+          -35.744
+        ],
+        [
+          9.47,
+          12.2781,
+          -8.426
+        ]
+      ],
+      "teile": [
+        "MasswerkNord",
+        "MasswerkSued",
+        "MasswerkWest"
+      ]
+    },
+    {
+      "datei": "06-KAPELLEN.glb",
+      "dreiecke": 30852,
+      "bytes": 2519400,
+      "sha256": "ea867e2092d2022218f687a705ce8c4fc5bf211ca5c23123e9f0cb9592c34c4d",
+      "aabb_m": [
+        [
+          -12.861,
+          -0.004,
+          -72.945
+        ],
+        [
+          21.3925,
+          12.786,
+          -12.415
+        ]
+      ],
+      "teile": [
+        "Erker",
+        "Nordkapelle",
+        "Wasser"
+      ]
+    },
+    {
+      "datei": "07-OSTBAU.glb",
+      "dreiecke": 37264,
+      "bytes": 3768444,
+      "sha256": "4a42827f70f4f8b88a9e7f34499e85c41371cc1b008d0e3ae852aed1066ee45b",
+      "aabb_m": [
+        [
+          -11.2326,
+          -0.163,
+          -54.416
+        ],
+        [
+          11.3736,
+          30.3636,
+          -4.494
+        ]
+      ],
+      "teile": [
+        "Ostbau",
+        "Schallwerk"
+      ]
+    },
+    {
+      "datei": "08-CHOR.glb",
+      "dreiecke": 29050,
+      "bytes": 2559636,
+      "sha256": "561dcb1390954472012765bc91492b1149c1a46d44b7f3ff25630e7c86a69395",
+      "aabb_m": [
+        [
+          -11.06,
+          1.857,
+          -54.26
+        ],
+        [
+          11.06,
+          12.012,
+          -38.102
+        ]
+      ],
+      "teile": [
+        "MasswerkOst",
+        "Chordach"
+      ]
+    },
+    {
+      "datei": "09-DACH.glb",
+      "dreiecke": 32376,
+      "bytes": 2598740,
+      "sha256": "56e4465895df16754d864d238c146bb5c2a375b665bd462e03cf453ef9e9a40d",
+      "aabb_m": [
+        [
+          -10.944,
+          0.2635,
+          -66.622
+        ],
+        [
+          34.315,
+          21.801,
+          -0.4115
+        ]
+      ],
+      "teile": [
+        "Langhaus",
+        "First",
+        "Traufen"
+      ]
+    },
+    {
+      "datei": "10-KREUZGANG.glb",
+      "dreiecke": 35232,
+      "bytes": 3982116,
+      "sha256": "f2fa8aa6502791c65149041dd1f5ec443b11940669fc2b4b3b130b5407a753cb",
+      "aabb_m": [
+        [
+          9.021,
+          -0.139,
+          -73.534
+        ],
+        [
+          34.3325,
+          7.5675,
+          -24.748
+        ]
+      ],
+      "teile": [
+        "Kreuzgang"
+      ]
+    },
+    {
+      "datei": "11-ARKADEN.glb",
+      "dreiecke": 37944,
+      "bytes": 3607180,
+      "sha256": "5012083a7cc4270b34f437c99864601ce075452291d577ad3bdf8e5ea9be17a2",
+      "aabb_m": [
+        [
+          12.4236,
+          0.5745,
+          -64.7264
+        ],
+        [
+          32.6172,
+          3.5115,
+          -44.5327
+        ]
+      ],
+      "teile": [
+        "ArkadenNord",
+        "ArkadenOst"
+      ]
+    },
+    {
+      "datei": "12-HOF.glb",
+      "dreiecke": 26890,
+      "bytes": 2496560,
+      "sha256": "531ea6a5788581a26fa6b4eb9ed88dca2e620584d0e5f07c5cea4003060158cd",
+      "aabb_m": [
+        [
+          10.62,
+          0.023,
+          -73.594
+        ],
+        [
+          34.31,
+          7.689,
+          -24.811
+        ]
+      ],
+      "teile": [
+        "Hofmauer",
+        "Gangkapelle"
+      ]
+    },
+    {
+      "datei": "13-HELME.glb",
+      "dreiecke": 24488,
+      "bytes": 2050912,
+      "sha256": "f2c48a67be4ddd603505456bf82f46fe34006d3356e81becf80aee53767e57a0",
+      "aabb_m": [
+        [
+          -8.7039,
+          2.2462,
+          -62.8
+        ],
+        [
+          32.62,
+          35.621,
+          -4.5057
+        ]
+      ],
+      "teile": [
+        "Laterne",
+        "Bogen"
+      ]
+    }
+  ],
+  "pivot": [
+    963.6971,
+    0,
+    -375.2194
+  ],
+  "ausrichtung": {
+    "rotation_y_rad": -1.48365,
+    "einheit": "m, +Y oben, +Z Westfront. In der Quartiersansicht X minus 900, Z plus 385."
+  },
+  "masse_m": [
+    47.1935,
+    35.816,
+    74.415
+  ],
+  "grenzen_lokal": [
+    [
+      -12.861,
+      -0.195,
+      -73.594
+    ],
+    [
+      34.3325,
+      35.621,
+      0.821
+    ]
+  ],
+  "quelle": {
+    "LWL · Kulturlandschaftsprägende Bauwerke, D 606": "https://www.lwl-dlbw.de/media/filer_public/2f/b0/2fb0fff1-96fa-4153-815b-49ceba5aeb00/lwl_kulareg_detmold_band_ii_web.pdf#page=115",
+    "LWL · Natursteine in Paderborn, Abb. 34, 39 und 40": "https://www.lwl.org/wmfn-download/Geologie_und_Palaeontologie_in_Westfalen/GuP_Heft_83.pdf#page=42",
+    "Ludorff · Nordwestansicht 1897, Tafel 87": "https://digital.ub.uni-paderborn.de/download/pdf/450581.pdf#page=14",
+    "Ludorff · Ostansicht 1897, Tafel 88": "https://digital.ub.uni-paderborn.de/download/pdf/450581.pdf#page=16",
+    "Ludorff · Portal und Erker, Tafel 89": "https://digital.ub.uni-paderborn.de/download/pdf/450581.pdf#page=18",
+    "Synagoge und Busdorfkirche · Quartier um 1930": "https://commons.wikimedia.org/wiki/File:1930-um-Synagoge-Busdorfkirche.jpg",
+    "Klaus Hohmann · Die inneren Stadträume Paderborns, S. 145–149": "https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf?index=true#page=145",
+    "Projekt · Gebäuderegister auf main": "https://github.com/syptqw9jty-netizen/explorer/blob/main/daemmerungsrand/w/gk/reg.json"
+  },
+  "belegt": [
+    "Putz und Steineinfassungen, vier Giebel und Kreuzdach laut LWL. Osning-Sandstein am Portal.",
+    "1897 unterschiedlicher Stand der Osttürme. Zweiter hoher Helm erst 1964/65. West- und Südgang im Jahr 1933 bis auf niedrige Mauern abgetragen."
+  ],
+  "ableitung": [
+    "Helle gedämpfte Kalkhaut und freier Werkstein, geschlämmtes Mauerwerk am Kreuzgang. Der niedrigere Turmrest erhält stellenweise steinsichtige Oberflächen als Annahme. Kalte und warme Metallpatina, Blei, Holz, Glas, Tonziegel und Schiefer sind eigene Ausarbeitungen.",
+    "Kreuzdach mit Laterne nach historischem Umriss und modernem Fotovergleich. Seitenfenster der Vorhalle hochrechteckig nach Tafel 87. Neuzeittöne, genaue Fugen und Handwerksdetails sind keine gesicherten Tatsachen für 1933."
+  ],
+  "offen": [
+    "Farbuntersuchung Stand 1933, historische Dachwerkstoffe, Türen, Figuren und Geländeschnitt. Kein Kirchenschiff innen.",
+    "Quartiersplan ist Modellprojektion. Abgleich Mutterhaus BU2 mit Flurkarte, Kellerhals und Brunnen offen."
+  ],
+  "integration": "Alle 13 GLBs gemeinsam am einen Pivot setzen. Ersetzt in der Nahstufe den vollständigen Kirchenbau 09 einschließlich Vorhalle, Westturm, Apostelportal, Erker, Halle, Chor und Kreuzgang. Alten Kreuzgang nicht zusätzlich einsetzen. Wege, Garten und Bäume bleiben. Fernstufen erhalten. Gemeinsame Bilder nach Inhalt deduplizieren. Keine Spieländerung. Projektionsprüfung siehe unten.",
+  "modellkarte": "Busdorf_1933_Ebene.svg passt auf w/karte.jpg bei 2750 x 2250 Pixeln. Reine Begleitdatei. Stellproben R und Z nicht automatisch platzieren.",
+  "pruefung": {
+    "kirche": {
+      "dreiecke": 436925,
+      "nullflaechen": 0,
+      "aabb": [
+        [
+          -12.861,
+          -0.195,
+          -73.594
+        ],
+        [
+          34.3325,
+          35.621,
+          0.821
+        ]
+      ]
+    },
+    "quartier": {
+      "dreiecke": 1054074,
+      "nullflaechen": 0,
+      "aabb": [
+        [
+          -78.0,
+          -0.28041,
+          -68.0
+        ],
+        [
+          168.0,
+          35.621,
+          76.0
+        ]
+      ]
+    },
+    "texturen": [
+      [
+        "orm",
+        256,
+        4
+      ],
+      [
+        "Putz",
+        1024,
+        1024
+      ],
+      [
+        "PutzN",
+        1024,
+        1024
+      ],
+      [
+        "Mauer",
+        512,
+        512
+      ],
+      [
+        "MauerN",
+        512,
+        512
+      ],
+      [
+        "Stein",
+        512,
+        512
+      ],
+      [
+        "SteinN",
+        512,
+        512
+      ],
+      [
+        "Eiche",
+        256,
+        256
+      ],
+      [
+        "EicheN",
+        256,
+        256
+      ],
+      [
+        "Glas",
+        256,
+        256
+      ],
+      [
+        "Dach",
+        512,
+        512
+      ],
+      [
+        "DachN",
+        512,
+        512
+      ],
+      [
+        "Ton",
+        512,
+        512
+      ],
+      [
+        "TonN",
+        512,
+        512
+      ]
+    ],
+    "bytes_RGBA8_inkl_mips": 23423658,
+    "nachbarn_name_abstand_m_ueberdeckung_qm": [
+      [
+        "02 · Mutterhaus",
+        35.826,
+        0.0
+      ],
+      [
+        "03 · Wohnhaus",
+        44.953,
+        0.0
+      ],
+      [
+        "04 · Diensttrakt",
+        40.057,
+        0.0
+      ],
+      [
+        "04a · Schwesternhaus",
+        11.152,
+        0.0
+      ],
+      [
+        "07-09 · Gesellenhaus",
+        17.032,
+        0.0
+      ],
+      [
+        "Fachwerk",
+        93.882,
+        0.0
+      ],
+      [
+        "Gemeindehaus",
+        116.347,
+        0.0
+      ],
+      [
+        "St. Vincenz West",
+        62.557,
+        0.0
+      ],
+      [
+        "Synagoge",
+        95.872,
+        0.0
+      ],
+      [
+        "MOD-BUSDORF-08-KUESTEREI-01",
+        19.681,
+        0.0
+      ],
+      [
+        "MOD-BUSDORF-10-PFARRHAUS-01",
+        3.006,
+        0.0
+      ],
+      [
+        "MOD-BUSDORF-11-HARDEHAUSER-01",
+        5.65,
+        0.0
+      ],
+      [
+        "Remise 10 · Stellprobe",
+        20.008,
+        0.0
+      ]
+    ],
+    "glTF_Validator": "Alle 13 Module und Gesamtdatei ohne Fehler und Warnungen. Hinweise zu ungenutzten UV0 bei Vollfarben.",
+    "render": "Three.js r128, WebGL2 in Chromium, Richtungslicht und Hemisphäre. spiellicht.jpg und abend.jpg aus Modulgruppe. Sicht 1,70 m, 60 Grad.",
+    "kamera": [
+      [
+        -32,
+        1.7,
+        23
+      ],
+      [
+        -1,
+        12,
+        -14
+      ],
+      0,
+      false,
+      42,
+      [
+        -0.66,
+        0.86,
+        0.54
+      ]
+    ],
+    "geometrie_alt": 192748,
+    "faktor": 2.267,
+    "ao": "24 Richtungen je Ecke, Rampentextur R, G für Rauheit und B für Metall. Keine flächenbezogene Texeldichte zugesichert.",
+    "speicher": "14 unterschiedliche Bilder der Gesamtdatei, Teilmodule enthalten Wiederholungen. KHR_mesh_quantization für Normalen und Tangenten der Module, Positionen Float32."
+  },
+  "lizenz": "CC0 1.0 für eigene Anteile, siehe LIZENZ.txt"
+}
