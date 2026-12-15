@@ -1,0 +1,146 @@
+{
+  "id": "MOD-BUSDORF-10-PFARRHAUS-01",
+  "datei": "MOD-BUSDORF-10-PFARRHAUS-01.glb",
+  "zweck": "Am Busdorf 10 · Pfarrhaus",
+  "einsatzort": "Paderborn · Am Busdorf 10 · Pfarrhaus",
+  "stand": "15.12.2026",
+  "masse_m": [
+    10.7773,
+    10.61,
+    8.72
+  ],
+  "grenzen_lokal": [
+    [
+      -5.3886,
+      -0.195,
+      -8.46
+    ],
+    [
+      5.3886,
+      10.415,
+      0.26
+    ]
+  ],
+  "pivot": [
+    1035.2,
+    0,
+    -374.6
+  ],
+  "ausrichtung": {
+    "rotation_y_rad": -1.4451328898090352,
+    "einheit": "m, +Y oben, +Z Westfront im Kirchenmodell bzw. Hausfront. Einbaulage gemäß Register, Höhe lokal auf Gelände beziehen."
+  },
+  "huellrechteck_welt_xz": [
+    [
+      1034.267,
+      -379.914
+    ],
+    [
+      1035.617,
+      -369.221
+    ],
+    [
+      1044.269,
+      -370.314
+    ],
+    [
+      1042.918,
+      -381.006
+    ]
+  ],
+  "quelle": {
+    "Adressbuch 1933/34, PDF-Blatt 9, Am Busdorf": "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=9",
+    "Projektregister": "https://github.com/syptqw9jty-netizen/explorer/blob/b109bfe94fa53148a15ad4de34014bb7e6c7f7a5/daemmerungsrand/w/gk/reg.json"
+  },
+  "belegt": [
+    "Am Busdorf 10 im Straßenverzeichnis 1933/34. Busdorfpfarrgemeinde, ein Pfarrer im Haus."
+  ],
+  "ableitung": [
+    "Abmessungen, Lage und Höhenbezug aus P05b/BU10. Fensterflügel und Kämpfer, Türfüllungen, Sockel, Metall und Dachdetails sind Ausarbeitungen für die Nahansicht.",
+    "Öffnungspositionen der Hauptgeschosse und Firstrichtung nach dem jeweiligen LOD0, inklusive der rückwärtigen Tür. Die Adresse belegt keine konkrete Fassadengestalt."
+  ],
+  "vorschlag": [
+    "Abmessungen, Lage und Höhenbezug aus P05b/BU10. Fensterflügel und Kämpfer, Türfüllungen, Sockel, Metall und Dachdetails sind Ausarbeitungen für die Nahansicht.",
+    "Öffnungspositionen der Hauptgeschosse und Firstrichtung nach dem jeweiligen LOD0, inklusive der rückwärtigen Tür. Die Adresse belegt keine konkrete Fassadengestalt."
+  ],
+  "offen": [
+    "Parzellengrenzen, Höhenverlauf, Farbtöne, Fensterteilung und Rückseiten für 1933 offen. Im Spiel vor einem Austausch die Übergänge und Personenwege prüfen.",
+    "Arbeitsmodell nach Register bis eine historische Fassadenaufnahme vorliegt. Die Gleichsetzung mit einzelnen Räumen am Kreuzgang ist ungesichert."
+  ],
+  "integration": "Ersetzt ausschließlich P05b/BU10 LOD0. Gleicher Anker. Bestehende Fernstufen erhalten. Nicht auf den Altbau legen. Keine Spieländerung. Frontpunkte beziehen sich auf die Bestandswand.",
+  "pruefung": {
+    "dreiecke": 7504,
+    "nullflaechen": 0,
+    "materialien": 13,
+    "bytes": 1161948,
+    "sha256": "b83a1f2415b43e346e3732a597b02dc5fb76402fcf81ab9f456d2db196a3448e",
+    "licht": "Three.js r128 in Chromium WebGL2, Sonne und Hemisphäre, 60 Grad vertikal bei 1,70 m. Tag und Dämmerung auf dem Rechner geprüft. Keine Live-Spielabnahme.",
+    "kameras": {
+      "vorschau.jpg": {
+        "pos": [
+          -21,
+          16,
+          34.89999997615814
+        ],
+        "target": [
+          0,
+          4.659999984502792,
+          -4.100000023841858
+        ],
+        "ortho": 14.535699937939645,
+        "evening": false,
+        "range": 15,
+        "sun": null,
+        "studio": true
+      },
+      "spiellicht.jpg": {
+        "pos": [
+          -2.3709992599487304,
+          1.7,
+          12.095399948358535
+        ],
+        "target": [
+          0,
+          4.29704998165369,
+          0
+        ],
+        "ortho": null,
+        "evening": false,
+        "range": 11.628559950351717,
+        "sun": null,
+        "studio": false
+      },
+      "MOD-BUSDORF-10-PFARRHAUS-01-Abend.jpg": {
+        "pos": [
+          -2.3709992599487304,
+          1.7,
+          12.095399948358535
+        ],
+        "target": [
+          0,
+          4.29704998165369,
+          0
+        ],
+        "ortho": null,
+        "evening": true,
+        "range": 11.628559950351717,
+        "sun": null,
+        "studio": false
+      }
+    },
+    "ao": "16 Richtungen je Dreiecksecke, Distanzgewichtung 0,52 m. AO im Rotkanal einer ORM-Rampe über TEXCOORD_1 interpoliert, keine flächenaufgelöste 30-Texel-Karte. Bei Bedarf neu backen."
+  },
+  "lizenz": "Eigene Anteile CC0 1.0, siehe LIZENZ.txt",
+  "front_bestand_xz": [
+    [
+      1034.588,
+      -379.442
+    ],
+    [
+      1035.812,
+      -369.758
+    ]
+  ],
+  "altbestand_dreiecke": 2398,
+  "faktor": 3.13
+}
