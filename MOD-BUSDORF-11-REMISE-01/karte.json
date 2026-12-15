@@ -1,0 +1,53 @@
+{
+  "id": "MOD-BUSDORF-11-REMISE-01",
+  "datei": "MOD-BUSDORF-11-REMISE-01.glb",
+  "zweck": "Hardehauser Hof Am Busdorf 11 - klassizistische Remise mit Brunnenfassung",
+  "einsatzort": "Paderborn, Am Busdorf 11, Hofseite nördlich der Busdorfkirche",
+  "stand": "15.12.2026",
+  "einheit": "Meter, +Y oben, Hoffassade bei lokal +Z",
+  "masse_m": [21.6461, 6.782, 13.455],
+  "grenzen_lokal": [[-10.823, -0.077, -8.84], [10.823, 6.705, 4.615]],
+  "stellprobe": {
+    "status": "kein Registeranker vorhanden; nicht als endgültige Einbaulage behandeln",
+    "translation_xyz_m": [108.33, 0.0, -30.6],
+    "rotation_y_rad": 0.0,
+    "grenzen_welt_xz_m": [97.507, -39.44, 119.153, -25.985],
+    "abstand_hardehauser_haupthaus_m": 1.356,
+    "abstand_nordgarten_m": 0.445,
+    "abstand_chor_m": 20.348,
+    "ueberdeckung_m2": 0.0
+  },
+  "quelle": {
+    "Archäologie in Westfalen-Lippe 2013, Eva Manz, S. 137": "https://journals.ub.uni-heidelberg.de/index.php/aiw/article/download/26049/19765#page=5",
+    "Hardehauser Hof - Anlage und Grundstück": "https://www.hardehauser-hof.de/hardehauser-hof/",
+    "Fotobefund Hoffassade und Brunnen, J. Uwe Diedam, 24.08.2015": "https://commons.wikimedia.org/wiki/File:Remisengeb%C3%A4ude_Harderhauser_Hof.jpg"
+  },
+  "belegt": [
+    "Die klassizistische Remise wurde 1843/1846 neben dem 1734 errichteten Hardehauser Hof gebaut und bestand daher 1933.",
+    "Unter der östlichen Haushälfte liegen ältere, beim Neubau weitergenutzte Keller. Der Zugang erfolgt von Westen über einen langgestreckten Kellerhals an der Südwand.",
+    "Das Anwesen besteht aus Haupthaus, Remise und Freifläche; östliche und südliche Bruchsteinmauern schließen die Hofsituation.",
+    "Der Fotobefund von 2015 zeigt eingeschossigen Putzbau, rotes Walmdach, Hoffassade mit großem Rundbogen, rechteckigen Öffnungen und eine niedrige steinerne Brunnenfassung."
+  ],
+  "abgeleitet": [
+    "Arbeitsmaß 20,80 x 8,40 m, Traufe 4,12 m und First 6,62 m aus Proportionen des Fotos und den Kellerangaben; keine Vermessung.",
+    "Hoffassade mit tiefen Laibungen, Holzsprossen, Werksteinbänken, Traufprofil, Rinne und Fallrohren nach dem modernen Fotobefund räumlich ausgearbeitet.",
+    "Stellprobe rechtwinklig zum Haupthaus am nördlichen Hofabschluss. Sie wahrt in der Projektion Abstand zu Haupthaus, Nordgarten und Chor."
+  ],
+  "offen": [
+    "Kein Fassadenfoto aus dem Zieljahr 1933 ausgewertet. Umbauten zwischen 1933 und 2015 an Tor, Fensterachsen und Tür sind nicht ausgeschlossen.",
+    "Rückwand und Schmalseiten sind Arbeitsrekonstruktionen; ihre Öffnungen sind nicht historisch belegt.",
+    "Exakte Parzelleneinmessung, Geländehöhe, Kellerhals, historische Dachdeckung, Farbtöne und Position der Brunnenfassung im Jahr 1933 fehlen.",
+    "Der Fußweg zur Laurentiusgasse und die östliche beziehungsweise südliche Bruchsteinmauer sind nicht Bestandteil dieses Moduls."
+  ],
+  "integration": "Nur als neue Ergänzung verwenden. Nicht über das Haupthaus MOD-BUSDORF-11-HARDEHAUSER-01 legen. Bis zur Flurkarte die angegebene Stellprobe als austauschbaren Transform behandeln. Geländeanschluss und Weg zur Laurentiusgasse separat bauen.",
+  "pruefung": {
+    "dreiecke": 6388,
+    "nullflaechen": 0,
+    "materialien": 13,
+    "bytes": 990532,
+    "sha256": "d3829b9ec7452b0532da6b0ec470e1081cf15e3371503343a8bd2c43a7a65407",
+    "render": "Three.js r128 in Chromium WebGL2; Studio-, Augenhöhen- und Dämmerungsansicht tatsächlich gerendert.",
+    "ao": "16 Richtungen je Dreiecksecke, Distanzgewichtung 0,52 m; ORM-Rampe über TEXCOORD_1."
+  },
+  "lizenz": "Eigene Modellgeometrie und prozedurale Werkstoffe CC0 1.0; Foto nur verlinkt, nicht eingebettet."
+}
