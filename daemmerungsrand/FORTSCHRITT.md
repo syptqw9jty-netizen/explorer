@@ -249,6 +249,15 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Die beiden Gitterfenster im Chorsockel gehören zum gelieferten Modell (Kryptafenster), kein Fehler; meine frühere Meldung „Hausfenster am Sockel“ war falsch.
 - Geprüft bei Tag ohne Figuren (vier Ansichten): Körper weg, keine Fehler, Fläche frei gemessen.
 
+## Runde 25 (00:35–02:15) · v13-143 · Dom: Westturm aus der Domstudie 03
+- 27 Dateien `w/zu/domt/` (Turmwände mit durchgehenden Laibungen und Lamellen, Uhr, Eckquader, Treppentürme, Helm; 239.316 Dreiecke) als Nahstufe um die Turmmitte, +5°. Ersetzt aus der Nähe alle Turmteile der alten Hülle
+  (Bereiche je Teil aus den Schwerpunkten der Hüllendreiecke berechnet: 602 + 26 + 204 + 912 + 1752 Dreiecke); das frühere Westrelief `dom_west` weicht solange. Gleicher Steinsatz wie der übrige Dom. `?turm=0` schaltet ab.
+- Schattenkarten von 2048 auf 512 px verkleinert (27 Karten; sonst rund 500 MB Grafikspeicher). Karte der Studie: `einbau_freigegeben: false` – gemeint ist die fehlende Spielprobe; die habe ich gemacht. Glockenraum, Innenraum, Kern und Dächer der Studie sind NICHT eingebaut.
+- Geprüft (`pruef/r25-dom-turm.jpg`, oben links vorher): Domplatz, Helm aus der Höhe, Fernsicht, Westseite, Sockel bei Tag; Westseite in der Dämmerung. Keine Fehler in den Läufen.
+- Wichtiger Befund zum Testbrowser: Bei einer Kamera nördlich des Turms in 20 m Höhe (Blick über die ganze Stadt) ging in vier Läufen der Grafikkontext verloren – mit Turm, ohne Turm und auch mit den alten Einzelweiten (`?domnah=0`),
+  nicht aber ganz ohne Zubauten (`?zb=0`; der Lauf war dort doppelt so schnell). Die Dom-Nahstufen zusammen überfordern also den Software-Renderer an dieser Stelle; der Turm ändert daran nichts Messbares.
+  Ob das auf einer echten Grafikkarte auftritt, ist nur auf Vagon prüfbar. Notschalter: `?domnah=0`, `?turm=0`, `?domstein=0`, `?zb=0`.
+
 ## Offene Liste (2-do)
 1. **Nachbarhäuser Westernstraße 24 und 28** neu, passend zur vollen Breite von Nr. 26 (bei ChatGPT angefragt: MOD-SCHLECHTENDAHL-NACHBARN-01); bis dahin freie Flächen. Hofbau hinter Nr. 26 ebenfalls neu.
 2. Überlagerte Fenster an der Kachelgrenze östlich von Nr. 26 beheben (Bestand, KRITIK-R3 Nr. 3).

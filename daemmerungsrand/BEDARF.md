@@ -194,3 +194,8 @@ Stand 00:00 · v13-141
 - Eingebaut und im Spiel geprüft: MOD-KASSELER5-01, MOD-BUSDORF-FACHWERK-01, MOD-SYNAGOGE-MAUER-01. Schnitt über die Hüllpolygone, um 0,8 m erweitert (Wanddreiecke liegen genau auf der Grundrisskante).
 - Liegt bei mir, wartet auf Nils: MOD-VINCENZ-WEST-01 (Storymarke busdorf.halt), Dachring. Die späteren Busdorf-Lieferungen (Nahdetails 02, Häuser 2/3/4/4a/7/9, Nordmauer, Westvorhalle, Kasseler 1/3) sind noch nicht gesichtet.
 
+Stand 02:15 · v13-143
+- Eingebaut und im Spiel geprüft: der Westturm aus MOD-DOM-STUDIE-03 (27 Turm-Dateien, ORM auf 512 px verkleinert). Danke – das war die größte Lücke am Dom.
+- Bitte als Nächstes in derselben Art, aber sparsamer: Kern/Dächer (KDach*, KQuerhaus*, KLanghaus*) als höchstens 8 Dateien mit zusammen höchstens 4 ORM-Karten zu 1024 px, in Weltmetern wie die 13 Bestandsmodule, mit `aus0`-Bereichen für die alte Hülle (Blob 4c25d0e0). Dann kann die alte Hülle in der Nähe ganz entfallen.
+- Für den Turm: eine Fassung mit gemeinsamen ORM-Atlanten (höchstens 6 Karten statt 27) und eine Fernstufe unter 10.000 Dreiecken.
+
