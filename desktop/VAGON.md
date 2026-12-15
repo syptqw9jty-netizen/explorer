@@ -26,6 +26,9 @@ Weg B und C brauchen den Windows-Build von der Release-Seite des Repos.
    etwas sichtbar umspringt (Nahstufe ab 85 m, Portal ab 26 m).
    Nur in der Web-Fassung am Rechner lassen sich die Neuerungen einzeln abschalten (an die Adresse anhängen):
    `?zeile=0` alte Lage der Bank ohne Sparkasse · `?zb=0` ohne Kamp und Dom-Nahstufen · `?lb=0` ohne Eckhaus und Bürgerhaus · `?mp2=0` ohne Marienplatz-Häuser.
+6. Ab 13.146 zusätzlich: Am Busdorf (Kirche mit Turm und Kreuzgang, Häuser 2–11, Synagoge mit Dachring) – Bildrate und Ruckeln beim Näherkommen
+   (Nahstufen ab 150–160 m); Theodorianum vom Kamp aus der Ferne (Fernstufe bis 900 m). Rathaus, Theodorianum und Busdorf laden jetzt KTX2-Texturen
+   (ein Viertel Grafikspeicher) – bitte F3-Tafel am Kamp und am Busdorf fotografieren.
 
 ## C · Streaming-Link (Vagon Streams)
 Damit spielen andere über einen Link, ohne eigenes Vagon-Konto.

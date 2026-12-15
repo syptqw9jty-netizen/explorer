@@ -10,6 +10,18 @@ git checkout origin/aufbereitung -- daemmerungsrand/w/zu/bereit/eckhaus.glb
 git mv -f daemmerungsrand/w/zu/bereit/eckhaus.glb daemmerungsrand/w/zu/eckhaus.glb
 ```
 
+## v13-146 · Am Busdorf vollständig, KTX2, Theodorianum-Fernstufe (Aufbereitung 15.12., 07:30–10:30, Auftrag Nils „alles umsetzen“)
+- Häuser 2, 3, 4, 4a, 7/9 an der Lage der ChatGPT-Karte (Regel: ChatGPT-Modelle gelten als originalgetreu; Abstand zum Register 1,3–49,8 m),
+  Häuser 8, 10, 11, Kirche (Halle, Chor, Apostelportal 03, Westturm, Westportal) und Kreuzgang auf den Registerankern. Die zehn Registerhäuser entfallen (`GKWEG`).
+  Schnitt je Haus: Sperre der Karte bzw. Registergrundriss, 0,8 m gepuffert (`KK`); dieselben Flächen an `ZBK`.
+- Nordmauer, Dachring 01/02 (Höhe = Synagogenboden, `yh:3`), Vincenz 02 (`dep` auf Vincenz). Fernstufen (`*_fern.glb`, 256 px) bis 700 m, Kirche bis 900 m.
+- Nicht eingebaut: Kapellenerker (Detailersatz mit Schnittliste), Gartensaum, Klosterbäume, Kronenbaum, Nordgarten, Wege (Vorschläge), Apostelportal 01/02 (ersetzt durch 03),
+  Kasseler Straße 1/3 (Karte: „nicht als belegte Fassade einbauen“).
+- KTX2: siehe `w/zu/HERKUNFT.md`; `pz3/RP02…RP12` bewusst JPEG (geteilte Texturen).
+- Stauchungen: t046 an der Schnittkante von St. Vincenz (0,64 m), Kamp 11 (drei Hinterhausblöcke von t022, Daten aus der Nacht).
+- Gegenprobe ohne Einbau (`pruef/zu-busdorf-vorher.jpg`): um die alte Kirche standen Fensterrahmen ohne Wände (Reste geschnittener Kachelblöcke); jetzt verdeckt.
+  Östlich der Kirche (x ≈ 1050–1100) bleiben solche Reste – Bestand, nicht Teil dieses Einbaus.
+
 ## Ergebnis der Aufbereitungs-Sitzung 14.12. 20:45 – 15.12. 04:45
 Live (ohne eigene Versionsnummer, nur Dateien bzw. Zubauten): KTX2 für die 15 Dateien aus v13-136/137; Nahdetails 02 am Busdorf (Fachwerk, Gemeindehaus, Mauer).
 Live: **Kamp 17** mit Stauchung der Nachbarblöcke (`kaKlemm`, unten). Geprüft und dokumentiert: Am Busdorf zweite Lieferung
@@ -58,7 +70,7 @@ Validator 0/0. Alle mit 256-px-Eckenschatten geliefert (graue Flecken und Schlie
 - **Wie geliefert lassen:** Apostelportal 02 (Nachbacken macht den Bogen schwarz), Kapellenerker, Wege, Nordgarten, Klosterbäume (Kleinteile, Laub).
 - Lage nicht geprüft (Einbau liegt bei der Runden-Sitzung, St. Vincenz ist dort seit v13-144).
 
-## Am Busdorf, zweite Lieferung (21–00 Uhr) · geprüft (Aufbereitung 15.12., 01:45) · Lageentscheidung offen
+## Am Busdorf, zweite Lieferung (21–00 Uhr) · geprüft (Aufbereitung 15.12., 01:45) · **eingebaut v13-146, Lage nach Karte der Lieferung**
 Häuser 2, 3, 4, 4a, 7/9, Nordmauer, Kasseler Straße 1/3, Busdorfkirche Westturm, Westvorhalle, Apostelportal, Gartensaum, Kronenbaum.
 Validator 0/0, Eckenschatten von ChatGPT (192–2048 px). Westturm ohne Eckenschatten geliefert: hier gebacken (sauber). Apostelportal: Backen misslang
 (Vorderseite schwarz, vermutlich Normalen nach innen), daher **unverändert** lassen. Lageplan: `pruef/zu-busdorf2-lage.jpg` (violett: Registerhäuser).
@@ -195,3 +207,6 @@ Einbau in `hdTueren`/`hdGruppe`: `td=q.d+.047` und `O.scale.set(1,1,1)`. Verglei
 - `spiel/spieltest.mjs "<query>" präfix '<kameras>'` mit `SEITE=…`: echtes Spiel im Prüfmodus, feste Kameras. Für Zubauten eine Testkopie mit
   `window.__ZB=ZB` und `if(window.__zbt)zbTick()` im `__cam`-Zweig verwenden (sonst läuft `zbTick` in SwiftShader nur etwa jede Minute); Kamera-Feld `bis` wartet auf eine Bedingung.
 - `ktx2.mjs in out` (UASTC; `RDO=`, `MODUS=mix` für ETC1S-Farbkarten).
+- `klein.mjs in out [px]`: eingebettete Bilder auf höchstens 1024 px (vor KTX2, sonst werden stark gepackte JPEG-Lieferungen 4–10× größer).
+- `fern.mjs out.glb dreiecke px mod1.glb …` (`DROP=` Material-Regex, `SLOPPY=1`): Fernstufe aus mehreren Modulen – zusammenführen, Normalen neu, vereinfachen, Bilder klein, Glas dunkel und deckend.
+- `einbau_bd.py ein.html aus.html [test]`: Einbau v13-146 (Am Busdorf, Theodorianum-Fernstufe, Stauchungen t046/Kamp 11, `?v=2`); mit `test` die Prüfhaken.

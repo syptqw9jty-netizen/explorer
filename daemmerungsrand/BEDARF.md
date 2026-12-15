@@ -187,7 +187,7 @@ Stand 23:20 · MOD-RATHAUS-03 · im Spiel verglichen, NICHT veröffentlicht (`pr
 
 Stand 23:45 · v13-140
 - Eingebaut und im Spiel geprüft: MOD-MARIENPLATZ-SUED-02. Der alte Körper in t022 stand bis 8 m vor der neuen Flucht; ich habe ihn ganz geschnitten (Umriss 414,3–427,6 / −154,0 bis −169,3).
-- Fehler in der Lieferung: Schild „Café Wiemuth“ – der dritte Buchstabe ist in der Textur kaputt. Bitte neu ausgeben.
+- ~~Schild „Café Wiemuth“ – dritter Buchstabe kaputt~~ · Nachprüfung 15.12. (Aufbereitung): Bild `Schild19` (1024×128) und UV der Schildfläche sind in Lieferung und Spieldatei sauber, das „f“ ist vollständig. Keine Neuausgabe nötig; falls es im Spiel anders aussieht, bitte mit Bild melden.
 - Vor den drei Häusern liegt im Spiel Rasen statt Pflaster, und ein kleines Kachelhaus steht auf der Platzfläche (etwa 425 / −172). Bitte klären, was dort 1933 war.
 
 Stand 00:00 · v13-141

@@ -2,6 +2,23 @@
 
 Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF.md` · Wegweiser: `WEGWEISER.md`
 
+## v13-146 · Am Busdorf vollständig, KTX2, Fernstufe Theodorianum (Aufbereitungs-Sitzung, 15.12. 07:30–11:30, Auftrag Nils „alles umsetzen“)
+- Am Busdorf: Häuser 2, 3, 4, 4a, 7/9 (Lage nach Karte der Lieferung), 8, 10, 11, Busdorfkirche (Halle, Chor, Apostelportal 03, Westturm, Westportal), Kreuzgang,
+  Nordmauer, Dachring 01/02 der Synagoge, Nahdetails St. Vincenz 02. Zehn Registerhäuser entfallen (`GKWEG`), Schnitte `KK`, Sperren an `ZBK`.
+  Fernstufen für alle Häuser und die Kirche. Einzelheiten und was nicht eingebaut wurde: `AUFBEREITUNG.md`.
+- KTX2 für alle Busdorf-Nahstufen (auch die aus v13-141, jetzt `?v=2`), Rathaus 03 (`rh3`), Theodorianum (`theo`), `pz3/MP01`, `MP0305`, `RP19`.
+  `pz3/RP02…RP12` bleiben JPEG (geteilte Texturen, KTX2 hätte sie vervierfacht).
+- Theodorianum mit Fernstufe `theo/fern.glb` (900 m; eigene Fassung, ohne Meshopt/Quantisierung).
+- Stauchungen (`kl`): t046 an St. Vincenz, Kamp 11 (drei Hinterhausblöcke).
+- Version: `zbFertig` kennt Höhe `yh:2` (Boden am Haus) und `yh:3` (Synagogenboden); sw.js `v13-146-busdorf-ktx2`, Desktop 13.146.0.
+- Geprüft (Testbrowser, Prüfmodus Tag): alle Busdorf-Teile geladen und sichtbar, KTX2 aktiv, Stauchung t046 greift (10 Eckpunkte), keine Seitenfehler
+  (`pruef/zu-busdorf-v146*.jpg`, vorher `pruef/zu-busdorf-vorher.jpg`).
+- Dämmerung am Kamp in üblicher Einstellung: erstes Bild sauber (`pruef/v146-kamp-daemmerung.jpg`), danach ging der Testmaschine der Speicher aus.
+  Gegenprobe mit unverändertem v13-145 unter gleichen Bedingungen: stürzt ebenfalls ab, sogar vor dem ersten Bild. Grenze der Testmaschine, kein Rückschritt;
+  echte Aussage zum Grafikspeicher nur auf Vagon (`desktop/VAGON.md`, Punkt 6).
+- Fernstufen im Spiel geladen und sichtbar, keine Fehler (`pruef/v146-theodorianum-fern.jpg`, `pruef/v146-busdorf-fern.jpg`).
+- Café-Wiemuth-Schild nachgeprüft: Textur und UV sauber (siehe `BEDARF.md`).
+
 ## Kamp 17, Hotel Löffelmann (Aufbereitungs-Sitzung, 15.12. 02:15) · ohne neue Versionsnummer
 - MOD-KAMP17-01 als Zubau (`w/zu/kamp17.glb`) genau auf Lage und Drehung des Registerhauses P04/KAM17, das dafür entfällt (Ausnahme in `GK.reg` nur noch für KAM13).
   Schnitt `G` = Registerkasten, Sperre aus der Karte an `ZBK`.
