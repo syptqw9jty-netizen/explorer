@@ -292,14 +292,14 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 - Geprüft im Testbrowser (Lauf r79, Dämmerung, übliche Einstellung ohne Abschaltungen): kein Kontextverlust, 789 Texturen, 1,22 Mio. Dreiecke, alle Kamp-Häuser und das Theodorianum in der Nahstufe, Hof begehbar (Belegung 0), Baukörper gesperrt (1). Bild: `pruef/r28-theodorianum.jpg`.
 - Nicht geprüft: Bilder/s und Grafikspeicher auf echter Grafikkarte (nur Vagon), Umschalten beim Gehen, Figuren im Hof, erhöhte Fernblicke.
 - Taglauf r80 (übliche Einstellung): kein Kontextverlust, keine Fehler, 682 Texturen; Hof, Blick vom Kamp und Rückseite sauber (`pruef/r28-theodorianum-tag.jpg`).
-- Fernstufe `theo/fern.glb` (21.700 Dreiecke, 1,3 MB, von mir aus Wänden, Dach, Scheiben und Hofflächen der Lieferung vereinfacht; steht bis 330 m), damit das Gebäude aus der Ferne nicht fehlt.
-- Bekannte Mängel: Turmflügel ragt rund 7 m in den Nachbartrakt des alten Sonderbaus; Bauplastik, Figuren, Madonna-Details, Hofgitter und Innenräume der Lieferung sind noch nicht eingebaut; jenseits von 330 m fehlt das Gebäude.
+- Fernstufe versucht (`theo/fern.glb`, 21.700 Dreiecke, von mir vereinfacht): Die Datei wird im Testbrowser nie fertig geladen (Läufe r81–r84, kein Fehler, kein Ergebnis). Nicht veröffentlicht, liegt auf Zweig `theo-fern`.
+- Bekannte Mängel: Turmflügel ragt rund 7 m in den Nachbartrakt des alten Sonderbaus; Bauplastik, Figuren, Madonna-Details, Hofgitter und Innenräume der Lieferung sind noch nicht eingebaut; **keine Fernstufe: Der Altbestand ist dauerhaft ausgeblendet, aus mehr als 120 m fehlt das Gebäude, bis die Nahstufe lädt.**
 - KTX2 für Rathaus 03, Platzzeile 03 und Theodorianum: Umwandlung läuft im Arbeitsordner, noch nicht eingebaut und nicht geprüft.
 
 ## Abschluss der Nacht 14./15. Dezember (Stand 05:00)
 **Veröffentlicht (13.136 bis 13.145)**
 - Kamp 15 und 11 · Dom Nord und Ost (sieben Module) · Dom einheitlich (Stein, Dach, Werkstein über alle Teile) · Platzzeile 03 (Rathausplatz 2–12, 19) · Marienplatz 1, 3–5 ·
-  Busdorf Teil 1 (Kasseler 5, Fachwerk, Mauer) · Chorhaus am Ostchor entfernt · Dom-Turm (27 Module) · St. Vincenz mit verlegtem Haltepunkt · Rathaus 03 · Theodorianum mit Fernstufe, Althäuser entfernt · Texturen von Rathaus 03 und Platzzeile 03 auf 1024 px.
+  Busdorf Teil 1 (Kasseler 5, Fachwerk, Mauer) · Chorhaus am Ostchor entfernt · Dom-Turm (27 Module) · St. Vincenz mit verlegtem Haltepunkt · Rathaus 03 · Theodorianum (ohne Fernstufe), Althäuser entfernt · Texturen von Rathaus 03 und Platzzeile 03 auf 1024 px.
 **Nur auf Vagon prüfbar**
 - Bildrate, Grafikspeicher und Nachladeruckler. Der Testbrowser hat bei 13.144 am Kamp den Grafikkontext verloren; nach der Texturverkleinerung (13.145) nicht mehr. Ob eine echte Grafikkarte Reserven hat, zeigt erst Vagon.
 - Erhöhte Blicke über Dom und Stadt (im Testbrowser nicht haltbar), Umschalten zwischen Fern- und Nahstufe beim Gehen.
@@ -307,6 +307,7 @@ Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF
 **Schalter zum Eingrenzen (Web-Fassung am Rechner)**
 - `?zb=0` alle Zubauten · `?theo=0` · `?turm=0` · `?domnah=0` · `?domstein=0` · `?pz=0` · `?rh=1` (Rathaus 01) bzw. `?rh=0` (altes Rathaus) · `?mp2=0` · `?lb=0`.
 **Offen**
+- Theodorianum fehlt aus mehr als 120 m Entfernung (Lücke), weil die Fernstufe nicht lädt – als Nächstes beheben oder von ChatGPT liefern lassen. `?theo=0` stellt den Altbestand wieder her.
 - KTX2 für Rathaus 03, Platzzeile 03, Theodorianum (umgewandelt im Arbeitsordner, nicht eingebaut, nicht geprüft), danach Busdorf und Dom-Turm. Das ist der eigentliche Hebel gegen die Speicherlast.
 - Rathaus 03 ist schlichter als das alte Rathaus (Giebelzier, Wappen, Ziegeldach, Gauben, Patina) – Wünsche stehen in `BEDARF.md`.
 - Nicht eingebaut: Synagoge Dachring, Busdorf Häuser 2/3/4/4a/7/9, Nordmauer, Westvorhalle und Westturm der Busdorfkirche, Kasseler 1/3, Theodorianum Innenräume/Figuren/Madonna/Gitter, Domstudie Kern/Dächer/Innen/Glocken.
