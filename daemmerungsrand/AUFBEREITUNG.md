@@ -1,4 +1,4 @@
-# Aufbereitete Zulieferung · Stand 14.12.2026
+# Aufbereitete Zulieferung · Stand 16.12.2026
 
 Claude bereitet die Modelle von ChatGPT (Zweig `zulieferung`) für den Einbau vor. Regeln: `ZUSAMMENARBEIT.md`.
 **Dateien:** Zweig `aufbereitung`, Ordner `daemmerungsrand/w/zu/bereit/`. Sie liegen bewusst nicht auf `main`, damit die Pages-Seite
@@ -9,6 +9,72 @@ git fetch origin aufbereitung
 git checkout origin/aufbereitung -- daemmerungsrand/w/zu/bereit/eckhaus.glb
 git mv -f daemmerungsrand/w/zu/bereit/eckhaus.glb daemmerungsrand/w/zu/eckhaus.glb
 ```
+
+## 16.12. · Kamp 1933 (25 Häuser + Backhaus), Busdorfkirche 12, Rathausplatz Süd 10, Busdorf 11 · Aufbereitung 06:55–08:50
+Lieferungen seit v13-146 (`zulieferung` bis c69aae3, 06:46). Dateien auf `aufbereitung`, Ordner `w/zu/bereit/kamp|rp|bd/`, KTX2 unter `w/zu/bereit/ktx2/…`.
+Verfahren wie v13-146: Bilder ≤ 1024 px → Eckenschatten neu, wo grob oder fleckig → KTX2 (UASTC). Validator 0 Fehler (Warnungen wie geliefert: fehlende Tangenten),
+Dreiecke, Hülle, Materialien, Extras und Knoten gegen die Lieferung geprüft und **gleich** (`vergleich.py`; RP09: zwei unbenutzte Eckpunkte entfallen).
+
+- **Kamp, alle 25 Häuser:** ChatGPTs Eckenschatten (ein 1024er-Atlas fürs ganze Haus, 10–38 Texel/m) haben in jedem Haus einen grauen **Giebelfleck** (Rundfenster/Giebeldreieck)
+  und kaum Fensterleibungen. Neu gebacken je Material, Hauptkörper 1024 px (15–29 Texel/m, gleiche Auflösung wie geliefert, aber ohne Flecken); Giebelfleck weg, Leibungen und Gesimse sauber
+  (`pruef/zu-kamp-ao-1…5.jpg`, Spalten geliefert/aufbereitet). Grafikspeicher je Haus roh 17 → 23 MB, als KTX2 rund 6 MB.
+  Eine Probe mit 2048 px (Hauptkörper 33 Texel/m) brachte 39 MB je Haus und wurde verworfen (Kamp-Last, Regel ≤ 1024 px).
+- **Kamp 21 Hof (Backhaus):** Eckenschatten von ChatGPT sauber (40 Texel/m), nur Bilder 2048 → 1024 px.
+- **Fernstufen Kamp:** keine. Die Vereinfachung kommt wegen der Atlas-Nähte nicht unter 85 %, die grobe Variante zerstört die Fassade (`fern.mjs`, SLOPPY). Bis 150 m steht wie bisher der alte Körper.
+- **Busdorfkirche 12 (13 Module, 437.000 Dreiecke):** ORM 256 px für die ganze Kirche (Schlieren auf allen Wänden). Neu gebacken je Material und Modul (≤ 1024 px, 30 Texel/m),
+  die übrigen Module als Verdecker; Rauheit/Metall lagen im UV1-Atlas und werden je Material als Fläche übernommen (`aobake.py` erweitert).
+  Danach zu **einer Datei** zusammengeführt (`bd/kirche12.glb`, gleiche Bilder nur einmal: 228 → 146 Texturen). Grafikspeicher roh 215 MB (geliefert 140 MB in 13 Dateien), KTX2 rund 54 MB.
+  `pruef/zu-kirche12-eckenschatten.jpg`. **Schwer:** 437.000 Dreiecke an einem Ort; Fernstufe von v09 (`bd/kirche_fern.glb`) bleibt laut Karte gültig. Einbau = Tausch gegen die Kirchenteile aus v13-146, Entscheidung Nils.
+- **Rathausplatz Süd 10 (RP09, 11, 13, 15, 17, Café RP19, Sued_Fern):** Eckenschatten 144–512 px (14–17 Texel/m) neu gebacken (≤ 1024 px), `pruef/zu-rp19-eckenschatten.jpg`. Sued_Fern unverändert.
+- **Busdorf 11 Kellerhals, Remise:** Eckenschatten 256 px neu gebacken.
+- Nicht bearbeitet: Theodorianum 07 (eigene Runde nötig), Figurenstudien Jenny/Fritz/Paul/Nixdorf (Website, kein Spieleinbau).
+
+**Lage und Einbausatz Kamp** (`w/zu/bereit/kamp/EINBAU.js`, Werkzeug `einbausatz.py`): je Haus ein `ZB`-Eintrag (Lage aus der Karte, Schnitt `G` = Grundriss des Hauses bis 3 m Höhe),
+die ersetzten Registerhäuser für `GKWEG` (22; Kamp 5, 7, 9 stehen in der Schutzzone Rathausplatz, dort gibt es kein Registerhaus) und die Grundrisse für `ZBK`.
+Kachelblöcke aus t022, die nur über eine Wand hineinragen, werden wie bei Kamp 17 an die Hauswand gestaucht (`kl`, 8 Blöcke an Kamp 5, 10, 19, 24, 31, 32, 34, 1,7–6,6 m tief).
+Blöcke, die quer durch ein Haus laufen, bleiben dem Schnitt überlassen (wie heute beim Registerhaus). Abstände der Häuser untereinander: ChatGPTs Prüfbericht, kleinster Wert 5 cm.
+Geprüft als Geometrieprobe außerhalb des Spiels (Kachel mit Schnitt und Stauchung, Spiel-Licht): `pruef/zu-kamp-einbau-probe.jpg`, Lageplan `pruef/zu-kamp-einbau-west.jpg`.
+**Nicht geprüft:** im Spiel selbst (Testlauf mit allen 26 Häusern war nach 20 min Laden im Testbrowser noch nicht fertig und wurde abgebrochen), Dämmerung, Begehbarkeit, Kollision mit Kamp 1/3/11/15/17.
+
+| Datei in `bereit/` | Lieferung | Dreiecke | Eckenschatten (größtes Material) | Bilder · GPU roh | KTX2 Datei · GPU | Lage / Einbau |
+|---|---|---|---|---|---|---|
+| `bd/haus11_kellerhals.glb` | MOD-BUSDORF-11-KELLERHALS-01 | 2.218 | neu, 256-256 px → 1024 px (11-KELLERHALS-01_Bruchstein, 76 Texel/m) | 14 · 19 MB | 2,9 MB · ~5 MB |  |
+| `bd/haus11_remise.glb` | MOD-BUSDORF-11-REMISE-01 | 6.388 | neu, 256-256 px → 1024 px (11-REMISE-01_Pfanne, 52 Texel/m) | 19 · 37 MB | 4,7 MB · ~9 MB |  |
+| `kamp/kamp05.glb` | MOD-KAMP05-02 | 22.836 | neu, 1024-1024 px → 1024 px (Baukörper, 21 Texel/m) | 5 · 23 MB | 6,1 MB · ~6 MB | Registerhaus steht nicht (Schutzzone), 1 Block gestaucht |
+| `kamp/kamp07.glb` | MOD-KAMP07-02 | 14.668 | neu, 1024-1024 px → 1024 px (Baukörper, 26 Texel/m) | 5 · 23 MB | 5,2 MB · ~6 MB | Registerhaus steht nicht (Schutzzone) |
+| `kamp/kamp08.glb` | MOD-KAMP08-02 | 31.423 | neu, 1024-1024 px → 1024 px (Baukörper, 16 Texel/m) | 5 · 23 MB | 7,0 MB · ~6 MB | ersetzt P04/KAM8 |
+| `kamp/kamp09.glb` | MOD-KAMP09-02 | 21.521 | neu, 1024-1024 px → 1024 px (Baukörper, 24 Texel/m) | 5 · 23 MB | 5,9 MB · ~6 MB | Registerhaus steht nicht (Schutzzone) |
+| `kamp/kamp10.glb` | MOD-KAMP10-02 | 36.536 | neu, 1024-1024 px → 1024 px (Baukörper, 18 Texel/m) | 6 · 28 MB | 8,1 MB · ~7 MB | ersetzt P04/KAM10, 1 Block gestaucht |
+| `kamp/kamp12.glb` | MOD-KAMP12-02 | 19.884 | neu, 1024-1024 px → 1024 px (Baukörper, 24 Texel/m) | 5 · 23 MB | 6,1 MB · ~6 MB | ersetzt P04/KAM12 |
+| `kamp/kamp13.glb` | MOD-KAMP13-02 | 33.480 | neu, 1024-1024 px → 1024 px (Baukörper, 23 Texel/m) | 6 · 28 MB | 8,2 MB · ~7 MB | ersetzt P04/KAM13 |
+| `kamp/kamp14.glb` | MOD-KAMP14-02 | 17.679 | neu, 1024-1024 px → 1024 px (Baukörper, 24 Texel/m) | 5 · 23 MB | 5,3 MB · ~6 MB | ersetzt P04/KAM14 |
+| `kamp/kamp16.glb` | MOD-KAMP16-02 | 20.786 | neu, 1024-1024 px → 1024 px (Baukörper, 20 Texel/m) | 5 · 23 MB | 5,9 MB · ~6 MB | ersetzt P04/KAM16 |
+| `kamp/kamp18.glb` | MOD-KAMP18-02 | 24.761 | neu, 1024-1024 px → 1024 px (Baukörper, 16 Texel/m) | 5 · 23 MB | 5,9 MB · ~6 MB | ersetzt P04/KAM18 |
+| `kamp/kamp19.glb` | MOD-KAMP19-02 | 45.868 | neu, 1024-1024 px → 1024 px (Baukörper, 21 Texel/m) | 6 · 28 MB | 9,1 MB · ~7 MB | ersetzt P04/KAM19, 2 Block gestaucht |
+| `kamp/kamp21.glb` | MOD-KAMP21-02 | 22.020 | neu, 1024-1024 px → 1024 px (Baukörper, 20 Texel/m) | 5 · 23 MB | 5,8 MB · ~6 MB | ersetzt P04/KAM21 |
+| `kamp/kamp21_backhaus.glb` | MOD-KAMP21-HOF-01 | 9.397 | wie geliefert (128-864 px) | 14 · 13 MB | 2,2 MB · ~3 MB | Registerhaus steht nicht (Schutzzone) |
+| `kamp/kamp23.glb` | MOD-KAMP23-02 | 27.205 | neu, 1024-1024 px → 1024 px (Baukörper, 22 Texel/m) | 5 · 23 MB | 6,1 MB · ~6 MB | ersetzt P04/KAM23 |
+| `kamp/kamp24.glb` | MOD-KAMP24-02 | 13.558 | neu, 1024-1024 px → 1024 px (Baukörper, 28 Texel/m) | 5 · 23 MB | 5,3 MB · ~6 MB | ersetzt P04/KAM24, 1 Block gestaucht |
+| `kamp/kamp25.glb` | MOD-KAMP25-02 | 38.321 | neu, 1024-1024 px → 1024 px (Baukörper, 20 Texel/m) | 7 · 29 MB | 8,6 MB · ~7 MB | ersetzt P04/KAM25 |
+| `kamp/kamp26.glb` | MOD-KAMP26-02 | 15.340 | neu, 1024-1024 px → 1024 px (Baukörper, 22 Texel/m) | 4 · 22 MB | 5,6 MB · ~6 MB | ersetzt P04/KAM26 |
+| `kamp/kamp27.glb` | MOD-KAMP27-02 | 27.161 | neu, 1024-1024 px → 1024 px (Baukörper, 20 Texel/m) | 5 · 23 MB | 6,8 MB · ~6 MB | ersetzt P04/KAM27 |
+| `kamp/kamp28.glb` | MOD-KAMP28-02 | 27.444 | neu, 1024-1024 px → 1024 px (Baukörper, 18 Texel/m) | 5 · 23 MB | 6,7 MB · ~6 MB | ersetzt P04/KAM28 |
+| `kamp/kamp29.glb` | MOD-KAMP29-02 | 17.890 | neu, 1024-1024 px → 1024 px (Baukörper, 28 Texel/m) | 5 · 23 MB | 5,2 MB · ~6 MB | ersetzt P04/KAM29 |
+| `kamp/kamp30.glb` | MOD-KAMP30-02 | 23.133 | neu, 1024-1024 px → 1024 px (Baukörper, 20 Texel/m) | 5 · 23 MB | 5,9 MB · ~6 MB | ersetzt P04/KAM30 |
+| `kamp/kamp31.glb` | MOD-KAMP31-02 | 37.624 | neu, 1024-1024 px → 1024 px (Baukörper, 15 Texel/m) | 6 · 28 MB | 8,4 MB · ~7 MB | ersetzt P04/KAM31, 1 Block gestaucht |
+| `kamp/kamp32.glb` | MOD-KAMP32-02 | 13.433 | neu, 1024-1024 px → 1024 px (Baukörper, 29 Texel/m) | 5 · 23 MB | 5,0 MB · ~6 MB | ersetzt P04/KAM32, 1 Block gestaucht |
+| `kamp/kamp33.glb` | MOD-KAMP33-02 | 19.646 | neu, 1024-1024 px → 1024 px (Baukörper, 19 Texel/m) | 4 · 22 MB | 5,5 MB · ~6 MB | ersetzt P04/KAM33 |
+| `kamp/kamp34.glb` | MOD-KAMP34-02 | 26.068 | neu, 1024-1024 px → 1024 px (Baukörper, 20 Texel/m) | 5 · 23 MB | 6,0 MB · ~6 MB | ersetzt P04/KAM34, 1 Block gestaucht |
+| `kamp/kamp35.glb` | MOD-KAMP35-02 | 23.921 | neu, 1024-1024 px → 1024 px (Baukörper, 19 Texel/m) | 5 · 23 MB | 6,3 MB · ~6 MB | ersetzt P04/KAM35 |
+| `rp/RP09.glb` | MOD-RATHAUSPLATZ-SUED-10 | 29.616 | neu, 144-512 px → 1024 px (RP09_Feld, 38 Texel/m) | 39 · 44 MB | 7,4 MB · ~11 MB |  |
+| `rp/RP11.glb` | MOD-RATHAUSPLATZ-SUED-10 | 41.775 | neu, 144-512 px → 1024 px (RP11_Feld, 32 Texel/m) | 41 · 39 MB | 7,2 MB · ~10 MB |  |
+| `rp/RP13.glb` | MOD-RATHAUSPLATZ-SUED-10 | 38.180 | neu, 144-512 px → 1024 px (RP13_Feld, 45 Texel/m) | 42 · 27 MB | 5,9 MB · ~7 MB |  |
+| `rp/RP15.glb` | MOD-RATHAUSPLATZ-SUED-10 | 34.759 | neu, 144-512 px → 1024 px (RP15_Feld, 34 Texel/m) | 38 · 30 MB | 5,8 MB · ~7 MB |  |
+| `rp/RP17.glb` | MOD-RATHAUSPLATZ-SUED-10 | 25.494 | neu, 144-512 px → 1024 px (RP17_Feld, 34 Texel/m) | 38 · 28 MB | 4,7 MB · ~7 MB |  |
+| `rp/RP19.glb` | MOD-RATHAUSPLATZ-SUED-10 | 30.475 | neu, 144-512 px → 1024 px (RP19_Kalkgrau, 29 Texel/m) | 34 · 39 MB | 6,8 MB · ~10 MB |  |
+| `rp/Sued_Fern.glb` | MOD-RATHAUSPLATZ-SUED-10 | 2.605 | wie geliefert (- px) | 2 · 4 MB | 0,9 MB · ~1 MB |  |
+
+KTX2-Spalte: Dateigröße und geschätzter Grafikspeicher (BC7). Validator meldet bei KTX2 nur „Bildformat unbekannt“ (kennt KTX2 nicht), sonst 0/0.
 
 ## v13-146 · Am Busdorf vollständig, KTX2, Theodorianum-Fernstufe (Aufbereitung 15.12., 07:30–10:30, Auftrag Nils „alles umsetzen“)
 - Häuser 2, 3, 4, 4a, 7/9 an der Lage der ChatGPT-Karte (Regel: ChatGPT-Modelle gelten als originalgetreu; Abstand zum Register 1,3–49,8 m),
@@ -209,4 +275,8 @@ Einbau in `hdTueren`/`hdGruppe`: `td=q.d+.047` und `O.scale.set(1,1,1)`. Verglei
 - `ktx2.mjs in out` (UASTC; `RDO=`, `MODUS=mix` für ETC1S-Farbkarten).
 - `klein.mjs in out [px]`: eingebettete Bilder auf höchstens 1024 px (vor KTX2, sonst werden stark gepackte JPEG-Lieferungen 4–10× größer).
 - `fern.mjs out.glb dreiecke px mod1.glb …` (`DROP=` Material-Regex, `SLOPPY=1`): Fernstufe aus mehreren Modulen – zusammenführen, Normalen neu, vereinfachen, Bilder klein, Glas dunkel und deckend.
+- Ab 16.12.: `analyse.py` (Bilder, Grafikspeicher, Texel/m der Eckenschatten je Lieferung), `batch.py` (klein → Eckenschatten → Prüfung, `NUR=`, `FORCE=`, `MAXPX=`, `DICHTE=`, `TAG=`),
+  `ktx_batch.sh` (KTX2 für alle fertigen Dateien; Ausgabe muss auf `.glb` enden, sonst schreibt gltf-transform JSON mit losen Bildern), `zusammen.mjs out in…` (Module mit gemeinsamem Ursprung in eine Datei, Bilder dedupliziert),
+  `einbausatz.py` + `einbau_js.py` (Kamp: Schnitt, Stauchung, `ZB`/`GKWEG`/`ZBK`), `kachelprobe_neu.py` + `einbau_render.py` (Geometrieprobe), `vergleichsbild.py`, `kamptafeln.py`, `doku.py`.
+  `aobake.py`: Rauheit/Metall auf UV1 (wie bei Busdorfkirche 12) werden je Material als Fläche übernommen.
 - `einbau_bd.py ein.html aus.html [test]`: Einbau v13-146 (Am Busdorf, Theodorianum-Fernstufe, Stauchungen t046/Kamp 11, `?v=2`); mit `test` die Prüfhaken.

@@ -235,7 +235,18 @@ def main():
             m['occlusionTexture'] = {'index': len(j['textures']) - 1, 'texCoord': 1, 'strength': occ_alt.get('strength', a.staerke)}
             old = 'erledigt'
         if old != 'erledigt':
-            if old is not None:
+            if old is not None and old.get('texCoord', 0) == 1:
+                # Rauheit/Metall liegen im alten UV1-Atlas (wird neu erzeugt): je Material Median aus dem alten Atlas, als Fläche
+                tex = j['textures'][old['index']]; src = np.asarray(Image.open(io.BytesIO(g.img[tex['source']])).convert('RGB'))
+                Hh, Ww = src.shape[:2]; smp = []
+                for q in qs:
+                    a1 = q['p']['attributes'].get('TEXCOORD_1')
+                    if a1 is None: continue
+                    cuv = g.acc[a1].f()[q['I']].mean(1)
+                    smp.append(src[np.clip((cuv[:, 1] * Hh).astype(int), 0, Hh - 1), np.clip((cuv[:, 0] * Ww).astype(int), 0, Ww - 1)])
+                med = np.median(np.concatenate(smp), 0).astype(np.uint8) if smp else np.array([255, 255, 255], np.uint8)
+                gb = np.empty((size, size, 2), np.uint8); gb[:] = med[1:3]; sampler = tex.get('sampler')
+            elif old is not None:
                 tex = j['textures'][old['index']]
                 src = Image.open(io.BytesIO(g.img[tex['source']])).convert('RGB').resize((size, size), Image.BICUBIC)
                 gb = np.asarray(src)[:, :, 1:3]; sampler = tex.get('sampler')
@@ -252,7 +263,7 @@ def main():
                 samplers.append({'magFilter': 9729, 'minFilter': 9987, 'wrapS': 10497, 'wrapT': 10497}); sampler = len(samplers) - 1
             j.setdefault('textures', []).append({'sampler': sampler, 'source': len(j['images']) - 1})
             ti = len(j['textures']) - 1
-            pb['metallicRoughnessTexture'] = {'index': ti}
+            pb['metallicRoughnessTexture'] = {'index': ti, 'texCoord': 1} if (isinstance(old, dict) and old.get('texCoord', 0) == 1) else {'index': ti}
             if old is None:
                 pb.setdefault('roughnessFactor', 1.0); pb.setdefault('metallicFactor', 1.0)
             m['occlusionTexture'] = {'index': ti, 'texCoord': 1, 'strength': a.staerke}

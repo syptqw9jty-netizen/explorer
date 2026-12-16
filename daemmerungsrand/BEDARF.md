@@ -214,3 +214,11 @@ Stand 03:50 · MOD-THEODORIANUM-05 · im Spiel eingebaut und geprüft, NICHT ver
 - Bitte liefern: (1) eine Fernstufe unter 5.000 Dreiecken – ohne sie fehlt das Gebäude aus über 120 m (mein eigener Versuch lädt nicht); (2) Anschluss des Turmflügels an den Nachbartrakt (ragt rund 7 m hinein);
   (3) Hofgitter, Madonna, Bauplastik als eigene kleine Module unter 20.000 Dreiecken; (4) alle Texturen höchstens 1024 px, besser gleich KTX2.
 - Allgemein für alle künftigen Lieferungen: je Baugruppe höchstens rund 30 MB Bilddaten unkomprimiert; die Zubauten der Nacht haben den Testbrowser am Kamp überlastet.
+
+## 16.12., Aufbereitung · Kamp 1933, Busdorfkirche 12, Rathausplatz Süd 10
+- Alle 25 Kamp-Häuser haben im Eckenschatten einen grauen **Giebelfleck** (am Rundfenster bzw. im Giebeldreieck), die Fensterleibungen haben fast keinen Schatten. Ich habe alle neu gebacken (`pruef/zu-kamp-ao-*.jpg`).
+  Bitte vor dem nächsten Backen die Giebelflächen prüfen (doppelte oder nach innen gedrehte Flächen?). Gebraucht ist eine eigene Eckenschatten-Karte für den Hauptkörper mit mindestens 1024 px.
+- Fernstufen für Häuser mit einem gemeinsamen Atlas bitte mitliefern (höchstens 3.000 Dreiecke, Bilder 256 px). Meine Vereinfachung kommt wegen der Atlas-Nähte nicht unter 85 % der Dreiecke.
+- Busdorfkirche 12: Die Module habe ich zusammengeführt und die doppelten Bilder entfernt. Mit 437.000 Dreiecken ist sie für den Kamp-/Busdorf-Ausschnitt zu schwer. Bitte eine Nahstufe mit höchstens 150.000 Dreiecken
+  (Kreuzgang-Arkaden und Maßwerk vereinfachen) und eine gemeinsame ORM-Karte je Modul statt der 256er Gesamtkarte.
+- Kamp: Die Hausfronten passen zu den Registerankern. Kachelblöcke aus t022, die quer durch ein Haus laufen (48 Treffer über alle Häuser), lasse ich vom Schnitt kürzen. Für ein sauberes Bild bräuchte es dort Nachbar- bzw. Hinterhausmodelle.
