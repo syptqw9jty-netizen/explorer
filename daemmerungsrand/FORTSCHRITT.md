@@ -2,6 +2,14 @@
 
 Regeln und Arbeitsteilung: `ZUSAMMENARBEIT.md` · Bedarf an Zulieferung: `BEDARF.md` · Wegweiser: `WEGWEISER.md`
 
+## v13-147 · Kamp 1933 im Spiel (Rechner-Build 16.12. mittags, Auftrag Nils „Build, halbwegs sicher, mit den neuen Modellen“)
+- Kamp 1933: 25 Häuser + Backhaus aus `w/zu/bereit/ktx2/kamp/` (Aufbereitung 16.12.) als KTX2 nach `w/zu/kamp/`, Einbausatz `bereit/kamp/EINBAU.js` übernommen:
+  26 `ZB`-Einträge, 22 Registerhäuser P04/KAM8–35 in `GKWEG`, Grundrisse an `ZBK`, Stauchungen `kl` (t022/t032).
+- Bewusst nicht drin: Busdorfkirche 12 (437.000 Dreiecke, Tausch ist Entscheidung Nils), Rathausplatz Süd 10 und Busdorf 11 (keine Lage im Einbausatz).
+- Geprüft: Skript-Syntax, Dateien vorhanden. **Nicht im Spiel geprüft** (Testbrowser schafft den Kamp nicht, siehe 16.12. Aufbereitung) – erster echter Test auf Vagon.
+- Rückweg bei Problemen: Desktop 13.146.0 bleibt als Release bestehen.
+- Version: sw.js `v13-147-kamp1933`, Desktop 13.147.0.
+
 ## v13-146 · Am Busdorf vollständig, KTX2, Fernstufe Theodorianum (Aufbereitungs-Sitzung, 15.12. 07:30–11:30, Auftrag Nils „alles umsetzen“)
 - Am Busdorf: Häuser 2, 3, 4, 4a, 7/9 (Lage nach Karte der Lieferung), 8, 10, 11, Busdorfkirche (Halle, Chor, Apostelportal 03, Westturm, Westportal), Kreuzgang,
   Nordmauer, Dachring 01/02 der Synagoge, Nahdetails St. Vincenz 02. Zehn Registerhäuser entfallen (`GKWEG`), Schnitte `KK`, Sperren an `ZBK`.
