@@ -1,0 +1,5 @@
+Caspar Klein · Pilot 07 · 16. Dezember 2026
+
+Beide GLBs sind eigene KI-gestützte Rekonstruktionen für das Projekt Der Besucher. Die Geometrie, die PBR-Texturen, die Gelenke und die Animationen wurden für dieses Projekt erstellt und bearbeitet. Das ältere Körperrohmodell stammt aus einer Tripo-Generierung über Higgsfield mit synthetischen Ansichten. Details stehen in Credits.md. Die Vorschau stammt aus beiden Spielmodellen in Three.js. Die technischen Prüfberichte dokumentieren diese Dateien.
+
+Für die historischen Porträts gilt keine hier erteilte Lizenz. Die Archivfotos sind im Paket nicht enthalten. Die Herkunft und die Grenzen der Zuordnung stehen in QUELLEN.md. Diese Übergabe ist keine CC0-Freigabe. Die Nutzungsbedingungen der Generierungsdienste und Bildrechte vor einer öffentlichen Weitergabe prüfen.

@@ -1,0 +1,22 @@
+{
+  "id": "MOD-CASPAR-KLEIN-07",
+  "zweck": "Caspar Klein, Erzbischof von Paderborn, 1933. Vollständige Spielfigur mit zwei Stufen.",
+  "einsatzort": "Paderborn. Keine feste Position oder Szene zugewiesen.",
+  "masse_m": [
+    0.7197,
+    1.7513,
+    0.5292
+  ],
+  "pivot": "Zwischen den Sohlen, Y = 0",
+  "ausrichtung": "+Y oben, Blick +Z, Meter",
+  "dateien": {
+    "lod0": "Caspar_Klein_07_LOD0.glb",
+    "lod1": "Caspar_Klein_07_LOD1.glb",
+    "vorschau": "vorschau.jpg"
+  },
+  "quelle": "Projektmodell 07 mit historischen Porträts aus Paderborn. Siehe QUELLEN.md.",
+  "lizenz": "Eigene KI-gestützte Rekonstruktion aus dem Projekt. Keine CC0-Erklärung. Hinweise zu den Quellen und Nutzungsbedingungen in LIZENZ.txt und QUELLEN.md.",
+  "belegt_oder_vorschlag": "vorschlag",
+  "belegt": "Porträtzüge, Brillenform, Kollar, Soutane, Brustkreuz und Kette in den Bildvorlagen.",
+  "offen": "Historisch nicht vollständig belegt sind Profil, Hinterkopf, Körpermaße, Farben und Schmuckdetails. Test im Spiel und abschließende Sichtprüfung stehen aus."
+}

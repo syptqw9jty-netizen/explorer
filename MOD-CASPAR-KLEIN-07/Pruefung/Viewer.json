@@ -1,0 +1,34 @@
+[
+  {
+    "triangles": 59470,
+    "morph": 57,
+    "bones": 62,
+    "animations": [
+      "Avatar_Idle",
+      "Pruefung",
+      "Gehen",
+      "Gespraech",
+      "Fingerprobe"
+    ],
+    "Datei": "Caspar_Klein_07_LOD0.glb",
+    "Bytes": 4936676,
+    "Fehler": 0,
+    "Warnungen": 0
+  },
+  {
+    "triangles": 11761,
+    "morph": 57,
+    "bones": 62,
+    "animations": [
+      "Avatar_Idle",
+      "Pruefung",
+      "Gehen",
+      "Gespraech",
+      "Fingerprobe"
+    ],
+    "Datei": "Caspar_Klein_07_LOD1.glb",
+    "Bytes": 1402440,
+    "Fehler": 0,
+    "Warnungen": 0
+  }
+]
