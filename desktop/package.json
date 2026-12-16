@@ -21,10 +21,10 @@
     "directories": { "output": "dist", "buildResources": "build" },
     "files": ["main.js", "preload.js", "build/icon.png", "package.json"],
     "extraResources": [
-      { "from": "../daemmerungsrand", "to": "spiel", "filter": ["**/*", "!_pruef/**", "!**/*.md", "!**/.DS_Store"] }
+      { "from": "../daemmerungsrand", "to": "spiel", "filter": ["**/*", "!_pruef/**", "!pruef/**", "!**/*.md", "!**/.DS_Store"] }
     ],
     "asar": true,
-    "compression": "store",
+    "compression": "normal",
     "win": {
       "target": [{ "target": "nsis", "arch": ["x64"] }, { "target": "zip", "arch": ["x64"] }],
       "icon": "build/icon.ico"
