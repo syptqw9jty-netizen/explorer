@@ -1,0 +1,133 @@
+{
+  "id": "MOD-KAMP07-02",
+  "zweck": "Kamp 7 · Haus Bange · Grundfassung als Außenansicht",
+  "einsatzort": "Kamp 7, Paderborn · Hausmodell",
+  "datei": "Kamp_07.glb",
+  "datum": "16.12.2026",
+  "masse_m": [
+    5.9391,
+    9.912,
+    13.2155
+  ],
+  "reihenfolge": "X Breite / Y Höhe / Z Tiefe mit Überständen und Schornstein",
+  "pivot": "Mitte der Front am Modellboden",
+  "ausrichtung": "Meter, Y aufwärts, +Z zur Straße, X örtlich nach rechts",
+  "position_xyz": [
+    557.497,
+    0.16,
+    -127.069
+  ],
+  "rotation_y_rad": -0.588001217,
+  "register": "P04/KAM7",
+  "registermatrix_3x4": [
+    0.832051,
+    0,
+    -0.554699,
+    557.497,
+    0,
+    1,
+    0,
+    0,
+    0.554699,
+    0,
+    0.832051,
+    -127.069
+  ],
+  "frontpunkte_alt_xz": [
+    [
+      555.09237,
+      -128.67208
+    ],
+    [
+      559.90163,
+      -125.46592
+    ]
+  ],
+  "frontpunkte_neu_xz": [
+    [
+      555.13564,
+      -128.64324
+    ],
+    [
+      559.85836,
+      -125.49476
+    ]
+  ],
+  "wandbreite_m": 5.676,
+  "wandtiefe_m": 12.26,
+  "traufe_m": 6.5,
+  "first_m": 8.81,
+  "quelle": [
+    "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=25",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0060",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_hoefe",
+    "https://altertumsverein-paderborn.de/karten/",
+    "https://github.com/syptqw9jty-netizen/explorer/blob/2ff3906067a1c3dd9daf4a8f4f098930ad7aa736/daemmerungsrand/w/gk/reg.json",
+    "https://github.com/syptqw9jty-netizen/explorer/blob/2ff3906067a1c3dd9daf4a8f4f098930ad7aa736/daemmerungsrand/w/gk/m/P04/modelle_KAM7_LOD0.glb"
+  ],
+  "fundstelle": "Einwohnerbuch Paderborn 1933/34 · Straßenverzeichnis Kamp · PDF-Blatt 25 · S. 42 · Hausstellen-Nr. 60 · C34",
+  "lizenz": "Neue eigene Geometrie, Werkstoffe und Einzelansichten unter CC0 1.0. Vorhandene Projektdaten und externe Quellen sind ausgenommen.",
+  "belegt": "Das Adressbuch führt die Geschwister Bange. Die Hausstelle 60 wurde nach dem Krieg zwischen Nr. 5 und 9 aufgeteilt.",
+  "ableitung": "Fensterachsen und Haupteingang aus P04/KAM7 abgeleitet. Die Maße beziehen sich auf das Projekt. Breite einschließlich Rinnen um 1,8 % reduziert, um benachbarte Modellteile zu trennen.",
+  "vorschlag": "Ein schmales Haus mit Läden am Obergeschoss, einem Rundbogen, Holzrahmen, Briefkasten und einer Dachluke. Kloben, Bänder, Stützhaken und Riegel machen die Läden technisch lesbar.",
+  "offen": "Die Geschäftsnutzung, die sichtbaren Hölzer und die Hofflucht bleiben offen. Heutige Flurstücke taugen hier nur bedingt.",
+  "ersetzt": "P04/KAM7 als Austauschvorschlag. Altmodell vorher ausblenden. Noch kein Einbau.",
+  "licht": [
+    "Lampe",
+    "Wandlicht"
+  ],
+  "aufnahmen": {
+    "vorschau.jpg": "Studio, orthografisch",
+    "spiellicht.jpg": "Prüflicht mit Three.js r128 im lokalen EGL-Kontext, 60° vertikal und 1,70 m über dem lokalen Boden. Je ein Richtungs- und ein Hemisphärenlicht. Kein indirektes Licht.",
+    "abend.jpg": "Gleiche Kamera mit Dämmerung und aktiven Leuchtgruppen",
+    "detail.jpg": "Erdgeschoss in 1,70 m Augenhöhe",
+    "nah.jpg": "Nahaufnahme der Auslage oder des Eingangs"
+  },
+  "mittlere_helligkeit_srgb_0_255": {
+    "Bank": 171,
+    "Brett": 119,
+    "Dach": 80,
+    "Dachholz": 69,
+    "Eiche": 87,
+    "Eisen": 54,
+    "Fenster": 68,
+    "Gesims": 199,
+    "Griff": 112,
+    "Holz": 87,
+    "Kitt": 174,
+    "Kupfer": 91,
+    "Licht": 100,
+    "Messing": 149,
+    "Mörtel": 128,
+    "Opal": 217,
+    "Pfosten": 55,
+    "Putz": 180,
+    "Rauch": 58,
+    "Schatten": 36,
+    "Scheibe": 154,
+    "Sprosse": 205,
+    "Stein": 131,
+    "Tuch": 161,
+    "Tür": 72,
+    "Ziegel": 94,
+    "Zink": 118
+  },
+  "mittel_methode": "Arithmetischer Mittelwert der RGB-Grundtöne je Werkstoff über die erzeugten Flächen vor Beleuchtung, AO und Texturmodulation.",
+  "texturen": "Drei eingebettete JPEG-Atlanten mit je 1024 × 1024 Pixeln. Farbe, ORM mit AO in Rot und Normalen. Maximal 12 MiB pro Modell bei RGBA8 vor Mipmaps.",
+  "technik": "Sekundäre UV-Koordinaten für AO. 12 Halbkugelstrahlen je belegtem Texel. Leuchtwerte als abend_emissive_linear in den Materialdaten.",
+  "abstand_m": {
+    "5": 0.05147,
+    "9": 0.20658,
+    "3": 4.49995,
+    "11": 8.47367
+  },
+  "pruefgrenze": "Satz der trennenden Achsen mit konvexen X/Z-Hüllen aller 25 GLBs und der Nachbarn 1, 3, 11, 15 und 17. Bei 1 und 3 gelten die Rechtecke aus P04, bei 11, 15 und 17 die GLB-Hüllen der bisherigen Lageprobe. Werte beschreiben die Trennung in der Projektion. Boden, Nebengebäude, Gehwege, Spielereignisse und Kachel t022 sind separat zu prüfen.",
+  "dreiecke": 14668,
+  "bytes": 2272800,
+  "sha256": "8aebb16a67cf089c4085f7325adf97c26ebeb57f394f3fb05a678e024a8f8ef2",
+  "status": "Außenstudie zur Prüfung · Einbau und historische Freigabe offen",
+  "regelstand": 5,
+  "einbau_freigegeben": false,
+  "belegt_oder_vorschlag": "Beleg und Ableitung mit separat ausgewiesenem Entwurf",
+  "bearbeitungsblock": "Kamp_Nacht_28 · 04-Uhr-Abschlussrevision"
+}

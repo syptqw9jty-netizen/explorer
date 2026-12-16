@@ -1,0 +1,141 @@
+{
+  "id": "MOD-KAMP31-02",
+  "zweck": "Kamp 31 · Haus Kligge · Grundfassung als Außenansicht",
+  "einsatzort": "Kamp 31, Paderborn · Hausmodell",
+  "datei": "Kamp_31.glb",
+  "datum": "16.12.2026",
+  "masse_m": [
+    19.965,
+    16.352,
+    14.2104
+  ],
+  "reihenfolge": "X Breite / Y Höhe / Z Tiefe mit Überständen und Schornstein",
+  "pivot": "Mitte der Front am Modellboden",
+  "ausrichtung": "Meter, Y aufwärts, +Z zur Straße, X örtlich nach rechts",
+  "position_xyz": [
+    725.147,
+    0.16,
+    -158.867
+  ],
+  "rotation_y_rad": 0.408913059,
+  "register": "P04/KAM31",
+  "registermatrix_3x4": [
+    0.917553,
+    0,
+    0.397612,
+    725.147,
+    0,
+    1,
+    0,
+    0,
+    -0.397612,
+    0,
+    0.917553,
+    -158.867
+  ],
+  "frontpunkte_alt_xz": [
+    [
+      716.0724,
+      -154.93462
+    ],
+    [
+      734.2216,
+      -162.79938
+    ]
+  ],
+  "frontpunkte_neu_xz": [
+    [
+      716.0724,
+      -154.93462
+    ],
+    [
+      734.2216,
+      -162.79938
+    ]
+  ],
+  "wandbreite_m": 19.78,
+  "wandtiefe_m": 13.14,
+  "traufe_m": 10.82,
+  "first_m": 15.25,
+  "quelle": [
+    "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=25",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0090",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0089",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_hoefe",
+    "https://altertumsverein-paderborn.de/karten/",
+    "https://github.com/syptqw9jty-netizen/explorer/blob/2ff3906067a1c3dd9daf4a8f4f098930ad7aa736/daemmerungsrand/w/gk/reg.json",
+    "https://github.com/syptqw9jty-netizen/explorer/blob/2ff3906067a1c3dd9daf4a8f4f098930ad7aa736/daemmerungsrand/w/gk/m/P04/modelle_KAM31_LOD0.glb"
+  ],
+  "fundstelle": "Einwohnerbuch Paderborn 1933/34 · Straßenverzeichnis Kamp · PDF-Blatt 25 · S. 43 · Hausstellen-Nr. 90 · C67",
+  "lizenz": "Neue eigene Geometrie, Werkstoffe und Einzelansichten unter CC0 1.0. Vorhandene Projektdaten und externe Quellen sind ausgenommen.",
+  "belegt": "Hausstelle 90 entspricht Kampstraße 31 und nennt Kligge junior sowie ein Schrägluftbild der 1930er-Jahre. Die benachbarte Hausstelle 89 wird ebenfalls Kligge zugeordnet und liegt heute ebenfalls bei Kamp 31.",
+  "ableitung": "Fensterachsen und Haupteingang aus P04/KAM31 abgeleitet. Die Maße beziehen sich auf das Projekt.",
+  "vorschlag": "Die breite Registerfassade bleibt ohne erfundene Geschäftsauslage. Ergänzt werden einzelne Fenstergriffe, Türbänder, Klopfer, Rinnenkästen, Überläufe und Rohrschellen als reale Bauteile.",
+  "offen": "Schrägluftbild und Flurkarte müssen klären, ob der breite Registerkörper eine oder zwei historische Hausstellen abbildet. Zahl der Eingänge, Geschäftsnutzung und frühere Trennwand bleiben offen.",
+  "ersetzt": "P04/KAM31 als Austauschvorschlag. Altmodell vorher ausblenden. Noch kein Einbau.",
+  "licht": [
+    "Lampe",
+    "Wandlicht"
+  ],
+  "aufnahmen": {
+    "vorschau.jpg": "Studio, orthografisch",
+    "spiellicht.jpg": "Prüflicht mit Three.js r128 im lokalen EGL-Kontext, 60° vertikal und 1,70 m über dem lokalen Boden. Je ein Richtungs- und ein Hemisphärenlicht. Kein indirektes Licht.",
+    "abend.jpg": "Gleiche Kamera mit Dämmerung und aktiven Leuchtgruppen",
+    "detail.jpg": "Erdgeschoss in 1,70 m Augenhöhe",
+    "nah.jpg": "Nahaufnahme der Auslage oder des Eingangs"
+  },
+  "mittlere_helligkeit_srgb_0_255": {
+    "Bank": 171,
+    "Brett": 124,
+    "Dach": 59,
+    "Dachholz": 69,
+    "Eiche": 87,
+    "Eisen": 54,
+    "Fenster": 68,
+    "Gesims": 200,
+    "Griff": 112,
+    "Holz": 87,
+    "Kitt": 174,
+    "Kupfer": 91,
+    "Licht": 102,
+    "Messing": 149,
+    "Mörtel": 128,
+    "Opal": 217,
+    "Pfosten": 55,
+    "Putz": 210,
+    "Rauch": 58,
+    "Schatten": 36,
+    "Scheibe": 145,
+    "Sprosse": 205,
+    "Stein": 151,
+    "Tuch": 156,
+    "Tür": 64,
+    "Ziegel": 92,
+    "Zink": 118
+  },
+  "mittel_methode": "Arithmetischer Mittelwert der RGB-Grundtöne je Werkstoff über die erzeugten Flächen vor Beleuchtung, AO und Texturmodulation.",
+  "texturen": "Drei eingebettete JPEG-Atlanten mit je 1024 × 1024 Pixeln. Farbe, ORM mit AO in Rot und Normalen. Maximal 12 MiB pro Modell bei RGBA8 vor Mipmaps.",
+  "technik": "Sekundäre UV-Koordinaten für AO. 12 Halbkugelstrahlen je belegtem Texel. Leuchtwerte als abend_emissive_linear in den Materialdaten.",
+  "abstand_m": {
+    "33": 7.05233,
+    "29": 8.45095,
+    "24": 9.29757,
+    "26": 9.5625
+  },
+  "pruefgrenze": "Satz der trennenden Achsen mit konvexen X/Z-Hüllen aller 25 GLBs und der Nachbarn 1, 3, 11, 15 und 17. Bei 1 und 3 gelten die Rechtecke aus P04, bei 11, 15 und 17 die GLB-Hüllen der bisherigen Lageprobe. Werte beschreiben die Trennung in der Projektion. Boden, Nebengebäude, Gehwege, Spielereignisse und Kachel t022 sind separat zu prüfen.",
+  "dreiecke": 37624,
+  "bytes": 4222804,
+  "sha256": "caa2769175666e659983d325110ee3be3bdab25021cc82ae562707eb7191449b",
+  "status": "Außenstudie zur Prüfung · Einbau und historische Freigabe offen",
+  "regelstand": 5,
+  "einbau_freigegeben": false,
+  "belegt_oder_vorschlag": "Beleg und Ableitung mit separat ausgewiesenem Entwurf",
+  "bearbeitungsblock": "Kamp_Nacht_26 · 02-Uhr-Revision",
+  "zuordnung_status": "Offen: Hausstelle 89 führt ebenfalls Kampstraße 30 und liegt heute bei Kamp 31. Die Projektkörper KAM30/KAM31 dürfen ohne Katasterabgleich nicht als sichere Parzellengrenze gelesen werden.",
+  "zuordnungsquellen": [
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0089",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0090",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_hoefe"
+  ],
+  "historische_freigabe": false
+}

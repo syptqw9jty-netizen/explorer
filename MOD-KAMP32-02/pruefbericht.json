@@ -1,0 +1,125 @@
+{
+  "sha256": "89002337dfdb9d953ed39a351e3d8fcea59a5b27c584a8d78e231ba90fa097f5",
+  "bytes": 2159320,
+  "dreiecke": 13433,
+  "kleinste_flaeche_m2": 5.091139604829209e-05,
+  "ao_minmax": [
+    43,
+    255
+  ],
+  "masse_m": [
+    5.708,
+    9.668,
+    8.8055
+  ],
+  "materialien": 4,
+  "lichtgruppen": [
+    "Lampe",
+    "Wandlicht"
+  ],
+  "m": [
+    -0.93075,
+    0,
+    -0.365657,
+    768.559,
+    0,
+    1,
+    0,
+    0,
+    0.365657,
+    0,
+    -0.93075,
+    -165.525
+  ],
+  "h": [
+    [
+      774.17115,
+      -159.04487
+    ],
+    [
+      768.85843,
+      -156.9577
+    ],
+    [
+      765.81726,
+      -164.69875
+    ],
+    [
+      765.83474,
+      -164.74483
+    ],
+    [
+      765.85508,
+      -164.7786
+    ],
+    [
+      766.27861,
+      -165.14752
+    ],
+    [
+      767.95434,
+      -166.06317
+    ],
+    [
+      771.04792,
+      -166.81868
+    ],
+    [
+      771.08581,
+      -166.80778
+    ],
+    [
+      771.12998,
+      -166.78592
+    ]
+  ],
+  "abstand_m": {
+    "30": 1.02116,
+    "34": 3.88545,
+    "28": 9.66719,
+    "35": 15.0759
+  },
+  "bilder": [
+    {
+      "datei": "vorschau.jpg",
+      "pixel": [
+        900,
+        900
+      ],
+      "sha256": "1d82c6ed171ce54b009c500246be524268daaf9d9ec8e470d91e3b322a2bfac3"
+    },
+    {
+      "datei": "detail.jpg",
+      "pixel": [
+        1200,
+        760
+      ],
+      "sha256": "aa857ee98027b314806b4a73dab4410e338bd7f2f5aebcaebd165541d065a39a"
+    },
+    {
+      "datei": "spiellicht.jpg",
+      "pixel": [
+        1080,
+        900
+      ],
+      "sha256": "136931b1ef55999cd7557d644f7293f3f617fd1f91fda39ce7f1a018934314be"
+    },
+    {
+      "datei": "abend.jpg",
+      "pixel": [
+        1080,
+        900
+      ],
+      "sha256": "fa611d97ae28c74c9953e90276a9aef9c8b5762b161986a99a73c7bc3473d20d"
+    },
+    {
+      "datei": "nah.jpg",
+      "pixel": [
+        1100,
+        696
+      ],
+      "sha256": "75cd0780020fc329905158f81337813c3997287a9cffd11f00aa6acb58ffa184"
+    }
+  ],
+  "grenzen": "Satz der trennenden Achsen mit konvexen X/Z-Hüllen aller 25 GLBs und der Nachbarn 1, 3, 11, 15 und 17. Bei 1 und 3 gelten die Rechtecke aus P04, bei 11, 15 und 17 die GLB-Hüllen der bisherigen Lageprobe. Werte beschreiben die Trennung in der Projektion. Boden, Nebengebäude, Gehwege, Spielereignisse und Kachel t022 sind separat zu prüfen."
+}

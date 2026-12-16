@@ -1,0 +1,143 @@
+{
+  "id": "MOD-KAMP27-02",
+  "zweck": "Kamp 27 · Haus Hesse · Grundfassung als Außenansicht",
+  "einsatzort": "Kamp 27, Paderborn · Hausmodell",
+  "datei": "Kamp_27.glb",
+  "datum": "16.12.2026",
+  "masse_m": [
+    11.225,
+    12.032,
+    11.5104
+  ],
+  "reihenfolge": "X Breite / Y Höhe / Z Tiefe mit Überständen und Schornstein",
+  "pivot": "Mitte der Front am Modellboden",
+  "ausrichtung": "Meter, Y aufwärts, +Z zur Straße, X örtlich nach rechts",
+  "position_xyz": [
+    694.089,
+    0.16,
+    -147.372
+  ],
+  "rotation_y_rad": 0.345557161,
+  "register": "P04/KAM27",
+  "registermatrix_3x4": [
+    0.940887,
+    0,
+    0.338721,
+    694.089,
+    0,
+    1,
+    0,
+    0,
+    -0.338721,
+    0,
+    0.940887,
+    -147.372
+  ],
+  "frontpunkte_alt_xz": [
+    [
+      688.8953,
+      -145.50226
+    ],
+    [
+      699.2827,
+      -149.24174
+    ]
+  ],
+  "frontpunkte_neu_xz": [
+    [
+      688.8953,
+      -145.50226
+    ],
+    [
+      699.2827,
+      -149.24174
+    ]
+  ],
+  "wandbreite_m": 11.04,
+  "wandtiefe_m": 10.44,
+  "traufe_m": 6.5,
+  "first_m": 10.93,
+  "quelle": [
+    "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=25",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0087",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_hoefe",
+    "https://altertumsverein-paderborn.de/karten/",
+    "https://github.com/syptqw9jty-netizen/explorer/blob/2ff3906067a1c3dd9daf4a8f4f098930ad7aa736/daemmerungsrand/w/gk/reg.json",
+    "https://github.com/syptqw9jty-netizen/explorer/blob/2ff3906067a1c3dd9daf4a8f4f098930ad7aa736/daemmerungsrand/w/gk/m/P04/modelle_KAM27_LOD0.glb"
+  ],
+  "fundstelle": "Einwohnerbuch Paderborn 1933/34 · Straßenverzeichnis Kamp · PDF-Blatt 25 · S. 43 · Hausstellen-Nr. 87 · C64",
+  "lizenz": "Neue eigene Geometrie, Werkstoffe und Einzelansichten unter CC0 1.0. Vorhandene Projektdaten und externe Quellen sind ausgenommen.",
+  "belegt": "Für Nr. 27 ist Hesse mit Kaufmannsberuf verzeichnet. Hausstelle 87 nennt ein Foto des Wohn- und Geschäftshauses um 1920 mit Gaukirche und Liboriusbrunnen; Hausstelle 88 gehört zur historischen Nr. 29.",
+  "ableitung": "Fensterachsen und Haupteingang aus P04/KAM27 abgeleitet. Die Maße beziehen sich auf das Projekt.",
+  "vorschlag": "Unter drei Gauben liegen vier Vitrinen und ein mittiges Portal. Holzkisten, Dosen, Papierpakete und eine Balkenwaage sind reale, neutrale Geometrie ohne Sortimentsbehauptung.",
+  "offen": "Das Foto um 1920 muss direkt mit dem Modell verglichen werden. Die gemeinsame heutige Adresse der Hausstellen 87 und 88 belegt keine einheitliche Front im Jahr 1933.",
+  "ersetzt": "P04/KAM27 als Austauschvorschlag. Altmodell vorher ausblenden. Noch kein Einbau.",
+  "licht": [
+    "Auslage",
+    "Lampe",
+    "Wandlicht"
+  ],
+  "aufnahmen": {
+    "vorschau.jpg": "Studio, orthografisch",
+    "spiellicht.jpg": "Prüflicht mit Three.js r128 im lokalen EGL-Kontext, 60° vertikal und 1,70 m über dem lokalen Boden. Je ein Richtungs- und ein Hemisphärenlicht. Kein indirektes Licht.",
+    "abend.jpg": "Gleiche Kamera mit Dämmerung und aktiven Leuchtgruppen",
+    "detail.jpg": "Erdgeschoss in 1,70 m Augenhöhe",
+    "nah.jpg": "Nahaufnahme der Auslage oder des Eingangs"
+  },
+  "mittlere_helligkeit_srgb_0_255": {
+    "Bank": 171,
+    "Blau": 74,
+    "Brett": 124,
+    "Dach": 70,
+    "Dachholz": 69,
+    "Eiche": 87,
+    "Eisen": 54,
+    "Fenster": 68,
+    "Gesims": 200,
+    "Griff": 112,
+    "Holz": 87,
+    "Kitt": 174,
+    "Kupfer": 91,
+    "Leiste": 85,
+    "Licht": 103,
+    "Lichtglas": 200,
+    "Messing": 149,
+    "Mörtel": 128,
+    "Opal": 217,
+    "Papier": 219,
+    "Pfosten": 55,
+    "Putz": 177,
+    "Rauch": 58,
+    "Rot": 92,
+    "Schatten": 36,
+    "Scheibe": 147,
+    "Schmuck": 177,
+    "Schrank": 50,
+    "Silber": 187,
+    "Sprosse": 205,
+    "Stein": 154,
+    "Tuch": 160,
+    "Täfelung": 72,
+    "Tür": 58,
+    "Ziegel": 92,
+    "Zink": 118
+  },
+  "mittel_methode": "Arithmetischer Mittelwert der RGB-Grundtöne je Werkstoff über die erzeugten Flächen vor Beleuchtung, AO und Texturmodulation.",
+  "texturen": "Drei eingebettete JPEG-Atlanten mit je 1024 × 1024 Pixeln. Farbe, ORM mit AO in Rot und Normalen. Maximal 12 MiB pro Modell bei RGBA8 vor Mipmaps.",
+  "technik": "Sekundäre UV-Koordinaten für AO. 12 Halbkugelstrahlen je belegtem Texel. Leuchtwerte als abend_emissive_linear in den Materialdaten.",
+  "abstand_m": {
+    "25": 0.35224,
+    "29": 2.99142,
+    "31": 16.83818,
+    "18": 18.82166
+  },
+  "pruefgrenze": "Satz der trennenden Achsen mit konvexen X/Z-Hüllen aller 25 GLBs und der Nachbarn 1, 3, 11, 15 und 17. Bei 1 und 3 gelten die Rechtecke aus P04, bei 11, 15 und 17 die GLB-Hüllen der bisherigen Lageprobe. Werte beschreiben die Trennung in der Projektion. Boden, Nebengebäude, Gehwege, Spielereignisse und Kachel t022 sind separat zu prüfen.",
+  "dreiecke": 27161,
+  "bytes": 3546288,
+  "sha256": "3555718ba8abf125f9e08f8d07cd74a24f2e0b64b87d12fcd41160301f1805f1",
+  "status": "Außenstudie zur Prüfung · Einbau und historische Freigabe offen",
+  "regelstand": 5,
+  "einbau_freigegeben": false,
+  "belegt_oder_vorschlag": "Beleg und Ableitung mit separat ausgewiesenem Entwurf",
+  "bearbeitungsblock": "Kamp_Nacht_25 · 01-Uhr-Revision"
+}

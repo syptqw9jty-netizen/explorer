@@ -1,0 +1,147 @@
+{
+  "id": "MOD-KAMP19-02",
+  "zweck": "Kamp 19 · Haus mit Krüppelwalm · Modellrevision als Außenansicht",
+  "einsatzort": "Kamp 19, Paderborn · Hausmodell",
+  "datei": "Kamp_19.glb",
+  "datum": "16.12.2026",
+  "masse_m": [
+    9.018,
+    10.842,
+    21.4555
+  ],
+  "reihenfolge": "X Breite / Y Höhe / Z Tiefe mit Überständen und Schornstein",
+  "pivot": "Mitte der Front am Modellboden",
+  "ausrichtung": "Meter, Y aufwärts, +Z zur Straße, X örtlich nach rechts",
+  "position_xyz": [
+    640.101,
+    0.16,
+    -128.264
+  ],
+  "rotation_y_rad": 0.244974783,
+  "register": "P04/KAM19",
+  "registermatrix_3x4": [
+    0.970144,
+    0,
+    0.242532,
+    640.101,
+    0,
+    1,
+    0,
+    0,
+    -0.242532,
+    0,
+    0.970144,
+    -128.264
+  ],
+  "frontpunkte_alt_xz": [
+    [
+      635.85662,
+      -127.20292
+    ],
+    [
+      644.34538,
+      -129.32508
+    ]
+  ],
+  "frontpunkte_neu_xz": [
+    [
+      635.85662,
+      -127.20292
+    ],
+    [
+      644.34538,
+      -129.32508
+    ]
+  ],
+  "wandbreite_m": 8.75,
+  "wandtiefe_m": 20.48,
+  "traufe_m": 6.24,
+  "first_m": 9.74,
+  "quelle": [
+    "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=25",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0067",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_hoefe",
+    "https://altertumsverein-paderborn.de/karten/",
+    "https://github.com/syptqw9jty-netizen/explorer/blob/2ff3906067a1c3dd9daf4a8f4f098930ad7aa736/daemmerungsrand/w/gk/reg.json",
+    "https://github.com/syptqw9jty-netizen/explorer/blob/2ff3906067a1c3dd9daf4a8f4f098930ad7aa736/daemmerungsrand/w/gk/m/P04/modelle_KAM19_LOD0.glb"
+  ],
+  "fundstelle": "Einwohnerbuch Paderborn 1933/34 · Straßenverzeichnis Kamp · PDF-Blatt 25 · S. 43 · Hausstellen-Nr. 67 · C44–45",
+  "lizenz": "Neue eigene Geometrie, Werkstoffe und Einzelansichten unter CC0 1.0. Vorhandene Projektdaten und externe Quellen sind ausgenommen.",
+  "belegt": "Westfalenhöfe beschreibt den Frontwalm und geschnitzte Balkenköpfe mit Kreuzen, Rose, Doppelblatt und Adler mit Rad. Das Adressbuch nennt Koerppen.",
+  "ableitung": "Der vordere Walm folgt der Bauüberlieferung. Fensterachsen und Haupteingang aus P04/KAM19 abgeleitet. Die Maße beziehen sich auf das Projekt.",
+  "vorschlag": "Schildreliefs am gekappten Giebel, abgestufte Balkenköpfe, zusätzliche Rosetten, Zapfen und Konsolen sowie geschmiedete Gitter und Türbänder mit Nieten vertiefen den Frontwalm.",
+  "offen": "Die Motivfolge ist frei. Zuordnung der früheren Nr. 21 prüfen und die Abbildungen bei Paul Michels von 1957 abgleichen.",
+  "ersetzt": "P04/KAM19 als Austauschvorschlag. Altmodell vorher ausblenden. Variante 01 separat erhalten.",
+  "licht": [
+    "Auslage",
+    "Lampe",
+    "Wandlicht"
+  ],
+  "aufnahmen": {
+    "vorschau.jpg": "Studio, orthografisch",
+    "spiellicht.jpg": "Prüflicht mit Three.js r128 im lokalen EGL-Kontext, 60° vertikal und 1,70 m über dem lokalen Boden. Je ein Richtungs- und ein Hemisphärenlicht. Kein indirektes Licht.",
+    "abend.jpg": "Gleiche Kamera mit Dämmerung und aktiven Leuchtgruppen",
+    "detail.jpg": "Erdgeschoss in 1,70 m Augenhöhe",
+    "nah.jpg": "Nahaufnahme der Auslage oder des Eingangs"
+  },
+  "mittlere_helligkeit_srgb_0_255": {
+    "Bank": 171,
+    "Blau": 74,
+    "Brett": 123,
+    "Dach": 76,
+    "Dachholz": 69,
+    "Druck": 47,
+    "Eiche": 87,
+    "Eisen": 54,
+    "Fenster": 68,
+    "Gesims": 199,
+    "Griff": 112,
+    "Grün": 83,
+    "Holz": 87,
+    "Kitt": 174,
+    "Kupfer": 91,
+    "Leiste": 85,
+    "Licht": 109,
+    "Lichtglas": 200,
+    "Messing": 149,
+    "Mörtel": 128,
+    "Opal": 217,
+    "Papier": 219,
+    "Pfosten": 55,
+    "Putz": 176,
+    "Rauch": 58,
+    "Rot": 92,
+    "Samt": 67,
+    "Schatten": 36,
+    "Scheibe": 148,
+    "Schmuck": 177,
+    "Schrank": 50,
+    "Siena": 133,
+    "Sprosse": 205,
+    "Stein": 139,
+    "Tuch": 188,
+    "Täfelung": 72,
+    "Tür": 69,
+    "Ziegel": 93,
+    "Zink": 118
+  },
+  "mittel_methode": "Arithmetischer Mittelwert der RGB-Grundtöne je Werkstoff über die erzeugten Flächen vor Beleuchtung, AO und Texturmodulation.",
+  "texturen": "Drei eingebettete JPEG-Atlanten mit je 1024 × 1024 Pixeln. Farbe, ORM mit AO in Rot und Normalen. Maximal 12 MiB pro Modell bei RGBA8 vor Mipmaps.",
+  "technik": "Sekundäre UV-Koordinaten für AO. 12 Halbkugelstrahlen je belegtem Texel. Leuchtwerte als abend_emissive_linear in den Materialdaten.",
+  "abstand_m": {
+    "17": 3.92726,
+    "10": 9.55963,
+    "21": 9.58251,
+    "12": 9.89386
+  },
+  "pruefgrenze": "Satz der trennenden Achsen mit konvexen X/Z-Hüllen aller 25 GLBs und der Nachbarn 1, 3, 11, 15 und 17. Bei 1 und 3 gelten die Rechtecke aus P04, bei 11, 15 und 17 die GLB-Hüllen der bisherigen Lageprobe. Werte beschreiben die Trennung in der Projektion. Boden, Nebengebäude, Gehwege, Spielereignisse und Kachel t022 sind separat zu prüfen.",
+  "dreiecke": 45868,
+  "bytes": 5250780,
+  "sha256": "e803d3a3050fdbc49c7607d68c364ac6646489518a702ec6767e09690163bcc7",
+  "status": "Außenstudie zur Prüfung · Einbau und historische Freigabe offen",
+  "regelstand": 5,
+  "einbau_freigegeben": false,
+  "belegt_oder_vorschlag": "Beleg und Ableitung mit separat ausgewiesenem Entwurf",
+  "budgethinweis": "5.250.780 Byte überschreiten den Richtwert von 5 MB. Vor dem Einbau Speicherbedarf und Aufbereitung prüfen. Originalgeometrie und Texturen der Fassung 02 sind vollständig erhalten.",
+  "bearbeitungsblock": "Kamp_Nacht_28 · 04-Uhr-Abschlussrevision"
+}

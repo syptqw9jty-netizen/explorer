@@ -1,0 +1,59 @@
+{
+  "dreiecke": 13433,
+  "gruppen": {
+    "Baukörper": 13383,
+    "Lampe": 24,
+    "Scheibe": 24,
+    "Wandlicht": 2
+  },
+  "bytes": 2159320,
+  "min": [
+    -2.8540000915527344,
+    -0.008500000461935997,
+    -8.083499908447266
+  ],
+  "max": [
+    2.8540000915527344,
+    9.659500122070312,
+    0.722000002861023
+  ],
+  "proben": 12,
+  "mittel": {
+    "Bank": 171,
+    "Brett": 121,
+    "Dach": 76,
+    "Dachholz": 69,
+    "Eiche": 87,
+    "Eisen": 54,
+    "Fenster": 67,
+    "Gesims": 199,
+    "Griff": 112,
+    "Holz": 87,
+    "Kitt": 174,
+    "Kupfer": 91,
+    "Licht": 109,
+    "Messing": 149,
+    "Mörtel": 128,
+    "Opal": 217,
+    "Pfosten": 55,
+    "Putz": 192,
+    "Rauch": 58,
+    "Schatten": 36,
+    "Scheibe": 139,
+    "Schwarz": 36,
+    "Sprosse": 205,
+    "Stein": 141,
+    "Tuch": 162,
+    "Tür": 64,
+    "Ziegel": 90,
+    "Zink": 118
+  },
+  "wand": 5.44,
+  "tiefe": 7.85,
+  "traufe": 6.5,
+  "first": 8.8,
+  "typ": "giebel",
+  "handel": "wohnen",
+  "stil": "fach",
+  "blende": ""
+}

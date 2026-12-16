@@ -1,0 +1,57 @@
+{
+  "dreiecke": 19646,
+  "gruppen": {
+    "Baukörper": 19582,
+    "Lampe": 24,
+    "Scheibe": 40
+  },
+  "bytes": 2682316,
+  "min": [
+    -2.9695699214935303,
+    -0.008500000461935997,
+    -21.243499755859375
+  ],
+  "max": [
+    2.9695699214935303,
+    13.677499771118164,
+    0.722000002861023
+  ],
+  "proben": 12,
+  "mittel": {
+    "Bank": 171,
+    "Brett": 124,
+    "Dach": 78,
+    "Dachholz": 69,
+    "Eiche": 87,
+    "Eisen": 54,
+    "Fenster": 68,
+    "Gesims": 200,
+    "Griff": 112,
+    "Holz": 87,
+    "Kitt": 174,
+    "Kupfer": 91,
+    "Messing": 149,
+    "Mörtel": 128,
+    "Opal": 217,
+    "Pfosten": 55,
+    "Putz": 195,
+    "Rauch": 58,
+    "Schatten": 36,
+    "Scheibe": 139,
+    "Schwarz": 36,
+    "Sprosse": 205,
+    "Stein": 148,
+    "Tuch": 160,
+    "Tür": 64,
+    "Ziegel": 91,
+    "Zink": 118
+  },
+  "wand": 5.78,
+  "tiefe": 21.01,
+  "traufe": 10.43,
+  "first": 12.74,
+  "typ": "walm",
+  "handel": "wohnen",
+  "stil": "schlicht",
+  "blende": ""
+}

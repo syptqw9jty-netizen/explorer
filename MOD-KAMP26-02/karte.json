@@ -1,0 +1,140 @@
+{
+  "id": "MOD-KAMP26-02",
+  "zweck": "Kamp 26 · Doppeleintrag · Teil B · Grundfassung als Außenansicht",
+  "einsatzort": "Kamp 26, Paderborn · Teiladresse",
+  "datei": "Kamp_26.glb",
+  "datum": "16.12.2026",
+  "masse_m": [
+    5.9391,
+    14.154,
+    12.1055
+  ],
+  "reihenfolge": "X Breite / Y Höhe / Z Tiefe mit Überständen und Schornstein",
+  "pivot": "Mitte der Front am Modellboden",
+  "ausrichtung": "Meter, Y aufwärts, +Z zur Straße, X örtlich nach rechts",
+  "position_xyz": [
+    735.934,
+    0.16,
+    -151.853
+  ],
+  "rotation_y_rad": -2.732679595,
+  "register": "P04/KAM26",
+  "registermatrix_3x4": [
+    -0.917553,
+    0,
+    -0.397612,
+    735.934,
+    0,
+    1,
+    0,
+    0,
+    0.397612,
+    0,
+    -0.917553,
+    -151.853
+  ],
+  "frontpunkte_alt_xz": [
+    [
+      738.58573,
+      -153.0021
+    ],
+    [
+      733.28227,
+      -150.7039
+    ]
+  ],
+  "frontpunkte_neu_xz": [
+    [
+      738.53802,
+      -152.98142
+    ],
+    [
+      733.32998,
+      -150.72458
+    ]
+  ],
+  "wandbreite_m": 5.676,
+  "wandtiefe_m": 11.15,
+  "traufe_m": 10.82,
+  "first_m": 13.13,
+  "quelle": [
+    "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=25",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_hoefe",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0147",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0149",
+    "https://altertumsverein-paderborn.de/karten/",
+    "https://github.com/syptqw9jty-netizen/explorer/blob/2ff3906067a1c3dd9daf4a8f4f098930ad7aa736/daemmerungsrand/w/gk/reg.json",
+    "https://github.com/syptqw9jty-netizen/explorer/blob/2ff3906067a1c3dd9daf4a8f4f098930ad7aa736/daemmerungsrand/w/gk/m/P04/modelle_KAM26_LOD0.glb"
+  ],
+  "fundstelle": "Einwohnerbuch Paderborn 1933/34 · Straßenverzeichnis Kamp · PDF-Blatt 25 · S. 43 · Hausstellen-Nr. 147 · A130 / A132?",
+  "lizenz": "Neue eigene Geometrie, Werkstoffe und Einzelansichten unter CC0 1.0. Vorhandene Projektdaten und externe Quellen sind ausgenommen.",
+  "belegt": "Nr. 26 teilt den Adressbucheintrag mit Nr. 24. Hausstelle 147 ordnet Kampstraße 26 der heutigen Nr. 24 zu; Hausstelle 149 führt dieselbe historische Straßenadresse für das heutige Liboristraße 1 und beschreibt einen älteren Eckbau. Eine sichere Einzelzuordnung zu KAM26 ist damit nicht belegt.",
+  "ableitung": "Fensterachsen und Haupteingang aus P04/KAM26 abgeleitet. Die Maße beziehen sich auf das Projekt. Breite einschließlich Rinnen um 1,8 % reduziert, um benachbarte Modellteile zu trennen.",
+  "vorschlag": "Der zweite Registerkörper bleibt eine technische Alternativstudie ohne Geschäftsnutzung. Eingang, Rundfenster mit Bleiteilung, Tropfkante und Metallbeschläge sind eigenständige Geometrie.",
+  "offen": "Vor Einbau zusammen mit Nr. 24 und der Ecke Liboristraße prüfen. Ob KAM26 ein eigenständiges Haus, Teil eines Eckbaus oder nur eine Registerteilung ist, bleibt offen. Die Einzelzuordnung zu 24 oder 26 ist ungesichert.",
+  "ersetzt": "P04/KAM26 als Austauschvorschlag. Altmodell vorher ausblenden. Noch kein Einbau.",
+  "licht": [
+    "Lampe"
+  ],
+  "aufnahmen": {
+    "vorschau.jpg": "Studio, orthografisch",
+    "spiellicht.jpg": "Prüflicht mit Three.js r128 im lokalen EGL-Kontext, 60° vertikal und 1,70 m über dem lokalen Boden. Je ein Richtungs- und ein Hemisphärenlicht. Kein indirektes Licht.",
+    "abend.jpg": "Gleiche Kamera mit Dämmerung und aktiven Leuchtgruppen",
+    "detail.jpg": "Erdgeschoss in 1,70 m Augenhöhe",
+    "nah.jpg": "Nahaufnahme der Auslage oder des Eingangs"
+  },
+  "mittlere_helligkeit_srgb_0_255": {
+    "Bank": 171,
+    "Brett": 124,
+    "Dach": 82,
+    "Dachholz": 69,
+    "Eiche": 87,
+    "Eisen": 54,
+    "Fenster": 68,
+    "Gesims": 200,
+    "Griff": 112,
+    "Holz": 87,
+    "Kitt": 174,
+    "Kupfer": 91,
+    "Messing": 149,
+    "Mörtel": 128,
+    "Opal": 217,
+    "Pfosten": 55,
+    "Putz": 200,
+    "Rauch": 58,
+    "Schatten": 36,
+    "Scheibe": 136,
+    "Schwarz": 36,
+    "Sprosse": 205,
+    "Stein": 135,
+    "Tuch": 162,
+    "Tür": 69,
+    "Ziegel": 92,
+    "Zink": 118
+  },
+  "mittel_methode": "Arithmetischer Mittelwert der RGB-Grundtöne je Werkstoff über die erzeugten Flächen vor Beleuchtung, AO und Texturmodulation.",
+  "texturen": "Drei eingebettete JPEG-Atlanten mit je 1024 × 1024 Pixeln. Farbe, ORM mit AO in Rot und Normalen. Maximal 12 MiB pro Modell bei RGBA8 vor Mipmaps.",
+  "technik": "Sekundäre UV-Koordinaten für AO. 12 Halbkugelstrahlen je belegtem Texel. Leuchtwerte als abend_emissive_linear in den Materialdaten.",
+  "abstand_m": {
+    "24": 0.06089,
+    "31": 9.5625,
+    "28": 10.39766,
+    "33": 12.2784
+  },
+  "pruefgrenze": "Satz der trennenden Achsen mit konvexen X/Z-Hüllen aller 25 GLBs und der Nachbarn 1, 3, 11, 15 und 17. Bei 1 und 3 gelten die Rechtecke aus P04, bei 11, 15 und 17 die GLB-Hüllen der bisherigen Lageprobe. Werte beschreiben die Trennung in der Projektion. Boden, Nebengebäude, Gehwege, Spielereignisse und Kachel t022 sind separat zu prüfen.",
+  "dreiecke": 15340,
+  "bytes": 2452748,
+  "sha256": "596ac64c06c80060478877a836b6874a0933f046ce9f0279c1a13bd1bcba12c0",
+  "status": "Außenstudie zur Prüfung · Einbau und historische Freigabe offen",
+  "regelstand": 5,
+  "einbau_freigegeben": false,
+  "belegt_oder_vorschlag": "Beleg und Ableitung mit separat ausgewiesenem Entwurf",
+  "bearbeitungsblock": "Kamp_Nacht_25 · 01-Uhr-Revision",
+  "zuordnung_status": "Offen: Die beiden Projektkörper KAM24/KAM26 sind nicht sicher auf die historischen Hausstellen 147 und 149 verteilt.",
+  "zuordnungsquellen": [
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0147",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0149",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_hoefe"
+  ],
+  "historische_freigabe": false
+}

@@ -1,0 +1,58 @@
+{
+  "dreiecke": 31423,
+  "gruppen": {
+    "Baukörper": 31251,
+    "Lampe": 24,
+    "Scheibe": 136,
+    "Wandlicht": 12
+  },
+  "bytes": 3805788,
+  "min": [
+    -6.914000034332275,
+    -0.008500000461935997,
+    -10.93844985961914
+  ],
+  "max": [
+    6.662499904632568,
+    15.719499588012695,
+    0.722000002861023
+  ],
+  "proben": 12,
+  "mittel": {
+    "Bank": 171,
+    "Brett": 124,
+    "Dach": 78,
+    "Dachholz": 69,
+    "Eiche": 87,
+    "Eisen": 54,
+    "Fenster": 68,
+    "Gesims": 200,
+    "Griff": 112,
+    "Holz": 87,
+    "Kitt": 174,
+    "Kupfer": 91,
+    "Licht": 100,
+    "Messing": 149,
+    "Mörtel": 128,
+    "Opal": 217,
+    "Pfosten": 55,
+    "Putz": 217,
+    "Rauch": 58,
+    "Schatten": 36,
+    "Scheibe": 144,
+    "Sprosse": 205,
+    "Stein": 160,
+    "Tuch": 156,
+    "Tür": 94,
+    "Ziegel": 91,
+    "Zink": 118
+  },
+  "wand": 13.14,
+  "tiefe": 10.59,
+  "traufe": 10.43,
+  "first": 14.86,
+  "typ": "quer",
+  "handel": "wohnen",
+  "stil": "klassik",
+  "blende": ""
+}

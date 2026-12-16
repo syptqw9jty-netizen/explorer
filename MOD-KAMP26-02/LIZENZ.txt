@@ -1,0 +1,6 @@
+Kamp 26 · Fassungsstand 02
+
+Neue eigene Geometrie, Werkstoffe und Einzelansichten unter CC0 1.0. Vorhandene Projektdaten und externe Quellen sind ausgenommen.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Die Datei Kamp_26.glb einschließlich ihrer drei eingebetteten Texturen und die Dateien vorschau.jpg, spiellicht.jpg, abend.jpg, detail.jpg, nah.jpg sind eigenständig erzeugt. Die Projektgeometrie diente zur Vermessung der Bauflucht und Öffnungen. Keine übernommenen Meshes und keine Archivbilder oder Scans im Modell. Das Quellenverzeichnis benennt fremde Werke ohne Übertragung ihrer Nutzungsrechte.

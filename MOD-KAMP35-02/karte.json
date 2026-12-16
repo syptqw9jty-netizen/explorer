@@ -1,0 +1,149 @@
+{
+  "id": "MOD-KAMP35-02",
+  "zweck": "Kamp 35 · Tabakbezug der Hausstelle 91 · Grundfassung als Außenansicht",
+  "einsatzort": "Kamp 35, Paderborn · Teiladresse",
+  "datei": "Kamp_35.glb",
+  "datum": "16.12.2026",
+  "masse_m": [
+    5.9391,
+    13.452,
+    22.0085
+  ],
+  "reihenfolge": "X Breite / Y Höhe / Z Tiefe mit Überständen und Schornstein",
+  "pivot": "Mitte der Front am Modellboden",
+  "ausrichtung": "Meter, Y aufwärts, +Z zur Straße, X örtlich nach rechts",
+  "position_xyz": [
+    748.977,
+    0.16,
+    -169.275
+  ],
+  "rotation_y_rad": 0.408913059,
+  "register": "P04/KAM35",
+  "registermatrix_3x4": [
+    0.917553,
+    0,
+    0.397612,
+    748.977,
+    0,
+    1,
+    0,
+    0,
+    -0.397612,
+    0,
+    0.917553,
+    -169.275
+  ],
+  "frontpunkte_alt_xz": [
+    [
+      746.32527,
+      -168.1259
+    ],
+    [
+      751.62873,
+      -170.4241
+    ]
+  ],
+  "frontpunkte_neu_xz": [
+    [
+      746.37298,
+      -168.14658
+    ],
+    [
+      751.58102,
+      -170.40342
+    ]
+  ],
+  "wandbreite_m": 5.676,
+  "wandtiefe_m": 21.01,
+  "traufe_m": 10.04,
+  "first_m": 12.35,
+  "quelle": [
+    "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=25",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0091",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_hoefe",
+    "https://altertumsverein-paderborn.de/karten/",
+    "https://github.com/syptqw9jty-netizen/explorer/blob/2ff3906067a1c3dd9daf4a8f4f098930ad7aa736/daemmerungsrand/w/gk/reg.json",
+    "https://github.com/syptqw9jty-netizen/explorer/blob/2ff3906067a1c3dd9daf4a8f4f098930ad7aa736/daemmerungsrand/w/gk/m/P04/modelle_KAM35_LOD0.glb"
+  ],
+  "fundstelle": "Einwohnerbuch Paderborn 1933/34 · Straßenverzeichnis Kamp · PDF-Blatt 25 · S. 43 · Hausstellen-Nr. 91 · C68",
+  "lizenz": "Neue eigene Geometrie, Werkstoffe und Einzelansichten unter CC0 1.0. Vorhandene Projektdaten und externe Quellen sind ausgenommen.",
+  "belegt": "Ohrmann ist 1933 im Tabakwarenhandel verzeichnet. Hausstelle 91 umfasst die ältere Folge 33/35 und nennt 1897 Hermann und Rudolph Trapp als Tabakfabrikanten sowie ein Schrägluftbild der 1930er-Jahre.",
+  "ableitung": "Fensterachsen und Haupteingang aus P04/KAM35 abgeleitet. Die Maße beziehen sich auf das Projekt. Anschlussfuge zu Nr. 33 ist technische Prüfgeometrie, keine gesicherte Trennwand. Breite einschließlich Rinnen um 1,8 % reduziert, um benachbarte Modellteile zu trennen.",
+  "vorschlag": "Die unbeschriftete Auslagenstudie wird durch Holzkästen, Rollen, Blattbündel, Schneidunterlage und Türbeschläge als reale Geometrie individualisiert. Eine prüfbare Anschlussfuge entspricht der technischen Trennung zu Nr. 33.",
+  "offen": "Tabakwarenhandel und frühere Fabrikanten belegen weder ein Ladenlokal noch die gezeigten Waren. Schrägluftbild, Eingangszahl, Dachanschluss und historische Trennung zu Nr. 33 bleiben offen.",
+  "ersetzt": "P04/KAM35 als Austauschvorschlag. Altmodell vorher ausblenden. Noch kein Einbau.",
+  "licht": [
+    "Auslage",
+    "Lampe",
+    "Wandlicht"
+  ],
+  "aufnahmen": {
+    "vorschau.jpg": "Studio, orthografisch",
+    "spiellicht.jpg": "Prüflicht mit Three.js r128 im lokalen EGL-Kontext, 60° vertikal und 1,70 m über dem lokalen Boden. Je ein Richtungs- und ein Hemisphärenlicht. Kein indirektes Licht.",
+    "abend.jpg": "Gleiche Kamera mit Dämmerung und aktiven Leuchtgruppen",
+    "detail.jpg": "Erdgeschoss in 1,70 m Augenhöhe",
+    "nah.jpg": "Nahaufnahme der Auslage oder des Eingangs"
+  },
+  "mittlere_helligkeit_srgb_0_255": {
+    "Bank": 171,
+    "Braun": 64,
+    "Brett": 124,
+    "Dach": 66,
+    "Dachholz": 69,
+    "Eiche": 87,
+    "Eisen": 54,
+    "Fenster": 68,
+    "Gesims": 200,
+    "Griff": 112,
+    "Holz": 87,
+    "Kitt": 174,
+    "Kupfer": 91,
+    "Leiste": 85,
+    "Licht": 99,
+    "Lichtglas": 200,
+    "Messing": 149,
+    "Mörtel": 128,
+    "Opal": 217,
+    "Papier": 219,
+    "Pfosten": 55,
+    "Putz": 211,
+    "Rauch": 58,
+    "Schatten": 36,
+    "Scheibe": 141,
+    "Schmuck": 177,
+    "Schrank": 50,
+    "Schwarz": 36,
+    "Siena": 133,
+    "Sprosse": 205,
+    "Stein": 141,
+    "Tuch": 180,
+    "Täfelung": 72,
+    "Tür": 57,
+    "Ziegel": 92,
+    "Zink": 118
+  },
+  "mittel_methode": "Arithmetischer Mittelwert der RGB-Grundtöne je Werkstoff über die erzeugten Flächen vor Beleuchtung, AO und Texturmodulation.",
+  "texturen": "Drei eingebettete JPEG-Atlanten mit je 1024 × 1024 Pixeln. Farbe, ORM mit AO in Rot und Normalen. Maximal 12 MiB pro Modell bei RGBA8 vor Mipmaps.",
+  "technik": "Sekundäre UV-Koordinaten für AO. 12 Halbkugelstrahlen je belegtem Texel. Leuchtwerte als abend_emissive_linear in den Materialdaten.",
+  "abstand_m": {
+    "33": 0.06012,
+    "28": 9.23806,
+    "30": 9.84969,
+    "31": 13.05159
+  },
+  "pruefgrenze": "Satz der trennenden Achsen mit konvexen X/Z-Hüllen aller 25 GLBs und der Nachbarn 1, 3, 11, 15 und 17. Bei 1 und 3 gelten die Rechtecke aus P04, bei 11, 15 und 17 die GLB-Hüllen der bisherigen Lageprobe. Werte beschreiben die Trennung in der Projektion. Boden, Nebengebäude, Gehwege, Spielereignisse und Kachel t022 sind separat zu prüfen.",
+  "dreiecke": 23921,
+  "bytes": 3186340,
+  "sha256": "59981fe81c705e167e7e533e56ef1f1c312703b534d3b65672916ac088fac71d",
+  "status": "Außenstudie zur Prüfung · Einbau und historische Freigabe offen",
+  "regelstand": 5,
+  "einbau_freigegeben": false,
+  "belegt_oder_vorschlag": "Beleg und Ableitung mit separat ausgewiesenem Entwurf",
+  "bearbeitungsblock": "Kamp_Nacht_27 · 03-Uhr-Revision",
+  "zuordnung_status": "Offen: Hausstelle 91 umfasst die ältere Folge Kampstraße 33/35. Die sichtbare Anschlussfuge trennt nur die beiden Projektkörper und behauptet keine historische Parzellengrenze.",
+  "zuordnungsquellen": [
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0091",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_hoefe"
+  ],
+  "historische_freigabe": false
+}

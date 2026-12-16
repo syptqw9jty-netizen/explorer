@@ -1,0 +1,138 @@
+{
+  "id": "MOD-KAMP34-02",
+  "zweck": "Kamp 34 · Haus Rörig · Grundfassung als Außenansicht",
+  "einsatzort": "Kamp 34, Paderborn · Hausmodell",
+  "datei": "Kamp_34.glb",
+  "datum": "16.12.2026",
+  "masse_m": [
+    14.1675,
+    11.694,
+    13.432
+  ],
+  "reihenfolge": "X Breite / Y Höhe / Z Tiefe mit Überständen und Schornstein",
+  "pivot": "Mitte der Front am Modellboden",
+  "ausrichtung": "Meter, Y aufwärts, +Z zur Straße, X örtlich nach rechts",
+  "position_xyz": [
+    781.446,
+    0.16,
+    -170.668
+  ],
+  "rotation_y_rad": -2.767254184,
+  "register": "P04/KAM34",
+  "registermatrix_3x4": [
+    -0.93075,
+    0,
+    -0.365657,
+    781.446,
+    0,
+    1,
+    0,
+    0,
+    0.365657,
+    0,
+    -0.93075,
+    -170.668
+  ],
+  "frontpunkte_alt_xz": [
+    [
+      787.80302,
+      -173.16544
+    ],
+    [
+      775.08898,
+      -168.17056
+    ]
+  ],
+  "frontpunkte_neu_xz": [
+    [
+      787.80302,
+      -173.16544
+    ],
+    [
+      775.08898,
+      -168.17056
+    ]
+  ],
+  "wandbreite_m": 13.66,
+  "wandtiefe_m": 9.32,
+  "traufe_m": 6.24,
+  "first_m": 10.67,
+  "quelle": [
+    "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=25",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0102",
+    "https://www.klaus-hohmann-paderborn.de/_files/ugd/7da78a_bc6379f48bf140228b1710a474f635a6.pdf#page=67",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_hoefe",
+    "https://altertumsverein-paderborn.de/karten/",
+    "https://github.com/syptqw9jty-netizen/explorer/blob/2ff3906067a1c3dd9daf4a8f4f098930ad7aa736/daemmerungsrand/w/gk/reg.json",
+    "https://github.com/syptqw9jty-netizen/explorer/blob/2ff3906067a1c3dd9daf4a8f4f098930ad7aa736/daemmerungsrand/w/gk/m/P04/modelle_KAM34_LOD0.glb"
+  ],
+  "fundstelle": "Einwohnerbuch Paderborn 1933/34 · Straßenverzeichnis Kamp · PDF-Blatt 25 · S. 43 · Hausstellen-Nr. 102 · A154",
+  "lizenz": "Neue eigene Geometrie, Werkstoffe und Einzelansichten unter CC0 1.0. Vorhandene Projektdaten und externe Quellen sind ausgenommen.",
+  "belegt": "Hausstelle 102 entspricht Kampstraße 34 und nennt ein Hausfoto um 1910, ein Schrägluftbild der 1930er-Jahre sowie ein Portal. Eine baugeschichtliche Darstellung beschreibt das 1821 entstandene Haus Rörig als zweigeschossiges wertvolles klassizistisches Wohnhaus. In einer Gartenmauer war ein Sandstein mit der Inschrift ‚A. W. W. ET / E. B. B. / A6ö. 1707.‘ eingemauert; seine Herkunft ist ausdrücklich ungeklärt.",
+  "ableitung": "Der zweigeschossige klassizistische Charakter folgt der Bauüberlieferung; Profilformen bleiben Ableitung. Fensterachsen und Haupteingang aus P04/KAM34 abgeleitet. Die Maße beziehen sich auf das Projekt. Rückwärtiges Mauerfragment mit Spolie vergrößert die Modellhülle und ist nur eine Lageprobe.",
+  "vorschlag": "Der zweigeschossige Körper erhält vertiefte klassizistische Fensterverdachungen, Konsolen, Klötzchenfries, Portalarchitrav und ein separates rückwärtiges Mauerfragment mit beschrifteter Spolie. Profilmaße, Portalform und lokale Lage der Mauer sind abgeleitet.",
+  "offen": "Hausfoto, Portalabbildung und Luftbild direkt auswerten. Drei Dachgauben, Portalform, Gartenmauerlage und die Lesung des Zeichens ‚A6ö‘ bleiben offen; den Stein nicht als bauzeitlichen Bestandteil des Hauses ausgeben.",
+  "ersetzt": "P04/KAM34 als Austauschvorschlag. Altmodell vorher ausblenden. Noch kein Einbau.",
+  "licht": [
+    "Lampe",
+    "Wandlicht"
+  ],
+  "aufnahmen": {
+    "vorschau.jpg": "Studio, orthografisch",
+    "spiellicht.jpg": "Prüflicht mit Three.js r128 im lokalen EGL-Kontext, 60° vertikal und 1,70 m über dem lokalen Boden. Je ein Richtungs- und ein Hemisphärenlicht. Kein indirektes Licht.",
+    "abend.jpg": "Gleiche Kamera mit Dämmerung und aktiven Leuchtgruppen",
+    "detail.jpg": "Erdgeschoss in 1,70 m Augenhöhe",
+    "nah.jpg": "Nahaufnahme der Auslage oder des Eingangs"
+  },
+  "mittlere_helligkeit_srgb_0_255": {
+    "Bank": 171,
+    "Brett": 124,
+    "Dach": 72,
+    "Dachholz": 69,
+    "Eiche": 87,
+    "Eisen": 54,
+    "Fenster": 68,
+    "Gesims": 200,
+    "Griff": 112,
+    "Holz": 87,
+    "Kitt": 174,
+    "Kupfer": 91,
+    "Licht": 113,
+    "Messing": 149,
+    "Mörtel": 111,
+    "Opal": 217,
+    "Pfosten": 55,
+    "Putz": 193,
+    "Rauch": 58,
+    "Schatten": 36,
+    "Scheibe": 147,
+    "Schrift": 255,
+    "Schwarz": 36,
+    "Sprosse": 205,
+    "Stein": 144,
+    "Tuch": 157,
+    "Tür": 70,
+    "Ziegel": 93,
+    "Zink": 118
+  },
+  "mittel_methode": "Arithmetischer Mittelwert der RGB-Grundtöne je Werkstoff über die erzeugten Flächen vor Beleuchtung, AO und Texturmodulation.",
+  "texturen": "Drei eingebettete JPEG-Atlanten mit je 1024 × 1024 Pixeln. Farbe, ORM mit AO in Rot und Normalen. Maximal 12 MiB pro Modell bei RGBA8 vor Mipmaps.",
+  "technik": "Sekundäre UV-Koordinaten für AO. 12 Halbkugelstrahlen je belegtem Texel. Leuchtwerte als abend_emissive_linear in den Materialdaten.",
+  "abstand_m": {
+    "32": 3.88545,
+    "30": 10.51687,
+    "28": 19.02723,
+    "35": 22.35652
+  },
+  "pruefgrenze": "Satz der trennenden Achsen mit konvexen X/Z-Hüllen aller 25 GLBs und der Nachbarn 1, 3, 11, 15 und 17. Bei 1 und 3 gelten die Rechtecke aus P04, bei 11, 15 und 17 die GLB-Hüllen der bisherigen Lageprobe. Werte beschreiben die Trennung in der Projektion. Boden, Nebengebäude, Gehwege, Spielereignisse und Kachel t022 sind separat zu prüfen.",
+  "dreiecke": 26068,
+  "bytes": 3192296,
+  "sha256": "9f83e91a262076bb72bc1835bcb74f18d825dd59026e48dcb3a0e51318af596d",
+  "status": "Außenstudie zur Prüfung · Einbau und historische Freigabe offen",
+  "regelstand": 5,
+  "einbau_freigegeben": false,
+  "belegt_oder_vorschlag": "Beleg und Ableitung mit separat ausgewiesenem Entwurf",
+  "bearbeitungsblock": "Kamp_Nacht_27 · 03-Uhr-Revision",
+  "bauformbeleg": "Baugeschichtliche Darstellung: zweigeschossiges klassizistisches Wohnhaus, laut Grundstückswertermittlung 1821 entstanden.",
+  "spolie_beleg": "Hausstelle 102: Inschriftstein in einer Gartenmauer; Herkunft ausdrücklich ungeklärt. Die modellierte Mauerlage und Profilierung sind Ableitung."
+}

@@ -1,0 +1,63 @@
+{
+  "dreiecke": 27444,
+  "gruppen": {
+    "Baukörper": 27326,
+    "Lampe": 24,
+    "Scheibe": 88,
+    "Wandlicht": 6
+  },
+  "bytes": 3487272,
+  "min": [
+    -4.693999767303467,
+    -0.008500000461935997,
+    -14.31350040435791
+  ],
+  "max": [
+    4.578999996185303,
+    14.849499702453613,
+    0.722000002861023
+  ],
+  "proben": 12,
+  "mittel": {
+    "Bank": 171,
+    "Brett": 124,
+    "Dach": 67,
+    "Dachholz": 69,
+    "Eiche": 87,
+    "Eisen": 54,
+    "Fenster": 67,
+    "Gesims": 200,
+    "Griff": 112,
+    "Grün": 83,
+    "Holz": 87,
+    "Kitt": 174,
+    "Kupfer": 91,
+    "Licht": 105,
+    "Messing": 149,
+    "Mörtel": 128,
+    "Opal": 217,
+    "Pfosten": 55,
+    "Putz": 204,
+    "Rauch": 58,
+    "Rot": 92,
+    "Schatten": 36,
+    "Scheibe": 142,
+    "Schmuck": 177,
+    "Schrift": 255,
+    "Siena": 133,
+    "Sprosse": 205,
+    "Stein": 159,
+    "Tuch": 156,
+    "Tür": 63,
+    "Ziegel": 89,
+    "Zink": 118
+  },
+  "wand": 8.89,
+  "tiefe": 14.08,
+  "traufe": 10.43,
+  "first": 13.99,
+  "typ": "mansard",
+  "handel": "wohnen",
+  "stil": "klassik",
+  "blende": ""
+}

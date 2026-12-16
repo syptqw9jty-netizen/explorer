@@ -1,0 +1,143 @@
+{
+  "id": "MOD-KAMP25-02",
+  "zweck": "Kamp 25 · Gaststätte im Haus Koch · Grundfassung als Außenansicht",
+  "einsatzort": "Kamp 25, Paderborn · Hausmodell",
+  "datei": "Kamp_25.glb",
+  "datum": "16.12.2026",
+  "masse_m": [
+    12.028,
+    14.1425,
+    18.4055
+  ],
+  "reihenfolge": "X Breite / Y Höhe / Z Tiefe mit Überständen und Schornstein",
+  "pivot": "Mitte der Front am Modellboden",
+  "ausrichtung": "Meter, Y aufwärts, +Z zur Straße, X örtlich nach rechts",
+  "position_xyz": [
+    682.793,
+    0.16,
+    -143.385
+  ],
+  "rotation_y_rad": 0.345557161,
+  "register": "P04/KAM25",
+  "registermatrix_3x4": [
+    0.940887,
+    0,
+    0.338721,
+    682.793,
+    0,
+    1,
+    0,
+    0,
+    -0.338721,
+    0,
+    0.940887,
+    -143.385
+  ],
+  "frontpunkte_alt_xz": [
+    [
+      677.26058,
+      -141.39332
+    ],
+    [
+      688.32542,
+      -145.37668
+    ]
+  ],
+  "frontpunkte_neu_xz": [
+    [
+      677.26058,
+      -141.39332
+    ],
+    [
+      688.32542,
+      -145.37668
+    ]
+  ],
+  "wandbreite_m": 11.76,
+  "wandtiefe_m": 17.45,
+  "traufe_m": 6.98,
+  "first_m": 13.17,
+  "quelle": [
+    "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=25",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0070",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_hoefe",
+    "https://altertumsverein-paderborn.de/karten/",
+    "https://github.com/syptqw9jty-netizen/explorer/blob/2ff3906067a1c3dd9daf4a8f4f098930ad7aa736/daemmerungsrand/w/gk/reg.json",
+    "https://github.com/syptqw9jty-netizen/explorer/blob/2ff3906067a1c3dd9daf4a8f4f098930ad7aa736/daemmerungsrand/w/gk/m/P04/modelle_KAM25_LOD0.glb"
+  ],
+  "fundstelle": "Einwohnerbuch Paderborn 1933/34 · Straßenverzeichnis Kamp · PDF-Blatt 25 · S. 43 · Hausstellen-Nr. 70 · C48",
+  "lizenz": "Neue eigene Geometrie, Werkstoffe und Einzelansichten unter CC0 1.0. Vorhandene Projektdaten und externe Quellen sind ausgenommen.",
+  "belegt": "Zum Eintrag Koch, Restaurateur, kommt ein Foto des Wohnhauses mit Gaststätte um 1920 in Blickrichtung Nordwest. Erkennbar sind fünf Obergeschossachsen, drei Giebelfenster und ein mittiger Rundbogen.",
+  "ableitung": "Die Front folgt dem Foto um 1920. EG-Fenster und obere Achsen abweichend von KAM25. Die Maße beziehen sich auf das Projekt. Fotolesung um 1920 hat Vorrang vor der obersten Registeretage.",
+  "vorschlag": "Die Front folgt der Bildlesung. Gedecke, Besteck, Stielgläser, Flaschen, Werkstofffarben und Modelldimensionen sind als unbeschriftete Entwurfsdetails ergänzt.",
+  "offen": "Umbauten zwischen der Aufnahme um 1920 und 1933 prüfen. Die fünf Fenster der obersten Registeretage weichen der fotografisch begründeten Giebelgruppe.",
+  "ersetzt": "P04/KAM25 als Austauschvorschlag. Altmodell vorher ausblenden. Noch kein Einbau.",
+  "licht": [
+    "Auslage",
+    "Lampe",
+    "Wandlicht"
+  ],
+  "aufnahmen": {
+    "vorschau.jpg": "Studio, orthografisch",
+    "spiellicht.jpg": "Prüflicht mit Three.js r128 im lokalen EGL-Kontext, 60° vertikal und 1,70 m über dem lokalen Boden. Je ein Richtungs- und ein Hemisphärenlicht. Kein indirektes Licht.",
+    "abend.jpg": "Gleiche Kamera mit Dämmerung und aktiven Leuchtgruppen",
+    "detail.jpg": "Erdgeschoss in 1,70 m Augenhöhe",
+    "nah.jpg": "Nahaufnahme der Auslage oder des Eingangs"
+  },
+  "mittlere_helligkeit_srgb_0_255": {
+    "Bank": 171,
+    "Brett": 124,
+    "Dach": 69,
+    "Dachholz": 69,
+    "Eiche": 87,
+    "Eisen": 54,
+    "Fenster": 67,
+    "Gesims": 200,
+    "Gold": 144,
+    "Griff": 112,
+    "Grün": 83,
+    "Holz": 87,
+    "Kalk": 222,
+    "Kitt": 174,
+    "Kupfer": 91,
+    "Licht": 99,
+    "Lichtglas": 200,
+    "Messing": 149,
+    "Mörtel": 128,
+    "Opal": 217,
+    "Papier": 219,
+    "Pfosten": 55,
+    "Putz": 218,
+    "Rauch": 58,
+    "Schatten": 36,
+    "Scheibe": 140,
+    "Schmuck": 177,
+    "Schrank": 50,
+    "Silber": 187,
+    "Sprosse": 205,
+    "Stein": 161,
+    "Tuch": 161,
+    "Täfelung": 72,
+    "Tür": 57,
+    "Ziegel": 92,
+    "Zink": 118
+  },
+  "mittel_methode": "Arithmetischer Mittelwert der RGB-Grundtöne je Werkstoff über die erzeugten Flächen vor Beleuchtung, AO und Texturmodulation.",
+  "texturen": "Drei eingebettete JPEG-Atlanten mit je 1024 × 1024 Pixeln. Farbe, ORM mit AO in Rot und Normalen. Maximal 12 MiB pro Modell bei RGBA8 vor Mipmaps.",
+  "technik": "Sekundäre UV-Koordinaten für AO. 12 Halbkugelstrahlen je belegtem Texel. Leuchtwerte als abend_emissive_linear in den Materialdaten.",
+  "abstand_m": {
+    "27": 0.35224,
+    "23": 7.95489,
+    "18": 10.50554,
+    "29": 14.55181
+  },
+  "pruefgrenze": "Satz der trennenden Achsen mit konvexen X/Z-Hüllen aller 25 GLBs und der Nachbarn 1, 3, 11, 15 und 17. Bei 1 und 3 gelten die Rechtecke aus P04, bei 11, 15 und 17 die GLB-Hüllen der bisherigen Lageprobe. Werte beschreiben die Trennung in der Projektion. Boden, Nebengebäude, Gehwege, Spielereignisse und Kachel t022 sind separat zu prüfen.",
+  "dreiecke": 38321,
+  "bytes": 4362712,
+  "sha256": "76d6650ed03835b8610a9aece3cd4aa8bba1649066e4ad3fb9bccdaf79ebcda4",
+  "status": "Außenstudie zur Prüfung · Einbau und historische Freigabe offen",
+  "regelstand": 5,
+  "einbau_freigegeben": false,
+  "belegt_oder_vorschlag": "Beleg und Ableitung mit separat ausgewiesenem Entwurf",
+  "bearbeitungsblock": "Kamp_Nacht_25 · 01-Uhr-Revision"
+}

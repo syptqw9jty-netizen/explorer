@@ -1,0 +1,133 @@
+{
+  "id": "MOD-KAMP09-02",
+  "zweck": "Kamp 9 · Haus Schöttler · Modellrevision als Außenansicht",
+  "einsatzort": "Kamp 9, Paderborn · Hausmodell",
+  "datei": "Kamp_09.glb",
+  "datum": "16.12.2026",
+  "masse_m": [
+    7.4207,
+    10.016,
+    15.5355
+  ],
+  "reihenfolge": "X Breite / Y Höhe / Z Tiefe mit Überständen und Schornstein",
+  "pivot": "Mitte der Front am Modellboden",
+  "ausrichtung": "Meter, Y aufwärts, +Z zur Straße, X örtlich nach rechts",
+  "position_xyz": [
+    566.507,
+    0.16,
+    -121.761
+  ],
+  "rotation_y_rad": -0.156608375,
+  "register": "P04/KAM9",
+  "registermatrix_3x4": [
+    0.987762,
+    0,
+    -0.155969,
+    566.507,
+    0,
+    1,
+    0,
+    0,
+    0.155969,
+    0,
+    0.987762,
+    -121.761
+  ],
+  "frontpunkte_alt_xz": [
+    [
+      563.01032,
+      -122.31313
+    ],
+    [
+      570.00368,
+      -121.20887
+    ]
+  ],
+  "frontpunkte_neu_xz": [
+    [
+      563.01032,
+      -122.31313
+    ],
+    [
+      570.00368,
+      -121.20887
+    ]
+  ],
+  "wandbreite_m": 7.08,
+  "wandtiefe_m": 14.56,
+  "traufe_m": 6.24,
+  "first_m": 9.07,
+  "quelle": [
+    "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=25",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0061",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_hoefe",
+    "https://altertumsverein-paderborn.de/karten/",
+    "https://github.com/syptqw9jty-netizen/explorer/blob/2ff3906067a1c3dd9daf4a8f4f098930ad7aa736/daemmerungsrand/w/gk/reg.json",
+    "https://github.com/syptqw9jty-netizen/explorer/blob/2ff3906067a1c3dd9daf4a8f4f098930ad7aa736/daemmerungsrand/w/gk/m/P04/modelle_KAM9_LOD0.glb"
+  ],
+  "fundstelle": "Einwohnerbuch Paderborn 1933/34 · Straßenverzeichnis Kamp · PDF-Blatt 25 · S. 42 · Hausstellen-Nr. 61 · C35",
+  "lizenz": "Neue eigene Geometrie, Werkstoffe und Einzelansichten unter CC0 1.0. Vorhandene Projektdaten und externe Quellen sind ausgenommen.",
+  "belegt": "Der Eintrag Schöttler stützt die Zuordnung der Hausstelle 61 zur Nr. 9. Das Bildverzeichnis nennt Aufnahmen aus den 1930ern.",
+  "ableitung": "Der alte Dachaufsatz entfällt. Fensterachsen und Haupteingang aus P04/KAM9 abgeleitet. Die Maße beziehen sich auf das Projekt. Rückwärtige linke Kante ab 7 m Tiefe eingezogen. Dachaufsatz 01 gleichzeitig mit dem alten Haus ausblenden.",
+  "vorschlag": "Die frühere Dachstudie ist zu einem ganzen Haus ausgebaut. Unter der Ladeluke folgen drei Fensterachsen und ein mittiger Zugang; Espagnoletten, Schließbleche und Fensteroliven vertiefen die benutzbaren Bauteile.",
+  "offen": "Alten Dachaufsatz ausblenden. Die Nutzung des Erdgeschosses und die Lücke zur Nr. 7 bleiben ungeklärt.",
+  "ersetzt": "P04/KAM9 als Austauschvorschlag. Altmodell vorher ausblenden. KAMP09-DACH-01 nicht aufsetzen.",
+  "licht": [
+    "Lampe",
+    "Wandlicht"
+  ],
+  "aufnahmen": {
+    "vorschau.jpg": "Studio, orthografisch",
+    "spiellicht.jpg": "Prüflicht mit Three.js r128 im lokalen EGL-Kontext, 60° vertikal und 1,70 m über dem lokalen Boden. Je ein Richtungs- und ein Hemisphärenlicht. Kein indirektes Licht.",
+    "abend.jpg": "Gleiche Kamera mit Dämmerung und aktiven Leuchtgruppen",
+    "detail.jpg": "Erdgeschoss in 1,70 m Augenhöhe",
+    "nah.jpg": "Nahaufnahme der Auslage oder des Eingangs"
+  },
+  "mittlere_helligkeit_srgb_0_255": {
+    "Bank": 171,
+    "Brett": 121,
+    "Dach": 70,
+    "Dachholz": 69,
+    "Eiche": 87,
+    "Eisen": 54,
+    "Fenster": 67,
+    "Gesims": 200,
+    "Griff": 112,
+    "Holz": 87,
+    "Kitt": 174,
+    "Kupfer": 91,
+    "Licht": 94,
+    "Messing": 149,
+    "Mörtel": 128,
+    "Opal": 217,
+    "Pfosten": 55,
+    "Putz": 195,
+    "Rauch": 58,
+    "Schatten": 36,
+    "Scheibe": 149,
+    "Sprosse": 205,
+    "Stein": 142,
+    "Tuch": 161,
+    "Tür": 60,
+    "Ziegel": 92,
+    "Zink": 118
+  },
+  "mittel_methode": "Arithmetischer Mittelwert der RGB-Grundtöne je Werkstoff über die erzeugten Flächen vor Beleuchtung, AO und Texturmodulation.",
+  "texturen": "Drei eingebettete JPEG-Atlanten mit je 1024 × 1024 Pixeln. Farbe, ORM mit AO in Rot und Normalen. Maximal 12 MiB pro Modell bei RGBA8 vor Mipmaps.",
+  "technik": "Sekundäre UV-Koordinaten für AO. 12 Halbkugelstrahlen je belegtem Texel. Leuchtwerte als abend_emissive_linear in den Materialdaten.",
+  "abstand_m": {
+    "7": 0.20658,
+    "11": 2.93108,
+    "5": 6.06219,
+    "3": 10.70899
+  },
+  "pruefgrenze": "Satz der trennenden Achsen mit konvexen X/Z-Hüllen aller 25 GLBs und der Nachbarn 1, 3, 11, 15 und 17. Bei 1 und 3 gelten die Rechtecke aus P04, bei 11, 15 und 17 die GLB-Hüllen der bisherigen Lageprobe. Werte beschreiben die Trennung in der Projektion. Boden, Nebengebäude, Gehwege, Spielereignisse und Kachel t022 sind separat zu prüfen.",
+  "dreiecke": 21521,
+  "bytes": 2924032,
+  "sha256": "8a89255b995d342ac1424a6bc252180b780359c19527e357035d6b3273206864",
+  "status": "Außenstudie zur Prüfung · Einbau und historische Freigabe offen",
+  "regelstand": 5,
+  "einbau_freigegeben": false,
+  "belegt_oder_vorschlag": "Beleg und Ableitung mit separat ausgewiesenem Entwurf",
+  "bearbeitungsblock": "Kamp_Nacht_28 · 04-Uhr-Abschlussrevision"
+}

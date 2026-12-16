@@ -1,0 +1,157 @@
+{
+  "id": "MOD-KAMP30-02",
+  "zweck": "Kamp 30 · Malermeister Koböke · Grundfassung als Außenansicht",
+  "einsatzort": "Kamp 30, Paderborn · Hausmodell",
+  "datei": "Kamp_30.glb",
+  "datum": "16.12.2026",
+  "masse_m": [
+    7.848,
+    14.094,
+    12.4455
+  ],
+  "reihenfolge": "X Breite / Y Höhe / Z Tiefe mit Überständen und Schornstein",
+  "pivot": "Mitte der Front am Modellboden",
+  "ausrichtung": "Meter, Y aufwärts, +Z zur Straße, X örtlich nach rechts",
+  "position_xyz": [
+    761.245,
+    0.16,
+    -162.813
+  ],
+  "rotation_y_rad": -2.767254184,
+  "register": "P04/KAM30",
+  "registermatrix_3x4": [
+    -0.93075,
+    0,
+    -0.365657,
+    761.245,
+    0,
+    1,
+    0,
+    0,
+    0.365657,
+    0,
+    -0.93075,
+    -162.813
+  ],
+  "frontpunkte_alt_xz": [
+    [
+      764.77254,
+      -164.19884
+    ],
+    [
+      757.71746,
+      -161.42716
+    ]
+  ],
+  "frontpunkte_neu_xz": [
+    [
+      764.77254,
+      -164.19884
+    ],
+    [
+      757.71746,
+      -161.42716
+    ]
+  ],
+  "wandbreite_m": 7.58,
+  "wandtiefe_m": 11.49,
+  "traufe_m": 10.04,
+  "first_m": 13.07,
+  "quelle": [
+    "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=25",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0100",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0089",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_hoefe",
+    "https://altertumsverein-paderborn.de/karten/",
+    "https://github.com/syptqw9jty-netizen/explorer/blob/2ff3906067a1c3dd9daf4a8f4f098930ad7aa736/daemmerungsrand/w/gk/reg.json",
+    "https://github.com/syptqw9jty-netizen/explorer/blob/2ff3906067a1c3dd9daf4a8f4f098930ad7aa736/daemmerungsrand/w/gk/m/P04/modelle_KAM30_LOD0.glb"
+  ],
+  "fundstelle": "Einwohnerbuch Paderborn 1933/34 · Straßenverzeichnis Kamp · PDF-Blatt 25 · S. 43 · Hausstellen-Nr. 100 · A152?",
+  "lizenz": "Neue eigene Geometrie, Werkstoffe und Einzelansichten unter CC0 1.0. Vorhandene Projektdaten und externe Quellen sind ausgenommen.",
+  "belegt": "Das Einwohnerbuch verbindet Nr. 30 mit dem Malerhandwerk. Hausstelle 100 entspricht Kampstraße 30 und nennt ein Hausfoto um 1910 sowie ein Schrägluftbild der 1930er-Jahre. Hausstelle 89 führt ebenfalls Kampstraße 30, heute jedoch Kamp 31; die Zuordnung ist deshalb nicht abschließend.",
+  "ableitung": "Fensterachsen und Haupteingang aus P04/KAM30 abgeleitet. Die Maße beziehen sich auf das Projekt.",
+  "vorschlag": "Farbdosen werden durch Palette, Pinsel, Spachtel und Farbmustertafel als reale Geometrie ergänzt. Die Waren übersetzen nur den Beruf und tragen keine Firmenschrift.",
+  "offen": "Foto um 1910 und Schrägluftbild direkt auswerten. A152 bleibt Arbeitshypothese; Hausstelle 89 und die Straßenseitenfolge müssen vor der historischen Freigabe gegengeprüft werden.",
+  "ersetzt": "P04/KAM30 als Austauschvorschlag. Altmodell vorher ausblenden. Noch kein Einbau.",
+  "licht": [
+    "Auslage",
+    "Lampe",
+    "Wandlicht"
+  ],
+  "aufnahmen": {
+    "vorschau.jpg": "Studio, orthografisch",
+    "spiellicht.jpg": "Prüflicht mit Three.js r128 im lokalen EGL-Kontext, 60° vertikal und 1,70 m über dem lokalen Boden. Je ein Richtungs- und ein Hemisphärenlicht. Kein indirektes Licht.",
+    "abend.jpg": "Gleiche Kamera mit Dämmerung und aktiven Leuchtgruppen",
+    "detail.jpg": "Erdgeschoss in 1,70 m Augenhöhe",
+    "nah.jpg": "Nahaufnahme der Auslage oder des Eingangs"
+  },
+  "mittlere_helligkeit_srgb_0_255": {
+    "Bank": 171,
+    "Blau": 74,
+    "Brett": 120,
+    "Dach": 70,
+    "Dachholz": 69,
+    "Druck": 47,
+    "Eiche": 87,
+    "Eisen": 54,
+    "Fenster": 68,
+    "Gesims": 200,
+    "Griff": 112,
+    "Grün": 83,
+    "Holz": 87,
+    "Kalk": 222,
+    "Kitt": 174,
+    "Kupfer": 91,
+    "Leiste": 85,
+    "Licht": 110,
+    "Lichtglas": 200,
+    "Messing": 149,
+    "Mörtel": 128,
+    "Opal": 217,
+    "Papier": 219,
+    "Pfosten": 55,
+    "Putz": 170,
+    "Rauch": 58,
+    "Rot": 92,
+    "Samt": 67,
+    "Schatten": 36,
+    "Scheibe": 147,
+    "Schmuck": 177,
+    "Schrank": 50,
+    "Schwarz": 36,
+    "Siena": 133,
+    "Silber": 187,
+    "Sprosse": 205,
+    "Stein": 130,
+    "Tuch": 169,
+    "Täfelung": 72,
+    "Tür": 73,
+    "Ziegel": 91,
+    "Zink": 118
+  },
+  "mittel_methode": "Arithmetischer Mittelwert der RGB-Grundtöne je Werkstoff über die erzeugten Flächen vor Beleuchtung, AO und Texturmodulation.",
+  "texturen": "Drei eingebettete JPEG-Atlanten mit je 1024 × 1024 Pixeln. Farbe, ORM mit AO in Rot und Normalen. Maximal 12 MiB pro Modell bei RGBA8 vor Mipmaps.",
+  "technik": "Sekundäre UV-Koordinaten für AO. 12 Halbkugelstrahlen je belegtem Texel. Leuchtwerte als abend_emissive_linear in den Materialdaten.",
+  "abstand_m": {
+    "28": 0.70856,
+    "32": 1.02116,
+    "35": 9.84969,
+    "34": 10.51687
+  },
+  "pruefgrenze": "Satz der trennenden Achsen mit konvexen X/Z-Hüllen aller 25 GLBs und der Nachbarn 1, 3, 11, 15 und 17. Bei 1 und 3 gelten die Rechtecke aus P04, bei 11, 15 und 17 die GLB-Hüllen der bisherigen Lageprobe. Werte beschreiben die Trennung in der Projektion. Boden, Nebengebäude, Gehwege, Spielereignisse und Kachel t022 sind separat zu prüfen.",
+  "dreiecke": 23133,
+  "bytes": 3065724,
+  "sha256": "3cf153f8abbe440607674f79d0be60041e1153250d09a1c9b29f879f046f0920",
+  "status": "Außenstudie zur Prüfung · Einbau und historische Freigabe offen",
+  "regelstand": 5,
+  "einbau_freigegeben": false,
+  "belegt_oder_vorschlag": "Beleg und Ableitung mit separat ausgewiesenem Entwurf",
+  "bearbeitungsblock": "Kamp_Nacht_26 · 02-Uhr-Revision",
+  "zuordnung_status": "Offen: Hausstelle 89 führt ebenfalls Kampstraße 30 und liegt heute bei Kamp 31. Die Projektkörper KAM30/KAM31 dürfen ohne Katasterabgleich nicht als sichere Parzellengrenze gelesen werden.",
+  "zuordnungsquellen": [
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0089",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0100",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_hoefe"
+  ],
+  "historische_freigabe": false
+}

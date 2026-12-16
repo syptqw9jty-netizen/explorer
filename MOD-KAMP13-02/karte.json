@@ -1,0 +1,146 @@
+{
+  "id": "MOD-KAMP13-02",
+  "zweck": "Kamp 13 · Buchhandlung Hense · Modellrevision als Außenansicht",
+  "einsatzort": "Kamp 13, Paderborn · Hausmodell",
+  "datei": "Kamp_13.glb",
+  "datum": "16.12.2026",
+  "masse_m": [
+    8.25,
+    14.556,
+    8.5355
+  ],
+  "reihenfolge": "X Breite / Y Höhe / Z Tiefe mit Überständen und Schornstein",
+  "pivot": "Mitte der Front am Modellboden",
+  "ausrichtung": "Meter, Y aufwärts, +Z zur Straße, X örtlich nach rechts",
+  "position_xyz": [
+    590.709,
+    0.16,
+    -120.069
+  ],
+  "rotation_y_rad": 0.083147792,
+  "register": "P04/KAM13",
+  "registermatrix_3x4": [
+    0.996545,
+    0,
+    0.083052,
+    590.709,
+    0,
+    1,
+    0,
+    0,
+    -0.083052,
+    0,
+    0.996545,
+    -120.069
+  ],
+  "frontpunkte_alt_xz": [
+    [
+      586.74773,
+      -119.73887
+    ],
+    [
+      594.67027,
+      -120.39913
+    ]
+  ],
+  "frontpunkte_neu_xz": [
+    [
+      586.74773,
+      -119.73887
+    ],
+    [
+      594.67027,
+      -120.39913
+    ]
+  ],
+  "wandbreite_m": 7.95,
+  "wandtiefe_m": 7.56,
+  "traufe_m": 10.43,
+  "first_m": 13.61,
+  "quelle": [
+    "https://lwl-archiv.paderborn.de/595-Adressbuch/595-Adressbuch_1933-1934.pdf#page=25",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_0063",
+    "https://pb.westfalenhoefe.de/doku.php?id=wiki:paderborn_paderborn_stadt_hoefe",
+    "https://altertumsverein-paderborn.de/karten/",
+    "https://github.com/syptqw9jty-netizen/explorer/blob/2ff3906067a1c3dd9daf4a8f4f098930ad7aa736/daemmerungsrand/w/gk/reg.json",
+    "https://github.com/syptqw9jty-netizen/explorer/blob/2ff3906067a1c3dd9daf4a8f4f098930ad7aa736/daemmerungsrand/w/gk/m/P04/modelle_KAM13_LOD0.glb"
+  ],
+  "fundstelle": "Einwohnerbuch Paderborn 1933/34 · Straßenverzeichnis Kamp · PDF-Blatt 25 · S. 43 · Hausstellen-Nr. 63 · C37",
+  "lizenz": "Neue eigene Geometrie, Werkstoffe und Einzelansichten unter CC0 1.0. Vorhandene Projektdaten und externe Quellen sind ausgenommen.",
+  "belegt": "Th. Hense erscheint 1933/34 mit einer Angabe zum Buchhandel. Das ergänzt den älteren Nachweis der Hausstelle 63.",
+  "ableitung": "Fensterachsen und Haupteingang aus P04/KAM13 abgeleitet. Die Maße beziehen sich auf das Projekt. Hofseite ab 1 m Tiefe gegenüber Nr. 11 eingezogen.",
+  "vorschlag": "Gebundene Bücher, Papierblöcke und geprägte Einbände stehen auf drei Regalebenen. Ein aufgeschlagenes Buch mit Leseband und Buchstützen sowie eigene Oberlichtbeschläge ergänzen die Auslage als unbeschriftete Berufsübersetzung.",
+  "offen": "Historischen Ladeneinbau, Reklame und die Tiefe des Hofes gegenüber der Nachbarfassung von Nr. 11 verifizieren.",
+  "ersetzt": "P04/KAM13 als Austauschvorschlag. Altmodell vorher ausblenden. Variante 01 separat erhalten.",
+  "licht": [
+    "Auslage",
+    "Lampe",
+    "Wandlicht"
+  ],
+  "aufnahmen": {
+    "vorschau.jpg": "Studio, orthografisch",
+    "spiellicht.jpg": "Prüflicht mit Three.js r128 im lokalen EGL-Kontext, 60° vertikal und 1,70 m über dem lokalen Boden. Je ein Richtungs- und ein Hemisphärenlicht. Kein indirektes Licht.",
+    "abend.jpg": "Gleiche Kamera mit Dämmerung und aktiven Leuchtgruppen",
+    "detail.jpg": "Erdgeschoss in 1,70 m Augenhöhe",
+    "nah.jpg": "Nahaufnahme der Auslage oder des Eingangs"
+  },
+  "mittlere_helligkeit_srgb_0_255": {
+    "Bank": 171,
+    "Blau": 74,
+    "Brett": 120,
+    "Dach": 64,
+    "Dachholz": 69,
+    "Druck": 47,
+    "Eiche": 87,
+    "Eisen": 54,
+    "Fenster": 68,
+    "Gesims": 200,
+    "Griff": 112,
+    "Grün": 83,
+    "Holz": 87,
+    "Kitt": 174,
+    "Kupfer": 91,
+    "Leiste": 85,
+    "Licht": 104,
+    "Lichtglas": 200,
+    "Messing": 149,
+    "Mörtel": 128,
+    "Opal": 217,
+    "Papier": 219,
+    "Pfosten": 55,
+    "Putz": 208,
+    "Rauch": 58,
+    "Rot": 92,
+    "Samt": 67,
+    "Schatten": 36,
+    "Scheibe": 146,
+    "Schmuck": 177,
+    "Schrank": 50,
+    "Siena": 133,
+    "Sprosse": 205,
+    "Stein": 136,
+    "Tuch": 158,
+    "Täfelung": 72,
+    "Tür": 57,
+    "Ziegel": 92,
+    "Zink": 118
+  },
+  "mittel_methode": "Arithmetischer Mittelwert der RGB-Grundtöne je Werkstoff über die erzeugten Flächen vor Beleuchtung, AO und Texturmodulation.",
+  "texturen": "Drei eingebettete JPEG-Atlanten mit je 1024 × 1024 Pixeln. Farbe, ORM mit AO in Rot und Normalen. Maximal 12 MiB pro Modell bei RGBA8 vor Mipmaps.",
+  "technik": "Sekundäre UV-Koordinaten für AO. 12 Halbkugelstrahlen je belegtem Texel. Leuchtwerte als abend_emissive_linear in den Materialdaten.",
+  "abstand_m": {
+    "11": 0.44731,
+    "15": 1.5894,
+    "17": 9.89237,
+    "9": 15.54617
+  },
+  "pruefgrenze": "Satz der trennenden Achsen mit konvexen X/Z-Hüllen aller 25 GLBs und der Nachbarn 1, 3, 11, 15 und 17. Bei 1 und 3 gelten die Rechtecke aus P04, bei 11, 15 und 17 die GLB-Hüllen der bisherigen Lageprobe. Werte beschreiben die Trennung in der Projektion. Boden, Nebengebäude, Gehwege, Spielereignisse und Kachel t022 sind separat zu prüfen.",
+  "dreiecke": 33480,
+  "bytes": 3997288,
+  "sha256": "89a0c9dd0cc922331aa6e9529f7bc691b6c8f391e71ee80f59ac9e05a8944478",
+  "status": "Außenstudie zur Prüfung · Einbau und historische Freigabe offen",
+  "regelstand": 5,
+  "einbau_freigegeben": false,
+  "belegt_oder_vorschlag": "Beleg und Ableitung mit separat ausgewiesenem Entwurf",
+  "bearbeitungsblock": "Kamp_Nacht_28 · 04-Uhr-Abschlussrevision"
+}
